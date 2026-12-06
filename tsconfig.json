@@ -38,6 +38,15 @@
   ],
   "exclude": [
     "node_modules",
-    "journal.backup"
+    ".next",
+    "scripts",
+    "**/scripts/**",
+    "journal.backup",
+    "**/*backup*",
+    "**/*-update*",
+    "**/*-style*",
+    "**/*-fix*",
+    "**/mountain-bike-*",
+    "**/mountain-biking-*"
   ]
 }

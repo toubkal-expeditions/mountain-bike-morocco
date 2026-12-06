@@ -1,5 +1,25 @@
 import type { Metadata } from "next";
+import { isValidElement, type ReactNode } from "react";
 import ContactEnquiryForm from "@/app/contact/ContactEnquiryForm";
+
+
+function renderTourHighlight(item: unknown): ReactNode {
+  if (isValidElement(item)) return item;
+  if (typeof item === "string" || typeof item === "number") return item;
+  if (item && typeof item === "object") {
+    const highlight = item as { title?: unknown; text?: unknown };
+    if (typeof highlight.title === "string") {
+      return (
+        <>
+          <strong>{highlight.title}</strong>
+          {typeof highlight.text === "string" ? <> — {highlight.text}</> : null}
+        </>
+      );
+    }
+    if (typeof highlight.text === "string") return highlight.text;
+  }
+  return null;
+}
 
 export const metadata: Metadata = {
   title: "Marrakech Family Mountain Bike Ride – 1 Day | Mountain Bike Morocco",
@@ -317,7 +337,7 @@ export default function MarrakechFamilyMountainBikeRide1DayPage() {
               <ul>{highlights.map((item, index) => (
                 <li key={index}>
                   <span className="at-tour-highlight-check" aria-hidden="true">✓</span>
-                  <span>{item.title ? <><strong>{item.title}</strong>{item.text ? <> — {item.text}</> : null}</> : item.text || item}</span>
+                  <span>{renderTourHighlight(item)}</span>
                 </li>
               ))}</ul>
             </section>
@@ -447,7 +467,7 @@ export default function MarrakechFamilyMountainBikeRide1DayPage() {
         </div>
         <div className="at-container"><div className="at-elevation-panel">
           {(() => {
-            const numberFrom = (value) => {
+            const numberFrom = (value: string | number | null | undefined) => {
               const text = String(value || "");
               const matches = [...text.matchAll(/[\d,.]+/g)].map((item) => Number(item[0].replace(/,/g, "")));
               if (!matches.length) return null;
@@ -464,10 +484,10 @@ export default function MarrakechFamilyMountainBikeRide1DayPage() {
             });
             const climbStages = stages.filter((stage) => stage.ascent !== null);
             const distanceStages = stages.filter((stage) => stage.distance !== null);
-            const totalDistance = distanceStages.reduce((sum, stage) => sum + stage.distance, 0);
-            const totalAscent = climbStages.reduce((sum, stage) => sum + stage.ascent, 0);
-            const highestClimb = climbStages.length ? Math.max(...climbStages.map((stage) => stage.ascent)) : null;
-            const lowestClimb = climbStages.length ? Math.min(...climbStages.map((stage) => stage.ascent)) : null;
+            const totalDistance = distanceStages.reduce((sum, stage) => sum + (stage.distance ?? 0), 0);
+            const totalAscent = climbStages.reduce((sum, stage) => sum + (stage.ascent ?? 0), 0);
+            const highestClimb = climbStages.length ? Math.max(...climbStages.map((stage) => stage.ascent ?? 0)) : null;
+            const lowestClimb = climbStages.length ? Math.min(...climbStages.map((stage) => stage.ascent ?? 0)) : null;
             let coveredDistance = 0;
             const points = stages.map((stage, index) => {
               coveredDistance += stage.distance || 0;

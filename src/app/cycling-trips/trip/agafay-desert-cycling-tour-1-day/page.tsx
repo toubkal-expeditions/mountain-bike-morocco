@@ -327,7 +327,7 @@ export default function AgafayDesertCyclingTourPage() {
         </div>
         <div className="at-container"><div className="at-elevation-panel">
           {(() => {
-            const numberFrom = (value) => {
+            const numberFrom = (value: string | number | null | undefined) => {
               const text = String(value || "");
               const matches = [...text.matchAll(/[\d,.]+/g)].map((item) => Number(item[0].replace(/,/g, "")));
               if (!matches.length) return null;
@@ -344,10 +344,10 @@ export default function AgafayDesertCyclingTourPage() {
             });
             const climbStages = stages.filter((stage) => stage.ascent !== null);
             const distanceStages = stages.filter((stage) => stage.distance !== null);
-            const totalDistance = distanceStages.reduce((sum, stage) => sum + stage.distance, 0);
-            const totalAscent = climbStages.reduce((sum, stage) => sum + stage.ascent, 0);
-            const highestClimb = climbStages.length ? Math.max(...climbStages.map((stage) => stage.ascent)) : null;
-            const lowestClimb = climbStages.length ? Math.min(...climbStages.map((stage) => stage.ascent)) : null;
+            const totalDistance = distanceStages.reduce((sum, stage) => sum + (stage.distance ?? 0), 0);
+            const totalAscent = climbStages.reduce((sum, stage) => sum + (stage.ascent ?? 0), 0);
+            const highestClimb = climbStages.length ? Math.max(...climbStages.map((stage) => stage.ascent ?? 0)) : null;
+            const lowestClimb = climbStages.length ? Math.min(...climbStages.map((stage) => stage.ascent ?? 0)) : null;
             let coveredDistance = 0;
             const points = stages.map((stage, index) => {
               coveredDistance += stage.distance || 0;
