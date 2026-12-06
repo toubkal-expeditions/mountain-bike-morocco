@@ -1,746 +1,321 @@
-
 import type { Metadata } from "next";
 import ContactEnquiryForm from "@/app/contact/ContactEnquiryForm";
 
 export const metadata: Metadata = {
   title: "Kik Plateau E-Bike Day Tour – 1 Day | Mountain Bike Morocco",
   description:
-    "Discover the Kik Plateau near Marrakech on a private one-day e-bike tour. Ride through High Atlas foothills, traditional Berber villages and spectacular mountain landscapes.",
-  alternates: {
-    canonical: "/cycling-trips/trip/e-bike-day-tour-kik-plateau",
-  },
-};
+    "Discover the Kik Plateau near Marrakech on a private one-day e-bike tour through High Atlas foothills, traditional villages and spectacular mountain landscapes.",
+  alternates: { canonical: "/cycling-trips/trip/e-bike-day-tour-kik-plateau" },
+}
 
 const images = {
   hero: "/images/atlas-mountains-ebike-tour.jpg",
   overview: "/images/eBike-tour-atlas-mountains-morocco.jpg",
-  mountains: "/images/atlas_mountain_ebike_tour_3days-6.jpg",
-  trails: "/images/group-ebike-tour-morocco.jpg",
-  village: "/images/morocco-berber-valley.jpg",
-  valley: "/images/day-ebike-tour-from-marrakech.jpg",
-  cycling: "/images/atlas-mountains-ebike-tour.jpg",
-  final: "/images/eBike-tour-atlas-mountains-morocco.jpg",
-};
+  atlas: "/images/atlas_mountain_ebike_tour_3days-6.jpg",
+  valley: "/images/atlas-mountains-ebike-tour.jpg",
+  village: "/images/group-ebike-tour-morocco.jpg",
+  cycling: "/images/day-ebike-tour-from-marrakech.jpg",
+  trail: "/images/atlas_mountain_ebike_tour_3days-6.jpg",
+  coast: "/images/day-ebike-tour-from-marrakech.jpg",
+  final: "/images/atlas-mountains-ebike-tour.jpg",
+}
 
 const facts = [
-  ["Duration", "1 day"],
-  ["Destination", "Kik Plateau, High Atlas foothills"],
-  ["Starting point", "Marrakech"],
-  ["Main area", "Kik Plateau and surrounding villages"],
-  ["Cycling style", "E-MTB / Electric mountain biking"],
-  ["Difficulty", "To be confirmed against the final route"],
-  ["Experience", "Route adapted to your cycling experience"],
   ["Tour format", "Private guided e-bike experience"],
-  ["Best season", "Spring, autumn and winter"],
+  ["Destination", "Kik Plateau, High Atlas foothills"],
+  ["Starting point", "Marrakech / Asni"],
+  ["Main area", "Asni, Kik Plateau and surrounding villages"],
+  ["Cycling style", "E-MTB / electric mountain biking"],
+  ["Difficulty", "Selected around your riding experience"],
+  ["Experience", "One full day in the High Atlas"],
+  ["Duration", "1 day"],
+  ["Best season", "Spring, summer and autumn"],
 ];
 
 const highlights = [
-  {
-    number: "01",
-    title: "Discover the Kik Plateau",
-    text: "Explore the open landscapes of the Kik Plateau, with wide mountain views, traditional settlements and impressive scenery at the foothills of the High Atlas.",
-  },
-  {
-    number: "02",
-    title: "Ride with Electric Assistance",
-    text: "Enjoy the support of an electric mountain bike as you discover selected mountain roads, rural tracks and suitable trails across the plateau.",
-  },
-  {
-    number: "03",
-    title: "Experience Berber Mountain Villages",
-    text: "Ride through the rural surroundings of the Kik Plateau and discover traditional architecture, cultivated land and the mountain way of life.",
-  },
-  {
-    number: "04",
-    title: "A Private Day from Marrakech",
-    text: "Enjoy a flexible e-bike experience with a route planned around your available time, cycling background, preferred pace and riding ability.",
-  },
+  { number: "01", title: "Discover the Kik Plateau", text: "Explore open plateau landscapes, terraced fields and dramatic High Atlas views on a private route from Asni." },
+  { number: "02", title: "Ride with Electric Assistance", text: "Enjoy the support of an electric mountain bike on selected mountain roads, village tracks and suitable trails." },
+  { number: "03", title: "Experience Berber Mountain Villages", text: "Ride through rural villages and foothill communities while discovering the traditional mountain way of life." },
+  { number: "04", title: "A Flexible Private Day", text: "Shape the route, pace, riding time and support around your experience, available time and preferred equipment." },
 ];
 
 const beyondTrail = [
-  {
-    title: "The Kik Plateau Landscape",
-    text: "Discover a distinctive mountain environment with open plateaus, rolling hills, cultivated fields and changing views towards the High Atlas.",
-  },
-  {
-    title: "Traditional Mountain Villages",
-    text: "Explore rural settlements and traditional architecture while discovering the landscapes and communities of the Marrakech mountain region.",
-  },
-  {
-    title: "Views Towards the Atlas",
-    text: "Enjoy panoramic scenery across the surrounding foothills and towards the High Atlas, with views depending on the selected route and weather.",
-  },
-  {
-    title: "Explore at an E-Bike Pace",
-    text: "Electric assistance helps manage selected climbs and undulating terrain, allowing you to enjoy the scenery and cycling experience at a comfortable pace.",
-  },
+  { title: "The Kik Plateau Landscape", text: "Discover open highland scenery, cultivated terraces, red-earth tracks and changing views across the Atlas foothills." },
+  { title: "Traditional Mountain Villages", text: "Ride through rural communities and traditional architecture around Asni and the Kik Plateau." },
+  { title: "Views Towards the Atlas", text: "Enjoy wide views towards the High Atlas, with scenery changing according to the route and weather." },
+  { title: "Explore at an E-Bike Pace", text: "Electric assistance helps you manage selected climbs while keeping the day enjoyable and comfortable." },
 ];
 
 const itinerary = [
-  {
-    day: "01",
-    title: "E-Bike Day Tour across the Kik Plateau",
-    location: "Marrakech – Kik Plateau – Marrakech",
-    distance: "To be confirmed",
-    elevation: "To be confirmed",
-    riding: "Full-day e-bike cycling",
-    image: images.overview,
-    text: "Meet your local cycling team in Marrakech and travel towards the Kik Plateau in the High Atlas foothills. On arrival, prepare your electric mountain bike and review the day's programme with your guide. Begin your ride through the open landscapes of the plateau, following a selected combination of mountain roads, rural tracks and suitable trails. Discover traditional Berber villages, cultivated fields and impressive views towards the surrounding mountains. Electric assistance helps you manage the climbs while enjoying the route at a comfortable pace. Stops can be arranged for photographs, refreshments and time to appreciate the mountain environment. After completing the cycling stage, return to the agreed meeting point and travel back to Marrakech. The exact route, distance, elevation gain, riding time and transfer arrangements will be confirmed before departure.",
-    details: [
-      "Meet your cycling team in Marrakech",
-      "Travel towards the Kik Plateau",
-      "Prepare your e-bike and check the equipment",
-      "Receive a route and safety briefing from your guide",
-      "Begin cycling across selected Kik Plateau routes",
-      "Discover traditional villages and mountain viewpoints",
-      "Enjoy breaks according to the agreed programme",
-      "Complete the ride and return to Marrakech",
-    ],
-  },
+  { day: "1", title: "Marrakech – Asni – Kik Plateau", location: "Marrakech · Asni · Kik Plateau · Marrakech", distance: "≈ 42 km", elevation: "≈ 700 m gain", riding: "Full day · private e-bike ride through foothills, villages and plateau tracks", image: images.overview, text: "Meet in Marrakech and travel towards Asni in the High Atlas foothills. After an e-bike fit and route briefing, begin the ride from Asni towards the Kik Plateau, following quiet mountain roads, village tracks and open plateau trails. The route climbs gradually through terraced slopes and Amazigh settlements before opening onto wide viewpoints across the Atlas. Enjoy planned stops for photographs, refreshments and a local lunch, then descend towards Asni and return to Marrakech according to the agreed transfer plan. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Meet your guide and confirm the transfer from Marrakech", "Fit the e-bike and review battery, brakes and route safety", "Ride from Asni through villages and cultivated foothills", "Climb onto the Kik Plateau on selected roads and tracks", "Stop for viewpoints, refreshments and lunch", "Descend to Asni and return to Marrakech"] },
 ];
 
-const inclusions = [
-  "Trip planning and route coordination",
-  "Local cycling guide as agreed in your itinerary",
-  "Electric mountain bike if specifically included",
-  "Helmet and cycling equipment if specified in your proposal",
-  "Transfers between Marrakech and the Kik Plateau if agreed",
-  "Meals explicitly listed in your confirmed itinerary",
-  "Support vehicle if explicitly included in your proposal",
-];
-
-const exclusions = [
-  "International flights",
-  "Travel insurance and emergency assistance cover",
-  "E-bike rental unless included in your proposal",
-  "Personal cycling equipment and clothing",
-  "Meals and drinks not specified in the itinerary",
-  "Personal expenses and tips",
-  "Additional activities and services not included in your proposal",
-];
-
+const inclusions = ["Private one-day e-bike route planning and coordination", "Local cycling guide as agreed in your itinerary", "Electric mountain bike when selected in your proposal", "Helmet and cycling equipment when specified", "Transfers between Marrakech, Asni and the Kik Plateau when agreed", "Lunch and refreshments when listed in your itinerary", "Route briefing, battery planning and on-route support"];
+const exclusions = ["International flights and airport services", "Travel insurance and emergency assistance cover", "Bicycle and personal cycling equipment unless agreed", "Meals and drinks not specified in the itinerary", "Personal expenses and tips", "Additional nights and transfers not included", "Services not specifically listed in your confirmed booking"];
 const preparation = [
-  {
-    title: "Choose the Right E-Bike",
-    text: "Use an electric mountain bike suitable for the selected mountain roads, tracks and trails. Battery capacity, motor assistance, brakes, tyres and overall setup should match the confirmed route.",
-  },
-  {
-    title: "Prepare for Mountain Terrain",
-    text: "The Kik Plateau has varied terrain. Depending on the selected route, expect climbs, descents, uneven tracks and changing surfaces.",
-  },
-  {
-    title: "Understand Your E-Bike",
-    text: "Before departure, become familiar with the electric assistance settings, battery range, braking system and basic operation of your bicycle.",
-  },
-  {
-    title: "Pack Essential Cycling Equipment",
-    text: "Bring a suitable helmet, gloves, cycling glasses, comfortable clothing, suitable footwear, sun protection, water and any personal equipment you normally use.",
-  },
+  { title: "Choose the Right E-Bike", text: "Use an electric mountain bike suitable for the confirmed mountain roads, tracks and trails. Battery capacity, brakes and tyres should match the route." },
+  { title: "Prepare for Mountain Terrain", text: "The Kik Plateau includes climbs, descents, uneven tracks and changing surfaces. Your guide will set a comfortable pace and explain the route." },
+  { title: "Understand Your E-Bike", text: "Before departure, review assistance settings, battery range, braking and the basic operation of the bicycle with your guide." },
+  { title: "Pack Essential Cycling Equipment", text: "Bring a helmet, gloves, comfortable clothing, suitable shoes, sun protection, water and a light layer for changing mountain temperatures." },
 ];
-
 const faqs = [
-  {
-    q: "How long is the Kik Plateau E-Bike Day Tour?",
-    a: "The experience is planned as a one-day e-bike adventure from Marrakech to the Kik Plateau. The exact riding time and programme depend on the selected route and your group's preferences.",
-  },
-  {
-    q: "Where does the tour start?",
-    a: "The proposed starting point is Marrakech, with a transfer towards the Kik Plateau. Meeting and transfer details will be confirmed before the tour.",
-  },
-  {
-    q: "Where will we ride?",
-    a: "The ride explores selected mountain roads, rural tracks and suitable trails around the Kik Plateau. The final route depends on your riding experience, conditions and the agreed programme.",
-  },
-  {
-    q: "Do I need previous mountain biking experience?",
-    a: "Previous cycling experience is helpful. Tell us about your experience, fitness level and confidence on uneven terrain so that a suitable route can be discussed.",
-  },
-  {
-    q: "Can I rent an electric mountain bike?",
-    a: "You can discuss arranging an e-bike for the tour. Bicycle availability, specifications, battery capacity, rental costs and equipment arrangements must be confirmed in your trip proposal.",
-  },
-  {
-    q: "How difficult is the ride?",
-    a: "Difficulty depends on the selected route, distance, elevation gain, trail surfaces and weather conditions. Electric assistance can help with climbing, but the ride still involves mountain terrain.",
-  },
-  {
-    q: "What are the cycling distance and elevation gain?",
-    a: "The exact distance and elevation gain have not yet been specified. Both will be confirmed once the final route has been selected.",
-  },
-  {
-    q: "What scenery can we expect on the Kik Plateau?",
-    a: "Expect open mountain landscapes, rural villages and views towards the High Atlas. The scenery and visibility depend on the selected route and weather conditions.",
-  },
-  {
-    q: "Is a support vehicle available?",
-    a: "Support vehicle arrangements can be discussed when planning your tour. Any included vehicle support, transfers or assistance will be specified in your final proposal.",
-  },
-  {
-    q: "Can the route be customised?",
-    a: "This private experience can be discussed around your cycling level, preferred riding style, available time and travel dates. The final route and services should be agreed before booking.",
-  },
+  { q: "How long is the Kik Plateau e-bike tour?", a: "This is a private one-day e-bike adventure. The full programme includes the Marrakech transfer, e-bike preparation, Kik Plateau ride and return arrangements." },
+  { q: "How much riding is planned?", a: "The planned Marrakech–Asni–Kik Plateau route is approximately 42 km with around 700 m of elevation gain. Final figures can vary slightly with the selected route and conditions." },
+  { q: "Where does the tour start?", a: "The tour normally starts with a Marrakech transfer to Asni, where the e-bike ride begins. Exact meeting and transfer details are confirmed before departure." },
+  { q: "Do I need mountain-biking experience?", a: "Previous cycling experience is helpful. Tell us your confidence and fitness so the guide can select suitable surfaces, pacing and support." },
+  { q: "Can I rent an electric mountain bike?", a: "Yes, e-bike rental can be arranged when selected in your proposal. Bike specifications, battery capacity and equipment are confirmed before departure." },
+  { q: "Are transfers and lunch included?", a: "Transfers, lunch, refreshments and equipment are included only when listed in your confirmed itinerary. We will make every service clear before booking." },
+  { q: "Can the route be customised?", a: "Yes. This private experience can be adjusted around your riding level, available time, preferred pace and weather conditions." },
 ];
-
 const relatedTours = [
-  {
-    category: "E-MTB CYCLING",
-    title: "E-Bike Day Tour from Marrakech",
-    text: "Discover the landscapes around Marrakech on a private electric mountain bike experience.",
-    image: "/images/day-ebike-tour-from-marrakech.jpg",
-    href: "/cycling-trips/e-mtb",
-  },
-  {
-    category: "E-MTB CYCLING",
-    title: "Ouirgane Valley E-Bike Day Tour",
-    text: "Explore traditional villages, scenic valleys and the High Atlas surroundings on an electric mountain bike.",
-    image: "/images/ouirgane-valley-ebike-tour.jpg",
-    href: "/cycling-trips/e-mtb",
-  },
-  {
-    category: "MOUNTAIN BIKING",
-    title: "Atlas Singletrack Mountain Bike Tour",
-    text: "Ride mountain trails and discover the landscapes of the High Atlas.",
-    image: "/images/mountain-biking-atlas-mountains-morocco.jpg",
-    href: "/cycling-trips/mtb",
-  },
+  { category: "E-MTB CYCLING", title: "E-Bike Day Tour from Marrakech", text: "Discover Morocco’s landscapes on a private electric mountain-bike experience from Marrakech.", image: "/images/day-ebike-tour-from-marrakech.jpg", href: "/cycling-trips/e-mtb" },
+  { category: "ATLAS E-BIKE", title: "Atlas Mountains E-Bike Tour – 4 Days", text: "Explore mountain scenery and traditional villages on a guided multi-day e-bike journey.", image: "/images/atlas-mountains-singletrack.jpg", href: "/cycling-trips/trip/atlas-mountains-e-bike-tour-4-day" },
+  { category: "HIGH ATLAS MTB", title: "Atlas Singletrack Mountain Bike Tour", text: "Ride mountain trails and discover the landscapes of Imlil and the High Atlas.", image: "/images/toubkal-imlil-enduro-mtb-expedition.jpg", href: "/cycling-trips/mtb" },
 ];
 
 export default function EBikeDayTourKikPlateauPage() {
   return (
-    <main className="atlas-tour">
-      <style>{`
-        .atlas-tour {
-          --paper: #f4f2eb;
-          --paper-deep: #eae6db;
-          --ink: #20241f;
-          --muted: #62665d;
-          --gold: #c6a05b;
-          --gold-light: #dfc17f;
-          --green: #21372b;
-          --line: #dedbd1;
-          background: var(--paper);
-          color: var(--ink);
-          font-family: Arial, Helvetica, sans-serif;
-          font-size: 16px;
-          line-height: 1.8;
-          overflow: hidden;
-        }
-        .atlas-tour * { box-sizing: border-box; }
-        .atlas-tour img { display: block; width: 100%; height: 100%; object-fit: cover; }
-        .atlas-tour a { color: inherit; }
-        .atlas-tour .at-container { width: min(1240px, calc(100% - 64px)); margin-inline: auto; }
-        .atlas-tour .at-eyebrow { display: block; color: #946c30; font-size: 11px; font-weight: 700; letter-spacing: 2px; line-height: 1.6; text-transform: uppercase; }
-        .atlas-tour .at-heading { margin: 12px 0 20px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(32px, 3.5vw, 48px); font-weight: 400; letter-spacing: -1.25px; line-height: 1.14; }
-        .atlas-tour .at-section { padding: 86px 0; }
-        .atlas-tour .at-section-head { display: grid; grid-template-columns: 1.15fr .85fr; align-items: end; gap: 44px; margin-bottom: 36px; }
-        .atlas-tour .at-section-head .at-heading { margin-bottom: 0; }
-        .atlas-tour .at-section-head > p { max-width: 480px; margin: 0 0 4px auto; color: var(--muted); font-size: 15px; line-height: 1.85; }
-        .atlas-tour .at-copy { color: #5f6359; font-size: 16px; line-height: 1.95; }
-        .atlas-tour .at-button { display: inline-flex; min-height: 49px; align-items: center; justify-content: center; gap: 15px; padding: 13px 22px; border: 1px solid var(--gold); background: var(--gold); color: #1f211b; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-decoration: none; text-transform: uppercase; transition: background .2s ease, color .2s ease; }
-        .atlas-tour .at-button:hover { background: #a98343; border-color: #a98343; color: #fff; }
-        .atlas-tour .at-text-link { display: inline-block; margin-top: 20px; border-bottom: 1px solid var(--gold); padding-bottom: 5px; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-decoration: none; text-transform: uppercase; }
-        .atlas-tour .at-hero { position: relative; display: flex; min-height: 680px; align-items: flex-end; background: #202a22; color: #fff; isolation: isolate; }
-        .atlas-tour .at-hero-image, .atlas-tour .at-hero-shade { position: absolute; inset: 0; }
-        .atlas-tour .at-hero-image { z-index: -2; }
-        .atlas-tour .at-hero-image img { object-position: center 48%; }
-        .atlas-tour .at-hero-shade { z-index: -1; background: linear-gradient(90deg, rgba(9,14,10,.88) 0%, rgba(9,14,10,.64) 43%, rgba(9,14,10,.22) 100%), linear-gradient(0deg, rgba(9,14,10,.78) 0%, rgba(9,14,10,.08) 72%); }
-        .atlas-tour .at-hero-content { position: relative; z-index: 1; width: min(1240px, calc(100% - 64px)); margin: 0 auto; padding: 110px 0 65px; color: #fff !important; }
-        .atlas-tour .at-hero .at-eyebrow { color: #f0ce88 !important; font-size: 12px; }
-        .atlas-tour .at-hero h1 { max-width: 850px; margin: 19px 0 22px; color: #fff !important; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(48px, 6.5vw, 84px); font-weight: 400; letter-spacing: -2.7px; line-height: 1.02; text-shadow: 0 2px 20px rgba(0,0,0,.3); }
-        .atlas-tour .at-hero-description { max-width: 570px; margin: 0; color: #fff !important; font-size: 17px; line-height: 1.85; text-shadow: 0 1px 8px rgba(0,0,0,.4); }
-        .atlas-tour .at-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 30px; }
-        .atlas-tour .at-hero .at-button { background: #d1ac67; border-color: #d1ac67; color: #191d17 !important; }
-        .atlas-tour .at-hero .at-button:hover { background: #f0d59b; border-color: #f0d59b; color: #191d17 !important; }
-        .atlas-tour .at-hero-back { color: #fff !important; font-size: 13px; font-weight: 600; letter-spacing: .4px; text-decoration: none; text-shadow: 0 1px 8px rgba(0,0,0,.5); }
-        .atlas-tour .at-hero-bottom { display: flex; flex-wrap: wrap; gap: 34px; margin-top: 53px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.36); }
-        .atlas-tour .at-hero-bottom div { min-width: 105px; }
-        .atlas-tour .at-hero-bottom strong { display: block; color: #fff !important; font-size: 13px; letter-spacing: 1.3px; }
-        .atlas-tour .at-hero-bottom span { color: #eeeae1 !important; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
-        .atlas-tour .at-fact-strip { position: relative; z-index: 2; background: #fffefa; border-bottom: 1px solid var(--line); }
-        .atlas-tour .at-fact-strip-inner { display: grid; grid-template-columns: repeat(4, 1fr); }
-        .atlas-tour .at-fact { min-height: 104px; padding: 23px 25px; border-right: 1px solid var(--line); }
-        .atlas-tour .at-fact:last-child { border-right: 0; }
-        .atlas-tour .at-fact span { display: block; margin-bottom: 5px; color: #8b7652; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
-        .atlas-tour .at-fact strong { display: block; color: var(--ink); font-family: Georgia, 'Times New Roman', serif; font-size: 17px; font-weight: 400; line-height: 1.4; }
-        .atlas-tour .at-subnav { background: var(--green); color: #fff; }
-        .atlas-tour .at-subnav-inner { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px 30px; padding: 16px 0; }
-        .atlas-tour .at-subnav a { color: #eee9dc; font-size: 10px; font-weight: 700; letter-spacing: 1.3px; text-decoration: none; text-transform: uppercase; transition: color .2s ease; }
-        .atlas-tour .at-subnav a:hover { color: var(--gold-light); }
-        .atlas-tour .at-overview-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 75px; }
-        .atlas-tour .at-overview-image { position: relative; min-height: 570px; }
-        .atlas-tour .at-overview-image img { position: absolute; inset: 0; }
-        .atlas-tour .at-overview-image::after { position: absolute; right: -18px; bottom: -18px; z-index: -1; width: 48%; height: 48%; border: 1px solid var(--gold); content: ""; }
-        .atlas-tour .at-overview-content { padding: 25px 0; }
-        .atlas-tour .at-overview-content .at-copy { margin: 0 0 17px; }
-        .atlas-tour .at-booking-card { padding: 32px; background: #fffefa; border: 1px solid var(--line); box-shadow: 0 15px 45px rgba(32,36,31,.06); }
-        .atlas-tour .at-booking-card h3 { margin: 8px 0 12px; font-family: Georgia, 'Times New Roman', serif; font-size: 27px; font-weight: 400; line-height: 1.25; }
-        .atlas-tour .at-booking-card p { color: var(--muted); font-size: 14px; line-height: 1.8; }
-        .atlas-tour .at-booking-list { margin: 22px 0; padding: 0; list-style: none; }
-        .atlas-tour .at-booking-list li { display: flex; justify-content: space-between; gap: 15px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
-        .atlas-tour .at-booking-list span { color: var(--muted); }
-        .atlas-tour .at-booking-list strong { text-align: right; }
-        .atlas-tour .at-booking-card .at-button { width: 100%; }
-        .atlas-tour .at-highlight-section { background: #eae6db; }
-        .atlas-tour .at-highlight-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: #d8d2c5; border: 1px solid #d8d2c5; }
-        .atlas-tour .at-highlight { min-height: 245px; padding: 31px 25px; background: var(--paper); }
-        .atlas-tour .at-highlight-number { display: block; margin-bottom: 28px; color: #b28a4c; font-family: Georgia, 'Times New Roman', serif; font-size: 25px; }
-        .atlas-tour .at-highlight h3 { margin: 0 0 12px; font-family: Georgia, 'Times New Roman', serif; font-size: 22px; font-weight: 400; line-height: 1.25; }
-        .atlas-tour .at-highlight p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
-        .atlas-tour .at-terrain-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 70px; }
-        .atlas-tour .at-terrain-image { height: 490px; overflow: hidden; }
-        .atlas-tour .at-terrain-image img { transition: transform .6s ease; }
-        .atlas-tour .at-terrain-image:hover img { transform: scale(1.035); }
-        .atlas-tour .at-terrain-points { margin: 28px 0 0; padding: 0; list-style: none; }
-        .atlas-tour .at-terrain-points li { display: grid; grid-template-columns: 32px 1fr; gap: 13px; padding: 15px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-        .atlas-tour .at-terrain-points span { color: #a27b40; font-weight: 700; }
-        .atlas-tour .at-facts-section { background: #fffefa; }
-        .atlas-tour .at-facts-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 75px; }
-        .atlas-tour .at-facts-table { border-top: 1px solid var(--line); }
-        .atlas-tour .at-facts-row { display: grid; grid-template-columns: .7fr 1.3fr; gap: 25px; padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
-        .atlas-tour .at-facts-row span { color: var(--muted); }
-        .atlas-tour .at-facts-row strong { font-weight: 600; }
-        .atlas-tour .at-culture { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; background: var(--green); color: #fff; }
-        .atlas-tour .at-culture-image { min-height: 520px; }
-        .atlas-tour .at-culture-content { align-self: center; padding: 70px clamp(35px, 7vw, 100px); }
-        .atlas-tour .at-culture .at-eyebrow { color: var(--gold-light); }
-        .atlas-tour .at-culture .at-heading { color: #fff; }
-        .atlas-tour .at-culture .at-copy { color: #e1e2d8; }
-        .atlas-tour .at-culture-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-top: 30px; }
-        .atlas-tour .at-culture-item { padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); }
-        .atlas-tour .at-culture-item h3 { margin: 0 0 7px; color: #f1d49a; font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: 400; }
-        .atlas-tour .at-culture-item p { margin: 0; color: #d7dbd1; font-size: 12px; line-height: 1.8; }
-        .atlas-tour .at-gallery-grid { display: grid; grid-template-columns: 1.25fr .75fr .75fr; grid-template-rows: 245px 245px; gap: 14px; }
-        .atlas-tour .at-gallery-item { overflow: hidden; }
-        .atlas-tour .at-gallery-item:first-child { grid-row: span 2; }
-        .atlas-tour .at-gallery-item img { transition: transform .6s ease; }
-        .atlas-tour .at-gallery-item:hover img { transform: scale(1.04); }
-        .atlas-tour .at-itinerary-section { background: #eae6db; }
-        .atlas-tour .at-itinerary-intro { max-width: 700px; margin: 0 0 42px; color: var(--muted); font-size: 15px; line-height: 1.9; }
-        .atlas-tour .at-itinerary-list { display: grid; gap: 22px; }
-        .atlas-tour .at-day { display: grid; grid-template-columns: 1fr 1fr; min-height: 370px; background: #fffefa; border: 1px solid #e0dcd1; }
-        .atlas-tour .at-day:nth-child(even) .at-day-image { order: 2; }
-        .atlas-tour .at-day-image { min-height: 370px; }
-        .atlas-tour .at-day-content { align-self: center; padding: 40px clamp(25px, 5vw, 65px); }
-        .atlas-tour .at-day-number { color: #a27b40; font-family: Georgia, 'Times New Roman', serif; font-size: 38px; line-height: 1; }
-        .atlas-tour .at-day-content h3 { margin: 12px 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(24px, 2.6vw, 32px); font-weight: 400; line-height: 1.2; }
-        .atlas-tour .at-day-location { margin-bottom: 16px; color: #927344; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
-        .atlas-tour .at-day-content > p { color: var(--muted); font-size: 14px; line-height: 1.85; }
-        .atlas-tour .at-day-meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 18px 0; padding: 13px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: #62665d; font-size: 11px; }
-        .atlas-tour .at-day-content ul { display: grid; gap: 7px; margin: 15px 0 0; padding-left: 18px; color: #62665d; font-size: 12px; }
-        .atlas-tour .at-inclusions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
-        .atlas-tour .at-inclusion-card { padding: 38px; background: #fffefa; border: 1px solid var(--line); }
-        .atlas-tour .at-inclusion-card h3 { margin: 0 0 22px; font-family: Georgia, 'Times New Roman', serif; font-size: 29px; font-weight: 400; }
-        .atlas-tour .at-inclusion-card ul { display: grid; gap: 13px; margin: 0; padding: 0; list-style: none; }
-        .atlas-tour .at-inclusion-card li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; color: var(--muted); font-size: 14px; line-height: 1.7; }
-        .atlas-tour .at-inclusion-card li span { color: #a27b40; font-weight: 700; }
-        .atlas-tour .at-prep-section { background: #eae6db; }
-        .atlas-tour .at-prep-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
-        .atlas-tour .at-prep-card { padding: 28px 24px; background: var(--paper); border-top: 2px solid var(--gold); }
-        .atlas-tour .at-prep-card h3 { margin: 0 0 13px; font-family: Georgia, 'Times New Roman', serif; font-size: 21px; font-weight: 400; }
-        .atlas-tour .at-prep-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.85; }
-        .atlas-tour .at-difficulty-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 75px; align-items: center; }
-        .atlas-tour .at-difficulty-image { height: 430px; }
-        .atlas-tour .at-difficulty-note { margin-top: 25px; padding: 22px 25px; background: #eae6db; border-left: 3px solid var(--gold); color: var(--muted); font-size: 13px; line-height: 1.85; }
-        .atlas-tour .at-faq-section { background: #fffefa; }
-        .atlas-tour .at-faq-layout { display: grid; grid-template-columns: .7fr 1.3fr; gap: 75px; }
-        .atlas-tour .at-faq-list { border-top: 1px solid var(--line); }
-        .atlas-tour .at-faq-list details { padding: 19px 0; border-bottom: 1px solid var(--line); }
-        .atlas-tour .at-faq-list summary { position: relative; padding-right: 35px; color: var(--ink); cursor: pointer; font-family: Georgia, 'Times New Roman', serif; font-size: 19px; line-height: 1.45; list-style: none; }
-        .atlas-tour .at-faq-list summary::-webkit-details-marker { display: none; }
-        .atlas-tour .at-faq-list summary::after { position: absolute; top: 0; right: 3px; color: #a27b40; content: "+"; font-family: Arial, sans-serif; font-size: 23px; }
-        .atlas-tour .at-faq-list details[open] summary::after { content: "−"; }
-        .atlas-tour .at-faq-list details p { max-width: 690px; margin: 13px 0 0; color: var(--muted); font-size: 14px; line-height: 1.85; }
-        .atlas-tour .at-final-cta { position: relative; display: flex; min-height: 500px; align-items: center; background: #1e2a22; color: #fff; isolation: isolate; }
-        .atlas-tour .at-final-image, .atlas-tour .at-final-shade { position: absolute; inset: 0; }
-        .atlas-tour .at-final-image { z-index: -2; }
-        .atlas-tour .at-final-shade { z-index: -1; background: linear-gradient(90deg, rgba(10,17,12,.88), rgba(10,17,12,.35)); }
-        .atlas-tour .at-final-content { width: min(1240px, calc(100% - 64px)); margin: 0 auto; padding: 90px 0; }
-        .atlas-tour .at-final-content .at-eyebrow { color: #f0ce88; }
-        .atlas-tour .at-final-content h2 { max-width: 750px; margin: 15px 0 20px; color: #fff; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(38px, 5.5vw, 68px); font-weight: 400; letter-spacing: -1.8px; line-height: 1.1; }
-        .atlas-tour .at-final-content p { max-width: 580px; margin-bottom: 28px; color: #f0eee6; font-size: 16px; line-height: 1.85; }
-        .atlas-tour .at-related-section { padding: 86px 0; }
-        .atlas-tour .at-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
-        .atlas-tour .at-related-card { background: #fffefa; border: 1px solid var(--line); }
-        .atlas-tour .at-related-image { height: 255px; overflow: hidden; }
-        .atlas-tour .at-related-image img { transition: transform .5s ease; }
-        .atlas-tour .at-related-card:hover .at-related-image img { transform: scale(1.04); }
-        .atlas-tour .at-related-content { padding: 25px; }
-        .atlas-tour .at-related-content .at-eyebrow { font-size: 9px; letter-spacing: 1.4px; }
-        .atlas-tour .at-related-content h3 { margin: 10px 0; font-family: Georgia, 'Times New Roman', serif; font-size: 24px; font-weight: 400; line-height: 1.25; }
-        .atlas-tour .at-related-content p { color: var(--muted); font-size: 13px; line-height: 1.8; }
-        .atlas-tour .at-related-content a { display: inline-block; margin-top: 8px; padding-bottom: 4px; border-bottom: 1px solid var(--gold); font-size: 11px; font-weight: 700; letter-spacing: 1px; text-decoration: none; text-transform: uppercase; }
-        .atlas-tour .at-footer { background: #171d18; color: #eeeae1; }
-        .atlas-tour .at-footer-main { display: grid; grid-template-columns: 1.3fr .8fr .9fr 1fr; gap: 45px; padding: 65px 0 50px; }
-        .atlas-tour .at-footer-brand img { width: 190px; height: auto; object-fit: contain; object-position: left center; }
-        .atlas-tour .at-footer-brand p { max-width: 300px; margin-top: 20px; color: #b9beb5; font-size: 13px; line-height: 1.9; }
-        .atlas-tour .at-footer h3 { margin: 0 0 19px; color: #e4c78c; font-size: 11px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; }
-        .atlas-tour .at-footer-links { display: grid; gap: 11px; }
-        .atlas-tour .at-footer-links a { color: #c4c8c0; font-size: 13px; text-decoration: none; transition: color .2s ease; }
-        .atlas-tour .at-footer-links a:hover { color: #e4c78c; }
-        .atlas-tour .at-footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding: 20px 0; border-top: 1px solid rgba(255,255,255,.15); color: #9fa69c; font-size: 11px; }
-        @media (max-width: 1000px) {
-          .atlas-tour .at-overview-grid, .atlas-tour .at-terrain-grid, .atlas-tour .at-facts-layout, .atlas-tour .at-difficulty-grid, .atlas-tour .at-faq-layout { gap: 40px; }
-          .atlas-tour .at-highlight-grid { grid-template-columns: repeat(2, 1fr); }
-          .atlas-tour .at-prep-grid { grid-template-columns: repeat(2, 1fr); }
-          .atlas-tour .at-footer-main { grid-template-columns: 1.2fr 1fr; }
-        }
-        @media (max-width: 700px) {
-          .atlas-tour .at-container { width: min(100% - 40px, 1240px); }
-          .atlas-tour .at-section { padding: 65px 0; }
-          .atlas-tour .at-hero { min-height: 650px; }
-          .atlas-tour .at-hero-content { width: calc(100% - 40px); padding: 90px 0 42px; }
-          .atlas-tour .at-hero h1 { font-size: clamp(43px, 12vw, 62px); letter-spacing: -1.8px; }
-          .atlas-tour .at-hero-description { font-size: 15px; }
-          .atlas-tour .at-hero-bottom { gap: 18px 25px; margin-top: 38px; }
-          .atlas-tour .at-fact-strip-inner { grid-template-columns: repeat(2, 1fr); }
-          .atlas-tour .at-fact { min-height: 90px; padding: 17px 15px; }
-          .atlas-tour .at-fact:nth-child(2) { border-right: 0; }
-          .atlas-tour .at-fact:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
-          .atlas-tour .at-subnav-inner { justify-content: flex-start; gap: 12px 20px; }
-          .atlas-tour .at-subnav a { font-size: 9px; }
-          .atlas-tour .at-section-head { grid-template-columns: 1fr; gap: 14px; }
-          .atlas-tour .at-section-head > p { margin: 0; }
-          .atlas-tour .at-overview-grid, .atlas-tour .at-terrain-grid, .atlas-tour .at-facts-layout, .atlas-tour .at-difficulty-grid, .atlas-tour .at-faq-layout { grid-template-columns: 1fr; gap: 35px; }
-          .atlas-tour .at-overview-image { min-height: 390px; margin-right: 12px; }
-          .atlas-tour .at-booking-card { padding: 25px; }
-          .atlas-tour .at-highlight-grid { grid-template-columns: 1fr 1fr; }
-          .atlas-tour .at-highlight { min-height: 230px; padding: 23px 17px; }
-          .atlas-tour .at-highlight h3 { font-size: 19px; }
-          .atlas-tour .at-highlight p { font-size: 12px; }
-          .atlas-tour .at-terrain-image { height: 350px; }
-          .atlas-tour .at-culture { grid-template-columns: 1fr; }
-          .atlas-tour .at-culture-image { min-height: 330px; }
-          .atlas-tour .at-culture-content { padding: 55px 25px; }
-          .atlas-tour .at-culture-grid { gap: 20px 15px; }
-          .atlas-tour .at-gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 250px 170px 170px; }
-          .atlas-tour .at-gallery-item:first-child { grid-column: span 2; grid-row: auto; }
-          .atlas-tour .at-day { grid-template-columns: 1fr; }
-          .atlas-tour .at-day:nth-child(even) .at-day-image { order: 0; }
-          .atlas-tour .at-day-image { min-height: 260px; }
-          .atlas-tour .at-day-content { padding: 28px 23px; }
-          .atlas-tour .at-inclusions-grid { grid-template-columns: 1fr; }
-          .atlas-tour .at-inclusion-card { padding: 28px 23px; }
-          .atlas-tour .at-prep-grid { grid-template-columns: 1fr; }
-          .atlas-tour .at-difficulty-image { height: 330px; }
-          .atlas-tour .at-final-content { width: calc(100% - 40px); padding: 75px 0; }
-          .atlas-tour .at-related-grid { grid-template-columns: 1fr; }
-          .atlas-tour .at-related-image { height: 240px; }
-          .atlas-tour .at-footer-main { grid-template-columns: 1fr 1fr; gap: 35px 22px; padding: 50px 0 35px; }
-          .atlas-tour .at-footer-bottom { flex-direction: column; gap: 8px; }
-        }
-        @media (max-width: 420px) {
-          .atlas-tour .at-highlight-grid { grid-template-columns: 1fr; }
-          .atlas-tour .at-highlight { min-height: auto; }
-          .atlas-tour .at-facts-row { grid-template-columns: 1fr; gap: 3px; }
-          .atlas-tour .at-footer-main { grid-template-columns: 1fr; }
-        }
-      `}</style>
+    <main className="atlas-tour at-editorial-tour">
 
-      <section className="at-hero">
-        <div className="at-hero-image">
-          <img src={images.hero} alt="Electric mountain biking in the Kik Plateau and High Atlas foothills" />
-        </div>
-        <div className="at-hero-shade" />
-        <div className="at-hero-content">
-          <span className="at-eyebrow">MOROCCO · KIK PLATEAU · E-BIKE · 1 DAY</span>
-          <h1>Kik Plateau E-Bike Day Tour</h1>
-          <p className="at-hero-description">
-            Discover the open landscapes of the Kik Plateau
-            on an electric mountain bike adventure through
-            traditional villages, mountain tracks and
-            spectacular views towards the High Atlas.
-          </p>
-          <div className="at-hero-actions">
-            <a className="at-button" href="/contact?tour=e-bike-day-tour-kik-plateau">
-              Plan Your Kik Plateau E-Bike Tour <span>→</span>
-            </a>
-            <a className="at-hero-back" href="/cycling-trips">
-              Explore All Cycling Tours
-            </a>
-          </div>
-          <div className="at-hero-bottom">
-            <div><strong>01 DAY</strong><span>E-bike adventure</span></div>
-            <div><strong>KIK PLATEAU</strong><span>High Atlas foothills</span></div>
-            <div><strong>E-MTB</strong><span>Electric cycling</span></div>
-            <div><strong>MOROCCO</strong><span>Mountain villages</span></div>
+      <section className="at-hero at-landscape-hero">
+        <figure className="at-landscape-photo">
+          <img src={images.hero} alt="Electric mountain biking across the Kik Plateau near Marrakech" fetchPriority="high" />
+        </figure>
+        <div className="at-hero-shade" aria-hidden="true" />
+        <div className="at-container at-landscape-layout">
+          <div className="at-landscape-copy">
+            <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
+            <span className="at-eyebrow">MOROCCO · KIK PLATEAU · E-BIKE · 1 DAY</span>
+            <h1>Kik Plateau E-Bike Day Tour</h1>
+            <p className="at-landscape-lead">A private ride from Marrakech through Asni, Atlas foothills and open plateau landscapes.</p>
+            <p className="at-hero-description">
+              Discover the Kik Plateau on a private electric mountain-bike adventure planned
+              around your riding experience, preferred pace and available time.
+            </p>
+            <div className="at-hero-actions">
+              <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
+              <a className="at-hero-itinerary" href="#itinerary">Tour details</a>
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="at-fact-strip">
-        <div className="at-container at-fact-strip-inner">
-          <div className="at-fact"><span>Duration</span><strong>1 Day</strong></div>
-          <div className="at-fact"><span>Destination</span><strong>Kik Plateau</strong></div>
-          <div className="at-fact"><span>Starting point</span><strong>Marrakech</strong></div>
-          <div className="at-fact"><span>Tour style</span><strong>E-MTB Cycling</strong></div>
+      <section className="at-trip-summary" aria-label="Tour summary">
+        <div className="at-trip-duration" aria-label="1 Days">
+          <strong>1</strong><span>Days</span>
+        </div>
+        <div className="at-trip-summary-copy">
+          <h2>Kik Plateau E-Bike Day Tour</h2>
+          <div className="at-trip-proof"><span>Kik Plateau, High Atlas foothills</span>
+              <span>E-MTB / electric mountain biking</span>
+              <span>Private guided e-bike experience</span></div>
+        </div>
+        <div className="at-trip-actions">
+          <span className="at-trip-save" aria-hidden="true">♡</span>
+          <a className="at-trip-action" href="#itinerary">Customise Trip</a>
+          <a className="at-trip-action at-trip-action-primary" href="#overview-form">Reserve Now <span aria-hidden="true">→</span></a>
         </div>
       </section>
 
-      <nav className="at-subnav">
-        <div className="at-container at-subnav-inner">
-          <a href="#overview">Overview</a>
-          <a href="#highlights">Highlights</a>
-          <a href="#route">Route & Terrain</a>
-          <a href="#itinerary">Itinerary</a>
-          <a href="#included">Included</a>
-          <a href="#preparation">Preparation</a>
-          <a href="#faqs">FAQs</a>
-        </div>
-      </nav>
+      <div className="at-container at-tour-body">
+        <div className="at-tour-detail">
 
-      <section className="at-section" id="overview">
-        <div className="at-container at-overview-grid">
-          <div className="at-overview-image">
-            <img src={images.overview} alt="Electric mountain biking in the High Atlas foothills near Marrakech" />
+          <section className="at-section at-summary-section at-overview-v2" id="overview">
+        <div className="at-container at-overview-v2-grid">
+          <div className="at-overview-v2-main">
+            <section className="at-tour-information-card" aria-labelledby="tour-information-heading">
+              <h2 id="tour-information-heading">Tour Information</h2>
+              <div className="at-tour-information-grid"><div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">⌖</span>
+                <div><span>Destination</span><strong>Kik Plateau, High Atlas foothills</strong></div>
+              </div>
+              <div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">◷</span>
+                <div><span>Duration</span><strong>1 day</strong></div>
+              </div>
+              <div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">△</span>
+                <div><span>Difficulty</span><strong>Selected around your riding experience</strong></div>
+              </div>
+              <div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">◇</span>
+                <div><span>Tour Type</span><strong>Private guided e-bike experience</strong></div>
+              </div></div>
+            </section>
+            <section className="at-tour-highlights-card" aria-labelledby="tour-highlights-heading">
+              <h2 id="tour-highlights-heading">Tour Highlights</h2>
+              <ul>{highlights.map((item, index) => (
+                <li key={index}>
+                  <span className="at-tour-highlight-check" aria-hidden="true">✓</span>
+                  <span>{item.title ? <><strong>{item.title}</strong>{item.text ? <> — {item.text}</> : null}</> : item.text || item}</span>
+                </li>
+              ))}</ul>
+            </section>
+            <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
+                    This private one-day experience explores the mountain landscape between
+                    Marrakech, Asni and the Kik Plateau on a carefully selected route.
+                  </p>
+<p className="at-copy">
+                    Follow quiet mountain roads, village tracks and suitable plateau trails with a
+                    local guide managing the route, battery planning, stops and the rhythm of the day.
+                  </p>
+<p className="at-copy">
+                    The planned route includes approximately 42 km of riding and 700 m
+                    of elevation gain, with final figures confirmed around conditions and route choice.
+                  </p>
+<p className="at-copy">
+                    Begin in Marrakech, transfer to Asni and ride towards the Kik Plateau before
+                    descending and returning to the agreed meeting point.
+                  </p>
+<p className="at-copy">
+                    Share your riding experience, preferred pace and equipment needs. Your
+                    confirmed plan sets out the route, transfers, stops, lunch and support services.
+                  </p></div>
           </div>
-          <div className="at-overview-content">
-            <span className="at-eyebrow">A ONE-DAY KIK PLATEAU ADVENTURE</span>
-            <h2 className="at-heading">Discover the Kik Plateau by Electric Mountain Bike</h2>
-            <p className="at-copy">
-              The Kik Plateau E-Bike Day Tour is a one-day
-              mountain cycling experience from Marrakech
-              into the foothills of the High Atlas. Discover
-              an open mountain landscape with traditional
-              villages, rural tracks and wide views.
-            </p>
-            <p className="at-copy">
-              Ride selected mountain roads, village
-              tracks and suitable trails while enjoying
-              the scenery of the plateau and surrounding
-              mountains. Electric assistance can help you
-              manage the climbs and enjoy the route
-              at a comfortable pace.
-            </p>
-            <p className="at-copy">
-              This private experience can be planned
-              around your preferred riding level, available
-              time and bicycle requirements. The exact
-              route, distance, elevation and support
-              arrangements should be confirmed before departure.
-            </p>
-            <a className="at-text-link" href="#itinerary">Discover the itinerary →</a>
-          </div>
-        </div>
-      </section>
-
-      <section className="at-section" style={{ paddingTop: 0 }}>
-        <div className="at-container at-overview-grid">
-          <div>
-            <span className="at-eyebrow">YOUR PRIVATE E-BIKE EXPERIENCE</span>
-            <h2 className="at-heading">One Day Exploring the Kik Plateau</h2>
-            <p className="at-copy">
-              The Kik Plateau offers a memorable mountain
-              setting for a day on two wheels. Discover
-              traditional settlements, cultivated land
-              and open mountain scenery as you explore
-              the area by electric bike.
-            </p>
-            <p className="at-copy">
-              Share your cycling background, preferred
-              pace, experience on mountain terrain and
-              bicycle requirements. The route, riding time,
-              meeting point and support arrangements
-              can then be discussed around your available day.
-            </p>
-          </div>
-          <aside className="at-booking-card">
-            <span className="at-eyebrow">TRIP AT A GLANCE</span>
-            <h3>Kik Plateau E-Bike Day Tour</h3>
-            <p>A private one-day electric mountain bike experience in the High Atlas foothills.</p>
-            <ul className="at-booking-list">
-              <li><span>Duration</span><strong>1 day</strong></li>
-              <li><span>Starting point</span><strong>Marrakech</strong></li>
-              <li><span>Main region</span><strong>Kik Plateau</strong></li>
-              <li><span>Tour format</span><strong>Private e-bike ride</strong></li>
-              <li><span>Terrain</span><strong>Mountain roads and tracks</strong></li>
-            </ul>
-            <a className="at-button" href="/contact?tour=e-bike-day-tour-kik-plateau">
-              Enquire About This Tour <span>→</span>
-            </a>
+          <aside className="at-overview-form" id="overview-form" aria-label="Tour enquiry form">
+            <div className="at-overview-form-intro">
+              <span className="at-overview-form-intro-icon" aria-hidden="true">▣</span>
+              <div><strong>Plan your trip around your dates</strong><p>Tell us your dates, group size and riding preferences. We’ll reply with availability and next steps.</p></div>
+            </div>
+            <ContactEnquiryForm tourName={"Kik Plateau E-Bike Day Tour"} destination={"Kik Plateau, High Atlas foothills"} cyclingType={"E-MTB Tour"} />
           </aside>
         </div>
       </section>
 
-      <section className="at-section at-highlight-section" id="highlights">
-        <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">THE EXPERIENCE</span>
-              <h2 className="at-heading">Highlights of the Kik Plateau E-Bike Day Tour</h2>
-            </div>
-            <p>
-              Explore the Kik Plateau by e-bike, following
-              selected routes through traditional villages,
-              rural landscapes and the surrounding
-              High Atlas scenery.
-            </p>
-          </div>
-          <div className="at-highlight-grid">
-            {highlights.map((item) => (
-              <article className="at-highlight" key={item.number}>
-                <span className="at-highlight-number">{item.number}</span>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="at-section" id="route">
-        <div className="at-container at-terrain-grid">
-          <div className="at-terrain-image">
-            <img src={images.trails} alt="Mountain cycling tracks in the Kik Plateau region" />
-          </div>
-          <div>
-            <span className="at-eyebrow">THE ROUTE & TERRAIN</span>
-            <h2 className="at-heading">Mountain Roads, Village Tracks and Kik Plateau Scenery</h2>
-            <p className="at-copy">
-              The Kik Plateau is characterised by open
-              mountain landscapes, rural settlements,
-              cultivated land and views towards the
-              High Atlas. The selected e-bike route may
-              combine suitable mountain roads, rural
-              tracks and trails.
-            </p>
-            <p className="at-copy">
-              The final route will be selected according
-              to your riding level, available time, trail
-              conditions and the type of electric mountain
-              bike being used. The programme can also
-              take account of weather and conditions
-              on the day of your ride.
-            </p>
-            <ul className="at-terrain-points">
-              <li><span>01</span>Selected mountain roads and rural tracks</li>
-              <li><span>02</span>Traditional villages and cultivated landscapes</li>
-              <li><span>03</span>Views towards the High Atlas Mountains</li>
-              <li><span>04</span>Route planned around your riding experience</li>
-            </ul>
-          </div>
-        </div>
-      </section>
 
-      <section className="at-section at-facts-section">
-        <div className="at-container at-facts-layout">
-          <div>
-            <span className="at-eyebrow">PLAN YOUR JOURNEY</span>
-            <h2 className="at-heading">Tour Information</h2>
-            <p className="at-copy">
-              Review the main details of this one-day
-              Kik Plateau e-bike experience. Exact distance,
-              elevation, route surfaces, bicycle
-              arrangements, meeting point and support
-              services should be confirmed in your
-              personalised trip proposal.
-            </p>
-          </div>
-          <div className="at-facts-table">
-            {facts.map(([label, value]) => (
-              <div className="at-facts-row" key={label}>
-                <span>{label}</span>
-                <strong>{value}</strong>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="at-culture">
-        <div className="at-culture-image">
-          <img src={images.village} alt="Traditional Berber village in the High Atlas foothills" />
-        </div>
-        <div className="at-culture-content">
-          <span className="at-eyebrow">BEYOND THE RIDE</span>
-          <h2 className="at-heading">Discover the Landscapes and Culture of the Kik Plateau</h2>
-          <p className="at-copy">
-            This experience is about more than the
-            kilometres covered. Beyond the ride,
-            discover the mountain landscapes,
-            traditional architecture and communities
-            that give the Kik Plateau its distinctive character.
-          </p>
-          <div className="at-culture-grid">
-            {beyondTrail.map((item) => (
-              <div className="at-culture-item" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="at-section">
-        <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">E-BIKE CYCLING MOMENTS</span>
-              <h2 className="at-heading">Explore the Kik Plateau Landscapes</h2>
-            </div>
-            <p>
-              Discover mountain scenery, village routes,
-              rural landscapes and the High Atlas views
-              that make the Kik Plateau a memorable
-              destination for a day of e-bike cycling.
-            </p>
-          </div>
-          <div className="at-gallery-grid">
-            <div className="at-gallery-item"><img src={images.mountains} alt="High Atlas mountain scenery" /></div>
-            <div className="at-gallery-item"><img src={images.trails} alt="Mountain cycling tracks" /></div>
-            <div className="at-gallery-item"><img src={images.village} alt="Traditional mountain village in Morocco" /></div>
-            <div className="at-gallery-item"><img src={images.valley} alt="Mountain landscape near Marrakech" /></div>
-            <div className="at-gallery-item"><img src={images.cycling} alt="Electric mountain biking in Morocco" /></div>
-          </div>
-        </div>
-      </section>
+
+
+
+
+
 
       <section className="at-section at-itinerary-section" id="itinerary">
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">ONE DAY IN MOROCCO</span>
-              <h2 className="at-heading">Kik Plateau E-Bike Day Tour Itinerary</h2>
+              <span className="at-eyebrow">ONE DAY IN THE HIGH ATLAS</span>
+              <h2 className="at-heading">Marrakech – Asni – Kik Plateau</h2>
             </div>
             <p>
-              A suggested one-day programme exploring
-              selected e-bike routes around the Kik Plateau
-              in the High Atlas foothills. The final route,
-              distance, riding time and transfers are
-              confirmed during planning.
+              One full-day route connecting Marrakech,
+              Asni, the Kik Plateau and surrounding villages,
+              with the pace adapted to your riding level.
             </p>
           </div>
           <p className="at-itinerary-intro">
-            This itinerary outlines the proposed structure
-            of the experience. Exact route selection,
-            distance, elevation gain, trail surfaces,
-            meeting point and transfer arrangements
-            depend on the final programme agreed with your group.
+            The itinerary below gives the planned route, riding distance and elevation gain for
+            the day. The route is approximately 42 km with 700 m of elevation gain; final
+            figures can be refined around the selected route, weather and riding level.
           </p>
-          <div className="at-itinerary-list">
-            {itinerary.map((day) => (
-              <article className="at-day" key={day.day}>
-                <div className="at-day-image">
-                  <img src={day.image} alt={day.title} loading="lazy" />
-                </div>
-                <div className="at-day-content">
-                  <span className="at-day-number">{day.day}</span>
-                  <h3>{day.title}</h3>
-                  <div className="at-day-location">{day.location}</div>
-                  <p>{day.text}</p>
-                  <div className="at-day-meta">
-                    <span>Distance: {day.distance}</span>
-                    <span>Elevation gain: {day.elevation}</span>
-                    <span>{day.riding}</span>
-                  </div>
-                  <ul>
-                    {day.details.map((detail) => <li key={detail}>{detail}</li>)}
-                  </ul>
-                </div>
-              </article>
-            ))}
+          <div className="at-itinerary-table-head"><span>Day</span><span>Stage &amp; Highlights</span></div>
+          <div className="at-programme">
+            <nav className="at-programme-nav" aria-label="Itinerary stages">
+              <ol>
+                {itinerary.map((day) => (
+                  <li key={day.day}>
+                    <a href={`#itinerary-day-${day.day}`}>Day {day.day}</a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+            <div className="at-itinerary-list">
+              {itinerary.map((day) => (
+                <article className="at-day" id={`itinerary-day-${day.day}`} key={day.day}>
+                  <details className="at-stage" open>
+                    <summary>
+                      <span className="at-stage-index">Day {day.day}</span>
+                      <span className="at-stage-heading">
+                        <span className="at-stage-title">{day.title}</span>
+                        <span className="at-stage-location">{day.location}</span>
+                      </span>
+                      <span className="at-stage-toggle" aria-hidden="true" />
+                      <span className="at-stage-route-note">{day.riding}</span>
+                    </summary>
+                    <div className="at-day-content">
+                      <dl className="at-day-stats">
+                        <div><dt>Ride distance</dt><dd>{day.distance}</dd></div>
+                        <div><dt>Elevation gain</dt><dd>{day.elevation}</dd></div>
+                      </dl>
+                      <p>{day.text}</p>
+                      <div className="at-day-image"><img src={day.image} alt={day.title} loading="lazy" /></div>
+                      <h4 className="at-day-agenda">What to expect</h4>
+                      <ul>{day.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
+                    </div>
+                  </details>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
+      </section>
+
+      <section className="at-section at-elevation-profile" id="elevation-profile" aria-labelledby="elevation-profile-heading">
+        <div className="at-elevation-heading-wrap">
+          <h2 id="elevation-profile-heading">Elevation Profile</h2>
+          <p className="at-elevation-lead">Indicative day-by-day elevation chart generated from tour metrics. Hover over a point to see the day's ascent and distance.</p>
+        </div>
+        <div className="at-container"><div className="at-elevation-panel">
+          {(() => {
+            const numberFrom = (value) => {
+              const text = String(value || "");
+              const matches = [...text.matchAll(/[\d,.]+/g)].map((item) => Number(item[0].replace(/,/g, "")));
+              if (!matches.length) return null;
+              return matches.length > 1 && /\d\s*[-–—]\s*\d/.test(text) ? (matches[0] + matches[1]) / 2 : matches[0];
+            };
+            const stages = itinerary.map((day) => {
+              const routeDay = day as { day: string | number; title: string; distance?: string; elevation?: string; elevationGain?: string; ascent?: string };
+              return {
+                day: String(routeDay.day),
+                title: routeDay.title,
+                distance: numberFrom(routeDay.distance),
+                ascent: numberFrom(routeDay.elevation || routeDay.elevationGain || routeDay.ascent),
+              };
+            });
+            const climbStages = stages.filter((stage) => stage.ascent !== null);
+            const distanceStages = stages.filter((stage) => stage.distance !== null);
+            const totalDistance = distanceStages.reduce((sum, stage) => sum + stage.distance, 0);
+            const totalAscent = climbStages.reduce((sum, stage) => sum + stage.ascent, 0);
+            const highestClimb = climbStages.length ? Math.max(...climbStages.map((stage) => stage.ascent)) : null;
+            const lowestClimb = climbStages.length ? Math.min(...climbStages.map((stage) => stage.ascent)) : null;
+            let coveredDistance = 0;
+            const points = stages.map((stage, index) => {
+              coveredDistance += stage.distance || 0;
+              const x = totalDistance ? 80 + (coveredDistance / totalDistance) * 900 : 80 + (index / Math.max(stages.length - 1, 1)) * 900;
+              const y = stage.ascent === null ? 240 : 245 - (stage.ascent / (highestClimb || 1)) * 190;
+              return { ...stage, x: Math.min(980, x), y, index };
+            });
+            const plottedPoints = points.filter((point) => point.ascent !== null);
+            const profileCoordinates = plottedPoints.map((point) => String(point.x) + "," + String(point.y)).join(" ");
+            const areaCoordinates = "80,260 " + profileCoordinates + " 980,260";
+            const chart = climbStages.length > 1 ? (
+              <svg className="at-elevation-chart" viewBox="0 0 1000 300" role="img" aria-label="Indicative daily elevation gain over the tour distance">
+                {[50, 120, 190, 260].map((y) => <line key={"h" + y} x1="80" y1={y} x2="980" y2={y} />)}
+                {[260, 440, 620, 800].map((x) => <line key={"v" + x} className="at-elevation-vertical-grid" x1={x} y1="30" x2={x} y2="260" />)}
+                <polygon className="at-elevation-area" points={areaCoordinates} />
+                <polyline points={profileCoordinates} />
+                {plottedPoints.map((point) => <circle key={point.day} cx={point.x} cy={point.y} r="5"><title>{"Day " + point.day + ": " + point.ascent + " m ascent" + (point.distance ? ", " + point.distance + " km" : "")}</title></circle>)}
+                <text x="0" y="55">{highestClimb ? Math.round(highestClimb) + " m" : ""}</text>
+                <text x="0" y="125">{highestClimb ? Math.round(highestClimb * .66) + " m" : ""}</text>
+                <text x="0" y="195">{highestClimb ? Math.round(highestClimb * .33) + " m" : ""}</text>
+                <text x="0" y="265">0 m</text>
+                {[0, 1, 2, 3, 4, 5].map((tick) => <text key={tick} x={80 + tick * 180} y="292" textAnchor="middle">{totalDistance ? Math.round(totalDistance * tick / 5) + " km" : "Day " + Math.round(stages.length * tick / 5)}</text>)}
+              </svg>
+            ) : <p className="at-elevation-note">The itinerary does not yet include enough day-by-day elevation figures to draw a meaningful profile. Confirm route measurements with the final GPX track.</p>;
+            return <>
+              <div className="at-elevation-metrics">
+                <div className="at-elevation-metric"><span>Total distance</span><strong>{totalDistance ? "≈ " + Math.round(totalDistance) + " km" : "To be confirmed"}</strong></div>
+                <div className="at-elevation-metric"><span>Total ascent</span><strong>{climbStages.length ? "≈ " + Math.round(totalAscent) + " m" : "To be confirmed"}</strong></div>
+                <div className="at-elevation-metric"><span>Highest daily gain</span><strong>{highestClimb !== null ? "≈ " + Math.round(highestClimb) + " m" : "To be confirmed"}</strong></div>
+                <div className="at-elevation-metric"><span>Lowest daily gain</span><strong>{lowestClimb !== null ? "≈ " + Math.round(lowestClimb) + " m" : "To be confirmed"}</strong></div>
+              </div>
+              {chart}
+              <p className="at-elevation-note">The line represents approximate daily climbing, not surveyed altitude. Figures are indicative where the itinerary uses estimates or ranges; check the final route file for exact measurements.</p>
+            </>;
+          })()}
+        </div></div>
       </section>
 
       <section className="at-section" id="included">
@@ -751,10 +326,9 @@ export default function EBikeDayTourKikPlateauPage() {
               <h2 className="at-heading">What Is Included in Your Kik Plateau E-Bike Tour?</h2>
             </div>
             <p>
-              Final inclusions are confirmed in your
-              booking proposal. Review the services
-              listed below and check your personalised
-              itinerary before confirming your trip.
+              Final inclusions are confirmed in your booking
+              proposal. Review the services listed below and
+              check your personalised route before departure.
             </p>
           </div>
           <div className="at-inclusions-grid">
@@ -776,62 +350,30 @@ export default function EBikeDayTourKikPlateauPage() {
             </div>
           </div>
         </div>
+
+
+
       </section>
 
-      <section className="at-section at-prep-section" id="preparation">
+
+
+
+
+
+
+      <section className="at-section at-packing-section" id="packing-list" aria-labelledby="packing-list-heading">
         <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">BEFORE YOU RIDE</span>
-              <h2 className="at-heading">Preparing for Your Kik Plateau E-Bike Tour</h2>
-            </div>
-            <p>
-              Prepare your bicycle, fitness and equipment
-              for a day of electric mountain biking through
-              the varied terrain and mountain landscapes
-              of the Kik Plateau.
-            </p>
-          </div>
-          <div className="at-prep-grid">
-            {preparation.map((item) => (
-              <article className="at-prep-card" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="at-section">
-        <div className="at-container at-difficulty-grid">
-          <div className="at-difficulty-image">
-            <img src={images.cycling} alt="Electric mountain biking in the High Atlas foothills" loading="lazy" />
-          </div>
-          <div>
-            <span className="at-eyebrow">RIDE AT YOUR LEVEL</span>
-            <h2 className="at-heading">Difficulty and Cycling Experience</h2>
-            <p className="at-copy">
-              An e-bike ride around the Kik Plateau can
-              involve mountain climbs, descents, uneven
-              surfaces and changing trail conditions.
-              The overall difficulty depends on the selected
-              route, distance, elevation gain and weather.
-            </p>
-            <p className="at-copy">
-              Tell us about your cycling experience,
-              the distances you normally ride and your
-              confidence on mountain terrain. This
-              information will help when discussing a
-              suitable route and e-bike setup for your day.
-            </p>
-            <div className="at-difficulty-note">
-              <strong>Important:</strong> Final difficulty,
-              riding distance, elevation figures and
-              route surfaces must be checked against
-              the actual route before booking. This page
-              does not promise a fixed technical grade or mileage.
-            </div>
+          <div className="at-packing-card">
+            <h2 id="packing-list-heading"><span aria-hidden="true">♧ </span>Packing List</h2>
+            <ul className="at-packing-list">
+              <li>Cycling kit suited to the trip length and expected weather</li>
+              <li>Helmet, padded gloves and comfortable cycling shoes</li>
+              <li>Lightweight waterproof layer and warm layer for cool evenings</li>
+              <li>Sunglasses, sunscreen and any personal medication</li>
+              <li>Reusable water bottles or a hydration pack</li>
+              <li>Small day bag and personal essentials</li>
+            </ul>
+            <p className="at-packing-note">Ask us about bike rental, e-bike charging and specialist equipment for your chosen route.</p>
           </div>
         </div>
       </section>
@@ -842,12 +384,11 @@ export default function EBikeDayTourKikPlateauPage() {
             <span className="at-eyebrow">GOOD TO KNOW</span>
             <h2 className="at-heading">Frequently Asked Questions</h2>
             <p className="at-copy">
-              Find answers to common questions about
-              electric mountain biking on the Kik Plateau.
-              Contact our team if you need more details
-              before planning your ride.
+              Find answers to common questions about this
+              private Kik Plateau e-bike day tour. Contact our team
+              if you need a tailored route or transfer plan.
             </p>
-            <a className="at-text-link" href="/contact?tour=e-bike-day-tour-kik-plateau">Ask Us a Question →</a>
+            <a className="at-text-link" href="/contact">Ask Us a Question →</a>
           </div>
           <div className="at-faq-list">
             {faqs.map((item) => (
@@ -860,38 +401,55 @@ export default function EBikeDayTourKikPlateauPage() {
         </div>
       </section>
 
-      <section className="at-final-cta">
+      <section className="at-section at-rider-reviews" id="rider-testimonials" aria-labelledby="rider-testimonials-heading">
+        <div className="at-rider-reviews-inner">
+          <div className="at-rider-reviews-heading"><h2 id="rider-testimonials-heading">What our riders say</h2><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <div className="at-rider-review-grid"><article className="at-rider-review-card">
+              <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
+              <span className="at-rider-review-quote" aria-hidden="true">“</span>
+              <h3>Fun and beautiful!</h3>
+              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
+            </article>
+            <article className="at-rider-review-card">
+              <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
+              <span className="at-rider-review-quote" aria-hidden="true">“</span>
+              <h3>An authentic Atlas experience</h3>
+              <blockquote>A week-long guided mountain bike tour through the Atlas Mountains was described as a fantastic, authentic experience, with excellent organisation from arrival through to departure.</blockquote>
+              <p className="at-rider-review-author"><strong>catherine c</strong><span>· Apr 2026</span></p>
+            </article>
+            <article className="at-rider-review-card">
+              <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
+              <span className="at-rider-review-quote" aria-hidden="true">“</span>
+              <h3>A great ride in the mountains</h3>
+              <blockquote>The reviewer enjoyed a ride with Abdul and mentioned the mountain scenery and a stop along the route.</blockquote>
+              <p className="at-rider-review-author"><strong>Stuart H</strong><span>· Dec 2025</span></p>
+            </article></div>
+          <p className="at-rider-reviews-note">These are concise summaries of rider reviews on TripAdvisor. Read the original reviews and latest ratings on <a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor</a>.</p>
+        </div>
+      </section>
+
+
+
+        </div>
+      </div>
+
+
+
+<section className="at-final-cta">
         <div className="at-final-image">
-          <img src={images.final} alt="High Atlas mountain landscape near the Kik Plateau" />
+          <img src={images.final} alt="Atlas High Atlas village cycling landscape in Morocco" />
         </div>
         <div className="at-final-shade" />
         <div className="at-final-content">
           <span className="at-eyebrow">YOUR KIK PLATEAU E-BIKE ADVENTURE STARTS HERE</span>
-          <h2>Ready to Explore the High Atlas Foothills by E-Bike?</h2>
+          <h2>Ready to Ride the Atlas Foothills?</h2>
           <p>
-            Tell us your preferred date, group size,
-            cycling experience and e-bike requirements.
-            We can discuss a one-day ride around the
-            Kik Plateau and help plan an experience
-            suited to your riding style.
+            Tell us your preferred dates, riding experience and equipment requirements.
+            We will organise a private Kik Plateau route around your pace, available time
+            and preferred transfer arrangements.
           </p>
-          <a className="at-button" href="/contact?tour=e-bike-day-tour-kik-plateau">
-            Plan Your Kik Plateau E-Bike Adventure <span>→</span>
-          </a>
-        </div>
-      </section>
-
-      <section
-        className="at-section"
-        id="enquiry"
-        style={{ backgroundColor: "var(--green)" }}
-      >
-        <div className="at-container">
-          <ContactEnquiryForm
-            tourName="Kik Plateau E-Bike Day Tour"
-            destination="Kik Plateau, High Atlas foothills, Morocco"
-            cyclingType="E-MTB"
-          />
+          <a className="at-button" href="/contact">Plan Your Kik Plateau E-Bike Tour <span>→</span></a>
         </div>
       </section>
 
@@ -899,31 +457,95 @@ export default function EBikeDayTourKikPlateauPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">EXPLORE MORE</span>
               <h2 className="at-heading">More Cycling Adventures in Morocco</h2>
             </div>
-            <p>
-              Discover more ways to experience Morocco,
-              from electric mountain bike rides around
-              the Atlas Mountains to longer journeys
-              through mountain landscapes and valleys.
-            </p>
           </div>
-          <div className="at-related-grid">
-            {relatedTours.map((tour) => (
-              <article className="at-related-card" key={tour.title}>
-                <div className="at-related-image">
-                  <img src={tour.image} alt={tour.title} loading="lazy" />
+          <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
+        {relatedTours.map((tour) => (
+          <article className="cycling-home__tour-card" key={tour.title}>
+            <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
+              <img src={tour.image} alt={tour.title} loading="lazy" />
+              <span className="cycling-home__tour-badge">{tour.category}</span>
+              <span className="cycling-home__tour-local">Local Guides</span>
+            </a>
+            <div className="cycling-home__tour-content">
+              <h3><a href={tour.href}>{tour.title}</a></h3>
+              <p>{tour.text}</p>
+              <div className="cycling-home__tour-included">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 10 3.2 3.2L15 6.8" /></svg>
+                <span>Guided Cycling Experience</span>
+              </div>
+              <div className="cycling-home__tour-bottom">
+                <div className="cycling-home__tour-info">
+                  <span className="cycling-home__tour-info-label">TOUR TYPE</span>
+                  <strong>{tour.category}</strong>
+                  <span className="cycling-home__tour-info-duration">Ask us about dates and duration</span>
                 </div>
-                <div className="at-related-content">
-                  <span className="at-eyebrow">{tour.category}</span>
-                  <h3>{tour.title}</h3>
-                  <p>{tour.text}</p>
-                  <a href={tour.href}>Discover This Tour →</a>
+                <div className="cycling-home__tour-actions">
+                  <a className="cycling-home__tour-contact" href="/contact" aria-label={`Contact us about ${tour.title}`}>
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" /><path d="M9 9.2c.5 2 1.8 3.3 3.8 4" /></svg>
+                  </a>
+                  <a className="cycling-home__tour-view" href={tour.href}><span>View Tour</span><span className="cycling-home__tour-arrow" aria-hidden="true">→</span></a>
                 </div>
-              </article>
-            ))}
-          </div>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+        </div>
+      </section>
+
+      <a className="at-button at-floating-enquiry" href="https://wa.me/212707222426?text=Hello%20Mountain%20Bike%20Morocco!%20I%20would%20like%20to%20check%20availability%20for%20the%20e%20bike%20day%20tour%20kik%20plateau%20tour." target="_blank" rel="noopener noreferrer" aria-label="Check availability for this tour on WhatsApp"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 11.7a8.3 8.3 0 0 1-12.3 7.2L3.5 20l1.1-4.2A8.3 8.3 0 1 1 20.2 11.7Z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><path d="M8.3 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.6 1.4-.4.4-1 .6-1.7.5-.9-.1-2-.6-3.3-1.7-1.1-.9-1.8-2-2.2-3-.4-1.1-.1-2 .3-2.8Z" fill="currentColor"/></svg><span>Check availability on WhatsApp</span></a>
+
+      <div id="enquiry" className="at-enquiry-section at-enquiry-popover" popover="auto" role="dialog" aria-label="Tour enquiry">
+        <div className="at-enquiry-toolbar">
+          <button type="button" popoverTarget="enquiry" popoverTargetAction="hide">Close <span aria-hidden="true">×</span></button>
+        </div>
+        <ContactEnquiryForm
+          tourName="Kik Plateau E-Bike Day Tour – 1 Day"
+          destination="Kik Plateau, Asni and High Atlas foothills, Morocco"
+          cyclingType="E-MTB / electric mountain biking"
+        />
+      </div>
+
+      <section className="at-section at-available-departures" id="available-departures" aria-labelledby="available-departures-heading">
+        <div className="at-container at-available-departures-heading">
+          <h2 id="available-departures-heading">Available Departures</h2>
+          <a href="#overview-form">Ask about other dates <span aria-hidden="true">↗</span></a>
+        </div>
+        <div className="at-container at-available-departures-inner">
+          <span className="at-available-departures-icon" aria-hidden="true">▦</span>
+          <h3>Private Departures Available Year-Round</h3>
+          <p>This tour can be arranged as a private departure on dates that suit your group. Share your preferred travel window and we’ll confirm availability and the best schedule for your ride.</p>
+          <a className="at-available-departures-link" href="#overview-form">Request Custom Dates <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section className="at-section at-private-bike-offer" id="private-bike-tours" aria-labelledby="private-bike-offer-heading">
+        <div className="at-private-bike-offer-inner">
+          <h2 id="private-bike-offer-heading">Now Offering 100% Private Bike Tours</h2>
+          <p className="at-private-bike-offer-lead">Ride Morocco on a trip planned around your own group, dates and cycling style. Contact us to discuss a private mountain bike, e-bike, gravel or road cycling experience.</p>
+          <div className="at-private-bike-benefits"><article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">⌁</span>
+              <strong>Personalised itineraries</strong><p>Discuss the terrain, distance and pace that suit your group.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">♙</span>
+              <strong>Dedicated guide and support</strong><p>Ask about local guide and on-route support for your itinerary.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">▦</span>
+              <strong>Flexible schedule</strong><p>Choose preferred dates and talk through the daily programme.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">♡</span>
+              <strong>Privacy and comfort</strong><p>Ride with your own family, friends or cycling group.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">⚙</span>
+              <strong>Bike and equipment planning</strong><p>Confirm bicycle type, sizing and equipment before travel.</p>
+            </article></div>
+          <a className="at-private-bike-offer-link" href="#overview-form">Plan a private bike tour <span aria-hidden="true">→</span></a>
         </div>
       </section>
 
@@ -942,8 +564,8 @@ export default function EBikeDayTourKikPlateauPage() {
             <div className="at-footer-links">
               <a href="/cycling-trips">All Cycling Tours</a>
               <a href="/cycling-trips/mtb">Mountain Bike Tours</a>
-              <a href="/cycling-trips/e-mtb">E-MTB Tours</a>
-              <a href="/cycling-trips/gravel">Gravel Cycling</a>
+              <a href="/cycling-trips/e-mtb">Cycling Tours</a>
+              <a href="/cycling-trips/e-mtb">Guided Cycling</a>
             </div>
           </div>
           <div>
@@ -951,7 +573,7 @@ export default function EBikeDayTourKikPlateauPage() {
             <div className="at-footer-links">
               <a href="/destinations">All Destinations</a>
               <a href="/destinations/atlas-mountains">Atlas Mountains</a>
-              <a href="/destinations/atlas-mountains">Kik Plateau</a>
+              <a href="/destinations/imlil">Imlil</a>
               <a href="/destinations/marrakech">Marrakech</a>
             </div>
           </div>
@@ -960,7 +582,7 @@ export default function EBikeDayTourKikPlateauPage() {
             <div className="at-footer-links">
               <a href="/about">About Us</a>
               <a href="/contact">Contact</a>
-              <a href="/contact?tour=e-bike-day-tour-kik-plateau">Plan Your Trip</a>
+              <a href="/contact">Plan Your Trip</a>
               <a href="/cycling-trips">Explore Cycling Tours</a>
             </div>
           </div>
@@ -970,6 +592,8 @@ export default function EBikeDayTourKikPlateauPage() {
           <span>Ride the Atlas. Feel the Freedom.</span>
         </div>
       </footer>
+    
+      <a className="at-button at-floating-enquiry" href="https://wa.me/212707222426?text=Hello%20Mountain%20Bike%20Morocco%21%20I%20would%20like%20to%20check%20availability%20for%20the%20e%20bike%20day%20tour%20kik%20plateau%20tour." target="_blank" rel="noopener noreferrer" aria-label="Check availability for this tour on WhatsApp"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 11.7a8.3 8.3 0 0 1-12.3 7.2L3.5 20l1.1-4.2A8.3 8.3 0 1 1 20.2 11.7Z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><path d="M8.3 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.6 1.4-.4.4-1 .6-1.7.5-.9-.1-2-.6-3.3-1.7-1.1-.9-1.8-2-2.2-3-.4-1.1-.1-2 .3-2.8Z" fill="currentColor"/></svg><span>Check availability on WhatsApp</span></a>
     </main>
   );
 }

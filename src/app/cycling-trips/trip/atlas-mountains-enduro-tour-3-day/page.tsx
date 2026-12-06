@@ -2,1545 +2,325 @@ import type { Metadata } from "next";
 import ContactEnquiryForm from "@/app/contact/ContactEnquiryForm";
 
 export const metadata: Metadata = {
-  title:
-    "Atlas Mountains Enduro Tour Morocco – 3 Days | Mountain Bike Morocco",
+  title: "Atlas Mountains Enduro Tour Morocco – 3 Days | Mountain Bike Morocco",
   description:
-    "Experience a 3-day private enduro mountain biking adventure in Morocco's Atlas Mountains. Discover selected mountain trails, technical terrain and spectacular landscapes from Marrakech.",
-  alternates: {
-    canonical: "/cycling-trips/trip/atlas-mountains-enduro-tour-3-day",
-  },
-};
+    "Experience a three-day private enduro mountain biking adventure in Morocco’s Atlas Mountains. Ride selected mountain trails, technical terrain and spectacular landscapes from Marrakech.",
+  alternates: { canonical: "/cycling-trips/trip/atlas-mountains-enduro-tour-3-day" },
+}
 
 const images = {
   hero: "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
   overview: "/images/singletrack-mtb-atlas-mountains.jpg",
-  mountains: "/images/atlas-mountains-cycling-tour-morocco.jpg",
-  trails: "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
-  village: "/images/group-cycling-tour-morocco.jpg",
+  atlas: "/images/atlas-mountains-cycling-tour-morocco.jpg",
   valley: "/images/mountain-bike-morocco-hero.jpg",
+  village: "/images/group-cycling-tour-morocco.jpg",
   cycling: "/images/singletrack-mtb-atlas-mountains.jpg",
+  trail: "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
   final: "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
-};
+}
 
 const facts = [
-  ["Duration", "3 days / 2 nights"],
-  ["Destination", "Atlas Mountains, Morocco"],
-  ["Starting point", "Marrakech"],
-  ["Main areas", "Atlas mountain region"],
+  ["Tour format", "Private three-day guided enduro MTB adventure"],
+  ["Destination", "High Atlas Mountains, Morocco"],
+  ["Starting point", "Marrakech – agreed meeting point"],
+  ["Main areas", "Imlil, Azzaden, Ouirgane and Atlas trails"],
   ["Cycling style", "Enduro mountain biking"],
-  ["Difficulty", "Moderate to challenging, route-dependent"],
+  ["Difficulty", "Moderate to challenging, adapted to the route"],
   ["Experience", "Previous MTB experience recommended"],
-  ["Tour format", "Private enduro MTB adventure"],
-  ["Best season", "Spring and autumn"],
+  ["Duration", "3 days / 2 nights"],
+  ["Travel dates", "On request"],
 ];
 
 const highlights = [
-  {
-    number: "01",
-    title: "Ride the Atlas Mountains",
-    text: "Explore selected mountain biking routes through the dramatic landscapes of the Atlas Mountains, with changing terrain, mountain views and opportunities to discover the region by bike.",
-  },
-  {
-    number: "02",
-    title: "Enduro Riding Experience",
-    text: "Enjoy a mountain biking experience focused on selected trails and varied terrain. The technical character of each ride is planned around your experience and the confirmed route.",
-  },
-  {
-    number: "03",
-    title: "Mountain Trails and Villages",
-    text: "Discover the rural character of the Atlas Mountains, riding through mountain landscapes and areas surrounding traditional villages and agricultural terraces.",
-  },
-  {
-    number: "04",
-    title: "A Private MTB Adventure",
-    text: "Ride with a programme planned around your group, preferred riding style and ability. Route choices, daily stages and support arrangements are discussed before the trip.",
-  },
+  { number: "01", title: "Ride High Atlas Singletrack", text: "Discover natural mountain trails, technical sections and flowing descents around Imlil and the High Atlas foothills." },
+  { number: "02", title: "Technical Descents and Climbing", text: "Combine sustained mountain climbs with rewarding enduro descents, with the guide adapting the line choice to your skills." },
+  { number: "03", title: "Amazigh Villages and Valleys", text: "Ride through traditional villages, terraced fields and quiet valleys while experiencing the changing landscapes of rural Morocco." },
+  { number: "04", title: "Private Trail-Focused Adventure", text: "Enjoy a private programme built around your riding level, preferred trail character, group pace and support requirements." },
 ];
 
 const beyondTrail = [
-  {
-    title: "Traditional mountain villages",
-    text: "Discover the character of rural communities, traditional houses and the everyday life of villages located throughout the Atlas Mountains.",
-  },
-  {
-    title: "Spectacular mountain scenery",
-    text: "Experience rugged slopes, open valleys and impressive mountain views as you explore the region and its varied landscapes by mountain bike.",
-  },
-  {
-    title: "Local culture and traditions",
-    text: "Discover Moroccan hospitality, local architecture, regional food and the traditions of communities living in the Atlas mountain region.",
-  },
-  {
-    title: "More than the trails",
-    text: "Take time between riding stages to enjoy the natural environment, discover rural landscapes and experience the distinctive atmosphere of the Atlas Mountains.",
-  },
+  { title: "Natural singletrack", text: "Follow selected trail sections through pine, juniper and open mountain terrain, with technical features introduced at a pace suited to the group." },
+  { title: "Spectacular mountain scenery", text: "Experience rugged slopes, open valleys and impressive views as you move between trailheads and high mountain viewpoints." },
+  { title: "Amazigh mountain life", text: "Ride through traditional villages and cultivated valleys while discovering the everyday landscapes and hospitality of the High Atlas." },
+  { title: "Trail-focused guiding", text: "Benefit from local knowledge of line choice, changing surfaces, weather and the safest way to enjoy the route." },
 ];
 
 const itinerary = [
-  {
-    day: "01",
-    title: "Arrival in Marrakech and Enduro Tour Preparation",
-    location: "Marrakech",
-    distance: "No fixed riding distance",
-    riding: "Arrival, briefing and bike preparation",
-    image: images.overview,
-    text: "Arrive in Marrakech and meet the local team. After settling into your accommodation, discuss the three-day enduro mountain biking programme and the arrangements for your journey into the Atlas Mountains. There will be time to check your bicycle and equipment, talk through your riding experience and review the proposed routes. Depending on arrival time and the final arrangements, the first day can also include travel towards the mountain region.",
-    details: [
-      "Arrival and welcome in Marrakech",
-      "Meet the local cycling team",
-      "Mountain bike and equipment check",
-      "Enduro tour briefing and route preparation",
-    ],
-  },
-  {
-    day: "02",
-    title: "Enduro Mountain Biking in the Atlas Mountains",
-    location: "Atlas Mountains",
-    distance: "Route-dependent",
-    riding: "Full-day enduro mountain biking",
-    image: images.trails,
-    text: "Enjoy the main riding day of your enduro adventure in the Atlas Mountains. Explore selected mountain biking routes and natural terrain, with the riding programme planned around your experience and preferred level of technical challenge. The exact trails, distance, elevation gain and riding conditions depend on the confirmed route and local conditions. Take time to enjoy the mountain scenery and the landscapes surrounding the riding areas.",
-    details: [
-      "Prepare your mountain bike for the day's ride",
-      "Explore selected enduro routes and mountain terrain",
-      "Ride stages suited to your experience and ability",
-      "Enjoy the landscapes of the Atlas mountain region",
-    ],
-  },
-  {
-    day: "03",
-    title: "Final Mountain Ride and Return to Marrakech",
-    location: "Atlas Mountains – Marrakech",
-    distance: "Route-dependent",
-    riding: "Optional morning ride and return transfer",
-    image: images.valley,
-    text: "Depending on your departure time and the final arrangements, enjoy an additional morning ride in the Atlas Mountains. The route can be selected according to the time available, trail conditions and your group's preferences. After the riding experience, prepare for the return journey towards Marrakech and your onward travel arrangements.",
-    details: [
-      "Breakfast and preparation",
-      "Optional final enduro ride if time allows",
-      "Return journey towards Marrakech",
-      "End of the three-day enduro adventure",
-    ],
-  },
+  { day: "1", title: "Marrakech to Imlil and the High Atlas trailhead", location: "Marrakech · Asni · Imlil", distance: "≈ 24 km", elevation: "≈ 650 m", riding: "Warm-up climb and first enduro descents", image: images.overview, text: "Meet in Marrakech and transfer towards Imlil and the High Atlas trailhead. After a detailed bicycle and safety check, climb on mountain roads and village tracks before beginning the first guided enduro descents. The guide uses the opening stage to confirm pace, line choice and the technical level for the following days. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Ride natural trails, rocky traverses and technical descents selected to match the group’s confidence. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Welcome and transfer from Marrakech", "Bike setup, suspension and safety briefing", "Climb towards the Imlil trail area", "Ride a first sequence of natural descents", "Dinner and overnight in the Atlas foothills"] },
+  { day: "2", title: "Imlil, Azzaden Valley and the Enduro Mega Stage", location: "Imlil · Azzaden Valley", distance: "≈ 35 km", elevation: "≈ 1,050 m", riding: "Full-day technical singletrack and descents", image: images.trail, text: "Spend the main riding day on a trail-focused route around Imlil and the Azzaden Valley. The stage links mountain climbs, rocky singletrack, village paths and long natural descents, with regrouping points and coaching where the terrain becomes more technical. The guide selects the safest and most rewarding lines for the group. Settle into the rhythm of the route and use the first climb to find a steady pace. Ride natural trails, rocky traverses and technical descents selected to match the group’s confidence. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Briefing and trail plan after breakfast", "Climb towards the selected high trail section", "Ride natural singletrack and technical features", "Stop for lunch and regrouping breaks", "Finish with a long valley descent and recovery"] },
+  { day: "3", title: "Ouirgane and Kik Plateau to Marrakech", location: "Ouirgane · Kik Plateau · Marrakech", distance: "≈ 30 km", elevation: "≈ 600 m", riding: "Final enduro loop and return transfer", image: images.valley, text: "Complete the adventure with a final enduro loop through the Ouirgane and Kik Plateau landscapes. Ride open tracks, rocky sections and flowing descents between rural villages before enjoying lunch and returning to Marrakech with the support vehicle. Build toward the final scenic section, then regroup before the planned finish or transfer. Ride natural trails, rocky traverses and technical descents selected to match the group’s confidence. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Transfer towards the final trail area", "Ride the Ouirgane or Kik Plateau loop", "Link rocky tracks with flowing descents", "Enjoy a final mountain lunch", "Return to Marrakech for onward travel"] },
 ];
 
-const inclusions = [
-  "Trip planning and route coordination",
-  "Local cycling support as agreed in your itinerary",
-  "Accommodation specified in your final proposal",
-  "Meals explicitly listed in your confirmed itinerary",
-  "Mountain bike rental if specifically included",
-  "Support vehicle and transfers specified in your proposal",
-  "Any additional services expressly listed in your booking confirmation",
-];
-
-const exclusions = [
-  "International flights",
-  "Travel insurance and emergency assistance cover",
-  "Mountain bike rental unless agreed in your proposal",
-  "Personal cycling equipment, protective gear and clothing",
-  "Meals and drinks not specified in the itinerary",
-  "Personal expenses and tips",
-  "Additional nights and transfers not included in your proposal",
-];
-
+const inclusions = ["Trip planning and route coordination", "Local enduro MTB guide and trail support as specified in your proposal", "Two nights of accommodation according to your confirmed package", "Meals explicitly listed in your confirmed itinerary", "Mountain bike rental if specifically included", "Support vehicle and transfers specified in your proposal", "Trail and safety briefing before each stage", "On-trip coordination and practical assistance"];
+const exclusions = ["International flights and airport services", "Travel insurance and emergency assistance cover", "Mountain bike and personal cycling equipment unless agreed", "Meals and drinks not specified in the itinerary", "Personal expenses and tips", "Additional nights and transfers not included", "Services not specifically listed in your confirmed booking"];
 const preparation = [
-  {
-    title: "Choose a Suitable Enduro Bike",
-    text: "Your mountain bike should be suitable for the terrain included in the confirmed route. Discuss the bicycle type, suspension, brakes, tyres and recommended setup with the team before travelling.",
-  },
-  {
-    title: "Bring Suitable Protection",
-    text: "A suitable helmet and appropriate protective equipment are important for enduro mountain biking. Depending on the selected terrain and your riding style, knee and elbow protection, gloves and other protective gear may be recommended.",
-  },
-  {
-    title: "Fitness and Riding Experience",
-    text: "Enduro riding requires balance, bike control and confidence on varied terrain. Previous mountain biking experience is recommended. Share your riding background and fitness level so the route can be discussed appropriately.",
-  },
-  {
-    title: "Cycling Equipment and Clothing",
-    text: "Bring comfortable mountain biking clothing, suitable footwear, gloves, cycling glasses and hydration equipment. Sun protection and basic personal repair supplies are also recommended.",
-  },
+  { title: "Choose the Right Mountain Bike", text: "Your mountain bike should be suitable for the confirmed trail terrain. Discuss bicycle type, suspension, brakes and setup with the team before travelling." },
+  { title: "Suspension and Trail Setup", text: "Suspension settings, tyre pressure, braking and protective equipment should be checked before each stage and adjusted to the terrain and weather." },
+  { title: "Fitness and Riding Experience", text: "Enduro riding requires balance, handling and confidence on uneven terrain. Share your experience so the guide can select suitable lines and technical sections." },
+  { title: "Cycling Equipment and Protection", text: "Bring a suitable helmet, gloves, cycling glasses, comfortable riding clothing, footwear, sun protection and hydration equipment. Knee and elbow protection are recommended." },
 ];
-
 const faqs = [
-  {
-    q: "How long is the Atlas Mountains Enduro Tour?",
-    a: "The tour is planned over three days and two nights, with arrival and departure arrangements based around Marrakech. The riding programme and transfers are organised according to the confirmed itinerary.",
-  },
-  {
-    q: "Where does the enduro tour start?",
-    a: "The tour starts in Marrakech before travelling towards the Atlas Mountains. The exact riding area and return arrangements depend on the final route and your travel plans.",
-  },
-  {
-    q: "What type of mountain biking is included?",
-    a: "The experience is designed around enduro mountain biking on selected routes and varied mountain terrain. The exact trail character and technical demands depend on the final route and local conditions.",
-  },
-  {
-    q: "Do I need previous enduro experience?",
-    a: "Previous mountain biking experience is recommended. Riders should be comfortable with bike handling, braking, balance and changing terrain. The selected routes should match your actual riding ability and experience.",
-  },
-  {
-    q: "Are the trails suitable for beginners?",
-    a: "Enduro mountain biking is not automatically suitable for beginners. Suitability depends on the trails selected and your experience. Share your riding background before booking so the technical demands can be discussed.",
-  },
-  {
-    q: "How much riding is included each day?",
-    a: "The riding programme depends on the final route, trail conditions, available time and your group's ability. Daily distances, elevation gain and the number of riding stages will be discussed and confirmed in your trip proposal.",
-  },
-  {
-    q: "Are the daily distances and elevations fixed?",
-    a: "No fixed distances or elevation figures are promised on this page. They depend on the selected routes, local conditions and the final programme agreed with your group.",
-  },
-  {
-    q: "Can I bring my own enduro mountain bike?",
-    a: "You can discuss bringing your own mountain bike when planning the trip. If you prefer to rent a bicycle, availability, specifications and rental costs should be confirmed in your proposal.",
-  },
-  {
-    q: "Will a support vehicle be available?",
-    a: "Support arrangements can be discussed when planning your private tour. The availability of a support vehicle, luggage assistance and transfers will be specified in your final trip proposal.",
-  },
-  {
-    q: "What is the best time for an enduro tour in the Atlas Mountains?",
-    a: "Spring and autumn are generally suitable periods for mountain biking in Morocco. Weather and trail conditions can vary depending on the exact location and elevation, so travel dates should be selected with the planned route in mind.",
-  },
-  {
-    q: "Can I customise the three-day itinerary?",
-    a: "The private tour can be discussed around your travel dates, group size, mountain biking experience and preferred riding style. The final routes, bicycle arrangements, accommodation and support services are agreed before booking.",
-  },
+  { q: "How long is the Atlas Mountains Enduro Tour?", a: "The tour is planned over three days and two nights, combining Marrakech with selected enduro trails in the High Atlas." },
+  { q: "How much riding is planned each day?", a: "Day 1 is approximately 24 km / 650 m, Day 2 approximately 35 km / 1,050 m, and Day 3 approximately 30 km / 600 m. The planned total is approximately 89 km and 2,300 m of elevation gain." },
+  { q: "What type of bicycle is used?", a: "The experience is designed around a well-maintained mountain bike suitable for natural enduro trails. The bicycle, suspension setup, protective equipment and rental arrangements are confirmed in your trip proposal." },
+  { q: "Do I need previous enduro experience?", a: "Previous mountain biking experience is recommended. Riders should be comfortable braking, cornering and descending on uneven surfaces. The guide adapts line choice and technical sections to the group." },
+  { q: "Are the daily distances fixed?", a: "The figures shown are the planned route targets for this three-day itinerary. Final distances and elevation can change slightly with weather, trail access, conditions and group pace." },
+  { q: "Are accommodation, meals and transfers included?", a: "These services are included only when listed in your confirmed proposal. The final itinerary specifies accommodation, meals, transfers, bicycle rental and trail support." },
+  { q: "Can the three-day itinerary be customised?", a: "Yes. Travel dates, riding level, route style, accommodation preferences, bicycle setup and support services can be discussed before booking." },
 ];
-
 const relatedTours = [
-  {
-    category: "MOUNTAIN BIKE ADVENTURE",
-    title: "Atlas Bike Adventure – 4 Days",
-    text: "Explore the Atlas Mountains on a private multi-day mountain biking adventure from Marrakech.",
-    image: "/images/singletrack-mtb-atlas-mountains.jpg",
-    href: "/cycling-trips/trip/atlas-bike-adventure-4-day",
-  },
-  {
-    category: "ATLAS MTB ADVENTURE",
-    title: "Atlas Singletrack Mountain Bike Tour",
-    text: "Discover selected natural singletrack, mountain trails and rural landscapes in the High Atlas.",
-    image: "/images/singletrack-mtb-atlas-mountains.jpg",
-    href: "/cycling-trips/trip/atlas-singletrack-mountain-bike-tour-6-day",
-  },
-  {
-    category: "MOUNTAIN BIKE ADVENTURE",
-    title: "Anti-Atlas Mountain Bike Tour – 8 Days",
-    text: "Discover rugged mountain scenery, remote valleys and varied mountain biking terrain in southern Morocco.",
-    image: "/images/gravel-cycling-morocco.jpg",
-    href: "/cycling-trips/trip/anti-atlas-mountain-bike-tour-8-day",
-  },
+  { category: "E-MTB ADVENTURE", title: "Atlas Mountains e-MTB Tours – Flexible Duration", text: "Build a private electric mountain bike journey around your dates, riding level and preferred route length.", image: "/images/atlas-mountains-ebike-tour.jpg", href: "/cycling-trips/trip/atlas-mountains-emtb-tours-flexible-duration" },
+  { category: "MOUNTAIN BIKE ADVENTURE", title: "Atlas Singletrack Mountain Bike Tour", text: "Explore selected natural singletrack, mountain trails and rural landscapes in the High Atlas.", image: "/images/singletrack-mtb-atlas-mountains.jpg", href: "/cycling-trips/trip/atlas-singletrack-mountain-bike-tour-6-day" },
+  { category: "ATLAS MTB EXPERIENCE", title: "Atlas Mountains Cycling Tour – 6 Days", text: "Ride through Imlil, Azzaden, Ouirgane and Amizmiz on a private multi-day mountain cycling journey.", image: "/images/atlas-mountains-cycling-tour-morocco.jpg", href: "/cycling-trips/trip/atlas-mountains-cycling-tour-6-day" },
 ];
 
 export default function AtlasMountainsEnduroTour3DayPage() {
   return (
-    <main className="atlas-tour">
-      <style>{`
-        .atlas-tour {
-          --paper: #f4f2eb;
-          --paper-deep: #eae6db;
-          --ink: #20241f;
-          --muted: #62665d;
-          --gold: #c6a05b;
-          --gold-light: #dfc17f;
-          --green: #21372b;
-          --line: #dedbd1;
-          background: var(--paper);
-          color: var(--ink);
-          font-family: Arial, Helvetica, sans-serif;
-          font-size: 16px;
-          line-height: 1.8;
-          overflow: hidden;
-        }
-
-        .atlas-tour * { box-sizing: border-box; }
-        .atlas-tour img { display: block; width: 100%; height: 100%; object-fit: cover; }
-        .atlas-tour a { color: inherit; }
-
-        .atlas-tour .at-container {
-          width: min(1240px, calc(100% - 64px));
-          margin-inline: auto;
-        }
-
-        .atlas-tour .at-eyebrow {
-          display: block;
-          color: #946c30;
-          font-size: 11px;
-          font-weight: 700;
-          letter-spacing: 2px;
-          line-height: 1.6;
-          text-transform: uppercase;
-        }
-
-        .atlas-tour .at-heading {
-          margin: 12px 0 20px;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: clamp(32px, 3.5vw, 48px);
-          font-weight: 400;
-          letter-spacing: -1.25px;
-          line-height: 1.14;
-        }
-
-        .atlas-tour .at-section { padding: 86px 0; }
-
-        .atlas-tour .at-section-head {
-          display: grid;
-          grid-template-columns: 1.15fr .85fr;
-          align-items: end;
-          gap: 44px;
-          margin-bottom: 36px;
-        }
-
-        .atlas-tour .at-section-head .at-heading { margin-bottom: 0; }
-
-        .atlas-tour .at-section-head > p {
-          max-width: 480px;
-          margin: 0 0 4px auto;
-          color: var(--muted);
-          font-size: 15px;
-          line-height: 1.85;
-        }
-
-        .atlas-tour .at-copy {
-          color: #5f6359;
-          font-size: 16px;
-          line-height: 1.95;
-        }
-
-        .atlas-tour .at-button {
-          display: inline-flex;
-          min-height: 49px;
-          align-items: center;
-          justify-content: center;
-          gap: 15px;
-          padding: 13px 22px;
-          border: 1px solid var(--gold);
-          background: var(--gold);
-          color: #1f211b;
-          font-size: 12px;
-          font-weight: 700;
-          letter-spacing: 1px;
-          text-decoration: none;
-          text-transform: uppercase;
-          transition: background .2s ease, color .2s ease;
-        }
-
-        .atlas-tour .at-button:hover {
-          background: #a98343;
-          border-color: #a98343;
-          color: #fff;
-        }
-
-        .atlas-tour .at-button-dark {
-          background: transparent;
-          color: var(--ink);
-        }
-
-        .atlas-tour .at-button-dark:hover {
-          background: var(--ink);
-          color: white;
-        }
-
-        .atlas-tour .at-text-link {
-          display: inline-block;
-          margin-top: 20px;
-          border-bottom: 1px solid var(--gold);
-          padding-bottom: 5px;
-          font-size: 12px;
-          font-weight: 700;
-          letter-spacing: 1px;
-          text-decoration: none;
-          text-transform: uppercase;
-        }
-
-        .atlas-tour .at-hero {
-          position: relative;
-          display: flex;
-          min-height: 680px;
-          align-items: flex-end;
-          background: #202a22;
-          color: #fff;
-          isolation: isolate;
-        }
-
-        .atlas-tour .at-hero-image,
-        .atlas-tour .at-hero-shade {
-          position: absolute;
-          inset: 0;
-        }
-
-        .atlas-tour .at-hero-image { z-index: -2; }
-        .atlas-tour .at-hero-image img { object-position: center 48%; }
-
-        .atlas-tour .at-hero-shade {
-          z-index: -1;
-          background:
-            linear-gradient(90deg, rgba(9,14,10,.88) 0%, rgba(9,14,10,.64) 43%, rgba(9,14,10,.22) 100%),
-            linear-gradient(0deg, rgba(9,14,10,.78) 0%, rgba(9,14,10,.08) 72%);
-        }
-
-        .atlas-tour .at-hero-content {
-          position: relative;
-          z-index: 1;
-          width: min(1240px, calc(100% - 64px));
-          margin: 0 auto;
-          padding: 110px 0 65px;
-          color: #fff !important;
-        }
-
-        .atlas-tour .at-hero .at-eyebrow {
-          color: #f0ce88 !important;
-          font-size: 12px;
-        }
-
-        .atlas-tour .at-hero h1 {
-          max-width: 850px;
-          margin: 19px 0 22px;
-          color: #fff !important;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: clamp(48px, 6.5vw, 84px);
-          font-weight: 400;
-          letter-spacing: -2.7px;
-          line-height: 1.02;
-          text-shadow: 0 2px 20px rgba(0,0,0,.3);
-        }
-
-        .atlas-tour .at-hero-description {
-          max-width: 570px;
-          margin: 0;
-          color: #fff !important;
-          font-size: 17px;
-          line-height: 1.85;
-          text-shadow: 0 1px 8px rgba(0,0,0,.4);
-        }
-
-        .atlas-tour .at-hero-actions {
-          display: flex;
-          flex-wrap: wrap;
-          align-items: center;
-          gap: 22px;
-          margin-top: 30px;
-        }
-
-        .atlas-tour .at-hero .at-button {
-          background: #d1ac67;
-          border-color: #d1ac67;
-          color: #191d17 !important;
-        }
-
-        .atlas-tour .at-hero .at-button:hover {
-          background: #f0d59b;
-          border-color: #f0d59b;
-          color: #191d17 !important;
-        }
-
-        .atlas-tour .at-hero-back {
-          color: #fff !important;
-          font-size: 13px;
-          font-weight: 600;
-          letter-spacing: .4px;
-          text-decoration: none;
-          text-shadow: 0 1px 8px rgba(0,0,0,.5);
-        }
-
-        .atlas-tour .at-hero-back:hover { color: #f0ce88 !important; }
-
-        .atlas-tour .at-hero-bottom {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 34px;
-          margin-top: 53px;
-          padding-top: 22px;
-          border-top: 1px solid rgba(255,255,255,.36);
-        }
-
-        .atlas-tour .at-hero-bottom div { min-width: 105px; }
-
-        .atlas-tour .at-hero-bottom strong {
-          display: block;
-          color: #fff !important;
-          font-size: 13px;
-          letter-spacing: 1.3px;
-        }
-
-        .atlas-tour .at-hero-bottom span {
-          color: #eeeae1 !important;
-          font-size: 11px;
-          letter-spacing: 1px;
-          text-transform: uppercase;
-        }
-
-        .atlas-tour .at-fact-strip {
-          position: relative;
-          z-index: 2;
-          background: #fffefa;
-          border-bottom: 1px solid var(--line);
-        }
-
-        .atlas-tour .at-fact-strip-inner {
-          display: grid;
-          grid-template-columns: repeat(4, 1fr);
-        }
-
-        .atlas-tour .at-fact {
-          min-height: 104px;
-          padding: 23px 25px;
-          border-right: 1px solid var(--line);
-        }
-
-        .atlas-tour .at-fact:last-child { border-right: 0; }
-
-        .atlas-tour .at-fact span {
-          display: block;
-          margin-bottom: 5px;
-          color: #8b7652;
-          font-size: 10px;
-          font-weight: 700;
-          letter-spacing: 1.5px;
-          text-transform: uppercase;
-        }
-
-        .atlas-tour .at-fact strong {
-          display: block;
-          color: var(--ink);
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: 17px;
-          font-weight: 400;
-          line-height: 1.4;
-        }
-
-        .atlas-tour .at-subnav {
-          background: var(--green);
-          color: #fff;
-        }
-
-        .atlas-tour .at-subnav-inner {
-          display: flex;
-          flex-wrap: wrap;
-          justify-content: center;
-          gap: 9px 30px;
-          padding: 16px 0;
-        }
-
-        .atlas-tour .at-subnav a {
-          color: #eee9dc;
-          font-size: 10px;
-          font-weight: 700;
-          letter-spacing: 1.3px;
-          text-decoration: none;
-          text-transform: uppercase;
-          transition: color .2s ease;
-        }
-
-        .atlas-tour .at-subnav a:hover { color: var(--gold-light); }
-
-        .atlas-tour .at-overview-grid {
-          display: grid;
-          grid-template-columns: 1.05fr .95fr;
-          align-items: center;
-          gap: 75px;
-        }
-
-        .atlas-tour .at-overview-image {
-          position: relative;
-          min-height: 570px;
-        }
-
-        .atlas-tour .at-overview-image img { position: absolute; inset: 0; }
-
-        .atlas-tour .at-overview-image::after {
-          position: absolute;
-          right: -18px;
-          bottom: -18px;
-          z-index: -1;
-          width: 48%;
-          height: 48%;
-          border: 1px solid var(--gold);
-          content: "";
-        }
-
-        .atlas-tour .at-overview-content { padding: 25px 0; }
-
-        .atlas-tour .at-overview-content .at-copy { margin: 0 0 17px; }
-
-        .atlas-tour .at-booking-card {
-          padding: 32px;
-          background: #fffefa;
-          border: 1px solid var(--line);
-          box-shadow: 0 15px 45px rgba(32,36,31,.06);
-        }
-
-        .atlas-tour .at-booking-card h3 {
-          margin: 8px 0 12px;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: 27px;
-          font-weight: 400;
-          line-height: 1.25;
-        }
-
-        .atlas-tour .at-booking-card p {
-          color: var(--muted);
-          font-size: 14px;
-          line-height: 1.8;
-        }
-
-        .atlas-tour .at-booking-list {
-          margin: 22px 0;
-          padding: 0;
-          list-style: none;
-        }
-
-        .atlas-tour .at-booking-list li {
-          display: flex;
-          justify-content: space-between;
-          gap: 15px;
-          padding: 11px 0;
-          border-bottom: 1px solid var(--line);
-          font-size: 13px;
-        }
-
-        .atlas-tour .at-booking-list span { color: var(--muted); }
-        .atlas-tour .at-booking-list strong { text-align: right; }
-        .atlas-tour .at-booking-card .at-button { width: 100%; }
-
-        .atlas-tour .at-highlight-section { background: #eae6db; }
-
-        .atlas-tour .at-highlight-grid {
-          display: grid;
-          grid-template-columns: repeat(4, 1fr);
-          gap: 1px;
-          background: #d8d2c5;
-          border: 1px solid #d8d2c5;
-        }
-
-        .atlas-tour .at-highlight {
-          min-height: 245px;
-          padding: 31px 25px;
-          background: var(--paper);
-        }
-
-        .atlas-tour .at-highlight-number {
-          display: block;
-          margin-bottom: 28px;
-          color: #b28a4c;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: 25px;
-        }
-
-        .atlas-tour .at-highlight h3 {
-          margin: 0 0 12px;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: 22px;
-          font-weight: 400;
-          line-height: 1.25;
-        }
-
-        .atlas-tour .at-highlight p {
-          margin: 0;
-          color: var(--muted);
-          font-size: 13px;
-          line-height: 1.8;
-        }
-
-        .atlas-tour .at-terrain-grid {
-          display: grid;
-          grid-template-columns: 1fr 1fr;
-          align-items: center;
-          gap: 70px;
-        }
-
-        .atlas-tour .at-terrain-image {
-          height: 490px;
-          overflow: hidden;
-        }
-
-        .atlas-tour .at-terrain-image img { transition: transform .6s ease; }
-        .atlas-tour .at-terrain-image:hover img { transform: scale(1.035); }
-
-        .atlas-tour .at-terrain-points {
-          margin: 28px 0 0;
-          padding: 0;
-          list-style: none;
-        }
-
-        .atlas-tour .at-terrain-points li {
-          display: grid;
-          grid-template-columns: 32px 1fr;
-          gap: 13px;
-          padding: 15px 0;
-          border-top: 1px solid var(--line);
-          color: var(--muted);
-          font-size: 14px;
-        }
-
-        .atlas-tour .at-terrain-points span {
-          color: #a27b40;
-          font-weight: 700;
-        }
-
-        .atlas-tour .at-facts-section { background: #fffefa; }
-
-        .atlas-tour .at-facts-layout {
-          display: grid;
-          grid-template-columns: .8fr 1.2fr;
-          gap: 75px;
-        }
-
-        .atlas-tour .at-facts-table { border-top: 1px solid var(--line); }
-
-        .atlas-tour .at-facts-row {
-          display: grid;
-          grid-template-columns: .7fr 1.3fr;
-          gap: 25px;
-          padding: 16px 0;
-          border-bottom: 1px solid var(--line);
-          font-size: 14px;
-        }
-
-        .atlas-tour .at-facts-row span { color: var(--muted); }
-        .atlas-tour .at-facts-row strong { font-weight: 600; }
-
-        .atlas-tour .at-culture {
-          display: grid;
-          grid-template-columns: 1fr 1fr;
-          min-height: 520px;
-          background: var(--green);
-          color: #fff;
-        }
-
-        .atlas-tour .at-culture-image { min-height: 520px; }
-        .atlas-tour .at-culture-content { align-self: center; padding: 70px clamp(35px, 7vw, 100px); }
-        .atlas-tour .at-culture .at-eyebrow { color: var(--gold-light); }
-        .atlas-tour .at-culture .at-heading { color: #fff; }
-        .atlas-tour .at-culture .at-copy { color: #e1e2d8; }
-
-        .atlas-tour .at-culture-grid {
-          display: grid;
-          grid-template-columns: 1fr 1fr;
-          gap: 25px;
-          margin-top: 30px;
-        }
-
-        .atlas-tour .at-culture-item {
-          padding-top: 16px;
-          border-top: 1px solid rgba(255,255,255,.25);
-        }
-
-        .atlas-tour .at-culture-item h3 {
-          margin: 0 0 7px;
-          color: #f1d49a;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: 19px;
-          font-weight: 400;
-        }
-
-        .atlas-tour .at-culture-item p {
-          margin: 0;
-          color: #d7dbd1;
-          font-size: 12px;
-          line-height: 1.8;
-        }
-
-        .atlas-tour .at-gallery-grid {
-          display: grid;
-          grid-template-columns: 1.25fr .75fr .75fr;
-          grid-template-rows: 245px 245px;
-          gap: 14px;
-        }
-
-        .atlas-tour .at-gallery-item { overflow: hidden; }
-        .atlas-tour .at-gallery-item:first-child { grid-row: span 2; }
-        .atlas-tour .at-gallery-item img { transition: transform .6s ease; }
-        .atlas-tour .at-gallery-item:hover img { transform: scale(1.04); }
-
-        .atlas-tour .at-itinerary-section { background: #eae6db; }
-
-        .atlas-tour .at-itinerary-intro {
-          max-width: 700px;
-          margin: 0 0 42px;
-          color: var(--muted);
-          font-size: 15px;
-          line-height: 1.9;
-        }
-
-        .atlas-tour .at-itinerary-list {
-          display: grid;
-          gap: 22px;
-        }
-
-        .atlas-tour .at-day {
-          display: grid;
-          grid-template-columns: 1fr 1fr;
-          min-height: 370px;
-          background: #fffefa;
-          border: 1px solid #e0dcd1;
-        }
-
-        .atlas-tour .at-day:nth-child(even) .at-day-image { order: 2; }
-        .atlas-tour .at-day-image { min-height: 370px; }
-        .atlas-tour .at-day-content { align-self: center; padding: 40px clamp(25px, 5vw, 65px); }
-
-        .atlas-tour .at-day-number {
-          color: #a27b40;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: 38px;
-          line-height: 1;
-        }
-
-        .atlas-tour .at-day-content h3 {
-          margin: 12px 0;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: clamp(24px, 2.6vw, 32px);
-          font-weight: 400;
-          line-height: 1.2;
-        }
-
-        .atlas-tour .at-day-location {
-          margin-bottom: 16px;
-          color: #927344;
-          font-size: 11px;
-          font-weight: 700;
-          letter-spacing: 1.2px;
-          text-transform: uppercase;
-        }
-
-        .atlas-tour .at-day-content > p {
-          color: var(--muted);
-          font-size: 14px;
-          line-height: 1.85;
-        }
-
-        .atlas-tour .at-day-meta {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 8px 20px;
-          margin: 18px 0;
-          padding: 13px 0;
-          border-top: 1px solid var(--line);
-          border-bottom: 1px solid var(--line);
-          color: #62665d;
-          font-size: 11px;
-        }
-
-        .atlas-tour .at-day-content ul {
-          display: grid;
-          gap: 7px;
-          margin: 15px 0 0;
-          padding-left: 18px;
-          color: #62665d;
-          font-size: 12px;
-        }
-
-        .atlas-tour .at-inclusions-grid {
-          display: grid;
-          grid-template-columns: 1fr 1fr;
-          gap: 30px;
-        }
-
-        .atlas-tour .at-inclusion-card {
-          padding: 38px;
-          background: #fffefa;
-          border: 1px solid var(--line);
-        }
-
-        .atlas-tour .at-inclusion-card h3 {
-          margin: 0 0 22px;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: 29px;
-          font-weight: 400;
-        }
-
-        .atlas-tour .at-inclusion-card ul {
-          display: grid;
-          gap: 13px;
-          margin: 0;
-          padding: 0;
-          list-style: none;
-        }
-
-        .atlas-tour .at-inclusion-card li {
-          display: grid;
-          grid-template-columns: 22px 1fr;
-          gap: 10px;
-          color: var(--muted);
-          font-size: 14px;
-          line-height: 1.7;
-        }
-
-        .atlas-tour .at-inclusion-card li span {
-          color: #a27b40;
-          font-weight: 700;
-        }
-
-        .atlas-tour .at-prep-section { background: #eae6db; }
-
-        .atlas-tour .at-prep-grid {
-          display: grid;
-          grid-template-columns: repeat(4, 1fr);
-          gap: 22px;
-        }
-
-        .atlas-tour .at-prep-card {
-          padding: 28px 24px;
-          background: var(--paper);
-          border-top: 2px solid var(--gold);
-        }
-
-        .atlas-tour .at-prep-card h3 {
-          margin: 0 0 13px;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: 21px;
-          font-weight: 400;
-        }
-
-        .atlas-tour .at-prep-card p {
-          margin: 0;
-          color: var(--muted);
-          font-size: 13px;
-          line-height: 1.85;
-        }
-
-        .atlas-tour .at-difficulty-grid {
-          display: grid;
-          grid-template-columns: .8fr 1.2fr;
-          gap: 75px;
-          align-items: center;
-        }
-
-        .atlas-tour .at-difficulty-image { height: 430px; }
-
-        .atlas-tour .at-difficulty-note {
-          margin-top: 25px;
-          padding: 22px 25px;
-          background: #eae6db;
-          border-left: 3px solid var(--gold);
-          color: var(--muted);
-          font-size: 13px;
-          line-height: 1.85;
-        }
-
-        .atlas-tour .at-faq-section { background: #fffefa; }
-
-        .atlas-tour .at-faq-layout {
-          display: grid;
-          grid-template-columns: .7fr 1.3fr;
-          gap: 75px;
-        }
-
-        .atlas-tour .at-faq-list { border-top: 1px solid var(--line); }
-
-        .atlas-tour .at-faq-list details {
-          padding: 19px 0;
-          border-bottom: 1px solid var(--line);
-        }
-
-        .atlas-tour .at-faq-list summary {
-          position: relative;
-          padding-right: 35px;
-          color: var(--ink);
-          cursor: pointer;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: 19px;
-          line-height: 1.45;
-          list-style: none;
-        }
-
-        .atlas-tour .at-faq-list summary::-webkit-details-marker { display: none; }
-
-        .atlas-tour .at-faq-list summary::after {
-          position: absolute;
-          top: 0;
-          right: 3px;
-          color: #a27b40;
-          content: "+";
-          font-family: Arial, sans-serif;
-          font-size: 23px;
-        }
-
-        .atlas-tour .at-faq-list details[open] summary::after { content: "−"; }
-
-        .atlas-tour .at-faq-list details p {
-          max-width: 690px;
-          margin: 13px 0 0;
-          color: var(--muted);
-          font-size: 14px;
-          line-height: 1.85;
-        }
-
-        .atlas-tour .at-final-cta {
-          position: relative;
-          display: flex;
-          min-height: 500px;
-          align-items: center;
-          background: #1e2a22;
-          color: #fff;
-          isolation: isolate;
-        }
-
-        .atlas-tour .at-final-image,
-        .atlas-tour .at-final-shade {
-          position: absolute;
-          inset: 0;
-        }
-
-        .atlas-tour .at-final-image { z-index: -2; }
-        .atlas-tour .at-final-shade {
-          z-index: -1;
-          background: linear-gradient(90deg, rgba(10,17,12,.88), rgba(10,17,12,.35));
-        }
-
-        .atlas-tour .at-final-content {
-          width: min(1240px, calc(100% - 64px));
-          margin: 0 auto;
-          padding: 90px 0;
-        }
-
-        .atlas-tour .at-final-content .at-eyebrow { color: #f0ce88; }
-
-        .atlas-tour .at-final-content h2 {
-          max-width: 750px;
-          margin: 15px 0 20px;
-          color: #fff;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: clamp(38px, 5.5vw, 68px);
-          font-weight: 400;
-          letter-spacing: -1.8px;
-          line-height: 1.1;
-        }
-
-        .atlas-tour .at-final-content p {
-          max-width: 580px;
-          margin-bottom: 28px;
-          color: #f0eee6;
-          font-size: 16px;
-          line-height: 1.85;
-        }
-
-        .atlas-tour .at-related-section { padding: 86px 0; }
-
-        .atlas-tour .at-related-grid {
-          display: grid;
-          grid-template-columns: repeat(3, 1fr);
-          gap: 25px;
-        }
-
-        .atlas-tour .at-related-card {
-          background: #fffefa;
-          border: 1px solid var(--line);
-        }
-
-        .atlas-tour .at-related-image { height: 255px; overflow: hidden; }
-        .atlas-tour .at-related-image img { transition: transform .5s ease; }
-        .atlas-tour .at-related-card:hover .at-related-image img { transform: scale(1.04); }
-
-        .atlas-tour .at-related-content { padding: 25px; }
-
-        .atlas-tour .at-related-content .at-eyebrow {
-          font-size: 9px;
-          letter-spacing: 1.4px;
-        }
-
-        .atlas-tour .at-related-content h3 {
-          margin: 10px 0;
-          font-family: Georgia, 'Times New Roman', serif;
-          font-size: 24px;
-          font-weight: 400;
-          line-height: 1.25;
-        }
-
-        .atlas-tour .at-related-content p {
-          color: var(--muted);
-          font-size: 13px;
-          line-height: 1.8;
-        }
-
-        .atlas-tour .at-related-content a {
-          display: inline-block;
-          margin-top: 8px;
-          padding-bottom: 4px;
-          border-bottom: 1px solid var(--gold);
-          font-size: 11px;
-          font-weight: 700;
-          letter-spacing: 1px;
-          text-decoration: none;
-          text-transform: uppercase;
-        }
-
-        .atlas-tour .at-footer {
-          background: #171d18;
-          color: #eeeae1;
-        }
-
-        .atlas-tour .at-footer-main {
-          display: grid;
-          grid-template-columns: 1.3fr .8fr .9fr 1fr;
-          gap: 45px;
-          padding: 65px 0 50px;
-        }
-
-        .atlas-tour .at-footer-brand img {
-          width: 190px;
-          height: auto;
-          object-fit: contain;
-          object-position: left center;
-        }
-
-        .atlas-tour .at-footer-brand p {
-          max-width: 300px;
-          margin-top: 20px;
-          color: #b9beb5;
-          font-size: 13px;
-          line-height: 1.9;
-        }
-
-        .atlas-tour .at-footer h3 {
-          margin: 0 0 19px;
-          color: #e4c78c;
-          font-size: 11px;
-          font-weight: 700;
-          letter-spacing: 1.6px;
-          text-transform: uppercase;
-        }
-
-        .atlas-tour .at-footer-links {
-          display: grid;
-          gap: 11px;
-        }
-
-        .atlas-tour .at-footer-links a {
-          color: #c4c8c0;
-          font-size: 13px;
-          text-decoration: none;
-          transition: color .2s ease;
-        }
-
-        .atlas-tour .at-footer-links a:hover { color: #e4c78c; }
-
-        .atlas-tour .at-footer-bottom {
-          display: flex;
-          justify-content: space-between;
-          gap: 20px;
-          padding: 20px 0;
-          border-top: 1px solid rgba(255,255,255,.15);
-          color: #9fa69c;
-          font-size: 11px;
-        }
-
-        @media (max-width: 1000px) {
-          .atlas-tour .at-overview-grid,
-          .atlas-tour .at-terrain-grid,
-          .atlas-tour .at-facts-layout,
-          .atlas-tour .at-difficulty-grid,
-          .atlas-tour .at-faq-layout { gap: 40px; }
-
-          .atlas-tour .at-highlight-grid { grid-template-columns: repeat(2, 1fr); }
-          .atlas-tour .at-prep-grid { grid-template-columns: repeat(2, 1fr); }
-          .atlas-tour .at-footer-main { grid-template-columns: 1.2fr 1fr; }
-        }
-
-        @media (max-width: 700px) {
-          .atlas-tour .at-container { width: min(100% - 40px, 1240px); }
-          .atlas-tour .at-section { padding: 65px 0; }
-
-          .atlas-tour .at-hero { min-height: 650px; }
-          .atlas-tour .at-hero-content { width: calc(100% - 40px); padding: 90px 0 42px; }
-          .atlas-tour .at-hero h1 { font-size: clamp(43px, 12vw, 62px); letter-spacing: -1.8px; }
-          .atlas-tour .at-hero-description { font-size: 15px; }
-          .atlas-tour .at-hero-bottom { gap: 18px 25px; margin-top: 38px; }
-
-          .atlas-tour .at-fact-strip-inner { grid-template-columns: repeat(2, 1fr); }
-          .atlas-tour .at-fact { min-height: 90px; padding: 17px 15px; }
-          .atlas-tour .at-fact:nth-child(2) { border-right: 0; }
-          .atlas-tour .at-fact:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
-
-          .atlas-tour .at-subnav-inner { justify-content: flex-start; gap: 12px 20px; }
-          .atlas-tour .at-subnav a { font-size: 9px; }
-
-          .atlas-tour .at-section-head { grid-template-columns: 1fr; gap: 14px; }
-          .atlas-tour .at-section-head > p { margin: 0; }
-          .atlas-tour .at-overview-grid,
-          .atlas-tour .at-terrain-grid,
-          .atlas-tour .at-facts-layout,
-          .atlas-tour .at-difficulty-grid,
-          .atlas-tour .at-faq-layout { grid-template-columns: 1fr; gap: 35px; }
-
-          .atlas-tour .at-overview-image { min-height: 390px; margin-right: 12px; }
-          .atlas-tour .at-booking-card { padding: 25px; }
-          .atlas-tour .at-highlight-grid { grid-template-columns: 1fr 1fr; }
-          .atlas-tour .at-highlight { min-height: 230px; padding: 23px 17px; }
-          .atlas-tour .at-highlight h3 { font-size: 19px; }
-          .atlas-tour .at-highlight p { font-size: 12px; }
-
-          .atlas-tour .at-terrain-image { height: 350px; }
-          .atlas-tour .at-culture { grid-template-columns: 1fr; }
-          .atlas-tour .at-culture-image { min-height: 330px; }
-          .atlas-tour .at-culture-content { padding: 55px 25px; }
-          .atlas-tour .at-culture-grid { gap: 20px 15px; }
-
-          .atlas-tour .at-gallery-grid {
-            grid-template-columns: 1fr 1fr;
-            grid-template-rows: 250px 170px 170px;
-          }
-
-          .atlas-tour .at-gallery-item:first-child { grid-column: span 2; grid-row: auto; }
-          .atlas-tour .at-day { grid-template-columns: 1fr; }
-          .atlas-tour .at-day:nth-child(even) .at-day-image { order: 0; }
-          .atlas-tour .at-day-image { min-height: 260px; }
-          .atlas-tour .at-day-content { padding: 28px 23px; }
-
-          .atlas-tour .at-inclusions-grid { grid-template-columns: 1fr; }
-          .atlas-tour .at-inclusion-card { padding: 28px 23px; }
-          .atlas-tour .at-prep-grid { grid-template-columns: 1fr; }
-          .atlas-tour .at-difficulty-image { height: 330px; }
-
-          .atlas-tour .at-final-content { width: calc(100% - 40px); padding: 75px 0; }
-          .atlas-tour .at-related-grid { grid-template-columns: 1fr; }
-          .atlas-tour .at-related-image { height: 240px; }
-          .atlas-tour .at-footer-main { grid-template-columns: 1fr 1fr; gap: 35px 22px; padding: 50px 0 35px; }
-          .atlas-tour .at-footer-bottom { flex-direction: column; gap: 8px; }
-        }
-
-        @media (max-width: 420px) {
-          .atlas-tour .at-highlight-grid { grid-template-columns: 1fr; }
-          .atlas-tour .at-highlight { min-height: auto; }
-          .atlas-tour .at-facts-row { grid-template-columns: 1fr; gap: 3px; }
-          .atlas-tour .at-footer-main { grid-template-columns: 1fr; }
-        }
-      `}</style>
-
-      <section className="at-hero">
-        <div className="at-hero-image">
-          <img
-            src={images.hero}
-            alt="Enduro mountain biking adventure in the Atlas Mountains of Morocco"
-          />
-        </div>
-        <div className="at-hero-shade" />
-        <div className="at-hero-content">
-          <span className="at-eyebrow">
-            MOROCCO · ATLAS MOUNTAINS · ENDURO MTB · 3 DAYS
-          </span>
-          <h1>Atlas Mountains Enduro Tour</h1>
-          <p className="at-hero-description">
-            Experience a three-day enduro mountain biking adventure in
-            Morocco's Atlas Mountains. Ride selected mountain routes,
-            discover varied terrain and enjoy spectacular landscapes
-            on a private MTB journey planned around your ability.
-          </p>
-          <div className="at-hero-actions">
-            <a className="at-button" href="/contact">
-              Plan Your Enduro Adventure <span>→</span>
-            </a>
-            <a className="at-hero-back" href="/cycling-trips">
-              Explore All Cycling Tours
-            </a>
-          </div>
-          <div className="at-hero-bottom">
-            <div><strong>03 DAYS</strong><span>Enduro adventure</span></div>
-            <div><strong>ATLAS</strong><span>Mountain region</span></div>
-            <div><strong>ENDURO MTB</strong><span>Mountain trails</span></div>
-            <div><strong>MOROCCO</strong><span>Mountain landscapes</span></div>
+    <main className="atlas-tour at-editorial-tour">
+
+      <section className="at-hero at-landscape-hero">
+        <figure className="at-landscape-photo">
+          <img src={images.hero} alt="Enduro mountain bikers exploring Morocco’s Atlas Mountains" fetchPriority="high" />
+        </figure>
+        <div className="at-hero-shade" aria-hidden="true" />
+        <div className="at-container at-landscape-layout">
+          <div className="at-landscape-copy">
+            <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
+            <span className="at-eyebrow">PRIVATE GUIDED ENDURO MTB · HIGH ATLAS · MOROCCO</span>
+            <h1>Atlas Mountains Enduro Tour</h1>
+            <p className="at-landscape-lead">Three days of natural singletrack, technical descents and High Atlas mountain scenery.</p>
+            <p className="at-hero-description">
+              Travel from Marrakech into the High Atlas and ride selected enduro
+              trails, mountain tracks and valley routes on a private three-day
+              journey with local trail support.
+            </p>
+            <div className="at-hero-actions">
+              <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
+              <a className="at-hero-itinerary" href="#itinerary">Tour details</a>
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="at-fact-strip">
-        <div className="at-container at-fact-strip-inner">
-          <div className="at-fact"><span>Duration</span><strong>3 Days / 2 Nights</strong></div>
-          <div className="at-fact"><span>Destination</span><strong>Atlas Mountains</strong></div>
-          <div className="at-fact"><span>Starting point</span><strong>Marrakech</strong></div>
-          <div className="at-fact"><span>Tour style</span><strong>Enduro Mountain Biking</strong></div>
+      <section className="at-trip-summary" aria-label="Tour summary">
+        <div className="at-trip-duration" aria-label="3 Days">
+          <strong>3</strong><span>Days</span>
+        </div>
+        <div className="at-trip-summary-copy">
+          <h2>Atlas Mountains Enduro Tour</h2>
+          <div className="at-trip-proof"><span>High Atlas Mountains, Morocco</span>
+              <span>Enduro mountain biking</span>
+              <span>Private three-day guided enduro MTB adventure</span></div>
+        </div>
+        <div className="at-trip-actions">
+          <span className="at-trip-save" aria-hidden="true">♡</span>
+          <a className="at-trip-action" href="#itinerary">Customise Trip</a>
+          <a className="at-trip-action at-trip-action-primary" href="#overview-form">Reserve Now <span aria-hidden="true">→</span></a>
         </div>
       </section>
 
-      <nav className="at-subnav">
-        <div className="at-container at-subnav-inner">
-          <a href="#overview">Overview</a>
-          <a href="#highlights">Highlights</a>
-          <a href="#route">Route & Terrain</a>
-          <a href="#itinerary">Itinerary</a>
-          <a href="#included">Included</a>
-          <a href="#preparation">Preparation</a>
-          <a href="#faqs">FAQs</a>
-        </div>
-      </nav>
+      <div className="at-container at-tour-body">
+        <div className="at-tour-detail">
 
-      <section className="at-section" id="overview">
-        <div className="at-container at-overview-grid">
-          <div className="at-overview-image">
-            <img
-              src={images.overview}
-              alt="Natural mountain biking singletrack in Morocco's Atlas Mountains"
-            />
+          <section className="at-section at-summary-section at-overview-v2" id="overview">
+        <div className="at-container at-overview-v2-grid">
+          <div className="at-overview-v2-main">
+            <section className="at-tour-information-card" aria-labelledby="tour-information-heading">
+              <h2 id="tour-information-heading">Tour Information</h2>
+              <div className="at-tour-information-grid"><div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">⌖</span>
+                <div><span>Destination</span><strong>High Atlas Mountains, Morocco</strong></div>
+              </div>
+              <div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">◷</span>
+                <div><span>Duration</span><strong>3 days / 2 nights</strong></div>
+              </div>
+              <div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">△</span>
+                <div><span>Difficulty</span><strong>Moderate to challenging, adapted to the route</strong></div>
+              </div>
+              <div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">◇</span>
+                <div><span>Tour Type</span><strong>Private three-day guided enduro MTB adventure</strong></div>
+              </div></div>
+            </section>
+            <section className="at-tour-highlights-card" aria-labelledby="tour-highlights-heading">
+              <h2 id="tour-highlights-heading">Tour Highlights</h2>
+              <ul>{highlights.map((item, index) => (
+                <li key={index}>
+                  <span className="at-tour-highlight-check" aria-hidden="true">✓</span>
+                  <span>{item.title ? <><strong>{item.title}</strong>{item.text ? <> — {item.text}</> : null}</> : item.text || item}</span>
+                </li>
+              ))}</ul>
+            </section>
+            <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
+                    The Atlas Mountains Enduro Tour is a three-day trail-focused experience
+                    connecting Marrakech with Imlil, Azzaden, Ouirgane and natural High Atlas trails.
+                  </p>
+<p className="at-copy">
+                    Follow selected enduro routes through mountain valleys, village paths and natural singletrack.
+                    Each stage reveals a different landscape, with line choice, trail support and a pace matched
+                    to your experience and preferences.
+                  </p>
+<p className="at-copy">
+                    The itinerary includes approximately 89 km of riding and 2,300 m of
+                    elevation gain across three riding stages.
+                  </p>
+<p className="at-copy">
+                    Begin in Marrakech, transfer to the High Atlas and spend three trail stages on
+                    mountain routes, natural singletrack and traditional village paths before returning
+                    to the city.
+                  </p>
+<p className="at-copy">
+                    Share your cycling experience, preferred pace and equipment needs.
+                    Your confirmed plan should set out the daily routes, accommodation,
+                    meals, transfers and support services agreed for your group.
+                  </p></div>
           </div>
-          <div className="at-overview-content">
-            <span className="at-eyebrow">AN ATLAS ENDURO MTB JOURNEY</span>
-            <h2 className="at-heading">
-              Discover the Atlas Mountains on an Enduro Bike
-            </h2>
-            <p className="at-copy">
-              The Atlas Mountains Enduro Tour is a three-day
-              mountain biking experience designed for riders
-              who want to explore selected routes and varied
-              mountain terrain in Morocco. Starting from
-              Marrakech, the journey takes you towards the
-              landscapes of the Atlas mountain region.
-            </p>
-            <p className="at-copy">
-              The riding programme focuses on enjoying the
-              mountain environment by bike. Depending on the
-              selected route, the terrain may include natural
-              trails, mountain tracks and rural connections.
-              The exact technical character of the ride is
-              determined by the confirmed itinerary.
-            </p>
-            <p className="at-copy">
-              This private enduro experience can be discussed
-              around your preferred travel dates, group size
-              and riding ability. Route choices, daily stages,
-              bicycle arrangements and support services are
-              agreed before your trip.
-            </p>
-            <a className="at-text-link" href="#itinerary">
-              Discover the itinerary →
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section className="at-section" style={{ paddingTop: 0 }}>
-        <div className="at-container at-overview-grid">
-          <div>
-            <span className="at-eyebrow">YOUR PRIVATE ENDURO EXPERIENCE</span>
-            <h2 className="at-heading">Three Days of Mountain Trail Riding</h2>
-            <p className="at-copy">
-              Explore selected mountain routes in the Atlas
-              region on a private enduro mountain biking
-              adventure. The riding programme can be discussed
-              according to your experience, preferred terrain
-              and the time available during your stay.
-            </p>
-            <p className="at-copy">
-              Share your mountain biking background, the
-              type of trails you normally ride and your
-              preferred level of technical challenge. The
-              route, daily stages, transfers and overnight
-              arrangements can then be discussed around
-              your group.
-            </p>
-          </div>
-          <aside className="at-booking-card">
-            <span className="at-eyebrow">TRIP AT A GLANCE</span>
-            <h3>Atlas Mountains Enduro Tour</h3>
-            <p>
-              Three days exploring selected mountain routes
-              and varied terrain in the Atlas Mountains.
-            </p>
-            <ul className="at-booking-list">
-              <li><span>Duration</span><strong>3 days / 2 nights</strong></li>
-              <li><span>Starting city</span><strong>Marrakech</strong></li>
-              <li><span>Main region</span><strong>Atlas Mountains</strong></li>
-              <li><span>Tour format</span><strong>Private Enduro MTB</strong></li>
-              <li><span>Route programme</span><strong>Customised</strong></li>
-            </ul>
-            <a className="at-button" href="/contact">
-              Enquire About This Tour <span>→</span>
-            </a>
+          <aside className="at-overview-form" id="overview-form" aria-label="Tour enquiry form">
+            <div className="at-overview-form-intro">
+              <span className="at-overview-form-intro-icon" aria-hidden="true">▣</span>
+              <div><strong>Plan your trip around your dates</strong><p>Tell us your dates, group size and riding preferences. We’ll reply with availability and next steps.</p></div>
+            </div>
+            <ContactEnquiryForm tourName={"Atlas Mountains Enduro Tour"} destination={"High Atlas Mountains, Morocco"} cyclingType={"Mountain Bike"} />
           </aside>
         </div>
       </section>
 
-      <section className="at-section at-highlight-section" id="highlights">
-        <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">THE EXPERIENCE</span>
-              <h2 className="at-heading">
-                Highlights of the Atlas Mountains Enduro Tour
-              </h2>
-            </div>
-            <p>
-              Discover mountain scenery, selected trails,
-              varied terrain and traditional villages on
-              a private three-day enduro mountain biking
-              journey through Morocco.
-            </p>
-          </div>
-          <div className="at-highlight-grid">
-            {highlights.map((item) => (
-              <article className="at-highlight" key={item.number}>
-                <span className="at-highlight-number">{item.number}</span>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="at-section" id="route">
-        <div className="at-container at-terrain-grid">
-          <div className="at-terrain-image">
-            <img
-              src={images.trails}
-              alt="Enduro mountain bike terrain in Morocco's Atlas Mountains"
-            />
-          </div>
-          <div>
-            <span className="at-eyebrow">THE ROUTE & TERRAIN</span>
-            <h2 className="at-heading">
-              Natural Trails, Mountain Tracks and Varied Terrain
-            </h2>
-            <p className="at-copy">
-              The Atlas Mountains provide a varied mountain
-              environment for enduro riding. Depending on
-              the selected area and confirmed itinerary,
-              routes may include natural trails, mountain
-              tracks and rural connections through changing
-              landscapes.
-            </p>
-            <p className="at-copy">
-              The exact surfaces, technical difficulty and
-              riding conditions depend on the final route.
-              Trail selection should take account of your
-              experience, bike setup and local conditions.
-              These details are discussed before booking.
-            </p>
-            <ul className="at-terrain-points">
-              <li><span>01</span>Selected enduro routes and mountain terrain</li>
-              <li><span>02</span>Natural trails and rural mountain tracks</li>
-              <li><span>03</span>Mountain landscapes and traditional villages</li>
-              <li><span>04</span>Daily stages planned around your riding ability</li>
-            </ul>
-          </div>
-        </div>
-      </section>
 
-      <section className="at-section at-facts-section">
-        <div className="at-container at-facts-layout">
-          <div>
-            <span className="at-eyebrow">PLAN YOUR JOURNEY</span>
-            <h2 className="at-heading">Tour Information</h2>
-            <p className="at-copy">
-              Review the main details of this three-day
-              enduro mountain biking experience. Exact
-              distances, elevation, trail surfaces, technical
-              demands, accommodation and support services
-              are confirmed in your personalised trip proposal.
-            </p>
-          </div>
-          <div className="at-facts-table">
-            {facts.map(([label, value]) => (
-              <div className="at-facts-row" key={label}>
-                <span>{label}</span>
-                <strong>{value}</strong>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="at-culture">
-        <div className="at-culture-image">
-          <img
-            src={images.village}
-            alt="Rural mountain village and landscape in Morocco"
-          />
-        </div>
-        <div className="at-culture-content">
-          <span className="at-eyebrow">BEYOND THE TRAILS</span>
-          <h2 className="at-heading">
-            Discover the Landscapes and Culture of the Atlas
-          </h2>
-          <p className="at-copy">
-            This journey is about more than the trails.
-            Between riding stages, discover the landscapes,
-            architecture and communities that give the
-            Atlas Mountains their distinctive character.
-          </p>
-          <div className="at-culture-grid">
-            {beyondTrail.map((item) => (
-              <div className="at-culture-item" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="at-section">
-        <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">ENDURO MTB MOMENTS</span>
-              <h2 className="at-heading">
-                Explore the Landscapes Along the Journey
-              </h2>
-            </div>
-            <p>
-              Discover the mountain scenery, rural landscapes
-              and natural terrain that make the Atlas Mountains
-              an exciting region to explore by mountain bike.
-            </p>
-          </div>
-          <div className="at-gallery-grid">
-            <div className="at-gallery-item"><img src={images.trails} alt="Enduro mountain bike trail in Morocco" /></div>
-            <div className="at-gallery-item"><img src={images.mountains} alt="Atlas Mountains landscape in Morocco" /></div>
-            <div className="at-gallery-item"><img src={images.village} alt="Rural village landscape in Morocco" /></div>
-            <div className="at-gallery-item"><img src={images.valley} alt="Mountain valley scenery in Morocco" /></div>
-            <div className="at-gallery-item"><img src={images.cycling} alt="Natural mountain biking terrain in Morocco" /></div>
-          </div>
-        </div>
-      </section>
+
+
+
+
+
 
       <section className="at-section at-itinerary-section" id="itinerary">
         <div className="at-container">
           <div className="at-section-head">
             <div>
               <span className="at-eyebrow">THREE DAYS IN MOROCCO</span>
-              <h2 className="at-heading">
-                Atlas Mountains Enduro Tour Itinerary
-              </h2>
+              <h2 className="at-heading">Atlas Mountains Enduro Tour Itinerary</h2>
             </div>
             <p>
-              A suggested three-day structure connecting
-              Marrakech with the Atlas Mountains. Final
-              riding stages, transfers and overnight
-              arrangements are confirmed during trip planning.
+              Three days connecting Marrakech,
+              Imlil, Azzaden, Ouirgane and
+              natural High Atlas trails.
             </p>
           </div>
           <p className="at-itinerary-intro">
-            The itinerary below provides an overview of the
-            experience. Daily distances, elevation gain,
-            exact trail sections and technical demands depend
-            on the final programme agreed with your group.
+            The itinerary below gives the planned route, approximate riding distance and elevation
+            gain for each day. The three enduro stages total approximately 89 km with 2,300 m
+            of elevation gain, with line choice and technical sections adapted to the group.
           </p>
-          <div className="at-itinerary-list">
-            {itinerary.map((day) => (
-              <article className="at-day" key={day.day}>
-                <div className="at-day-image">
-                  <img src={day.image} alt={day.title} loading="lazy" />
-                </div>
-                <div className="at-day-content">
-                  <span className="at-day-number">{day.day}</span>
-                  <h3>{day.title}</h3>
-                  <div className="at-day-location">{day.location}</div>
-                  <p>{day.text}</p>
-                  <div className="at-day-meta">
-                    <span>Distance: {day.distance}</span>
-                    <span>{day.riding}</span>
-                  </div>
-                  <ul>
-                    {day.details.map((detail) => <li key={detail}>{detail}</li>)}
-                  </ul>
-                </div>
-              </article>
-            ))}
+          <div className="at-itinerary-table-head"><span>Day</span><span>Stage &amp; Highlights</span></div>
+          <div className="at-programme">
+            <nav className="at-programme-nav" aria-label="Itinerary stages">
+              <ol>
+                {itinerary.map((day) => (
+                  <li key={day.day}>
+                    <a href={`#itinerary-day-${day.day}`}>Day {day.day}</a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+            <div className="at-itinerary-list">
+              {itinerary.map((day) => (
+                <article className="at-day" id={`itinerary-day-${day.day}`} key={day.day}>
+                  <details className="at-stage" open>
+                    <summary>
+                      <span className="at-stage-index">Day {day.day}</span>
+                      <span className="at-stage-heading">
+                        <span className="at-stage-title">{day.title}</span>
+                        <span className="at-stage-location">{day.location}</span>
+                      </span>
+                      <span className="at-stage-toggle" aria-hidden="true" />
+                      <span className="at-stage-route-note">{day.riding}</span>
+                    </summary>
+                    <div className="at-day-content">
+                      <dl className="at-day-stats">
+                        <div><dt>Ride distance</dt><dd>{day.distance}</dd></div>
+                        <div><dt>Elevation gain</dt><dd>{day.elevation}</dd></div>
+                      </dl>
+                      <p>{day.text}</p>
+                      <div className="at-day-image"><img src={day.image} alt={day.title} loading="lazy" /></div>
+                      <h4 className="at-day-agenda">What to expect</h4>
+                      <ul>{day.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
+                    </div>
+                  </details>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
+      </section>
+
+      <section className="at-section at-elevation-profile" id="elevation-profile" aria-labelledby="elevation-profile-heading">
+        <div className="at-elevation-heading-wrap">
+          <h2 id="elevation-profile-heading">Elevation Profile</h2>
+          <p className="at-elevation-lead">Indicative day-by-day elevation chart generated from tour metrics. Hover over a point to see the day's ascent and distance.</p>
+        </div>
+        <div className="at-container"><div className="at-elevation-panel">
+          {(() => {
+            const numberFrom = (value) => {
+              const text = String(value || "");
+              const matches = [...text.matchAll(/[\d,.]+/g)].map((item) => Number(item[0].replace(/,/g, "")));
+              if (!matches.length) return null;
+              return matches.length > 1 && /\d\s*[-–—]\s*\d/.test(text) ? (matches[0] + matches[1]) / 2 : matches[0];
+            };
+            const stages = itinerary.map((day) => {
+              const routeDay = day as { day: string | number; title: string; distance?: string; elevation?: string; elevationGain?: string; ascent?: string };
+              return {
+                day: String(routeDay.day),
+                title: routeDay.title,
+                distance: numberFrom(routeDay.distance),
+                ascent: numberFrom(routeDay.elevation || routeDay.elevationGain || routeDay.ascent),
+              };
+            });
+            const climbStages = stages.filter((stage) => stage.ascent !== null);
+            const distanceStages = stages.filter((stage) => stage.distance !== null);
+            const totalDistance = distanceStages.reduce((sum, stage) => sum + stage.distance, 0);
+            const totalAscent = climbStages.reduce((sum, stage) => sum + stage.ascent, 0);
+            const highestClimb = climbStages.length ? Math.max(...climbStages.map((stage) => stage.ascent)) : null;
+            const lowestClimb = climbStages.length ? Math.min(...climbStages.map((stage) => stage.ascent)) : null;
+            let coveredDistance = 0;
+            const points = stages.map((stage, index) => {
+              coveredDistance += stage.distance || 0;
+              const x = totalDistance ? 80 + (coveredDistance / totalDistance) * 900 : 80 + (index / Math.max(stages.length - 1, 1)) * 900;
+              const y = stage.ascent === null ? 240 : 245 - (stage.ascent / (highestClimb || 1)) * 190;
+              return { ...stage, x: Math.min(980, x), y, index };
+            });
+            const plottedPoints = points.filter((point) => point.ascent !== null);
+            const profileCoordinates = plottedPoints.map((point) => String(point.x) + "," + String(point.y)).join(" ");
+            const areaCoordinates = "80,260 " + profileCoordinates + " 980,260";
+            const chart = climbStages.length > 1 ? (
+              <svg className="at-elevation-chart" viewBox="0 0 1000 300" role="img" aria-label="Indicative daily elevation gain over the tour distance">
+                {[50, 120, 190, 260].map((y) => <line key={"h" + y} x1="80" y1={y} x2="980" y2={y} />)}
+                {[260, 440, 620, 800].map((x) => <line key={"v" + x} className="at-elevation-vertical-grid" x1={x} y1="30" x2={x} y2="260" />)}
+                <polygon className="at-elevation-area" points={areaCoordinates} />
+                <polyline points={profileCoordinates} />
+                {plottedPoints.map((point) => <circle key={point.day} cx={point.x} cy={point.y} r="5"><title>{"Day " + point.day + ": " + point.ascent + " m ascent" + (point.distance ? ", " + point.distance + " km" : "")}</title></circle>)}
+                <text x="0" y="55">{highestClimb ? Math.round(highestClimb) + " m" : ""}</text>
+                <text x="0" y="125">{highestClimb ? Math.round(highestClimb * .66) + " m" : ""}</text>
+                <text x="0" y="195">{highestClimb ? Math.round(highestClimb * .33) + " m" : ""}</text>
+                <text x="0" y="265">0 m</text>
+                {[0, 1, 2, 3, 4, 5].map((tick) => <text key={tick} x={80 + tick * 180} y="292" textAnchor="middle">{totalDistance ? Math.round(totalDistance * tick / 5) + " km" : "Day " + Math.round(stages.length * tick / 5)}</text>)}
+              </svg>
+            ) : <p className="at-elevation-note">The itinerary does not yet include enough day-by-day elevation figures to draw a meaningful profile. Confirm route measurements with the final GPX track.</p>;
+            return <>
+              <div className="at-elevation-metrics">
+                <div className="at-elevation-metric"><span>Total distance</span><strong>{totalDistance ? "≈ " + Math.round(totalDistance) + " km" : "To be confirmed"}</strong></div>
+                <div className="at-elevation-metric"><span>Total ascent</span><strong>{climbStages.length ? "≈ " + Math.round(totalAscent) + " m" : "To be confirmed"}</strong></div>
+                <div className="at-elevation-metric"><span>Highest daily gain</span><strong>{highestClimb !== null ? "≈ " + Math.round(highestClimb) + " m" : "To be confirmed"}</strong></div>
+                <div className="at-elevation-metric"><span>Lowest daily gain</span><strong>{lowestClimb !== null ? "≈ " + Math.round(lowestClimb) + " m" : "To be confirmed"}</strong></div>
+              </div>
+              {chart}
+              <p className="at-elevation-note">The line represents approximate daily climbing, not surveyed altitude. Figures are indicative where the itinerary uses estimates or ranges; check the final route file for exact measurements.</p>
+            </>;
+          })()}
+        </div></div>
       </section>
 
       <section className="at-section" id="included">
@@ -1548,15 +328,13 @@ export default function AtlasMountainsEnduroTour3DayPage() {
           <div className="at-section-head">
             <div>
               <span className="at-eyebrow">YOUR TRIP ARRANGEMENTS</span>
-              <h2 className="at-heading">
-                What Is Included in Your Enduro Tour?
-              </h2>
+              <h2 className="at-heading">What Is Included in Your Atlas Mountains Enduro Tour?</h2>
             </div>
             <p>
-              The final inclusions are confirmed in your
-              booking proposal. Review the services listed
-              below and check your personalised itinerary
-              before confirming your trip.
+              Final inclusions are confirmed in your
+              booking proposal. Review the services
+              listed below and check your personalised
+              itinerary before confirming your trip.
             </p>
           </div>
           <div className="at-inclusions-grid">
@@ -1578,70 +356,30 @@ export default function AtlasMountainsEnduroTour3DayPage() {
             </div>
           </div>
         </div>
+
+
+
       </section>
 
-      <section className="at-section at-prep-section" id="preparation">
+
+
+
+
+
+
+      <section className="at-section at-packing-section" id="packing-list" aria-labelledby="packing-list-heading">
         <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">BEFORE YOU TRAVEL</span>
-              <h2 className="at-heading">
-                Preparing for Your Atlas Mountains Enduro Tour
-              </h2>
-            </div>
-            <p>
-              Prepare your mountain bike, protective equipment
-              and fitness for a multi-day enduro mountain
-              biking adventure through the Atlas Mountains.
-            </p>
-          </div>
-          <div className="at-prep-grid">
-            {preparation.map((item) => (
-              <article className="at-prep-card" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="at-section">
-        <div className="at-container at-difficulty-grid">
-          <div className="at-difficulty-image">
-            <img
-              src={images.cycling}
-              alt="Mountain biking terrain in Morocco's Atlas Mountains"
-            />
-          </div>
-          <div>
-            <span className="at-eyebrow">RIDE AT YOUR LEVEL</span>
-            <h2 className="at-heading">
-              Enduro Difficulty and Riding Experience
-            </h2>
-            <p className="at-copy">
-              Enduro mountain biking requires balance, bike
-              control and confidence on varied terrain.
-              The difficulty of this tour depends on the
-              selected trails, daily distances, elevation
-              gain and technical conditions. Previous
-              mountain biking experience is recommended.
-            </p>
-            <p className="at-copy">
-              Tell us about your cycling experience,
-              the type of trails you normally ride and
-              your preferred level of technical challenge.
-              We can then discuss a suitable itinerary,
-              route options and bicycle setup for the journey.
-            </p>
-            <div className="at-difficulty-note">
-              <strong>Important:</strong> Final difficulty,
-              distances, elevation figures and trail surfaces
-              must be confirmed against the actual route and
-              local conditions before booking. This page
-              does not promise a fixed technical grade,
-              daily mileage or specific trail conditions.
-            </div>
+          <div className="at-packing-card">
+            <h2 id="packing-list-heading"><span aria-hidden="true">♧ </span>Packing List</h2>
+            <ul className="at-packing-list">
+              <li>Cycling kit suited to the trip length and expected weather</li>
+              <li>Helmet, padded gloves and comfortable cycling shoes</li>
+              <li>Lightweight waterproof layer and warm layer for cool evenings</li>
+              <li>Sunglasses, sunscreen and any personal medication</li>
+              <li>Reusable water bottles or a hydration pack</li>
+              <li>Small day bag and personal essentials</li>
+            </ul>
+            <p className="at-packing-note">Ask us about bike rental, e-bike charging and specialist equipment for your chosen route.</p>
           </div>
         </div>
       </section>
@@ -1653,13 +391,11 @@ export default function AtlasMountainsEnduroTour3DayPage() {
             <h2 className="at-heading">Frequently Asked Questions</h2>
             <p className="at-copy">
               Find answers to common questions about
-              enduro mountain biking in the Atlas Mountains.
-              Contact our team if you need more details
-              before planning your trip.
+              the Atlas Mountains Enduro Tour. Contact
+              our team if you need more details before
+              planning your journey.
             </p>
-            <a className="at-text-link" href="/contact">
-              Ask Us a Question →
-            </a>
+            <a className="at-text-link" href="/contact">Ask Us a Question →</a>
           </div>
           <div className="at-faq-list">
             {faqs.map((item) => (
@@ -1672,44 +408,57 @@ export default function AtlasMountainsEnduroTour3DayPage() {
         </div>
       </section>
 
-      <section className="at-final-cta">
-        <div className="at-final-image">
-          <img
-            src={images.final}
-            alt="Enduro mountain biking landscape in the Atlas Mountains"
-          />
-        </div>
-        <div className="at-final-shade" />
-        <div className="at-final-content">
-          <span className="at-eyebrow">
-            YOUR ENDURO ADVENTURE STARTS HERE
-          </span>
-          <h2>Ready to Ride the Atlas Mountains?</h2>
-          <p>
-            Tell us your preferred dates, group size,
-            mountain bike requirements and riding experience.
-            We will discuss a private three-day enduro
-            journey and help you plan your mountain biking
-            adventure in Morocco.
-          </p>
-          <a className="at-button" href="/contact">
-            Plan Your Enduro Adventure <span>→</span>
-          </a>
+      <section className="at-section at-rider-reviews" id="rider-testimonials" aria-labelledby="rider-testimonials-heading">
+        <div className="at-rider-reviews-inner">
+          <div className="at-rider-reviews-heading"><h2 id="rider-testimonials-heading">What our riders say</h2><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <div className="at-rider-review-grid"><article className="at-rider-review-card">
+              <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
+              <span className="at-rider-review-quote" aria-hidden="true">“</span>
+              <h3>Fun and beautiful!</h3>
+              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
+            </article>
+            <article className="at-rider-review-card">
+              <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
+              <span className="at-rider-review-quote" aria-hidden="true">“</span>
+              <h3>An authentic Atlas experience</h3>
+              <blockquote>A week-long guided mountain bike tour through the Atlas Mountains was described as a fantastic, authentic experience, with excellent organisation from arrival through to departure.</blockquote>
+              <p className="at-rider-review-author"><strong>catherine c</strong><span>· Apr 2026</span></p>
+            </article>
+            <article className="at-rider-review-card">
+              <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
+              <span className="at-rider-review-quote" aria-hidden="true">“</span>
+              <h3>A great ride in the mountains</h3>
+              <blockquote>The reviewer enjoyed a ride with Abdul and mentioned the mountain scenery and a stop along the route.</blockquote>
+              <p className="at-rider-review-author"><strong>Stuart H</strong><span>· Dec 2025</span></p>
+            </article></div>
+          <p className="at-rider-reviews-note">These are concise summaries of rider reviews on TripAdvisor. Read the original reviews and latest ratings on <a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor</a>.</p>
         </div>
       </section>
 
-      {/* Enquiry form: after the final CTA and before related tours */}
-      <section
-        className="at-section"
-        id="enquiry"
-        style={{ backgroundColor: "var(--green)" }}
-      >
-        <div className="at-container">
-          <ContactEnquiryForm
-            tourName="Atlas Mountains Enduro Tour – 3 Days"
-            destination="Atlas Mountains, Morocco"
-            cyclingType="Enduro MTB"
-          />
+
+
+        </div>
+      </div>
+
+
+
+<section className="at-final-cta">
+        <div className="at-final-image">
+          <img src={images.final} alt="Atlas High Atlas village cycling landscape in Morocco" />
+        </div>
+        <div className="at-final-shade" />
+        <div className="at-final-content">
+          <span className="at-eyebrow">YOUR ATLAS MOUNTAINS ENDURO ADVENTURE STARTS HERE</span>
+          <h2>Ready to Ride the High Atlas on Natural Trail?</h2>
+          <p>
+            Tell us your preferred dates, group size,
+            cycling experience and bicycle requirements.
+            We can organise this three-day guided enduro
+            adventure around your group, riding level and
+            preferred equipment.
+          </p>
+          <a className="at-button" href="/contact">Plan Your Atlas Mountains Enduro Tour <span>→</span></a>
         </div>
       </section>
 
@@ -1717,42 +466,102 @@ export default function AtlasMountainsEnduroTour3DayPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">EXPLORE MORE</span>
-              <h2 className="at-heading">
-                More Mountain Bike Adventures in Morocco
-              </h2>
+              <h2 className="at-heading">More Cycling Adventures in Morocco</h2>
             </div>
-            <p>
-              Discover more ways to experience Morocco,
-              from Atlas mountain enduro trails to longer
-              singletrack and mountain biking journeys.
-            </p>
           </div>
-          <div className="at-related-grid">
-            {relatedTours.map((tour) => (
-              <article className="at-related-card" key={tour.title}>
-                <div className="at-related-image">
-                  <img src={tour.image} alt={tour.title} loading="lazy" />
+          <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
+        {relatedTours.map((tour) => (
+          <article className="cycling-home__tour-card" key={tour.title}>
+            <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
+              <img src={tour.image} alt={tour.title} loading="lazy" />
+              <span className="cycling-home__tour-badge">{tour.category}</span>
+              <span className="cycling-home__tour-local">Local Guides</span>
+            </a>
+            <div className="cycling-home__tour-content">
+              <h3><a href={tour.href}>{tour.title}</a></h3>
+              <p>{tour.text}</p>
+              <div className="cycling-home__tour-included">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 10 3.2 3.2L15 6.8" /></svg>
+                <span>Guided Cycling Experience</span>
+              </div>
+              <div className="cycling-home__tour-bottom">
+                <div className="cycling-home__tour-info">
+                  <span className="cycling-home__tour-info-label">TOUR TYPE</span>
+                  <strong>{tour.category}</strong>
+                  <span className="cycling-home__tour-info-duration">Ask us about dates and duration</span>
                 </div>
-                <div className="at-related-content">
-                  <span className="at-eyebrow">{tour.category}</span>
-                  <h3>{tour.title}</h3>
-                  <p>{tour.text}</p>
-                  <a href={tour.href}>Discover This Tour →</a>
+                <div className="cycling-home__tour-actions">
+                  <a className="cycling-home__tour-contact" href="/contact" aria-label={`Contact us about ${tour.title}`}>
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" /><path d="M9 9.2c.5 2 1.8 3.3 3.8 4" /></svg>
+                  </a>
+                  <a className="cycling-home__tour-view" href={tour.href}><span>View Tour</span><span className="cycling-home__tour-arrow" aria-hidden="true">→</span></a>
                 </div>
-              </article>
-            ))}
-          </div>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+        </div>
+      </section>
+
+      <a className="at-button at-floating-enquiry" href="https://wa.me/212707222426?text=Hello%20Mountain%20Bike%20Morocco!%20I%20would%20like%20to%20check%20availability%20for%20the%20atlas%20mountains%20enduro%20tour%203%20day%20tour." target="_blank" rel="noopener noreferrer" aria-label="Check availability for this tour on WhatsApp"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 11.7a8.3 8.3 0 0 1-12.3 7.2L3.5 20l1.1-4.2A8.3 8.3 0 1 1 20.2 11.7Z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><path d="M8.3 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.6 1.4-.4.4-1 .6-1.7.5-.9-.1-2-.6-3.3-1.7-1.1-.9-1.8-2-2.2-3-.4-1.1-.1-2 .3-2.8Z" fill="currentColor"/></svg><span>Check availability on WhatsApp</span></a>
+
+      <div id="enquiry" className="at-enquiry-section at-enquiry-popover" popover="auto" role="dialog" aria-label="Tour enquiry">
+        <div className="at-enquiry-toolbar">
+          <button type="button" popoverTarget="enquiry" popoverTargetAction="hide">Close <span aria-hidden="true">×</span></button>
+        </div>
+        <ContactEnquiryForm
+          tourName="Atlas Mountains Enduro Tour – 3 Days"
+          destination="High Atlas Mountains, Morocco"
+          cyclingType="Enduro MTB"
+        />
+      </div>
+
+      <section className="at-section at-available-departures" id="available-departures" aria-labelledby="available-departures-heading">
+        <div className="at-container at-available-departures-heading">
+          <h2 id="available-departures-heading">Available Departures</h2>
+          <a href="#overview-form">Ask about other dates <span aria-hidden="true">↗</span></a>
+        </div>
+        <div className="at-container at-available-departures-inner">
+          <span className="at-available-departures-icon" aria-hidden="true">▦</span>
+          <h3>Private Departures Available Year-Round</h3>
+          <p>This tour can be arranged as a private departure on dates that suit your group. Share your preferred travel window and we’ll confirm availability and the best schedule for your ride.</p>
+          <a className="at-available-departures-link" href="#overview-form">Request Custom Dates <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section className="at-section at-private-bike-offer" id="private-bike-tours" aria-labelledby="private-bike-offer-heading">
+        <div className="at-private-bike-offer-inner">
+          <h2 id="private-bike-offer-heading">Now Offering 100% Private Bike Tours</h2>
+          <p className="at-private-bike-offer-lead">Ride Morocco on a trip planned around your own group, dates and cycling style. Contact us to discuss a private mountain bike, e-bike, gravel or road cycling experience.</p>
+          <div className="at-private-bike-benefits"><article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">⌁</span>
+              <strong>Personalised itineraries</strong><p>Discuss the terrain, distance and pace that suit your group.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">♙</span>
+              <strong>Dedicated guide and support</strong><p>Ask about local guide and on-route support for your itinerary.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">▦</span>
+              <strong>Flexible schedule</strong><p>Choose preferred dates and talk through the daily programme.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">♡</span>
+              <strong>Privacy and comfort</strong><p>Ride with your own family, friends or cycling group.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">⚙</span>
+              <strong>Bike and equipment planning</strong><p>Confirm bicycle type, sizing and equipment before travel.</p>
+            </article></div>
+          <a className="at-private-bike-offer-link" href="#overview-form">Plan a private bike tour <span aria-hidden="true">→</span></a>
         </div>
       </section>
 
       <footer className="at-footer">
         <div className="at-container at-footer-main">
           <div className="at-footer-brand">
-            <img
-              src="/images/logo-mountain-bike-morocco-footer.png"
-              alt="Mountain Bike Morocco"
-            />
+            <img src="/images/logo-mountain-bike-morocco-footer.png" alt="Mountain Bike Morocco" />
             <p>
               Discover Morocco by bike. Explore the Atlas Mountains,
               remote valleys and unforgettable landscapes with
@@ -1764,8 +573,8 @@ export default function AtlasMountainsEnduroTour3DayPage() {
             <div className="at-footer-links">
               <a href="/cycling-trips">All Cycling Tours</a>
               <a href="/cycling-trips/mtb">Mountain Bike Tours</a>
-              <a href="/cycling-trips/e-mtb">E-MTB Tours</a>
-              <a href="/cycling-trips/gravel">Gravel Cycling</a>
+              <a href="/cycling-trips/e-mtb">Cycling Tours</a>
+              <a href="/cycling-trips/e-mtb">Guided Cycling</a>
             </div>
           </div>
           <div>
@@ -1788,12 +597,12 @@ export default function AtlasMountainsEnduroTour3DayPage() {
           </div>
         </div>
         <div className="at-container at-footer-bottom">
-          <span>
-            © {2026} Mountain Bike Morocco. All rights reserved.
-          </span>
+          <span>© {2026} Mountain Bike Morocco. All rights reserved.</span>
           <span>Ride the Atlas. Feel the Freedom.</span>
         </div>
       </footer>
+    
+      <a className="at-button at-floating-enquiry" href="https://wa.me/212707222426?text=Hello%20Mountain%20Bike%20Morocco%21%20I%20would%20like%20to%20check%20availability%20for%20the%20atlas%20mountains%20enduro%20tour%203%20day%20tour." target="_blank" rel="noopener noreferrer" aria-label="Check availability for this tour on WhatsApp"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 11.7a8.3 8.3 0 0 1-12.3 7.2L3.5 20l1.1-4.2A8.3 8.3 0 1 1 20.2 11.7Z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><path d="M8.3 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.6 1.4-.4.4-1 .6-1.7.5-.9-.1-2-.6-3.3-1.7-1.1-.9-1.8-2-2.2-3-.4-1.1-.1-2 .3-2.8Z" fill="currentColor"/></svg><span>Check availability on WhatsApp</span></a>
     </main>
   );
 }

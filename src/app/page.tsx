@@ -5,9 +5,7 @@ export const metadata: Metadata = {
   title: "Morocco Cycling Tours | MTB, E-MTB, Gravel & Road",
   description:
     "Discover guided Morocco cycling tours, from Atlas Mountains MTB and E-MTB adventures to gravel, road bike and private rides from Marrakech.",
-  alternates: {
-    canonical: "/",
-  },
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "en_GB",
@@ -311,6 +309,75 @@ const guides = [
   },
 ];
 
+type TourCardProps = {
+  tour: (typeof tours)[number];
+};
+
+function TourCard({ tour }: TourCardProps) {
+  return (
+    <article className="cycling-home__tour-card">
+      <Link href={tour.href} className="cycling-home__tour-image">
+        <img src={tour.image} alt={tour.title} loading="lazy" />
+
+        <span className="cycling-home__tour-badge">
+          {tour.category}
+        </span>
+
+        <span className="cycling-home__tour-local">
+          Local Guides
+        </span>
+      </Link>
+
+      <div className="cycling-home__tour-content">
+        <h3>
+          <Link href={tour.href}>{tour.title}</Link>
+        </h3>
+
+        <p>{tour.description}</p>
+
+        <div className="cycling-home__tour-included">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="m5 10 3.2 3.2L15 6.8" />
+          </svg>
+          <span>Guided Cycling Experience</span>
+        </div>
+
+        <div className="cycling-home__tour-bottom">
+          <div className="cycling-home__tour-info">
+            <span className="cycling-home__tour-info-label">
+              TOUR LEVEL
+            </span>
+            <strong>{tour.level}</strong>
+            <span className="cycling-home__tour-info-duration">
+              {tour.duration}
+            </span>
+          </div>
+
+          <div className="cycling-home__tour-actions">
+            <Link
+              className="cycling-home__tour-contact"
+              href="/contact"
+              aria-label={`Contact us about ${tour.title}`}
+            >
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" />
+                <path d="M9 9.2c.5 2 1.8 3.3 3.8 4" />
+              </svg>
+            </Link>
+
+            <Link className="cycling-home__tour-view" href={tour.href}>
+              <span>View Tour</span>
+              <span className="cycling-home__tour-arrow" aria-hidden="true">
+                →
+              </span>
+            </Link>
+          </div>
+        </div>
+      </div>
+    </article>
+  );
+}
+
 export default function Home() {
   return (
     <main className="cycling-home">
@@ -325,27 +392,37 @@ export default function Home() {
         <div className="cycling-home__hero-shade" />
         <div className="cycling-home__hero-content page-width">
           <p className="cycling-home__eyebrow">MOROCCO · HIGH ATLAS · SAHARA</p>
-          <h1>Morocco Cycling Tours</h1>
+          <h1>Morocco <span>Cycling Tours</span></h1>
           <p>
             Discover Morocco by bike. Ride Atlas Mountain trails, explore
             remote gravel roads and traditional villages, or plan a private
             cycling journey shaped around your experience.
           </p>
           <div className="cycling-home__hero-actions">
-            <Link className="cycling-home__button cycling-home__button--gold" href="/cycling-trips">
+            <Link
+              className="cycling-home__button cycling-home__button--gold"
+              href="/cycling-trips"
+            >
               Explore Cycling Tours
             </Link>
-            <Link className="cycling-home__button cycling-home__button--light" href="/contact">
+            <Link
+              className="cycling-home__button cycling-home__button--light"
+              href="/contact"
+            >
               Plan Your Ride
             </Link>
           </div>
-          <div className="cycling-home__hero-facts">
-            <span>MTB &amp; E-MTB</span>
-            <span>GRAVEL &amp; ROAD</span>
-            <span>PRIVATE CYCLING TOURS</span>
-          </div>
         </div>
       </section>
+
+      <nav className="cycling-home__ride-nav" aria-label="Browse by cycling style">
+        <div className="page-width cycling-home__ride-nav-inner">
+          <a href="#mountain-bike-tours">Mountain Bike <span aria-hidden="true">↓</span></a>
+          <a href="#emtb-adventures">E-MTB <span aria-hidden="true">↓</span></a>
+          <a href="#gravel-adventures">Gravel <span aria-hidden="true">↓</span></a>
+          <Link href="/cycling-trips/road">Road Cycling <span aria-hidden="true">↗</span></Link>
+        </div>
+      </nav>
 
       {/* INTRODUCTION — WHY RIDE WITH US */}
       <section className="cycling-home__intro" id="intro">
@@ -450,7 +527,10 @@ export default function Home() {
       </section>
 
       {/* BROWSE CYCLING TOURS BY STYLE */}
-      <section className="cycling-home__section cycling-home__section--sand" id="cycling-styles">
+      <section
+        className="cycling-home__section cycling-home__section--sand"
+        id="cycling-styles"
+      >
         <div className="page-width">
           <div className="cycling-home__section-heading">
             <div>
@@ -473,8 +553,9 @@ export default function Home() {
                   <span>{style.tag}</span>
                 </Link>
                 <div className="cycling-home__style-content">
-                  <span className="cycling-home__number">{style.number}</span>
-                  <h3><Link href={style.href}>{style.title}</Link></h3>
+                    <h3>
+                    <Link href={style.href}>{style.title}</Link>
+                  </h3>
                   <p>{style.description}</p>
                   <Link className="cycling-home__text-link" href={style.href}>
                     Explore tours <span aria-hidden="true">↗</span>
@@ -504,15 +585,30 @@ export default function Home() {
           </div>
           <div className="cycling-home__destination-grid">
             {destinations.map((destination) => (
-              <article className="cycling-home__destination-card" key={destination.title}>
-                <Link href={destination.href} className="cycling-home__destination-image">
-                  <img src={destination.image} alt={destination.title} loading="lazy" />
+              <article
+                className="cycling-home__destination-card"
+                key={destination.title}
+              >
+                <Link
+                  href={destination.href}
+                  className="cycling-home__destination-image"
+                >
+                  <img
+                    src={destination.image}
+                    alt={destination.title}
+                    loading="lazy"
+                  />
                   <span>{destination.tag}</span>
                 </Link>
                 <div>
-                  <h3><Link href={destination.href}>{destination.title}</Link></h3>
+                  <h3>
+                    <Link href={destination.href}>{destination.title}</Link>
+                  </h3>
                   <p>{destination.description}</p>
-                  <Link className="cycling-home__text-link" href={destination.href}>
+                  <Link
+                    className="cycling-home__text-link"
+                    href={destination.href}
+                  >
                     Explore destination <span aria-hidden="true">↗</span>
                   </Link>
                 </div>
@@ -520,7 +616,10 @@ export default function Home() {
             ))}
           </div>
           <div className="cycling-home__center-action">
-            <Link className="cycling-home__button cycling-home__button--dark" href="/destinations">
+            <Link
+              className="cycling-home__button cycling-home__button--dark"
+              href="/destinations"
+            >
               Browse All Destinations
             </Link>
           </div>
@@ -528,7 +627,10 @@ export default function Home() {
       </section>
 
       {/* POPULAR TOURS */}
-      <section className="cycling-home__section cycling-home__section--sand" id="popular-tours">
+      <section
+        className="cycling-home__section cycling-home__section--sand"
+        id="popular-tours"
+      >
         <div className="page-width">
           <div className="cycling-home__section-heading">
             <div>
@@ -543,34 +645,18 @@ export default function Home() {
               itinerary and details for your preferred dates with our team.
             </p>
           </div>
+
           <div className="cycling-home__tour-grid">
             {tours.slice(0, 6).map((tour) => (
-              <article className="cycling-home__tour-card" key={tour.title}>
-                <Link href={tour.href} className="cycling-home__tour-image">
-                  <img src={tour.image} alt={tour.title} loading="lazy" />
-                  <span>{tour.category}</span>
-                </Link>
-                <div className="cycling-home__tour-content">
-                  <h3><Link href={tour.href}>{tour.title}</Link></h3>
-                  <p>{tour.description}</p>
-                  <div className="cycling-home__tour-meta">
-                    <span>{tour.duration}</span>
-                    <span>{tour.level}</span>
-                  </div>
-                  <div className="cycling-home__tour-actions">
-                    <Link className="cycling-home__button cycling-home__button--gold" href={tour.href}>
-                      View Tour
-                    </Link>
-                    <Link className="cycling-home__text-link" href="/contact">
-                      Ask About Dates <span aria-hidden="true">↗</span>
-                    </Link>
-                  </div>
-                </div>
-              </article>
+              <TourCard key={tour.title} tour={tour} />
             ))}
           </div>
+
           <div className="cycling-home__center-action">
-            <Link className="cycling-home__button cycling-home__button--dark" href="/cycling-trips">
+            <Link
+              className="cycling-home__button cycling-home__button--dark"
+              href="/cycling-trips"
+            >
               View All Cycling Tours
             </Link>
           </div>
@@ -598,33 +684,15 @@ export default function Home() {
             {tours
               .filter((tour) => tour.category === "MTB ADVENTURE")
               .map((tour) => (
-                <article className="cycling-home__tour-card" key={tour.title}>
-                  <Link href={tour.href} className="cycling-home__tour-image">
-                    <img src={tour.image} alt={tour.title} loading="lazy" />
-                    <span>{tour.category}</span>
-                  </Link>
-                  <div className="cycling-home__tour-content">
-                    <h3><Link href={tour.href}>{tour.title}</Link></h3>
-                    <p>{tour.description}</p>
-                    <div className="cycling-home__tour-meta">
-                      <span>{tour.duration}</span>
-                      <span>{tour.level}</span>
-                    </div>
-                    <div className="cycling-home__tour-actions">
-                      <Link className="cycling-home__button cycling-home__button--gold" href={tour.href}>
-                        View Tour
-                      </Link>
-                      <Link className="cycling-home__text-link" href="/contact">
-                        Ask About Dates <span aria-hidden="true">↗</span>
-                      </Link>
-                    </div>
-                  </div>
-                </article>
+                <TourCard key={tour.title} tour={tour} />
               ))}
           </div>
 
           <div className="cycling-home__center-action">
-            <Link className="cycling-home__button cycling-home__button--dark" href="/cycling-trips/mtb">
+            <Link
+              className="cycling-home__button cycling-home__button--dark"
+              href="/cycling-trips/mtb"
+            >
               Explore All MTB Tours
             </Link>
           </div>
@@ -632,7 +700,10 @@ export default function Home() {
       </section>
 
       {/* E-MTB ADVENTURES */}
-      <section className="cycling-home__section cycling-home__section--sand" id="emtb-adventures">
+      <section
+        className="cycling-home__section cycling-home__section--sand"
+        id="emtb-adventures"
+      >
         <div className="page-width">
           <div className="cycling-home__section-heading">
             <div>
@@ -652,33 +723,15 @@ export default function Home() {
             {tours
               .filter((tour) => tour.category === "E-MTB EXPERIENCE")
               .map((tour) => (
-                <article className="cycling-home__tour-card" key={tour.title}>
-                  <Link href={tour.href} className="cycling-home__tour-image">
-                    <img src={tour.image} alt={tour.title} loading="lazy" />
-                    <span>{tour.category}</span>
-                  </Link>
-                  <div className="cycling-home__tour-content">
-                    <h3><Link href={tour.href}>{tour.title}</Link></h3>
-                    <p>{tour.description}</p>
-                    <div className="cycling-home__tour-meta">
-                      <span>{tour.duration}</span>
-                      <span>{tour.level}</span>
-                    </div>
-                    <div className="cycling-home__tour-actions">
-                      <Link className="cycling-home__button cycling-home__button--gold" href={tour.href}>
-                        View Tour
-                      </Link>
-                      <Link className="cycling-home__text-link" href="/contact">
-                        Ask About Dates <span aria-hidden="true">↗</span>
-                      </Link>
-                    </div>
-                  </div>
-                </article>
+                <TourCard key={tour.title} tour={tour} />
               ))}
           </div>
 
           <div className="cycling-home__center-action">
-            <Link className="cycling-home__button cycling-home__button--dark" href="/cycling-trips/e-mtb">
+            <Link
+              className="cycling-home__button cycling-home__button--dark"
+              href="/cycling-trips/e-mtb"
+            >
               Explore All E-MTB Tours
             </Link>
           </div>
@@ -706,33 +759,15 @@ export default function Home() {
             {tours
               .filter((tour) => tour.category === "GRAVEL CYCLING")
               .map((tour) => (
-                <article className="cycling-home__tour-card" key={tour.title}>
-                  <Link href={tour.href} className="cycling-home__tour-image">
-                    <img src={tour.image} alt={tour.title} loading="lazy" />
-                    <span>{tour.category}</span>
-                  </Link>
-                  <div className="cycling-home__tour-content">
-                    <h3><Link href={tour.href}>{tour.title}</Link></h3>
-                    <p>{tour.description}</p>
-                    <div className="cycling-home__tour-meta">
-                      <span>{tour.duration}</span>
-                      <span>{tour.level}</span>
-                    </div>
-                    <div className="cycling-home__tour-actions">
-                      <Link className="cycling-home__button cycling-home__button--gold" href={tour.href}>
-                        View Tour
-                      </Link>
-                      <Link className="cycling-home__text-link" href="/contact">
-                        Ask About Dates <span aria-hidden="true">↗</span>
-                      </Link>
-                    </div>
-                  </div>
-                </article>
+                <TourCard key={tour.title} tour={tour} />
               ))}
           </div>
 
           <div className="cycling-home__center-action">
-            <Link className="cycling-home__button cycling-home__button--dark" href="/cycling-trips/gravel">
+            <Link
+              className="cycling-home__button cycling-home__button--dark"
+              href="/cycling-trips/gravel"
+            >
               Explore All Gravel Tours
             </Link>
           </div>
@@ -744,7 +779,9 @@ export default function Home() {
         <div className="page-width">
           <div className="cycling-home__about-heading">
             <div>
-              <p className="cycling-home__eyebrow">ABOUT MOUNTAIN BIKE MOROCCO</p>
+              <p className="cycling-home__eyebrow">
+                ABOUT MOUNTAIN BIKE MOROCCO
+              </p>
               <h2>Local knowledge. Thoughtful planning. More meaningful rides.</h2>
             </div>
             <p>
@@ -768,7 +805,10 @@ export default function Home() {
               travel plans. We can help you explore the options and discuss
               the practical details of your trip.
             </p>
-            <Link className="cycling-home__button cycling-home__button--gold" href="/about">
+            <Link
+              className="cycling-home__button cycling-home__button--gold"
+              href="/about"
+            >
               About Our Team
             </Link>
           </div>
@@ -804,7 +844,10 @@ export default function Home() {
             ))}
           </div>
           <div className="cycling-home__center-action">
-            <Link className="cycling-home__button cycling-home__button--dark" href="/journal">
+            <Link
+              className="cycling-home__button cycling-home__button--dark"
+              href="/journal"
+            >
               Explore the Journal
             </Link>
           </div>
@@ -834,7 +877,9 @@ export default function Home() {
                 </Link>
                 <div>
                   <span>{guide.tag}</span>
-                  <h3><Link href={guide.href}>{guide.title}</Link></h3>
+                  <h3>
+                    <Link href={guide.href}>{guide.title}</Link>
+                  </h3>
                   <p>{guide.text}</p>
                   <Link className="cycling-home__text-link" href={guide.href}>
                     Read more <span aria-hidden="true">↗</span>
@@ -866,7 +911,10 @@ export default function Home() {
           <div className="cycling-home__faq-list">
             {faqs.map((faq, index) => (
               <details key={faq.question} open={index === 0}>
-                <summary>{faq.question}<span aria-hidden="true">+</span></summary>
+                <summary>
+                  {faq.question}
+                  <span aria-hidden="true">+</span>
+                </summary>
                 <p>{faq.answer}</p>
               </details>
             ))}
@@ -883,7 +931,9 @@ export default function Home() {
         />
         <div className="cycling-home__cta-shade" />
         <div className="page-width cycling-home__cta-content">
-          <p className="cycling-home__eyebrow">YOUR NEXT ADVENTURE STARTS HERE</p>
+          <p className="cycling-home__eyebrow">
+            YOUR NEXT ADVENTURE STARTS HERE
+          </p>
           <h2>Ready to discover Morocco by bike?</h2>
           <p>
             Tell us what kind of ride you have in mind. Share your preferred
@@ -891,10 +941,16 @@ export default function Home() {
             Moroccan cycling adventure.
           </p>
           <div className="cycling-home__hero-actions">
-            <Link className="cycling-home__button cycling-home__button--gold" href="/contact">
+            <Link
+              className="cycling-home__button cycling-home__button--gold"
+              href="/contact"
+            >
               Plan Your Cycling Trip
             </Link>
-            <Link className="cycling-home__button cycling-home__button--light" href="/cycling-trips">
+            <Link
+              className="cycling-home__button cycling-home__button--light"
+              href="/cycling-trips"
+            >
               View All Tours
             </Link>
           </div>
@@ -911,7 +967,9 @@ export default function Home() {
                 src="/images/logo-mountain-bike-morocco-footer.png"
                 alt="Mountain Bike Morocco"
               />
-              <span>MOUNTAIN BIKE <em>MOROCCO</em></span>
+              <span>
+                MOUNTAIN BIKE <em>MOROCCO</em>
+              </span>
             </Link>
             <p>
               Guided mountain biking, E-MTB, gravel and road cycling
@@ -953,23 +1011,30 @@ export default function Home() {
 
       <style>{`
         .cycling-home {
-          --home-ink: #252a24;
-          --home-muted: #686b63;
-          --home-paper: #fffefa;
-          --home-sand: #f4efe3;
-          --home-gold: #c88b24;
+          --home-ink: #202a23;
+          --home-muted: #525d54;
+          --home-display: var(--serif, Georgia, serif);
+          --home-body: var(--sans, Arial, sans-serif);
+          font-family: var(--home-body);
+          --home-paper: #fbfaf6;
+          --home-sand: #f2eee5;
+          --home-green: #263d30;
+          --home-green-light: #355441;
+          --home-line: #e8e3d9;
           color: var(--home-ink);
           background: var(--home-paper);
         }
+
         .cycling-home__hero {
           position: relative;
           display: flex;
-          min-height: min(690px, 78vh);
-          align-items: center;
+          min-height: clamp(580px, 79svh, 820px);
+          align-items: end;
           overflow: hidden;
           background: #26362d;
           color: #fff;
         }
+
         .cycling-home__hero-image,
         .cycling-home__hero-shade {
           position: absolute;
@@ -977,21 +1042,26 @@ export default function Home() {
           width: 100%;
           height: 100%;
         }
+
         .cycling-home__hero-image {
           object-fit: cover;
           object-position: center 48%;
         }
+
         .cycling-home__hero-shade {
-          background: linear-gradient(90deg, rgba(13, 23, 18, .76), rgba(13, 23, 18, .32) 58%, rgba(13, 23, 18, .18)), linear-gradient(0deg, rgba(13, 23, 18, .42), transparent 45%);
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .86), rgba(12, 25, 19, .48) 47%, transparent 85%),
+            linear-gradient(0deg, rgba(12, 25, 19, .64), transparent 66%);
         }
+
         .cycling-home__hero-content {
           position: relative;
           z-index: 1;
           width: 100%;
-          max-width: 1180px;
-          padding-top: 105px;
-          padding-bottom: 115px;
+          padding-top: 124px;
+          padding-bottom: clamp(60px, 9vh, 112px);
         }
+
         .cycling-home__eyebrow {
           margin: 0 0 15px;
           color: #e6bd79;
@@ -1000,77 +1070,109 @@ export default function Home() {
           letter-spacing: .2em;
           line-height: 1.5;
         }
+
         .cycling-home__hero h1 {
           max-width: 800px;
           margin: 0 0 20px;
           color: #fff;
-          font-size: clamp(43px, 7vw, 82px);
-          font-weight: 650;
-          letter-spacing: -.055em;
+          font-family: var(--home-display);
+          font-size: clamp(52px, 8.6vw, 124px);
+          font-weight: 600;
+          letter-spacing: -.049em;
           line-height: .99;
         }
+
+        .cycling-home__hero h1 > span {
+          display: block;
+        }
+
         .cycling-home__hero-content > p:not(.cycling-home__eyebrow) {
-          max-width: 650px;
+          max-width: 49ch;
           margin: 0;
-          color: rgba(255,255,255,.9);
+          color: #fff;
           font-size: clamp(16px, 1.6vw, 19px);
           line-height: 1.75;
         }
+
         .cycling-home__hero-actions {
           display: flex;
           flex-wrap: wrap;
           gap: 12px;
           margin-top: 30px;
         }
+
         .cycling-home__button {
           display: inline-flex;
-          min-height: 46px;
+          min-height: 48px;
           align-items: center;
           justify-content: center;
-          padding: 12px 22px;
+          padding: 13px 23px;
           border: 1px solid transparent;
-          font-size: 11px;
-          font-weight: 800;
-          letter-spacing: .08em;
+          border-radius: 7px;
+          font-size: .9375rem;
+          font-weight: 700;
           text-align: center;
           text-decoration: none;
-          text-transform: uppercase;
           transition: transform .2s ease, background .2s ease, color .2s ease;
         }
-        .cycling-home__button:hover { transform: translateY(-2px); }
-        .cycling-home__button--gold { background: var(--home-gold); color: #fff; }
-        .cycling-home__button--gold:hover { background: #a96f14; }
-        .cycling-home__button--light { border-color: rgba(255,255,255,.75); color: #fff; }
-        .cycling-home__button--light:hover { background: #fff; color: var(--home-ink); }
-        .cycling-home__button--dark { background: #26362d; color: #fff; }
-        .cycling-home__button--dark:hover { background: #3b5143; }
-        .cycling-home__hero-facts {
-          display: flex;
-          flex-wrap: wrap;
-          gap: 12px 34px;
-          margin-top: 45px;
-          color: rgba(255,255,255,.85);
-          font-size: 10px;
-          font-weight: 800;
-          letter-spacing: .15em;
+
+        .cycling-home__button:hover {
+          transform: translateY(-2px);
         }
+
+        .cycling-home__button--gold {
+          background: #e6bd79;
+          color: #202a23;
+        }
+
+        .cycling-home__button--gold:hover {
+          background: #f2cf95;
+        }
+
+        .cycling-home__button--light {
+          border-color: rgba(255,255,255,.75);
+          background: rgba(12, 25, 19, .42);
+          color: #fff;
+        }
+
+        .cycling-home__button--light:hover {
+          background: #fff;
+          color: var(--home-ink);
+        }
+
+        .cycling-home__button--dark {
+          background: var(--home-green);
+          color: #fff;
+        }
+
+        .cycling-home__button--dark:hover {
+          background: var(--home-green-light);
+        }
+
+
         .cycling-home__intro {
           padding: 76px 0 82px;
           background: #f7f7f5;
         }
+
         .cycling-home__intro-layout {
           display: grid;
           grid-template-columns: minmax(0, 1.25fr) minmax(0, .9fr);
           gap: clamp(32px, 4vw, 58px);
           align-items: stretch;
         }
-        .cycling-home__intro-main { min-width: 0; }
+
+        .cycling-home__intro-main {
+          min-width: 0;
+        }
+
         .cycling-home__intro-image {
           height: clamp(300px, 31vw, 430px);
           overflow: hidden;
           border-radius: 18px;
           background: #d8d4ca;
         }
+
         .cycling-home__intro-image img {
           display: block;
           width: 100%;
@@ -1078,7 +1180,11 @@ export default function Home() {
           object-fit: cover;
           object-position: center 48%;
         }
-        .cycling-home__intro-story { padding: 27px 2px 0; }
+
+        .cycling-home__intro-story {
+          padding: 27px 2px 0;
+        }
+
         .cycling-home__intro-story > p {
           max-width: 760px;
           margin: 0 0 25px;
@@ -1086,6 +1192,7 @@ export default function Home() {
           font-size: clamp(15px, 1.35vw, 18px);
           line-height: 1.8;
         }
+
         .cycling-home__intro-story h3 {
           margin: 0 0 17px;
           color: var(--home-ink);
@@ -1093,11 +1200,13 @@ export default function Home() {
           font-weight: 650;
           letter-spacing: -.025em;
         }
+
         .cycling-home__intro-trust {
           display: flex;
           flex-wrap: wrap;
           gap: 10px;
         }
+
         .cycling-home__intro-trust span {
           display: inline-flex;
           min-height: 40px;
@@ -1111,12 +1220,14 @@ export default function Home() {
           font-weight: 800;
           letter-spacing: .08em;
         }
+
         .cycling-home__intro-features {
           display: grid;
           grid-template-columns: 1fr;
           align-content: stretch;
           border-left: 1px solid #e1e2de;
         }
+
         .cycling-home__intro-feature {
           display: grid;
           grid-template-columns: 48px minmax(0, 1fr);
@@ -1125,7 +1236,11 @@ export default function Home() {
           padding: 25px 0 25px 34px;
           border-bottom: 1px solid #dedfdb;
         }
-        .cycling-home__intro-feature:last-child { border-bottom: 0; }
+
+        .cycling-home__intro-feature:last-child {
+          border-bottom: 0;
+        }
+
         .cycling-home__intro-icon {
           display: flex;
           width: 42px;
@@ -1134,6 +1249,7 @@ export default function Home() {
           justify-content: center;
           color: #155363;
         }
+
         .cycling-home__intro-icon svg {
           width: 34px;
           height: 34px;
@@ -1142,6 +1258,7 @@ export default function Home() {
           stroke-linecap: round;
           stroke-linejoin: round;
         }
+
         .cycling-home__intro-feature h3 {
           margin: 0 0 12px;
           color: #155363;
@@ -1149,6 +1266,7 @@ export default function Home() {
           font-weight: 700;
           line-height: 1.35;
         }
+
         .cycling-home__intro-feature p {
           max-width: 440px;
           margin: 0;
@@ -1156,218 +1274,539 @@ export default function Home() {
           font-size: 15px;
           line-height: 1.7;
         }
-        .cycling-home__eyebrow--dark { color: #a66f1d; }
+
+        .cycling-home__eyebrow--dark {
+          color: #a66f1d;
+        }
+
         .cycling-home__section-heading h2,
         .cycling-home__about-heading h2,
         .cycling-home__faq h2 {
           margin: 0;
           color: var(--home-ink);
-          font-size: clamp(31px, 4.2vw, 49px);
+          font-family: var(--home-display);
+          font-size: clamp(34px, 4.5vw, 64px);
           font-weight: 600;
-          letter-spacing: -.05em;
+          letter-spacing: -.04em;
           line-height: 1.08;
+          text-wrap: balance;
         }
-        .cycling-home__section { padding: 78px 0 86px; }
-        .cycling-home__section--sand { background: var(--home-sand); }
+
+        .cycling-home__section {
+          padding: clamp(76px, 8vw, 124px) 0;
+        }
+
+        .cycling-home__section--sand {
+          background: var(--home-sand);
+        }
+
         .cycling-home__section-heading {
           display: flex;
           align-items: end;
           justify-content: space-between;
           gap: 35px;
-          margin-bottom: 34px;
+          margin-bottom: clamp(30px, 4vw, 52px);
+          padding-bottom: 25px;
+          border-bottom: 1px solid var(--home-line);
         }
+
         .cycling-home__section-heading > p {
-          max-width: 510px;
+          max-width: 44ch;
           margin: 0 0 3px;
           color: var(--home-muted);
-          font-size: 14px;
+          font-size: 1rem;
           line-height: 1.8;
         }
-        .cycling-home__style-grid {
+
+        /* SHARED IMAGE CARD DESIGN */
+
+        .cycling-home__style-grid,
+        .cycling-home__destination-grid,
+        .cycling-home__guide-grid {
           display: grid;
           grid-template-columns: repeat(3, minmax(0, 1fr));
-          gap: 22px;
+          gap: 25px;
+          align-items: stretch;
         }
+
         .cycling-home__style-card,
         .cycling-home__destination-card,
-        .cycling-home__tour-card,
         .cycling-home__guide-card {
+          display: flex;
           min-width: 0;
+          flex-direction: column;
           overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
           background: #fff;
-          box-shadow: 0 5px 22px rgba(31, 34, 28, .055);
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
         }
+
+        .cycling-home__style-card:hover,
+        .cycling-home__destination-card:hover,
+        .cycling-home__guide-card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
         .cycling-home__style-image,
         .cycling-home__destination-image,
-        .cycling-home__tour-image,
         .cycling-home__guide-image {
           position: relative;
           display: block;
-          height: 220px;
+          height: 235px;
+          flex-shrink: 0;
           overflow: hidden;
           background: #d8d4ca;
         }
+
+        .cycling-home__style-image::after,
+        .cycling-home__destination-image::after,
+        .cycling-home__guide-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .32));
+          content: "";
+          pointer-events: none;
+        }
+
         .cycling-home__style-image img,
         .cycling-home__destination-image img,
-        .cycling-home__tour-image img,
         .cycling-home__guide-image img {
+          display: block;
           width: 100%;
           height: 100%;
           object-fit: cover;
-          transition: transform .45s ease;
+          transition: transform .55s ease;
         }
+
         .cycling-home__style-card:hover img,
         .cycling-home__destination-card:hover img,
-        .cycling-home__tour-card:hover img,
-        .cycling-home__guide-card:hover img { transform: scale(1.045); }
-        .cycling-home__style-image > span,
-        .cycling-home__destination-image > span,
-        .cycling-home__tour-image > span {
-          position: absolute;
-          bottom: 13px;
-          left: 14px;
-          padding: 8px 10px;
-          background: rgba(31, 43, 35, .88);
-          color: #fff;
-          font-size: 9px;
-          font-weight: 800;
-          letter-spacing: .13em;
+        .cycling-home__guide-card:hover img {
+          transform: scale(1.055);
         }
-        .cycling-home__style-content { position: relative; padding: 23px 23px 25px; }
-        .cycling-home__number {
-          display: block;
-          margin-bottom: 10px;
-          color: #b47b25;
+
+        .cycling-home__style-image > span,
+        .cycling-home__destination-image > span {
+          position: absolute;
+          z-index: 1;
+          bottom: 15px;
+          left: 15px;
+          max-width: calc(100% - 30px);
+          padding: 8px 12px;
+          border: 1px solid rgba(255,255,255,.25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
           font-size: 10px;
           font-weight: 800;
-          letter-spacing: .15em;
+          letter-spacing: .1em;
         }
+
+        .cycling-home__style-content,
+        .cycling-home__destination-card > div,
+        .cycling-home__guide-card > div {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 23px 24px 25px;
+        }
+
+
         .cycling-home__style-content h3,
         .cycling-home__destination-card h3,
-        .cycling-home__tour-card h3,
         .cycling-home__guide-card h3 {
-          margin: 0 0 10px;
+          margin: 0 0 12px;
           color: var(--home-ink);
           font-size: 21px;
-          line-height: 1.2;
+          font-weight: 700;
+          letter-spacing: -.025em;
+          line-height: 1.25;
         }
+
         .cycling-home__style-content h3 a,
         .cycling-home__destination-card h3 a,
-        .cycling-home__tour-card h3 a,
         .cycling-home__guide-card h3 a {
           color: inherit;
           text-decoration: none;
         }
+
         .cycling-home__style-content p,
         .cycling-home__destination-card p,
-        .cycling-home__tour-card p,
         .cycling-home__guide-card p {
-          margin: 0 0 17px;
+          flex: 1;
+          margin: 0 0 20px;
           color: var(--home-muted);
-          font-size: 13px;
+          font-size: 14px;
           line-height: 1.75;
         }
+
         .cycling-home__text-link {
           display: inline-flex;
           align-items: center;
-          gap: 8px;
+          gap: 9px;
+          margin-top: auto;
+          color: #9a681f;
+          font-size: 11px;
+          font-weight: 800;
+          letter-spacing: .07em;
+          text-decoration: none;
+          text-transform: uppercase;
+          transition: color .2s ease, gap .2s ease;
+        }
+
+        .cycling-home__text-link:hover {
+          gap: 13px;
+          color: var(--home-green);
+        }
+
+        .cycling-home__guide-card > div > span {
+          display: block;
+          margin-bottom: 11px;
           color: #a56c17;
           font-size: 10px;
           font-weight: 800;
-          letter-spacing: .08em;
-          text-decoration: none;
-          text-transform: uppercase;
+          letter-spacing: .14em;
         }
-        .cycling-home__text-link:hover { color: #74480c; }
-        .cycling-home__destination-grid {
-          display: grid;
-          grid-template-columns: repeat(3, minmax(0, 1fr));
-          gap: 22px;
+
+        .cycling-home__center-action {
+          display: flex;
+          justify-content: center;
+          margin-top: 35px;
         }
-        .cycling-home__destination-card > div { padding: 22px 23px 25px; }
-        .cycling-home__center-action { display: flex; justify-content: center; margin-top: 32px; }
+
+        /* TOUR CARDS */
+
         .cycling-home__tour-grid {
           display: grid;
           grid-template-columns: repeat(3, minmax(0, 1fr));
-          gap: 22px;
+          gap: 25px;
+          align-items: stretch;
         }
-        .cycling-home__tour-image { height: 205px; }
-        .cycling-home__tour-content { padding: 21px 22px 23px; }
-        .cycling-home__tour-content h3 { min-height: 50px; font-size: 19px; }
-        .cycling-home__tour-content > p {
-          display: -webkit-box;
-          min-height: 92px;
-          overflow: hidden;
-          -webkit-box-orient: vertical;
-          -webkit-line-clamp: 4;
-        }
-        .cycling-home__tour-meta {
+
+        .cycling-home__tour-card {
           display: flex;
-          flex-wrap: wrap;
-          gap: 8px;
-          padding: 13px 0;
-          border-top: 1px solid #e9e5dd;
-          border-bottom: 1px solid #e9e5dd;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
         }
-        .cycling-home__tour-meta span {
-          padding: 6px 9px;
-          background: #f4f0e8;
-          color: #55584f;
+
+        .cycling-home__tour-card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .cycling-home__tour-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .cycling-home__tour-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .cycling-home__tour-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .cycling-home__tour-card:hover .cycling-home__tour-image img {
+          transform: scale(1.055);
+        }
+
+        .cycling-home__tour-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 125px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
           font-size: 10px;
-          font-weight: 700;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
         }
+
+        .cycling-home__tour-local {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          right: 14px;
+          padding: 8px 11px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 4px;
+          background: rgba(36, 59, 44, .94);
+          color: #fff;
+          font-size: 9px;
+          font-weight: 800;
+          letter-spacing: .07em;
+          text-transform: uppercase;
+        }
+
+        .cycling-home__tour-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .cycling-home__tour-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 20px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .cycling-home__tour-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .cycling-home__tour-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .cycling-home__tour-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 1rem;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .cycling-home__tour-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .cycling-home__tour-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .cycling-home__tour-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .cycling-home__tour-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .cycling-home__tour-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .cycling-home__tour-info strong {
+          color: #294432;
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .cycling-home__tour-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
         .cycling-home__tour-actions {
           display: flex;
-          flex-wrap: wrap;
+          flex-shrink: 0;
           align-items: center;
-          gap: 13px;
-          margin-top: 16px;
+          justify-content: flex-end;
+          gap: 8px;
         }
-        .cycling-home__tour-actions .cycling-home__button { min-height: 39px; padding: 9px 14px; font-size: 9px; }
+
+        .cycling-home__tour-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .cycling-home__tour-contact:hover {
+          background: #e1eee2;
+        }
+
+        .cycling-home__tour-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .cycling-home__tour-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--home-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .cycling-home__tour-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .cycling-home__tour-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        /* ABOUT / REASON CARDS */
+
         .cycling-home__about {
           padding: 82px 0 78px;
-          background: #26362d;
+          background: #263d30;
           color: #fff;
         }
+
         .cycling-home__about-heading {
           display: flex;
           align-items: end;
           justify-content: space-between;
           gap: 40px;
         }
+
         .cycling-home__about-heading h2 {
           max-width: 680px;
           color: #fff;
         }
+
         .cycling-home__about-heading > p {
           max-width: 450px;
           margin: 0 0 4px;
-          color: rgba(255,255,255,.75);
-          font-size: 14px;
+          color: rgba(255,255,255,.78);
+          font-size: 15px;
           line-height: 1.85;
         }
+
         .cycling-home__reason-grid {
           display: grid;
           grid-template-columns: repeat(4, minmax(0, 1fr));
-          gap: 15px;
-          margin-top: 38px;
+          gap: 18px;
+          margin-top: 40px;
         }
+
         .cycling-home__reason-card {
-          min-height: 220px;
-          padding: 23px 21px;
-          border: 1px solid rgba(255,255,255,.18);
-          background: rgba(255,255,255,.045);
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
         }
+
+        .cycling-home__reason-card:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
         .cycling-home__reason-card > span {
           display: block;
-          margin-bottom: 23px;
+          margin-bottom: 25px;
           color: #e6bd79;
-          font-size: 11px;
+          font-size: 12px;
           font-weight: 800;
           letter-spacing: .16em;
         }
-        .cycling-home__reason-card h3 { margin: 0 0 10px; color: #fff; font-size: 18px; }
-        .cycling-home__reason-card p { margin: 0; color: rgba(255,255,255,.72); font-size: 12px; line-height: 1.75; }
+
+        .cycling-home__reason-card h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 19px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .cycling-home__reason-card p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
         .cycling-home__about-bottom {
           display: flex;
           align-items: center;
@@ -1375,85 +1814,116 @@ export default function Home() {
           gap: 25px;
           margin-top: 31px;
           padding-top: 25px;
-          border-top: 1px solid rgba(255,255,255,.18);
+          border-top: 1px solid rgba(255,255,255,.2);
         }
+
         .cycling-home__about-bottom p {
           max-width: 720px;
           margin: 0;
-          color: rgba(255,255,255,.82);
+          color: rgba(255,255,255,.84);
           font-size: 14px;
           line-height: 1.7;
         }
+
+        /* GALLERY */
+
         .cycling-home__gallery {
           display: grid;
           grid-template-columns: repeat(4, minmax(0, 1fr));
           grid-auto-rows: 180px;
           gap: 12px;
         }
-        .cycling-home__gallery-item { display: block; overflow: hidden; background: #ddd8cc; }
+
+        .cycling-home__gallery-item {
+          display: block;
+          overflow: hidden;
+          border-radius: 8px;
+          background: #ddd8cc;
+        }
+
         .cycling-home__gallery-item img {
+          display: block;
           width: 100%;
           height: 100%;
           object-fit: cover;
           transition: transform .45s ease;
         }
-        .cycling-home__gallery-item:hover img { transform: scale(1.05); }
+
+        .cycling-home__gallery-item:hover img {
+          transform: scale(1.05);
+        }
+
         .cycling-home__gallery-item--1,
-        .cycling-home__gallery-item--4 { grid-row: span 2; }
-        .cycling-home__guide-grid {
-          display: grid;
-          grid-template-columns: repeat(3, minmax(0, 1fr));
-          gap: 22px;
+        .cycling-home__gallery-item--4 {
+          grid-row: span 2;
         }
-        .cycling-home__guide-image { height: 190px; }
-        .cycling-home__guide-card > div { padding: 21px 22px 24px; }
-        .cycling-home__guide-card > div > span {
-          display: block;
-          margin-bottom: 10px;
-          color: #a56c17;
-          font-size: 9px;
-          font-weight: 800;
-          letter-spacing: .14em;
+
+        /* FAQ */
+
+        .cycling-home__faq {
+          padding: 80px 0;
+          background: #f2eee5;
         }
-        .cycling-home__faq { padding: 80px 0; background: #f4efe3; }
+
         .cycling-home__faq-grid {
           display: grid;
           grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr);
           gap: clamp(35px, 8vw, 110px);
           align-items: start;
         }
+
         .cycling-home__faq-grid > div:first-child > p:not(.cycling-home__eyebrow) {
           max-width: 400px;
           color: var(--home-muted);
-          font-size: 14px;
+          font-size: 15px;
           line-height: 1.8;
         }
-        .cycling-home__faq-grid .cycling-home__text-link { margin-top: 10px; }
+
+        .cycling-home__faq-grid .cycling-home__text-link {
+          margin-top: 10px;
+        }
+
         .cycling-home__faq-list details {
           border-bottom: 1px solid #dcd5c7;
         }
-        .cycling-home__faq-list details:first-child { border-top: 1px solid #dcd5c7; }
+
+        .cycling-home__faq-list details:first-child {
+          border-top: 1px solid #dcd5c7;
+        }
+
         .cycling-home__faq-list summary {
           display: flex;
           align-items: center;
           justify-content: space-between;
           gap: 20px;
-          padding: 17px 0;
+          padding: 18px 0;
           color: #292e27;
           cursor: pointer;
-          font-size: 14px;
+          font-size: 15px;
           font-weight: 700;
           list-style: none;
         }
-        .cycling-home__faq-list summary::-webkit-details-marker { display: none; }
-        .cycling-home__faq-list summary span { color: #b47b25; font-size: 20px; font-weight: 400; }
+
+        .cycling-home__faq-list summary::-webkit-details-marker {
+          display: none;
+        }
+
+        .cycling-home__faq-list summary span {
+          color: #b47b25;
+          font-size: 21px;
+          font-weight: 400;
+        }
+
         .cycling-home__faq-list details p {
           margin: 0;
-          padding: 0 30px 18px 0;
+          padding: 0 30px 19px 0;
           color: var(--home-muted);
-          font-size: 13px;
+          font-size: 14px;
           line-height: 1.8;
         }
+
+        /* FINAL CTA */
+
         .cycling-home__cta {
           position: relative;
           display: flex;
@@ -1463,6 +1933,7 @@ export default function Home() {
           background: #24352b;
           color: #fff;
         }
+
         .cycling-home__cta > img,
         .cycling-home__cta-shade {
           position: absolute;
@@ -1470,22 +1941,33 @@ export default function Home() {
           width: 100%;
           height: 100%;
         }
-        .cycling-home__cta > img { object-fit: cover; }
-        .cycling-home__cta-shade { background: rgba(17, 28, 21, .72); }
+
+        .cycling-home__cta > img {
+          object-fit: cover;
+        }
+
+        .cycling-home__cta-shade {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .89), rgba(12, 25, 19, .62) 66%, rgba(12, 25, 19, .38));
+        }
+
         .cycling-home__cta-content {
           position: relative;
           z-index: 1;
           padding-top: 75px;
           padding-bottom: 75px;
         }
+
         .cycling-home__cta h2 {
           max-width: 700px;
           margin: 0 0 16px;
           color: #fff;
-          font-size: clamp(36px, 5vw, 58px);
-          letter-spacing: -.05em;
+          font-family: var(--home-display);
+          font-size: clamp(38px, 6vw, 76px);
+          font-weight: 600;
+          letter-spacing: -.04em;
           line-height: 1.04;
         }
+
         .cycling-home__cta-content > p:not(.cycling-home__eyebrow) {
           max-width: 650px;
           margin: 0;
@@ -1493,30 +1975,183 @@ export default function Home() {
           font-size: 15px;
           line-height: 1.8;
         }
+
+        .cycling-home__ride-nav {
+          background: #19392d;
+          color: #fff;
+        }
+
+        .cycling-home__ride-nav-inner {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .cycling-home__ride-nav a {
+          display: flex;
+          min-height: 68px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+          padding: 14px clamp(10px, 2vw, 28px);
+          border-inline-start: 1px solid rgba(255, 255, 255, .18);
+          color: inherit;
+          font-size: 1rem;
+          font-weight: 700;
+          text-decoration: none;
+        }
+
+        .cycling-home__ride-nav a:last-child {
+          border-inline-end: 1px solid rgba(255, 255, 255, .18);
+        }
+
+        .cycling-home__ride-nav a:hover {
+          background: #2a4a3d;
+        }
+
+        .cycling-home__ride-nav a span {
+          color: #e6bd79;
+        }
+
+        .cycling-home__section[id] {
+          scroll-margin-top: 96px;
+        }
+
+        .cycling-home :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .cycling-home__tour-image:focus-visible {
+          outline-offset: -4px;
+          color: white;
+        }
+
+        .cycling-home__tour-bottom {
+          flex-wrap: wrap;
+        }
+
+        .cycling-home__faq-list details[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .cycling-home :is(a, article, img) {
+            transition: none;
+            transform: none;
+          }
+        }
+
+        /* RESPONSIVE */
+
         @media (max-width: 1000px) {
-          .cycling-home__intro-layout { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 25px; }
-          .cycling-home__intro-feature { grid-template-columns: 38px minmax(0, 1fr); gap: 15px; padding-left: 22px; }
-          .cycling-home__intro-feature p { font-size: 14px; }
+          .cycling-home__intro-layout {
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+            gap: 25px;
+          }
+
+          .cycling-home__intro-feature {
+            grid-template-columns: 38px minmax(0, 1fr);
+            gap: 15px;
+            padding-left: 22px;
+          }
+
+          .cycling-home__intro-feature p {
+            font-size: 14px;
+          }
+
           .cycling-home__style-grid,
           .cycling-home__destination-grid,
-          .cycling-home__tour-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-          .cycling-home__reason-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+          .cycling-home__tour-grid,
+          .cycling-home__guide-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+
+          .cycling-home__reason-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+
           .cycling-home__section-heading,
-          .cycling-home__about-heading { align-items: start; flex-direction: column; }
+          .cycling-home__about-heading {
+            align-items: start;
+            flex-direction: column;
+          }
+
           .cycling-home__section-heading > p,
-          .cycling-home__about-heading > p { max-width: 680px; }
+          .cycling-home__about-heading > p {
+            max-width: 680px;
+          }
+
+          .cycling-home__tour-image,
+          .cycling-home__style-image,
+          .cycling-home__destination-image {
+            height: 225px;
+          }
         }
+
         @media (max-width: 680px) {
-          .cycling-home__hero { min-height: 610px; }
-          .cycling-home__hero-content { padding-top: 90px; padding-bottom: 90px; }
-          .cycling-home__hero h1 { font-size: clamp(42px, 12vw, 58px); }
-          .cycling-home__hero-facts { gap: 10px 18px; font-size: 9px; }
-          .cycling-home__intro { padding: 55px 0 60px; }
+          .cycling-home__hero {
+            min-height: min(690px, max(500px, 79svh));
+          }
+
+          .cycling-home__hero-image {
+            object-position: 56% center;
+          }
+
+          .cycling-home__hero-shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .92), rgba(12, 25, 19, .73) 45%, rgba(12, 25, 19, .12) 92%);
+          }
+
+          .cycling-home__ride-nav-inner {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+
+          .cycling-home__ride-nav a {
+            min-height: 54px;
+            border: 0;
+            border-bottom: 1px solid rgba(255, 255, 255, .18);
+          }
+
+          .cycling-home__ride-nav a:nth-child(even) {
+            border-inline-start: 1px solid rgba(255, 255, 255, .18);
+          }
+
+          .cycling-home__ride-nav a:last-child {
+            border-inline-end: 0;
+          }
+
+          .cycling-home__hero-content {
+            padding-top: 126px;
+            padding-bottom: 45px;
+          }
+
+          .cycling-home__hero h1 {
+            font-size: clamp(42px, 11vw, 68px);
+          }
+
+
+          .cycling-home__intro {
+            padding: 55px 0 60px;
+          }
+
           .cycling-home__intro-layout,
-          .cycling-home__faq-grid { grid-template-columns: 1fr; gap: 28px; }
-          .cycling-home__intro-image { height: 270px; border-radius: 12px; }
-          .cycling-home__intro-story { padding-top: 21px; }
-          .cycling-home__intro-features { border-left: 0; }
+          .cycling-home__faq-grid {
+            grid-template-columns: 1fr;
+            gap: 28px;
+          }
+
+          .cycling-home__intro-image {
+            height: 270px;
+            border-radius: 12px;
+          }
+
+          .cycling-home__intro-story {
+            padding-top: 21px;
+          }
+
+          .cycling-home__intro-features {
+            border-left: 0;
+          }
+
           .cycling-home__intro-feature {
             grid-template-columns: 40px minmax(0, 1fr);
             gap: 15px;
@@ -1524,33 +2159,114 @@ export default function Home() {
             border-top: 1px solid #dedfdb;
             border-bottom: 0;
           }
-          .cycling-home__intro-icon { width: 36px; height: 36px; }
-          .cycling-home__intro-icon svg { width: 30px; height: 30px; }
-          .cycling-home__intro-feature p { font-size: 14px; }
-          .cycling-home__section { padding: 58px 0 64px; }
-          .cycling-home__section-heading { gap: 15px; margin-bottom: 25px; }
+
+          .cycling-home__intro-icon {
+            width: 36px;
+            height: 36px;
+          }
+
+          .cycling-home__intro-icon svg {
+            width: 30px;
+            height: 30px;
+          }
+
+          .cycling-home__intro-feature p {
+            font-size: 14px;
+          }
+
+          .cycling-home__section {
+            padding: 58px 0 64px;
+          }
+
+          .cycling-home__section-heading {
+            gap: 15px;
+            margin-bottom: 25px;
+          }
+
           .cycling-home__style-grid,
           .cycling-home__destination-grid,
           .cycling-home__tour-grid,
           .cycling-home__guide-grid,
-          .cycling-home__reason-grid { grid-template-columns: 1fr; }
+          .cycling-home__reason-grid {
+            grid-template-columns: 1fr;
+          }
+
           .cycling-home__style-image,
-          .cycling-home__destination-image { height: 215px; }
-          .cycling-home__tour-image { height: 220px; }
-          .cycling-home__tour-content > p { min-height: 0; }
-          .cycling-home__reason-card { min-height: 0; }
-          .cycling-home__about { padding: 60px 0; }
-          .cycling-home__about-bottom { align-items: start; flex-direction: column; }
+          .cycling-home__destination-image,
+          .cycling-home__guide-image {
+            height: 225px;
+          }
+
+          .cycling-home__style-content,
+          .cycling-home__destination-card > div,
+          .cycling-home__guide-card > div {
+            padding: 21px 20px 23px;
+          }
+
+          .cycling-home__tour-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .cycling-home__tour-content {
+            padding: 19px 18px 0;
+          }
+
+          .cycling-home__tour-content h3 {
+            font-size: 20px;
+          }
+
+
+          .cycling-home__tour-bottom {
+            min-height: 100px;
+            gap: 8px;
+          }
+
+          .cycling-home__tour-actions {
+            gap: 7px;
+          }
+
+          .cycling-home__tour-view {
+            min-width: 105px;
+            padding: 10px 12px;
+          }
+
+          .cycling-home__reason-card {
+            min-height: 0;
+          }
+
+          .cycling-home__about {
+            padding: 60px 0;
+          }
+
+          .cycling-home__about-bottom {
+            align-items: start;
+            flex-direction: column;
+          }
+
           .cycling-home__gallery {
             grid-template-columns: repeat(2, minmax(0, 1fr));
             grid-auto-rows: 145px;
             gap: 8px;
           }
+
           .cycling-home__gallery-item--1,
-          .cycling-home__gallery-item--4 { grid-row: span 1; }
-          .cycling-home__faq { padding: 60px 0; }
-          .cycling-home__cta { min-height: 430px; }
-          .cycling-home__cta-content { padding-top: 65px; padding-bottom: 65px; }
+          .cycling-home__gallery-item--4 {
+            grid-row: span 1;
+          }
+
+          .cycling-home__faq {
+            padding: 60px 0;
+          }
+
+          .cycling-home__cta {
+            min-height: 430px;
+          }
+
+          .cycling-home__cta-content {
+            padding-top: 65px;
+            padding-bottom: 65px;
+          }
         }
       `}</style>
     </main>

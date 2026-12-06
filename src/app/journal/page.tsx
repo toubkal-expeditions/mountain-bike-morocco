@@ -951,13 +951,11 @@ export default function JournalPage() {
 
       {/* Journal page footer */}
       <footer className="site-footer cycling-listing__footer">
-        <div className="container footer-main">
+        <div className="page-width footer-grid">
           <div className="footer-brand">
-            <Link href="/" className="brand__logo" aria-label="Mountain Bike Morocco homepage">
-              <img
-                src="/images/mountain-bike-morocco-logo.png"
-                alt="Mountain Bike Morocco"
-              />
+            <Link className="brand" href="/" aria-label="Mountain Bike Morocco homepage">
+              <img className="brand__logo" src="/images/mountain-bike-morocco-logo.png" alt="" />
+              <span>MOUNTAIN BIKE <em>MOROCCO</em></span>
             </Link>
             <p>
               Discover Morocco by bike with guided mountain-bike, E-MTB, gravel
@@ -965,37 +963,33 @@ export default function JournalPage() {
               landscapes and Atlantic Coast.
             </p>
           </div>
-
-          <div className="footer-column">
-            <h3>EXPLORE</h3>
+          <div>
+            <h3>Explore</h3>
             <Link href="/cycling-trips">Cycling Tours</Link>
             <Link href="/about">About Us</Link>
             <Link href="/destinations">Destinations</Link>
             <Link href="/journal">Journal</Link>
             <Link href="/events">Events</Link>
           </div>
-
-          <div className="footer-column">
-            <h3>DESTINATIONS</h3>
+          <div>
+            <h3>Destinations</h3>
             <Link href="/destinations/atlas-mountains">Atlas Mountains</Link>
-            <Link href="/destinations/imlil">Imlil & Toubkal</Link>
+            <Link href="/destinations/imlil">Imlil &amp; Toubkal</Link>
             <Link href="/destinations/agafay-desert">Agafay Desert</Link>
             <Link href="/destinations/sahara-desert">Sahara Desert</Link>
             <Link href="/destinations/atlantic-coast">Atlantic Coast</Link>
           </div>
-
-          <div className="footer-column">
-            <h3>LET’S TALK</h3>
+          <div>
+            <h3>Let’s Talk</h3>
             <Link href="/contact">Contact Us</Link>
             <Link href="/cycling-trips/from-marrakech">Tours from Marrakech</Link>
             <Link href="/cycling-trips/luxury">Luxury Cycling</Link>
             <Link href="/cycling-trips/private-groups">Private Groups</Link>
           </div>
         </div>
-
-        <div className="container footer-bottom">
-          <p>© <Suspense fallback="2026"><CurrentYear /></Suspense> Mountain Bike Morocco. All rights reserved.</p>
-          <p>Made for the journey.</p>
+        <div className="page-width footer-bottom">
+          <span>© <Suspense fallback="2026"><CurrentYear /></Suspense> Mountain Bike Morocco. All rights reserved.</span>
+          <span>Made for the journey.</span>
           <Link href="/privacy-policy">Privacy Policy</Link>
         </div>
       </footer>

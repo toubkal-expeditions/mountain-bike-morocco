@@ -303,63 +303,73 @@ export default function SaharaDesertDestinationPage() {
                 Explore a mix of day rides and multi-day cycling ideas across southern Morocco and the Sahara gateway areas. Each route needs to match your bike, riding level, season and available time. Durations are planning starting points; the final itinerary, surface conditions and details should be confirmed before booking.
               </p>
             </div>
-            <div className="cl-tour-grid">
-              {tours.map((tour) => (
-                <article className="home-tour-card" key={tour.number}>
-                  <Link
-                    className="home-tour-card__image"
-                    href={{ pathname: "/contact", query: { tour: tour.title, destination: "Sahara Desert", request: "details" } }}
-                    aria-label={`More details about ${tour.title}`}
-                  >
+            <div className="sahara-desert-destination-page__card-grid">
+              {tours.map((tour) => {
+                const detailsHref = {
+                  pathname: "/contact",
+                  query: {
+                    tour: tour.title,
+                    destination: "Sahara Desert",
+                    request: "details",
+                  },
+                };
+
+                const bookingHref = {
+                  pathname: "/contact",
+                  query: {
+                    tour: tour.title,
+                    destination: "Sahara Desert",
+                    request: "booking",
+                  },
+                };
+
+                const photo = (
+                  <>
                     <img src={tour.image} alt={tour.title} loading="lazy" />
-                    <span className="home-tour-card__category">{tour.label}</span>
-                    <span className="home-tour-card__level">{tour.destination}</span>
-                  </Link>
-                  <div className="home-tour-card__body">
-                    <p className="home-tour-card__eyebrow">
-                      {tour.discipline.includes("ROAD")
-                        ? "ROAD CYCLING TOUR"
-                        : tour.discipline.includes("GRAVEL")
-                          ? "GRAVEL CYCLING TOUR"
-                          : tour.discipline.includes("E-MTB")
-                            ? "E-MTB TOUR"
-                            : tour.discipline.includes("WOMEN'S")
-                              ? "WOMEN'S CYCLING TOUR"
-                              : tour.discipline.includes("GROUP")
-                                ? "GROUP CYCLING EXPEDITION"
-                                : tour.discipline.includes("DESERT CYCLING")
-                                  ? "DESERT CYCLING EXPEDITION"
-                                  : "MOUNTAIN BIKE TOUR"}
-                    </p>
-                    <h3 className="home-tour-card__title">
-                      <Link href={{ pathname: "/contact", query: { tour: tour.title, destination: "Sahara Desert", request: "details" } }}>
-                        {tour.title}
-                      </Link>
-                    </h3>
-                    <p className="home-tour-card__description">{tour.description}</p>
-                    <div className="home-tour-card__meta">
-                      <span className="home-tour-card__meta-item">
-                        <span className="home-tour-card__meta-icon" aria-hidden="true">◷</span>
-                        {tour.duration}
-                      </span>
+                    <span className="sahara-desert-destination-page__card-badge">{tour.label}</span>
+                  </>
+                );
+
+                return (
+                  <article className="sahara-desert-destination-page__card" key={tour.number}>
+                    <Link className="sahara-desert-destination-page__card-image" href={detailsHref}>
+                      {photo}
+                    </Link>
+                    <div className="sahara-desert-destination-page__card-content">
+                      <h3><Link href={detailsHref}>{tour.title}</Link></h3>
+                      <p>{tour.description}</p>
+                      <div className="sahara-desert-destination-page__card-included">
+                        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                          <path d="m5 10 3.2 3.2L15 6.8" />
+                        </svg>
+                        <span>{tour.discipline}</span>
+                      </div>
+                      <div className="sahara-desert-destination-page__card-bottom">
+                        <div className="sahara-desert-destination-page__card-info">
+                          <span className="sahara-desert-destination-page__card-info-label">LOCATION</span>
+                          <strong>{tour.destination}</strong>
+                          <span className="sahara-desert-destination-page__card-info-duration">{tour.duration}</span>
+                        </div>
+                        <div className="sahara-desert-destination-page__card-actions">
+                          <Link
+                            className="sahara-desert-destination-page__card-contact"
+                            href={bookingHref}
+                            aria-label={`Enquire about ${tour.title}`}
+                          >
+                            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                              <path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" />
+                              <path d="M9 9.2c.5 2 1.8 3.3 3.8 4" />
+                            </svg>
+                          </Link>
+                          <Link className="sahara-desert-destination-page__card-view" href={detailsHref}>
+                            Explore Tour <span aria-hidden="true">→</span>
+                          </Link>
+                        </div>
+                      </div>
                     </div>
-                    <div className="home-tour-card__actions">
-                      <Link
-                        className="home-tour-card__button"
-                        href={{ pathname: "/contact", query: { tour: tour.title, destination: "Sahara Desert", request: "details" } }}
-                      >
-                        Explore Tour
-                      </Link>
-                      <Link
-                        className="home-tour-card__link"
-                        href={{ pathname: "/contact", query: { tour: tour.title, destination: "Sahara Desert", request: "booking" } }}
-                      >
-                        Enquire Now
-                      </Link>
-                    </div>
-                  </div>
-                </article>
-              ))}
+                  </article>
+                );
+              })}
             </div>
           </div>
         </section>
@@ -394,32 +404,19 @@ export default function SaharaDesertDestinationPage() {
               Southern Morocco offers route ideas through palm-filled valleys, desert-edge tracks and selected mountain foothills. Match each cycling style to the actual surface, your experience and the time available. Treat each area as a route idea, then match the cycling style to the actual surface, your experience and the time available.
             </p>
           </div>
-          <div className="cl-region-grid">
-            {regions.map((region, index) => (
-              <article className="home-tour-card" key={region.title}>
-                <Link
-                  className="home-tour-card__image"
-                  href={region.href}
-                  aria-label={region.title}
-                >
+          <div className="sahara-desert-destination-page__card-grid">
+            {regions.map((region) => (
+              <article className="sahara-desert-destination-page__card" key={region.title}>
+                <Link href={region.href} className="sahara-desert-destination-page__card-image">
                   <img src={region.image} alt={region.title} loading="lazy" />
-                  <span className="home-tour-card__category">CYCLING DESTINATION</span>
-                  <span className="home-tour-card__level">0{index + 1}</span>
+                  <span className="sahara-desert-destination-page__region-badge">Cycling destination</span>
                 </Link>
-                <div className="home-tour-card__body">
-                  <p className="home-tour-card__eyebrow">WHERE TO RIDE</p>
-                  <h3 className="home-tour-card__title">
-                    <Link href={region.href}>{region.title}</Link>
-                  </h3>
-                  <p className="home-tour-card__description">{region.text}</p>
-                  <div className="home-tour-card__actions">
-                    <Link className="home-tour-card__button" href={region.href}>
-                      Explore Destination
-                    </Link>
-                    <Link className="home-tour-card__link" href={region.href}>
-                      Discover More
-                    </Link>
-                  </div>
+                <div className="sahara-desert-destination-page__region-content">
+                  <h3><Link href={region.href}>{region.title}</Link></h3>
+                  <p>{region.text}</p>
+                  <Link className="sahara-desert-destination-page__region-link" href={region.href}>
+                    Explore Destination <span aria-hidden="true">↗</span>
+                  </Link>
                 </div>
               </article>
             ))}
@@ -464,23 +461,6 @@ export default function SaharaDesertDestinationPage() {
               <article><span>03</span><h3>Flexible private trips</h3><p>Share your group size, dates and riding experience so the route and pace can be matched to your priorities.</p></article>
               <article><span>04</span><h3>Enjoy the wider landscape</h3><p>Leave time for views, breaks and the wider landscapes around Merzouga and Erg Chebbi.</p></article>
             </div>
-          </div>
-        </section>
-
-        <section className="cl-planning cl-wrap">
-          <div className="cl-section-heading">
-            <div>
-              <p className="cl-eyebrow cl-eyebrow--dark">PLAN YOUR SAHARA CYCLING TRIP</p>
-              <h2>Three steps to plan your ride with confidence.</h2>
-            </div>
-            <p>
-              You do not need to have every detail decided before enquiring. Start with your dates, the cycling style you prefer and your group's experience, then review the practical details for a suitable route.
-            </p>
-          </div>
-          <div className="cl-steps">
-            <article><span>STEP 01</span><h3>Choose your cycling style</h3><p>Tell us whether you prefer MTB tracks, electric-assisted riding, gravel routes or paved road cycling.</p></article>
-            <article><span>STEP 02</span><h3>Discuss route and timing</h3><p>Review surface conditions, daily distance, heat, water access, transfers and seasonal conditions.</p></article>
-            <article><span>STEP 03</span><h3>Confirm the details</h3><p>Confirm bike suitability, route access, support, water arrangements and the itinerary before finalising the trip.</p></article>
           </div>
         </section>
 
@@ -569,6 +549,581 @@ export default function SaharaDesertDestinationPage() {
           <span>Morocco cycling adventures, thoughtfully planned.</span>
         </div>
       </footer>
+
+      <style>{`
+        .sahara-desert-destination-page {
+          --sahara-desert-destination-ink: #202a23;
+          --sahara-desert-destination-muted: #525d54;
+          --sahara-desert-destination-paper: #fbfaf6;
+          --sahara-desert-destination-sand: #f2eee5;
+          --sahara-desert-destination-green: #19392d;
+          --sahara-desert-destination-gold: #e6bd79;
+          --sahara-desert-destination-line: #e8e3d9;
+          --sahara-desert-destination-display: var(--serif, Georgia, serif);
+          background: var(--sahara-desert-destination-paper);
+          color: var(--sahara-desert-destination-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .sahara-desert-destination-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .sahara-desert-destination-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .sahara-desert-destination-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .sahara-desert-destination-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .sahara-desert-destination-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--sahara-desert-destination-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .sahara-desert-destination-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .sahara-desert-destination-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .sahara-desert-destination-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--sahara-desert-destination-gold);
+        }
+
+        .sahara-desert-destination-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .sahara-desert-destination-page .cl-button--gold {
+          background: var(--sahara-desert-destination-gold);
+          border-color: var(--sahara-desert-destination-gold);
+          color: var(--sahara-desert-destination-ink);
+        }
+
+        .sahara-desert-destination-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--sahara-desert-destination-ink);
+        }
+
+        .sahara-desert-destination-page .cl-button--dark {
+          background: var(--sahara-desert-destination-green);
+          color: #fff;
+        }
+
+        .sahara-desert-destination-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--sahara-desert-destination-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .sahara-desert-destination-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .sahara-desert-destination-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .sahara-desert-destination-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--sahara-desert-destination-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .sahara-desert-destination-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--sahara-desert-destination-line);
+        }
+
+        .sahara-desert-destination-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--sahara-desert-destination-sand);
+        }
+
+        .sahara-desert-destination-page .cl-dark-band {
+          background: var(--sahara-desert-destination-green);
+        }
+
+        .sahara-desert-destination-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .sahara-desert-destination-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .sahara-desert-destination-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .sahara-desert-destination-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .sahara-desert-destination-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .sahara-desert-destination-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .sahara-desert-destination-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .sahara-desert-destination-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .sahara-desert-destination-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .sahara-desert-destination-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .sahara-desert-destination-page #sahara-tours {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card:hover .sahara-desert-destination-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--sahara-desert-destination-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--sahara-desert-destination-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--sahara-desert-destination-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .sahara-desert-destination-page :is(.sahara-desert-destination-page__region-link, .sahara-desert-destination-page__region-content h3 a):hover {
+          color: var(--sahara-desert-destination-green);
+          text-decoration: underline;
+        }
+
+        .sahara-desert-destination-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .sahara-desert-destination-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .sahara-desert-destination-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .sahara-desert-destination-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .sahara-desert-destination-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .sahara-desert-destination-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .sahara-desert-destination-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .sahara-desert-destination-page :is(.sahara-desert-destination-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .sahara-desert-destination-page :is(.sahara-desert-destination-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .sahara-desert-destination-page .sahara-desert-destination-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .sahara-desert-destination-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .sahara-desert-destination-page .cl-button,
+          .sahara-desert-destination-page .sahara-desert-destination-page__card:hover,
+          .sahara-desert-destination-page .sahara-desert-destination-page__card:hover .sahara-desert-destination-page__card-image img,
+          .sahara-desert-destination-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+      `}</style>
     </>
   );
 }

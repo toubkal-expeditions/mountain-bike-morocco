@@ -4,870 +4,328 @@ import ContactEnquiryForm from "@/app/contact/ContactEnquiryForm";
 export const metadata: Metadata = {
   title: "Atlas to Sahara Road Cycling Expedition – 8 Days | Mountain Bike Morocco",
   description:
-    "Ride from the Atlas Mountains towards the Sahara on 8-day road cycling expedition in Morocco. Discover mountain roads, remote valleys, changing landscapes and the gateway to the desert.",
-  alternates: {
-    canonical:
-      "/cycling-trips/trip/atlas-to-sahara-road-cycling-expedition-8-day",
-  },
-};
+    "Ride from the Atlas Mountains towards the Sahara on an eight-day road cycling expedition in Morocco. Discover mountain roads, remote valleys, desert landscapes and the gateway to the Sahara.",
+  alternates: { canonical: "/cycling-trips/trip/atlas-to-sahara-road-cycling-expedition-8-day" },
+}
 
 const images = {
   hero: "/images/road-cycling-holiday-tour-morocco.jpg",
   overview: "/images/atlas-mountains-cycling-expedition.jpg",
-  mountains: "/images/atlas-mountains-road-cycling-tour.jpg",
-  pass: "/images/road-cycling-tour-morocco.jpg",
+  atlas: "/images/atlas-mountains-road-cycling-tour.jpg",
+  valley: "/images/road-cycling-tour-morocco.jpg",
   village: "/images/berber-villages-cycling-expeditions.jpg",
-  valley: "/images/atlas-valley-cycling-morocco.jpg",
   cycling: "/images/7-days-cycling-road-from-marrakech.jpg",
+  trail: "/images/atlas-valley-cycling-morocco.jpg",
+  coast: "/images/road-cycling-morocco.jpg",
   final: "/images/road-cycling-morocco.jpg",
-};
+}
 
 const facts = [
-  ["Duration", "8 days"],
-  ["Destination", "Atlas Mountains to Sahara region"],
-  ["Region", "Morocco"],
-  ["Starting point", "To be confirmed"],
-  ["Cycling style", "Road cycling"],
+  ["Tour format", "Private eight-day road cycling expedition"],
+  ["Destination", "High Atlas to the Sahara region"],
+  ["Starting point", "Marrakesh – meeting point to be confirmed"],
+  ["Main areas", "Ait Benhaddou, Skoura, Dades, N’Kob and Sahara"],
+  ["Cycling style", "Road cycling on mountain and desert roads"],
   ["Difficulty", "Moderate to challenging – route dependent"],
   ["Experience", "Previous road cycling experience recommended"],
-  ["Tour format", "Private multi-day cycling expedition"],
-  ["Best season", "Spring and autumn, subject to conditions"],
+  ["Duration", "8 days / 7 nights"],
+  ["Best season", "Spring and autumn"],
 ];
 
 const highlights = [
-  {
-    number: "01",
-    title: "From the Atlas to the Desert",
-    text: "Experience a memorable cycling journey connecting the mountain landscapes of the Atlas with the changing scenery of southern Morocco and the Sahara region.",
-  },
-  {
-    number: "02",
-    title: "Spectacular Mountain Roads",
-    text: "Discover Morocco's mountain landscapes by road bike, with winding roads, challenging climbs, panoramic views and changing terrain.",
-  },
-  {
-    number: "03",
-    title: "Valleys and Traditional Villages",
-    text: "Explore rural landscapes and traditional Amazigh communities while travelling through the different regions of southern Morocco.",
-  },
-  {
-    number: "04",
-    title: "Eight Days of Cycling Adventure",
-    text: "Enjoy a multi-day road cycling expedition combining mountain riding, changing landscapes and the atmosphere of Morocco's southern regions.",
-  },
+  { number: "01", title: "From the Atlas to the Sahara", text: "Experience a memorable road cycling journey connecting the mountain landscapes of the Atlas with the changing scenery of southern Morocco and the Sahara region." },
+  { number: "02", title: "Spectacular Mountain Roads", text: "Discover Morocco’s mountain landscapes by road bike, with winding roads, challenging climbs, panoramic views and changing terrain." },
+  { number: "03", title: "Valleys and Traditional Villages", text: "Explore rural landscapes and traditional Amazigh communities while travelling through the different regions of southern Morocco." },
+  { number: "04", title: "Eight Days of Cycling Adventure", text: "Enjoy a multi-day road cycling expedition combining mountain riding, remote valleys, desert scenery and the atmosphere of Morocco’s southern regions." },
 ];
 
 const beyondTrail = [
-  {
-    title: "The High Atlas Mountains",
-    text: "Discover the impressive mountain landscapes of the Atlas, with winding roads, high valleys and spectacular views.",
-  },
-  {
-    title: "Southern Morocco",
-    text: "Experience the changing scenery as the journey moves from the Atlas towards the drier landscapes of southern Morocco.",
-  },
-  {
-    title: "Traditional Amazigh Communities",
-    text: "Discover rural settlements, traditional architecture and the cultural character of communities along the selected route.",
-  },
-  {
-    title: "The Sahara Region",
-    text: "Reach the landscapes of Morocco's Sahara region and discover the desert environment beyond the mountain roads.",
-  },
+  { title: "The High Atlas Mountains", text: "Discover impressive mountain landscapes with winding roads, high valleys and spectacular views as the journey leaves Marrakesh." },
+  { title: "Southern Morocco", text: "Experience the changing scenery as the road moves from the Atlas towards the drier landscapes of the Draa Valley and the Sahara gateway." },
+  { title: "Traditional Amazigh Communities", text: "Pass through rural villages and traditional settlements, with opportunities to appreciate local architecture, food and hospitality." },
+  { title: "The Sahara Desert Camp", text: "Spend an evening under the desert sky, with the camp location, transfers, meals and riding approach confirmed in your final route plan." },
 ];
 
 const itinerary = [
-  {
-    day: "01",
-    title: "Arrival in Marrakech and Expedition Preparation",
-    location: "Marrakech – agreed starting point",
-    distance: "To be confirmed",
-    riding: "Arrival and cycling preparation",
-    image: images.overview,
-    text: "Begin your Atlas to Sahara road cycling expedition in Marrakech or at the agreed meeting point. Meet the team, review the eight-day programme and prepare your bicycle and equipment. The day's arrangements depend on your arrival time and the final itinerary. The starting location, accommodation and any transfer arrangements will be confirmed in your trip proposal.",
-    details: [
-      "Meet the team at the agreed starting point",
-      "Review the eight-day cycling programme",
-      "Check your bicycle and equipment",
-      "Discuss the planned route and daily arrangements",
-      "Confirm the following day's departure",
-    ],
-  },
-  {
-    day: "02",
-    title: "Ride Towards the Atlas Mountains",
-    location: "Marrakech – Atlas Mountains",
-    distance: "To be confirmed",
-    riding: "Road cycling – mountain approach",
-    image: images.mountains,
-    text: "Begin the cycling journey towards the Atlas Mountains. The selected road route introduces the changing landscapes beyond Marrakech, with mountain scenery and opportunities to experience the rural character of the region. The exact route, climbing, distance and overnight arrangements will be determined by the confirmed expedition plan.",
-    details: [
-      "Review the day's route and road conditions",
-      "Prepare for the mountain cycling stage",
-      "Begin the selected road cycling route",
-      "Discover the Atlas mountain scenery",
-      "Take planned breaks along the route",
-      "Finish at the agreed overnight location",
-    ],
-  },
-  {
-    day: "03",
-    title: "Road Cycling Through the Atlas Landscapes",
-    location: "Atlas Mountains – selected route",
-    distance: "To be confirmed",
-    riding: "Road cycling – mountain roads and climbs",
-    image: images.pass,
-    text: "Continue your expedition through the Atlas region. Enjoy a day of road cycling through mountain landscapes, with the route selected according to your experience, preferred pace and local conditions. The final itinerary will specify the roads, daily distance, elevation gain and overnight arrangements.",
-    details: [
-      "Prepare for the day's mountain ride",
-      "Follow the selected road cycling route",
-      "Experience the changing mountain scenery",
-      "Explore selected rural areas and valleys",
-      "Take breaks at suitable viewpoints",
-      "Arrive at the agreed finishing location",
-    ],
-  },
-  {
-    day: "04",
-    title: "From Mountain Valleys Towards Southern Morocco",
-    location: "Atlas region – southern Morocco",
-    distance: "To be confirmed",
-    riding: "Road cycling – changing landscapes",
-    image: images.valley,
-    text: "Continue southwards through the selected roads connecting the Atlas region with southern Morocco. As the expedition progresses, the landscape changes from mountain environments towards drier valleys and open terrain. The exact route and overnight stop will be confirmed in the final programme.",
-    details: [
-      "Review the route and weather conditions",
-      "Begin the selected southbound cycling stage",
-      "Discover changing valley landscapes",
-      "Ride through selected rural areas",
-      "Take hydration and rest breaks",
-      "Finish at the agreed overnight location",
-    ],
-  },
-  {
-    day: "05",
-    title: "Discover the Roads and Valleys of Southern Morocco",
-    location: "Southern Morocco – selected route",
-    distance: "To be confirmed",
-    riding: "Road cycling – valleys and open landscapes",
-    image: images.cycling,
-    text: "Experience another stage of your journey through southern Morocco. The selected roads offer an opportunity to discover the region's changing scenery, rural settlements and open landscapes. Daily distance, elevation and the precise overnight location will depend on the route confirmed for your group.",
-    details: [
-      "Prepare for another day on the road",
-      "Ride the selected southern Morocco route",
-      "Discover rural landscapes and villages",
-      "Enjoy planned stops along the way",
-      "Follow the agreed support arrangements",
-      "Reach the confirmed overnight location",
-    ],
-  },
-  {
-    day: "06",
-    title: "Continue Towards the Sahara Region",
-    location: "Southern Morocco – Sahara approach",
-    distance: "To be confirmed",
-    riding: "Road cycling – desert approach",
-    image: images.pass,
-    text: "Continue towards the Sahara region as the expedition moves through the landscapes of southern Morocco. This stage focuses on road cycling through the selected paved routes and the changing environment around the desert approach. Riding on sand dunes is not part of this road cycling itinerary.",
-    details: [
-      "Review the day's route and conditions",
-      "Prepare your bicycle and hydration equipment",
-      "Begin the selected road cycling stage",
-      "Discover the changing desert-edge landscapes",
-      "Take breaks at suitable locations",
-      "Finish at the agreed overnight location",
-    ],
-  },
-  {
-    day: "07",
-    title: "Explore the Sahara Region by Road Bike",
-    location: "Sahara region – selected route",
-    distance: "To be confirmed",
-    riding: "Road cycling – desert-region roads",
-    image: images.final,
-    text: "Experience the landscapes of the Sahara region during the final full cycling stage of your expedition. The selected paved roads provide the setting for a memorable ride through the desert environment. The route, distance, elevation and any additional activities or transfers will be specified in your final programme.",
-    details: [
-      "Prepare for the final full cycling stage",
-      "Ride the selected paved desert-region roads",
-      "Experience the landscapes of the Sahara region",
-      "Take planned breaks and refreshments",
-      "Complete the agreed cycling route",
-      "Review the final day's arrangements",
-    ],
-  },
-  {
-    day: "08",
-    title: "Expedition Finish and Departure",
-    location: "Sahara region – agreed finishing point",
-    distance: "To be confirmed",
-    riding: "Departure and transfer arrangements",
-    image: images.valley,
-    text: "Complete your eight-day Atlas to Sahara road cycling expedition at the agreed finishing point. Depending on your travel arrangements, the final day may include a transfer towards Marrakech or another agreed destination. Any return transport, additional activities and departure arrangements will be confirmed in your proposal.",
-    details: [
-      "Enjoy breakfast if included in your arrangements",
-      "Pack your bicycle and personal equipment",
-      "Complete the agreed final arrangements",
-      "Arrange the return transfer if included",
-      "Finish your Atlas to Sahara expedition",
-    ],
-  },
+  { day: "1", title: "Marrakech to Ait Benhaddou via Tizi n’Tichka", location: "Marrakesh · Tizi n’Tichka · Ait Benhaddou", distance: "≈ 70 km", elevation: "≈ 1,250 m gain · high point Tizi n’Tichka 2,260 m", riding: "5–6 hours · major mountain pass and southern descent", image: images.atlas, text: "Leave Marrakesh and climb into the High Atlas on one of Morocco’s great mountain roads. Cross Tizi n’Tichka at approximately 2,260 metres, then descend through dry valleys and the Ounila landscapes towards Ait Benhaddou. The support vehicle handles luggage and connects the riding start where necessary. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Follow paved country and mountain roads, holding a sustainable climbing rhythm and taking controlled descents. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Meet the guide and review the eight-day programme", "Climb steadily towards Tizi n’Tichka", "Cross the pass at 2,260 metres", "Descend through the Ounila Valley", "Dinner · Guesthouse or riad near Ait Benhaddou"] },
+  { day: "2", title: "Ait Benhaddou to Skoura Oasis", location: "Ait Benhaddou · Ouarzazate · Skoura", distance: "≈ 84 km", elevation: "≈ 900 m gain", riding: "5–6 hours · quiet road stage and palm-oasis approach", image: images.overview, text: "Ride east from Ait Benhaddou through the Ouarzazate landscapes and open plateaus. Quiet roads lead towards Skoura, where palm groves, kasbahs and cultivated gardens create a green oasis in the middle of the southern landscape. Regrouping stops keep the group together through the warmer sections. Settle into the rhythm of the route and use the first climb to find a steady pace. Follow paved country and mountain roads, holding a sustainable climbing rhythm and taking controlled descents. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Morning visit or photo stop at Ait Benhaddou", "Ride across the Ouarzazate plateaus", "Stop for lunch and refreshments", "Enter the Skoura palm oasis", "Breakfast, lunch and dinner · Guesthouse or kasbah in Skoura"] },
+  { day: "3", title: "Skoura to Dades Gorges", location: "Skoura · Valley of Roses · Dades Gorges", distance: "≈ 88 km", elevation: "≈ 1,250 m gain", riding: "5–6 hours · valley roads and gorge approach", image: images.valley, text: "Leave Skoura and follow the road towards the Valley of Roses, passing cultivated villages and traditional settlements before continuing into the Dades Valley. The road narrows and the red rock walls rise as the group approaches the Dades Gorges, one of the most memorable landscapes of the expedition. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow paved country and mountain roads, holding a sustainable climbing rhythm and taking controlled descents. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Ride out of Skoura’s palm groves", "Follow the Valley of Roses", "Regroup through villages and valley sections", "Climb gradually towards the Dades Gorges", "Breakfast, lunch and dinner · Guesthouse in the Dades Gorges"] },
+  { day: "4", title: "Dades Gorges to N’Kob", location: "Dades Gorges · Jbel Saghro · N’Kob", distance: "≈ 95 km", elevation: "≈ 1,550 m gain · high point approximately 1,900 m", riding: "6–7 hours · remote massif crossing and long southern descent", image: images.cycling, text: "Leave the Dades Gorges and climb towards the rugged Jbel Saghro landscapes. Volcanic ridges, open plateaus and wide horizons replace the cultivated valley before the route descends to N’Kob, a town surrounded by palm groves and earthen kasbahs. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow paved country and mountain roads, holding a sustainable climbing rhythm and taking controlled descents. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Climb from the Dades Valley towards Jbel Saghro", "Cross remote mountain roads and open plateaus", "Take planned water and regrouping stops", "Descend towards the palm groves of N’Kob", "Breakfast, lunch and dinner · Kasbah guesthouse in N’Kob"] },
+  { day: "5", title: "N’Kob to Sahara Desert Camp", location: "N’Kob · Draa Valley · Sahara gateway · desert camp", distance: "≈ 110 km", elevation: "≈ 900 m gain", riding: "6–7 hours · long desert-edge road stage and camp transfer", image: images.trail, text: "Continue south-east from N’Kob through the Draa Valley and across increasingly arid landscapes. Palm groves and kasbah villages give way to broad desert-edge roads before the final approach to the Sahara camp. The support vehicle carries luggage and can connect the longest exposed sections according to the confirmed route. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow paved country and mountain roads, holding a sustainable climbing rhythm and taking controlled descents. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Ride through the Draa Valley palm groves", "Pass kasbah villages and open desert-edge terrain", "Take regular water and regrouping breaks", "Transfer the final section to the desert camp if required", "Breakfast, lunch and dinner · Sahara desert camp"] },
+  { day: "6", title: "Sahara Desert to Ouarzazate", location: "Sahara desert camp · desert roads · Ouarzazate", distance: "≈ 85 km", elevation: "≈ 700 m gain", riding: "5–6 hours · desert-edge riding and return towards the Atlas", image: images.coast, text: "Leave the desert camp after sunrise and ride a final section through the dry southern landscapes. The route gradually returns towards the Ouarzazate region, with the support vehicle connecting longer distances where needed. Finish among the kasbahs and wide plateaus around Ouarzazate. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow paved country and mountain roads, holding a sustainable climbing rhythm and taking controlled descents. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Sunrise and breakfast at the desert camp", "Ride the agreed desert-edge road section", "Regroup for water and lunch", "Continue towards Ouarzazate", "Breakfast, lunch and dinner · Hotel or guesthouse in Ouarzazate"] },
+  { day: "7", title: "Ouarzazate – High Atlas – Marrakech", location: "Ouarzazate · Tizi n’Tichka · Marrakesh", distance: "≈ 100 km", elevation: "≈ 1,450 m gain · high point Tizi n’Tichka 2,260 m", riding: "5–6 hours · final mountain-road stage and descent to Marrakesh", image: images.final, text: "Complete the return crossing of the High Atlas. Ride the selected mountain-road sections around Tizi n’Tichka, taking in the final high views before descending towards Marrakesh. The evening is free for the medina and a final dinner together. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow paved country and mountain roads, holding a sustainable climbing rhythm and taking controlled descents. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Leave Ouarzazate after breakfast", "Climb towards the High Atlas pass", "Regroup at the highest viewpoints", "Descend towards Marrakesh", "Breakfast and dinner · Riad in the Marrakesh medina"] },
+  { day: "8", title: "Marrakech Departure", location: "Marrakesh · airport", distance: "0 km", elevation: "0 m", riding: "Departure day · no planned cycling", image: images.final, text: "Enjoy breakfast and a relaxed final morning in Marrakesh before the airport transfer. The expedition ends at the agreed drop-off point and time to suit your flight. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Breakfast at the riad", "Pack bicycles and luggage", "Airport transfer according to your flight", "Expedition concludes in Marrakesh"] },
 ];
 
-const inclusions = [
-  "Eight-day route planning and cycling arrangements",
-  "Local cycling support as agreed in your itinerary",
-  "Accommodation only if specifically included in your proposal",
-  "Road bicycle rental if specifically included",
-  "Transfers specified in your final proposal",
-  "Support vehicle if explicitly included in your proposal",
-  "Meals and refreshments only when listed in your proposal",
-  "Equipment or luggage assistance if agreed",
-];
-
-const exclusions = [
-  "International flights",
-  "Travel insurance and emergency assistance cover",
-  "Road bicycle unless included in your proposal",
-  "Personal cycling equipment and clothing",
-  "Accommodation unless specifically included",
-  "Meals and drinks not specified in your itinerary",
-  "Personal expenses and tips",
-  "Additional accommodation or nights",
-  "Services not specifically listed in your proposal",
-];
-
+const inclusions = ["Eight-day route planning and trip coordination", "Local road cycling guide and route support as specified in your proposal", "Seven nights of accommodation according to your confirmed package", "Meals explicitly listed in your confirmed itinerary", "Road-bike rental if specifically included", "Support vehicle and luggage assistance where confirmed", "Desert camp and agreed inter-stage transfers", "Bike fit, route briefing and on-trip coordination"];
+const exclusions = ["International flights and airport services", "Travel insurance and emergency assistance cover", "Bicycle and personal cycling equipment unless agreed", "Meals and drinks not specified in the itinerary", "Personal expenses and tips", "Additional nights and transfers not included", "Services not specifically listed in your confirmed booking"];
 const preparation = [
-  {
-    title: "Choose the Right Road Bike",
-    text: "Use a road bicycle in good mechanical condition, with suitable gearing, reliable brakes and tyres appropriate for the confirmed paved routes.",
-  },
-  {
-    title: "Prepare for Eight Days of Riding",
-    text: "An eight-day expedition requires suitable fitness and the ability to manage consecutive days on the bicycle. Previous road cycling experience is recommended.",
-  },
-  {
-    title: "Bring Your Cycling Equipment",
-    text: "Bring a suitable helmet, cycling clothing, gloves, glasses, footwear, hydration equipment, sun protection and personal repair supplies.",
-  },
-  {
-    title: "Be Ready for Changing Conditions",
-    text: "Temperatures and weather can change between mountain and desert regions. Carry suitable layers and protection against sun, wind and changing temperatures.",
-  },
+  { title: "Fitness and Riding Experience", text: "Prepare for seven riding stages with long climbs, exposed roads and consecutive days in the saddle. Previous road cycling experience is recommended." },
+  { title: "Road Bike and Equipment", text: "Bring or request a suitable road bike with reliable brakes, tyres and gearing for mountain and desert roads. Pack a helmet, gloves, glasses and repair kit." },
+  { title: "Hydration and Sun Protection", text: "Southern Morocco can be hot and exposed, while the High Atlas is cooler. Carry enough water capacity, sun protection and warm layers for the high passes." },
+  { title: "Luggage and Transfers", text: "Pack light for riads, hotels and the desert camp. The support vehicle connects the riding stages and carries bags where included in your proposal." },
 ];
-
 const faqs = [
-  {
-    q: "How long is the Atlas to Sahara Road Cycling Expedition?",
-    a: "The expedition is an eight-day road cycling experience connecting the Atlas Mountains with the Sahara region of Morocco.",
-  },
-  {
-    q: "Where does the expedition start?",
-    a: "The starting point and meeting arrangements will be confirmed in your trip proposal. Marrakech can be discussed as a starting location.",
-  },
-  {
-    q: "Where does the expedition finish?",
-    a: "The finishing point will depend on the selected route and final programme. Return transfers and onward travel arrangements must be confirmed before booking.",
-  },
-  {
-    q: "How many kilometres will we cycle each day?",
-    a: "Daily distances have not been fixed on this page. They depend on the selected roads, your cycling experience and the final route. Exact distances will be confirmed during trip planning.",
-  },
-  {
-    q: "How much elevation gain should I expect?",
-    a: "Elevation gain depends on the selected mountain roads and daily routes. Exact figures will be provided once the itinerary has been planned.",
-  },
-  {
-    q: "Is this expedition suitable for beginner cyclists?",
-    a: "Previous road cycling experience is recommended. The expedition involves multiple consecutive riding days, and its difficulty depends on the route, daily distances and climbing.",
-  },
-  {
-    q: "Will we cycle on the Sahara sand dunes?",
-    a: "No. This is a road cycling expedition. Cycling takes place on selected roads in the Sahara region, not on soft sand dunes.",
-  },
-  {
-    q: "Do I need to bring my own road bicycle?",
-    a: "You can discuss bringing your own road bicycle or arranging a rental. Bicycle availability, specifications and rental costs must be confirmed before booking.",
-  },
-  {
-    q: "Is a support vehicle included?",
-    a: "Support vehicle arrangements depend on the selected programme. A support vehicle is only included when it is specifically confirmed in your proposal.",
-  },
-  {
-    q: "Is accommodation included?",
-    a: "Accommodation arrangements depend on your selected programme. The included nights, accommodation category and meal arrangements will be specified in your final proposal.",
-  },
-  {
-    q: "Are transfers from Marrakech included?",
-    a: "Transfers depend on your starting point and final itinerary. Any included pick-up, drop-off or return transport will be confirmed before booking.",
-  },
-  {
-    q: "What is the best season for this expedition?",
-    a: "Spring and autumn can offer suitable conditions for cycling in Morocco. Weather varies between the Atlas and desert regions, so the route should be checked before departure.",
-  },
-  {
-    q: "Can the expedition be organised privately?",
-    a: "Yes. The expedition can be discussed as a private cycling experience, with route selection and arrangements planned around your group and cycling experience.",
-  },
-  {
-    q: "What should I bring?",
-    a: "Bring a helmet, road cycling clothing, gloves, suitable shoes, hydration equipment, sun protection, a windproof layer and personal bicycle repair supplies.",
-  },
+  { q: "How long is the Atlas to Sahara Road Cycling Expedition?", a: "The expedition is planned over eight days and seven nights, starting in Marrakesh and travelling through Ait Benhaddou, Skoura, Dades, N’Kob, the Sahara and Ouarzazate." },
+  { q: "How much riding is planned each day?", a: "The planned riding stages are approximately 70 km, 84 km, 88 km, 95 km, 110 km, 85 km, 100 km and 0 km on departure day, with approximately 8,000 m of total elevation gain." },
+  { q: "What type of bicycle is used?", a: "The expedition is designed around a suitable road bike for mountain roads, valley routes and desert-edge riding. Bicycle and rental arrangements are confirmed in your proposal." },
+  { q: "Is the route suitable for beginners?", a: "Previous road cycling experience and the ability to ride on consecutive days are recommended. The route includes long climbs, exposed sections and full days in the saddle, with support planned around the group." },
+  { q: "Are the daily distances fixed?", a: "The figures shown are planned route targets. Final distances and elevation can change slightly with weather, road conditions, access, transfers and group pace." },
+  { q: "Are accommodation, meals and transfers included?", a: "The programme includes the accommodation and meals listed in the itinerary when confirmed in your proposal. Transfers, luggage support and bicycle arrangements are also detailed before booking." },
+  { q: "Can the eight-day itinerary be customised?", a: "Yes. Travel dates, riding level, road-bike setup, accommodation preferences, desert-camp arrangements, support services and transfer sections can be discussed before booking." },
 ];
-
 const relatedTours = [
-  {
-    category: "ROAD CYCLING",
-    title: "Imlil and Toubkal Road Cycling Escape",
-    text: "Discover the mountain roads, valleys and traditional villages of Morocco's High Atlas on a three-day cycling escape.",
-    image: "/images/imlil-cycling-adventure-tour.jpeg",
-    href: "/cycling-trips/trip/imlil-and-toubkal-road-cycling-escape-3-day",
-  },
-  {
-    category: "ROAD CYCLING",
-    title: "Tizi n'Test Mountain Pass Ride",
-    text: "Experience a memorable High Atlas road cycling adventure through mountain landscapes and winding roads.",
-    image: "/images/atlas-mountains-road-cycling-tour.jpg",
-    href: "/cycling-trips/trip/tizi-n-test-mountain-pass-ride-1-day",
-  },
-  {
-    category: "CYCLING FROM MARRAKECH",
-    title: "Cycling Trips from Marrakech",
-    text: "Explore cycling experiences through the Atlas Mountains and countryside around Marrakech.",
-    image: "/images/cycling-tour-from-marrakech.jpg",
-    href: "/cycling-trips",
-  },
+  { category: "ROAD CYCLING", title: "Atlantic Coast Road Cycling Tour – 4 Days", text: "Ride quiet coastal roads, fishing villages and Atlantic landscapes on a focused road cycling journey.", image: "/images/road-cycling-tour-morocco.jpg", href: "/cycling-trips/trip/atlantic-coast-road-cycling-tour-4-day" },
+  { category: "ATLAS TO DESERT", title: "Atlas and Desert Cycling Tour – 9 Days", text: "Travel deeper into Morocco’s mountain valleys, kasbah country and desert landscapes on a longer guided expedition.", image: "/images/atlas-desert-cycling-tour.jpg", href: "/cycling-trips/trip/atlas-and-desert-cycling-tour-9-day" },
+  { category: "SOUTHERN MOROCCO", title: "Sahara Cycling Expedition – 7 Days", text: "Discover palm oases, desert-edge roads and Sahara landscapes on a supported cycling expedition.", image: "/images/sahara-desert-cycling-expeditions.jpg", href: "/cycling-trips/trip/sahara-cycling-expedition-7-day" },
 ];
 
 export default function AtlasToSaharaRoadCyclingExpeditionPage() {
   return (
-    <main className="atlas-tour">
-      <style>{`
-        .atlas-tour {
-          --paper:#f4f2eb;--paper-deep:#eae6db;--ink:#20241f;
-          --muted:#62665d;--gold:#c6a05b;--gold-light:#dfc17f;
-          --green:#21372b;--line:#dedbd1;
-          background:var(--paper);color:var(--ink);
-          font-family:Arial,Helvetica,sans-serif;font-size:16px;
-          line-height:1.8;overflow:hidden
-        }
-        .atlas-tour *{box-sizing:border-box}
-        .atlas-tour img{display:block;width:100%;height:100%;object-fit:cover}
-        .atlas-tour a{color:inherit}
-        .atlas-tour .at-container{width:min(1240px,calc(100% - 64px));margin-inline:auto}
-        .atlas-tour .at-eyebrow{display:block;color:#946c30;font-size:11px;font-weight:700;letter-spacing:2px;line-height:1.6;text-transform:uppercase}
-        .atlas-tour .at-heading{margin:12px 0 20px;font-family:Georgia,'Times New Roman',serif;font-size:clamp(32px,3.5vw,48px);font-weight:400;letter-spacing:-1.25px;line-height:1.14}
-        .atlas-tour .at-section{padding:86px 0}
-        .atlas-tour .at-section-head{display:grid;grid-template-columns:1.15fr .85fr;align-items:end;gap:44px;margin-bottom:36px}
-        .atlas-tour .at-section-head .at-heading{margin-bottom:0}
-        .atlas-tour .at-section-head>p{max-width:480px;margin:0 0 4px auto;color:var(--muted);font-size:15px;line-height:1.85}
-        .atlas-tour .at-copy{color:#5f6359;font-size:16px;line-height:1.95}
-        .atlas-tour .at-button{display:inline-flex;min-height:49px;align-items:center;justify-content:center;gap:15px;padding:13px 22px;border:1px solid var(--gold);background:var(--gold);color:#1f211b;font-size:12px;font-weight:700;letter-spacing:1px;text-decoration:none;text-transform:uppercase;transition:.2s}
-        .atlas-tour .at-button:hover{background:#a98343;border-color:#a98343;color:#fff}
-        .atlas-tour .at-text-link{display:inline-block;margin-top:20px;border-bottom:1px solid var(--gold);padding-bottom:5px;font-size:12px;font-weight:700;letter-spacing:1px;text-decoration:none;text-transform:uppercase}
-        .atlas-tour .at-hero{position:relative;display:flex;min-height:680px;align-items:flex-end;background:#202a22;color:#fff;isolation:isolate}
-        .atlas-tour .at-hero-image,.atlas-tour .at-hero-shade{position:absolute;inset:0}
-        .atlas-tour .at-hero-image{z-index:-2}
-        .atlas-tour .at-hero-image img{object-position:center 48%}
-        .atlas-tour .at-hero-shade{z-index:-1;background:linear-gradient(90deg,rgba(9,14,10,.88),rgba(9,14,10,.64) 43%,rgba(9,14,10,.22)),linear-gradient(0deg,rgba(9,14,10,.78),rgba(9,14,10,.08) 72%)}
-        .atlas-tour .at-hero-content{position:relative;z-index:1;width:min(1240px,calc(100% - 64px));margin:0 auto;padding:110px 0 65px;color:#fff!important}
-        .atlas-tour .at-hero .at-eyebrow{color:#f0ce88!important;font-size:12px}
-        .atlas-tour .at-hero h1{max-width:900px;margin:19px 0 22px;color:#fff!important;font-family:Georgia,'Times New Roman',serif;font-size:clamp(48px,6.5vw,84px);font-weight:400;letter-spacing:-2.7px;line-height:1.02;text-shadow:0 2px 20px #0005}
-        .atlas-tour .at-hero-description{max-width:570px;margin:0;color:#fff!important;font-size:17px;line-height:1.85;text-shadow:0 1px 8px #0006}
-        .atlas-tour .at-hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:30px}
-        .atlas-tour .at-hero .at-button{background:#d1ac67;border-color:#d1ac67;color:#191d17!important}
-        .atlas-tour .at-hero .at-button:hover{background:#f0d59b;border-color:#f0d59b}
-        .atlas-tour .at-hero-back{color:#fff!important;font-size:13px;font-weight:600;text-decoration:none}
-        .atlas-tour .at-hero-back:hover{color:#f0ce88!important}
-        .atlas-tour .at-hero-bottom{display:flex;flex-wrap:wrap;gap:34px;margin-top:53px;padding-top:22px;border-top:1px solid #ffffff5c}
-        .atlas-tour .at-hero-bottom div{min-width:105px}
-        .atlas-tour .at-hero-bottom strong{display:block;color:#fff!important;font-size:13px;letter-spacing:1.3px}
-        .atlas-tour .at-hero-bottom span{color:#eeeae1!important;font-size:11px;letter-spacing:1px;text-transform:uppercase}
-        .atlas-tour .at-fact-strip{position:relative;z-index:2;background:#fffefa;border-bottom:1px solid var(--line)}
-        .atlas-tour .at-fact-strip-inner{display:grid;grid-template-columns:repeat(4,1fr)}
-        .atlas-tour .at-fact{min-height:104px;padding:23px 25px;border-right:1px solid var(--line)}
-        .atlas-tour .at-fact:last-child{border-right:0}
-        .atlas-tour .at-fact span{display:block;margin-bottom:5px;color:#8b7652;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
-        .atlas-tour .at-fact strong{display:block;color:var(--ink);font-family:Georgia,'Times New Roman',serif;font-size:17px;font-weight:400;line-height:1.4}
-        .atlas-tour .at-subnav{background:var(--green);color:#fff}
-        .atlas-tour .at-subnav-inner{display:flex;flex-wrap:wrap;justify-content:center;gap:9px 30px;padding:16px 0}
-        .atlas-tour .at-subnav a{color:#eee9dc;font-size:10px;font-weight:700;letter-spacing:1.3px;text-decoration:none;text-transform:uppercase}
-        .atlas-tour .at-subnav a:hover{color:var(--gold-light)}
-        .atlas-tour .at-overview-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:75px}
-        .atlas-tour .at-overview-image{position:relative;min-height:570px}
-        .atlas-tour .at-overview-image img{position:absolute;inset:0}
-        .atlas-tour .at-overview-image:after{position:absolute;right:-18px;bottom:-18px;z-index:-1;width:48%;height:48%;border:1px solid var(--gold);content:""}
-        .atlas-tour .at-overview-content{padding:25px 0}
-        .atlas-tour .at-overview-content .at-copy{margin:0 0 17px}
-        .atlas-tour .at-booking-card{padding:32px;background:#fffefa;border:1px solid var(--line);box-shadow:0 15px 45px #20241f0f}
-        .atlas-tour .at-booking-card h3{margin:8px 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:27px;font-weight:400;line-height:1.25}
-        .atlas-tour .at-booking-card p{color:var(--muted);font-size:14px;line-height:1.8}
-        .atlas-tour .at-booking-list{margin:22px 0;padding:0;list-style:none}
-        .atlas-tour .at-booking-list li{display:flex;justify-content:space-between;gap:15px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}
-        .atlas-tour .at-booking-list span{color:var(--muted)}
-        .atlas-tour .at-booking-list strong{text-align:right}
-        .atlas-tour .at-booking-card .at-button{width:100%}
-        .atlas-tour .at-highlight-section{background:#eae6db}
-        .atlas-tour .at-highlight-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#d8d2c5;border:1px solid #d8d2c5}
-        .atlas-tour .at-highlight{min-height:245px;padding:31px 25px;background:var(--paper)}
-        .atlas-tour .at-highlight-number{display:block;margin-bottom:28px;color:#b28a4c;font-family:Georgia,serif;font-size:25px}
-        .atlas-tour .at-highlight h3{margin:0 0 12px;font-family:Georgia,serif;font-size:22px;font-weight:400;line-height:1.25}
-        .atlas-tour .at-highlight p{margin:0;color:var(--muted);font-size:13px;line-height:1.8}
-        .atlas-tour .at-terrain-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:70px}
-        .atlas-tour .at-terrain-image{height:490px;overflow:hidden}
-        .atlas-tour .at-terrain-image img,.atlas-tour .at-gallery-item img,.atlas-tour .at-related-image img{transition:transform .6s}
-        .atlas-tour .at-terrain-image:hover img,.atlas-tour .at-gallery-item:hover img,.atlas-tour .at-related-card:hover .at-related-image img{transform:scale(1.04)}
-        .atlas-tour .at-terrain-points{margin:28px 0 0;padding:0;list-style:none}
-        .atlas-tour .at-terrain-points li{display:grid;grid-template-columns:32px 1fr;gap:13px;padding:15px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
-        .atlas-tour .at-terrain-points span{color:#a27b40;font-weight:700}
-        .atlas-tour .at-facts-section,.atlas-tour .at-faq-section{background:#fffefa}
-        .atlas-tour .at-facts-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:75px}
-        .atlas-tour .at-facts-table{border-top:1px solid var(--line)}
-        .atlas-tour .at-facts-row{display:grid;grid-template-columns:.7fr 1.3fr;gap:25px;padding:16px 0;border-bottom:1px solid var(--line);font-size:14px}
-        .atlas-tour .at-facts-row span{color:var(--muted)}
-        .atlas-tour .at-facts-row strong{font-weight:600}
-        .atlas-tour .at-culture{display:grid;grid-template-columns:1fr 1fr;min-height:520px;background:var(--green);color:#fff}
-        .atlas-tour .at-culture-image{min-height:520px}
-        .atlas-tour .at-culture-content{align-self:center;padding:70px clamp(35px,7vw,100px)}
-        .atlas-tour .at-culture .at-eyebrow{color:var(--gold-light)}
-        .atlas-tour .at-culture .at-heading{color:#fff}
-        .atlas-tour .at-culture .at-copy{color:#e1e2d8}
-        .atlas-tour .at-culture-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:30px}
-        .atlas-tour .at-culture-item{padding-top:16px;border-top:1px solid #ffffff40}
-        .atlas-tour .at-culture-item h3{margin:0 0 7px;color:#f1d49a;font-family:Georgia,serif;font-size:19px;font-weight:400}
-        .atlas-tour .at-culture-item p{margin:0;color:#d7dbd1;font-size:12px;line-height:1.8}
-        .atlas-tour .at-gallery-grid{display:grid;grid-template-columns:1.25fr .75fr .75fr;grid-template-rows:245px 245px;gap:14px}
-        .atlas-tour .at-gallery-item{overflow:hidden}
-        .atlas-tour .at-gallery-item:first-child{grid-row:span 2}
-        .atlas-tour .at-itinerary-section,.atlas-tour .at-prep-section{background:#eae6db}
-        .atlas-tour .at-itinerary-intro{max-width:700px;margin:0 0 42px;color:var(--muted);font-size:15px;line-height:1.9}
-        .atlas-tour .at-itinerary-list{display:grid;gap:22px}
-        .atlas-tour .at-day{display:grid;grid-template-columns:1fr 1fr;min-height:370px;background:#fffefa;border:1px solid #e0dcd1}
-        .atlas-tour .at-day:nth-child(even) .at-day-image{order:2}
-        .atlas-tour .at-day-image{min-height:370px}
-        .atlas-tour .at-day-content{align-self:center;padding:40px clamp(25px,5vw,65px)}
-        .atlas-tour .at-day-number{color:#a27b40;font-family:Georgia,serif;font-size:38px;line-height:1}
-        .atlas-tour .at-day-content h3{margin:12px 0;font-family:Georgia,serif;font-size:clamp(24px,2.6vw,32px);font-weight:400;line-height:1.2}
-        .atlas-tour .at-day-location{margin-bottom:16px;color:#927344;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
-        .atlas-tour .at-day-content>p{color:var(--muted);font-size:14px;line-height:1.85}
-        .atlas-tour .at-day-meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin:18px 0;padding:13px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:#62665d;font-size:11px}
-        .atlas-tour .at-day-content ul{display:grid;gap:7px;margin:15px 0 0;padding-left:18px;color:#62665d;font-size:12px}
-        .atlas-tour .at-inclusions-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
-        .atlas-tour .at-inclusion-card{padding:38px;background:#fffefa;border:1px solid var(--line)}
-        .atlas-tour .at-inclusion-card h3{margin:0 0 22px;font-family:Georgia,serif;font-size:29px;font-weight:400}
-        .atlas-tour .at-inclusion-card ul{display:grid;gap:13px;margin:0;padding:0;list-style:none}
-        .atlas-tour .at-inclusion-card li{display:grid;grid-template-columns:22px 1fr;gap:10px;color:var(--muted);font-size:14px;line-height:1.7}
-        .atlas-tour .at-inclusion-card li span{color:#a27b40;font-weight:700}
-        .atlas-tour .at-prep-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-        .atlas-tour .at-prep-card{padding:28px 24px;background:var(--paper);border-top:2px solid var(--gold)}
-        .atlas-tour .at-prep-card h3{margin:0 0 13px;font-family:Georgia,serif;font-size:21px;font-weight:400}
-        .atlas-tour .at-prep-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.85}
-        .atlas-tour .at-difficulty-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:75px;align-items:center}
-        .atlas-tour .at-difficulty-image{height:430px}
-        .atlas-tour .at-difficulty-note{margin-top:25px;padding:22px 25px;background:#eae6db;border-left:3px solid var(--gold);color:var(--muted);font-size:13px;line-height:1.85}
-        .atlas-tour .at-faq-layout{display:grid;grid-template-columns:.7fr 1.3fr;gap:75px}
-        .atlas-tour .at-faq-list{border-top:1px solid var(--line)}
-        .atlas-tour .at-faq-list details{padding:19px 0;border-bottom:1px solid var(--line)}
-        .atlas-tour .at-faq-list summary{position:relative;padding-right:35px;color:var(--ink);cursor:pointer;font-family:Georgia,serif;font-size:19px;line-height:1.45;list-style:none}
-        .atlas-tour .at-faq-list summary::-webkit-details-marker{display:none}
-        .atlas-tour .at-faq-list summary:after{position:absolute;top:0;right:3px;color:#a27b40;content:"+";font-family:Arial,sans-serif;font-size:23px}
-        .atlas-tour .at-faq-list details[open] summary:after{content:"−"}
-        .atlas-tour .at-faq-list details p{max-width:690px;margin:13px 0 0;color:var(--muted);font-size:14px;line-height:1.85}
-        .atlas-tour .at-final-cta{position:relative;display:flex;min-height:500px;align-items:center;background:#1e2a22;color:#fff;isolation:isolate}
-        .atlas-tour .at-final-image,.atlas-tour .at-final-shade{position:absolute;inset:0}
-        .atlas-tour .at-final-image{z-index:-2}
-        .atlas-tour .at-final-shade{z-index:-1;background:linear-gradient(90deg,rgba(10,17,12,.88),rgba(10,17,12,.35))}
-        .atlas-tour .at-final-content{width:min(1240px,calc(100% - 64px));margin:0 auto;padding:90px 0}
-        .atlas-tour .at-final-content .at-eyebrow{color:#f0ce88}
-        .atlas-tour .at-final-content h2{max-width:750px;margin:15px 0 20px;color:#fff;font-family:Georgia,serif;font-size:clamp(38px,5.5vw,68px);font-weight:400;letter-spacing:-1.8px;line-height:1.1}
-        .atlas-tour .at-final-content p{max-width:580px;margin-bottom:28px;color:#f0eee6;font-size:16px;line-height:1.85}
-        .atlas-tour .at-enquiry-section{background:var(--green);color:#fff}
-        .atlas-tour .at-enquiry-section .at-eyebrow{color:var(--gold-light)}
-        .atlas-tour .at-enquiry-section .at-heading{color:#fff}
-        .atlas-tour .at-enquiry-section .at-section-head>p{color:#e1e2d8}
-        .atlas-tour .at-related-section{padding:86px 0}
-        .atlas-tour .at-related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
-        .atlas-tour .at-related-card{background:#fffefa;border:1px solid var(--line)}
-        .atlas-tour .at-related-image{height:255px;overflow:hidden}
-        .atlas-tour .at-related-content{padding:25px}
-        .atlas-tour .at-related-content .at-eyebrow{font-size:9px;letter-spacing:1.4px}
-        .atlas-tour .at-related-content h3{margin:10px 0;font-family:Georgia,serif;font-size:24px;font-weight:400;line-height:1.25}
-        .atlas-tour .at-related-content p{color:var(--muted);font-size:13px;line-height:1.8}
-        .atlas-tour .at-related-content a{display:inline-block;margin-top:8px;padding-bottom:4px;border-bottom:1px solid var(--gold);font-size:11px;font-weight:700;letter-spacing:1px;text-decoration:none;text-transform:uppercase}
-        .atlas-tour .at-footer{background:#171d18;color:#eeeae1}
-        .atlas-tour .at-footer-main{display:grid;grid-template-columns:1.3fr .8fr .9fr 1fr;gap:45px;padding:65px 0 50px}
-        .atlas-tour .at-footer-brand img{width:190px;height:auto;object-fit:contain;object-position:left center}
-        .atlas-tour .at-footer-brand p{max-width:300px;margin-top:20px;color:#b9beb5;font-size:13px;line-height:1.9}
-        .atlas-tour .at-footer h3{margin:0 0 19px;color:#e4c78c;font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
-        .atlas-tour .at-footer-links{display:grid;gap:11px}
-        .atlas-tour .at-footer-links a{color:#c4c8c0;font-size:13px;text-decoration:none}
-        .atlas-tour .at-footer-links a:hover{color:#e4c78c}
-        .atlas-tour .at-footer-bottom{display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-top:1px solid #ffffff26;color:#9fa69c;font-size:11px}
-        @media(max-width:1000px){
-          .atlas-tour .at-overview-grid,.atlas-tour .at-terrain-grid,.atlas-tour .at-facts-layout,.atlas-tour .at-difficulty-grid,.atlas-tour .at-faq-layout{gap:40px}
-          .atlas-tour .at-highlight-grid{grid-template-columns:repeat(2,1fr)}
-          .atlas-tour .at-prep-grid{grid-template-columns:repeat(2,1fr)}
-          .atlas-tour .at-footer-main{grid-template-columns:1.2fr 1fr}
-        }
-        @media(max-width:700px){
-          .atlas-tour .at-container{width:min(100% - 40px,1240px)}
-          .atlas-tour .at-section{padding:65px 0}
-          .atlas-tour .at-hero{min-height:650px}
-          .atlas-tour .at-hero-content{width:calc(100% - 40px);padding:90px 0 42px}
-          .atlas-tour .at-hero h1{font-size:clamp(43px,12vw,62px);letter-spacing:-1.8px}
-          .atlas-tour .at-hero-description{font-size:15px}
-          .atlas-tour .at-hero-bottom{gap:18px 25px;margin-top:38px}
-          .atlas-tour .at-fact-strip-inner{grid-template-columns:repeat(2,1fr)}
-          .atlas-tour .at-fact{min-height:90px;padding:17px 15px}
-          .atlas-tour .at-fact:nth-child(2){border-right:0}
-          .atlas-tour .at-fact:nth-child(-n+2){border-bottom:1px solid var(--line)}
-          .atlas-tour .at-subnav-inner{justify-content:flex-start;gap:12px 20px}
-          .atlas-tour .at-subnav a{font-size:9px}
-          .atlas-tour .at-section-head{grid-template-columns:1fr;gap:14px}
-          .atlas-tour .at-section-head>p{margin:0}
-          .atlas-tour .at-overview-grid,.atlas-tour .at-terrain-grid,.atlas-tour .at-facts-layout,.atlas-tour .at-difficulty-grid,.atlas-tour .at-faq-layout{grid-template-columns:1fr;gap:35px}
-          .atlas-tour .at-overview-image{min-height:390px;margin-right:12px}
-          .atlas-tour .at-booking-card{padding:25px}
-          .atlas-tour .at-highlight-grid{grid-template-columns:1fr 1fr}
-          .atlas-tour .at-highlight{min-height:230px;padding:23px 17px}
-          .atlas-tour .at-highlight h3{font-size:19px}
-          .atlas-tour .at-highlight p{font-size:12px}
-          .atlas-tour .at-terrain-image{height:350px}
-          .atlas-tour .at-culture{grid-template-columns:1fr}
-          .atlas-tour .at-culture-image{min-height:330px}
-          .atlas-tour .at-culture-content{padding:55px 25px}
-          .atlas-tour .at-culture-grid{gap:20px 15px}
-          .atlas-tour .at-gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:250px 170px 170px}
-          .atlas-tour .at-gallery-item:first-child{grid-column:span 2;grid-row:auto}
-          .atlas-tour .at-day{grid-template-columns:1fr}
-          .atlas-tour .at-day:nth-child(even) .at-day-image{order:0}
-          .atlas-tour .at-day-image{min-height:260px}
-          .atlas-tour .at-day-content{padding:28px 23px}
-          .atlas-tour .at-inclusions-grid{grid-template-columns:1fr}
-          .atlas-tour .at-inclusion-card{padding:28px 23px}
-          .atlas-tour .at-prep-grid{grid-template-columns:1fr}
-          .atlas-tour .at-difficulty-image{height:330px}
-          .atlas-tour .at-final-content{width:calc(100% - 40px);padding:75px 0}
-          .atlas-tour .at-related-grid{grid-template-columns:1fr}
-          .atlas-tour .at-related-image{height:240px}
-          .atlas-tour .at-footer-main{grid-template-columns:1fr 1fr;gap:35px 22px;padding:50px 0 35px}
-          .atlas-tour .at-footer-bottom{flex-direction:column;gap:8px}
-        }
-        @media(max-width:420px){
-          .atlas-tour .at-highlight-grid{grid-template-columns:1fr}
-          .atlas-tour .at-highlight{min-height:auto}
-          .atlas-tour .at-facts-row{grid-template-columns:1fr;gap:3px}
-          .atlas-tour .at-footer-main{grid-template-columns:1fr}
-        }
-      `}</style>
+    <main className="atlas-tour at-editorial-tour">
 
-      <section className="at-hero">
-        <div className="at-hero-image">
-          <img src={images.hero} alt="Road cycling through the landscapes of Morocco" />
-        </div>
-        <div className="at-hero-shade" />
-        <div className="at-hero-content">
-          <span className="at-eyebrow">MOROCCO · ATLAS MOUNTAINS · SAHARA · 8 DAYS</span>
-          <h1>Atlas to Sahara Road Cycling Expedition</h1>
-          <p className="at-hero-description">
-            Journey from the mountain landscapes of
-            the Atlas towards the Sahara region.
-            Discover Morocco by road bike on an
-            eight-day expedition through changing
-            scenery, valleys and traditional villages.
-          </p>
-          <div className="at-hero-actions">
-            <a className="at-button" href="/contact">Plan Your 8-Day Expedition <span>→</span></a>
-            <a className="at-hero-back" href="/cycling-trips">Explore All Cycling Tours</a>
-          </div>
-          <div className="at-hero-bottom">
-            <div><strong>08 DAYS</strong><span>Road cycling</span></div>
-            <div><strong>ATLAS</strong><span>Mountain region</span></div>
-            <div><strong>SAHARA</strong><span>Desert region</span></div>
-            <div><strong>MOROCCO</strong><span>Expedition</span></div>
+      <section className="at-hero at-landscape-hero">
+        <figure className="at-landscape-photo">
+          <img src={images.hero} alt="Gravel cyclists travelling through Morocco’s Atlas and desert landscapes" fetchPriority="high" />
+        </figure>
+        <div className="at-hero-shade" aria-hidden="true" />
+        <div className="at-container at-landscape-layout">
+          <div className="at-landscape-copy">
+            <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
+            <span className="at-eyebrow">PRIVATE ROAD CYCLING · ATLAS TO SAHARA · MOROCCO</span>
+            <h1>Atlas to Sahara Road Cycling Expedition</h1>
+            <p className="at-landscape-lead">Eight days from Marrakesh through the High Atlas, kasbah country and the Sahara gateway.</p>
+            <p className="at-hero-description">
+              Ride from the Atlas Mountains towards the Sahara on a private road cycling
+              expedition through Ait Benhaddou, Skoura, Dades, N’Kob, the desert camp
+              and Ouarzazate with local support.
+            </p>
+            <div className="at-hero-actions">
+              <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
+              <a className="at-hero-itinerary" href="#itinerary">Tour details</a>
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="at-fact-strip">
-        <div className="at-container at-fact-strip-inner">
-          <div className="at-fact"><span>Duration</span><strong>8 Days</strong></div>
-          <div className="at-fact"><span>Journey</span><strong>Atlas to Sahara</strong></div>
-          <div className="at-fact"><span>Experience</span><strong>Morocco Expedition</strong></div>
-          <div className="at-fact"><span>Tour style</span><strong>Road Cycling</strong></div>
+      <section className="at-trip-summary" aria-label="Tour summary">
+        <div className="at-trip-duration" aria-label="8 Days">
+          <strong>8</strong><span>Days</span>
+        </div>
+        <div className="at-trip-summary-copy">
+          <h2>Atlas to Sahara Road Cycling Expedition</h2>
+          <div className="at-trip-proof"><span>High Atlas to the Sahara region</span>
+              <span>Road cycling on mountain and desert roads</span>
+              <span>Private eight-day road cycling expedition</span></div>
+        </div>
+        <div className="at-trip-actions">
+          <span className="at-trip-save" aria-hidden="true">♡</span>
+          <a className="at-trip-action" href="#itinerary">Customise Trip</a>
+          <a className="at-trip-action at-trip-action-primary" href="#overview-form">Reserve Now <span aria-hidden="true">→</span></a>
         </div>
       </section>
 
-      <nav className="at-subnav">
-        <div className="at-container at-subnav-inner">
-          <a href="#overview">Overview</a>
-          <a href="#highlights">Highlights</a>
-          <a href="#route">Route &amp; Terrain</a>
-          <a href="#itinerary">Itinerary</a>
-          <a href="#included">Included</a>
-          <a href="#preparation">Preparation</a>
-          <a href="#faqs">FAQs</a>
-        </div>
-      </nav>
+      <div className="at-container at-tour-body">
+        <div className="at-tour-detail">
 
-      <section className="at-section" id="overview">
-        <div className="at-container at-overview-grid">
-          <div className="at-overview-image">
-            <img src={images.overview} alt="Atlas Mountains cycling expedition in Morocco" />
+          <section className="at-section at-summary-section at-overview-v2" id="overview">
+        <div className="at-container at-overview-v2-grid">
+          <div className="at-overview-v2-main">
+            <section className="at-tour-information-card" aria-labelledby="tour-information-heading">
+              <h2 id="tour-information-heading">Tour Information</h2>
+              <div className="at-tour-information-grid"><div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">⌖</span>
+                <div><span>Destination</span><strong>High Atlas to the Sahara region</strong></div>
+              </div>
+              <div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">◷</span>
+                <div><span>Duration</span><strong>8 days / 7 nights</strong></div>
+              </div>
+              <div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">△</span>
+                <div><span>Difficulty</span><strong>Moderate to challenging – route dependent</strong></div>
+              </div>
+              <div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">◇</span>
+                <div><span>Tour Type</span><strong>Private eight-day road cycling expedition</strong></div>
+              </div></div>
+            </section>
+            <section className="at-tour-highlights-card" aria-labelledby="tour-highlights-heading">
+              <h2 id="tour-highlights-heading">Tour Highlights</h2>
+              <ul>{highlights.map((item, index) => (
+                <li key={index}>
+                  <span className="at-tour-highlight-check" aria-hidden="true">✓</span>
+                  <span>{item.title ? <><strong>{item.title}</strong>{item.text ? <> — {item.text}</> : null}</> : item.text || item}</span>
+                </li>
+              ))}</ul>
+            </section>
+            <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
+                    This eight-day road cycling journey connects Marrakesh with Ait Benhaddou,
+                    Skoura, Dades, N’Kob, the Sahara and Ouarzazate.
+                  </p>
+<p className="at-copy">
+                    Follow winding mountain roads, rural valley routes and desert-edge lanes
+                    with a local team managing support, water, luggage and transfers. Each
+                    stage reveals a different landscape, from high passes to desert horizons.
+                  </p>
+<p className="at-copy">
+                    The itinerary includes approximately 632 km of riding and 8,000 m of
+                    elevation gain across seven riding stages plus a departure day.
+                  </p>
+<p className="at-copy">
+                    Begin in Marrakesh, cross the High Atlas and continue through Ait Benhaddou,
+                    Skoura, Dades, N’Kob and the Sahara before returning via Ouarzazate.
+                  </p>
+<p className="at-copy">
+                    Share your cycling experience, preferred pace and equipment needs.
+                    Your confirmed plan sets out the daily routes, accommodation, meals,
+                    desert-camp arrangements, transfers and support services for your group.
+                  </p></div>
           </div>
-          <div className="at-overview-content">
-            <span className="at-eyebrow">AN EIGHT-DAY MOROCCAN EXPEDITION</span>
-            <h2 className="at-heading">From the Atlas Mountains Towards the Sahara</h2>
-            <p className="at-copy">
-              The Atlas to Sahara Road Cycling
-              Expedition is an eight-day journey
-              through some of Morocco's changing
-              landscapes. Starting in the Atlas
-              region, the expedition travels towards
-              the southern landscapes and the
-              Sahara region.
-            </p>
-            <p className="at-copy">
-              Discover mountain roads, rural valleys,
-              traditional Amazigh villages and the
-              changing scenery of southern Morocco.
-              Each stage offers a different perspective
-              on the country's landscapes and
-              cycling environment.
-            </p>
-            <p className="at-copy">
-              The precise starting point, daily routes,
-              distances, elevation gain, overnight
-              locations and transfer arrangements
-              will be confirmed according to your
-              selected programme and cycling level.
-            </p>
-            <a className="at-text-link" href="#itinerary">Discover the eight-day expedition →</a>
-          </div>
-        </div>
-      </section>
-
-      <section className="at-section" style={{ paddingTop: 0 }}>
-        <div className="at-container at-overview-grid">
-          <div>
-            <span className="at-eyebrow">YOUR PRIVATE ROAD CYCLING EXPERIENCE</span>
-            <h2 className="at-heading">Eight Days Across Morocco's Changing Landscapes</h2>
-            <p className="at-copy">
-              This expedition is designed for riders
-              who want to experience Morocco through
-              a longer road cycling journey. From
-              mountain scenery to the drier landscapes
-              of the south, the route offers a varied
-              cycling experience.
-            </p>
-            <p className="at-copy">
-              The programme can be discussed around
-              your cycling background, preferred pace
-              and travel arrangements. The selected
-              route will determine the daily distance,
-              climbing and overall difficulty.
-            </p>
-          </div>
-          <aside className="at-booking-card">
-            <span className="at-eyebrow">TRIP AT A GLANCE</span>
-            <h3>Atlas to Sahara Road Cycling Expedition</h3>
-            <p>An eight-day road cycling journey from the Atlas region towards the Sahara.</p>
-            <ul className="at-booking-list">
-              <li><span>Duration</span><strong>8 days</strong></li>
-              <li><span>Journey</span><strong>Atlas to Sahara region</strong></li>
-              <li><span>Tour format</span><strong>Private cycling expedition</strong></li>
-              <li><span>Route style</span><strong>Road cycling</strong></li>
-              <li><span>Experience</span><strong>Mountains, valleys and desert region</strong></li>
-            </ul>
-            <a className="at-button" href="/contact">Enquire About This Expedition <span>→</span></a>
+          <aside className="at-overview-form" id="overview-form" aria-label="Tour enquiry form">
+            <div className="at-overview-form-intro">
+              <span className="at-overview-form-intro-icon" aria-hidden="true">▣</span>
+              <div><strong>Plan your trip around your dates</strong><p>Tell us your dates, group size and riding preferences. We’ll reply with availability and next steps.</p></div>
+            </div>
+            <ContactEnquiryForm tourName={"Atlas to Sahara Road Cycling Expedition"} destination={"High Atlas to the Sahara region"} cyclingType={"Road Cycling"} />
           </aside>
         </div>
       </section>
 
-      <section className="at-section at-highlight-section" id="highlights">
-        <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">THE EXPERIENCE</span>
-              <h2 className="at-heading">Highlights of the Atlas to Sahara Expedition</h2>
-            </div>
-            <p>
-              Discover Morocco over eight days
-              of road cycling, from Atlas mountain
-              landscapes towards the southern
-              valleys and Sahara region.
-            </p>
-          </div>
-          <div className="at-highlight-grid">
-            {highlights.map((item) => (
-              <article className="at-highlight" key={item.number}>
-                <span className="at-highlight-number">{item.number}</span>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="at-section" id="route">
-        <div className="at-container at-terrain-grid">
-          <div className="at-terrain-image">
-            <img src={images.pass} alt="Road cycling landscape in Morocco" />
-          </div>
-          <div>
-            <span className="at-eyebrow">THE ROUTE &amp; TERRAIN</span>
-            <h2 className="at-heading">From Mountain Roads to the Sahara Region</h2>
-            <p className="at-copy">
-              The expedition connects the Atlas
-              region with the landscapes of southern
-              Morocco. The selected roads can
-              include mountain terrain, winding
-              climbs, open valleys and drier
-              desert-region landscapes.
-            </p>
-            <p className="at-copy">
-              The daily riding programme depends
-              on your experience, the selected roads
-              and local conditions. Route direction,
-              starting points and finishing
-              arrangements determine the total
-              distance and elevation gain.
-            </p>
-            <ul className="at-terrain-points">
-              <li><span>01</span>Road cycling through the Atlas region</li>
-              <li><span>02</span>Mountain roads and changing landscapes</li>
-              <li><span>03</span>Southern valleys and rural communities</li>
-              <li><span>04</span>Roads in the Sahara region – not sand dunes</li>
-            </ul>
-          </div>
-        </div>
-      </section>
 
-      <section className="at-section at-facts-section">
-        <div className="at-container at-facts-layout">
-          <div>
-            <span className="at-eyebrow">PLAN YOUR EXPEDITION</span>
-            <h2 className="at-heading">Tour Information</h2>
-            <p className="at-copy">
-              Review the main details of this
-              eight-day road cycling journey.
-              Daily distances, elevation,
-              starting and finishing points,
-              accommodation, road conditions
-              and transfer arrangements should
-              be confirmed in your trip proposal.
-            </p>
-          </div>
-          <div className="at-facts-table">
-            {facts.map(([label, value]) => (
-              <div className="at-facts-row" key={label}>
-                <span>{label}</span>
-                <strong>{value}</strong>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="at-culture">
-        <div className="at-culture-image">
-          <img src={images.village} alt="Traditional Amazigh village in Morocco" />
-        </div>
-        <div className="at-culture-content">
-          <span className="at-eyebrow">BEYOND THE RIDE</span>
-          <h2 className="at-heading">Discover the Landscapes and Culture of Southern Morocco</h2>
-          <p className="at-copy">
-            This expedition is about more than
-            the kilometres on the road. Along
-            the selected route, discover the
-            changing landscapes, traditional
-            settlements and rural character
-            of Morocco's mountain and southern regions.
-          </p>
-          <div className="at-culture-grid">
-            {beyondTrail.map((item) => (
-              <div className="at-culture-item" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="at-section">
-        <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">EIGHT DAYS ON THE ROAD</span>
-              <h2 className="at-heading">Explore the Landscapes of the Atlas and Sahara</h2>
-            </div>
-            <p>
-              From mountain scenery and rural
-              valleys to the changing landscapes
-              of southern Morocco, experience
-              the country by road bike.
-            </p>
-          </div>
-          <div className="at-gallery-grid">
-            <div className="at-gallery-item"><img src={images.mountains} alt="Atlas Mountains road cycling scenery" /></div>
-            <div className="at-gallery-item"><img src={images.pass} alt="Mountain road in Morocco" /></div>
-            <div className="at-gallery-item"><img src={images.village} alt="Traditional village in Morocco" /></div>
-            <div className="at-gallery-item"><img src={images.valley} alt="Southern Morocco valley landscape" /></div>
-            <div className="at-gallery-item"><img src={images.cycling} alt="Road cycling in Morocco" /></div>
-          </div>
-        </div>
-      </section>
+
+
+
+
+
 
       <section className="at-section at-itinerary-section" id="itinerary">
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">EIGHT DAYS ACROSS MOROCCO</span>
+              <span className="at-eyebrow">EIGHT DAYS IN MOROCCO</span>
               <h2 className="at-heading">Atlas to Sahara Road Cycling Itinerary</h2>
             </div>
             <p>
-              Eight days connecting the Atlas
-              region with the Sahara. The precise
-              daily routes, distances, elevation,
-              overnight arrangements and transfers
-              are confirmed during trip planning.
+              Eight days connecting Marrakesh,
+              Ait Benhaddou, Skoura, Dades, N’Kob,
+              the Sahara and Ouarzazate.
             </p>
           </div>
           <p className="at-itinerary-intro">
-            This itinerary outlines the proposed
-            structure of the eight-day expedition.
-            Exact route selection, daily distance,
-            elevation gain, meeting point,
-            accommodation, road conditions and
-            transfer arrangements depend on
-            the final programme agreed with your group.
+            The itinerary below gives the planned route, approximate riding distance and elevation
+            gain for each day. The seven riding stages total approximately 632 km with 8,000 m
+            of elevation gain, including the Tizi n’Tichka crossing and the desert approach.
           </p>
-          <div className="at-itinerary-list">
-            {itinerary.map((day) => (
-              <article className="at-day" key={day.day}>
-                <div className="at-day-image">
-                  <img src={day.image} alt={day.title} loading="lazy" />
-                </div>
-                <div className="at-day-content">
-                  <span className="at-day-number">{day.day}</span>
-                  <h3>{day.title}</h3>
-                  <div className="at-day-location">{day.location}</div>
-                  <p>{day.text}</p>
-                  <div className="at-day-meta">
-                    <span>Distance: {day.distance}</span>
-                    <span>{day.riding}</span>
-                  </div>
-                  <ul>
-                    {day.details.map((detail) => (
-                      <li key={detail}>{detail}</li>
-                    ))}
-                  </ul>
-                </div>
-              </article>
-            ))}
+          <div className="at-itinerary-table-head"><span>Day</span><span>Stage &amp; Highlights</span></div>
+          <div className="at-programme">
+            <nav className="at-programme-nav" aria-label="Itinerary stages">
+              <ol>
+                {itinerary.map((day) => (
+                  <li key={day.day}>
+                    <a href={`#itinerary-day-${day.day}`}>Day {day.day}</a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+            <div className="at-itinerary-list">
+              {itinerary.map((day) => (
+                <article className="at-day" id={`itinerary-day-${day.day}`} key={day.day}>
+                  <details className="at-stage" open>
+                    <summary>
+                      <span className="at-stage-index">Day {day.day}</span>
+                      <span className="at-stage-heading">
+                        <span className="at-stage-title">{day.title}</span>
+                        <span className="at-stage-location">{day.location}</span>
+                      </span>
+                      <span className="at-stage-toggle" aria-hidden="true" />
+                      <span className="at-stage-route-note">{day.riding}</span>
+                    </summary>
+                    <div className="at-day-content">
+                      <dl className="at-day-stats">
+                        <div><dt>Ride distance</dt><dd>{day.distance}</dd></div>
+                        <div><dt>Elevation gain</dt><dd>{day.elevation}</dd></div>
+                      </dl>
+                      <p>{day.text}</p>
+                      <div className="at-day-image"><img src={day.image} alt={day.title} loading="lazy" /></div>
+                      <h4 className="at-day-agenda">What to expect</h4>
+                      <ul>{day.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
+                    </div>
+                  </details>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
+      </section>
+
+      <section className="at-section at-elevation-profile" id="elevation-profile" aria-labelledby="elevation-profile-heading">
+        <div className="at-elevation-heading-wrap">
+          <h2 id="elevation-profile-heading">Elevation Profile</h2>
+          <p className="at-elevation-lead">Indicative day-by-day elevation chart generated from tour metrics. Hover over a point to see the day's ascent and distance.</p>
+        </div>
+        <div className="at-container"><div className="at-elevation-panel">
+          {(() => {
+            const numberFrom = (value) => {
+              const text = String(value || "");
+              const matches = [...text.matchAll(/[\d,.]+/g)].map((item) => Number(item[0].replace(/,/g, "")));
+              if (!matches.length) return null;
+              return matches.length > 1 && /\d\s*[-–—]\s*\d/.test(text) ? (matches[0] + matches[1]) / 2 : matches[0];
+            };
+            const stages = itinerary.map((day) => {
+              const routeDay = day as { day: string | number; title: string; distance?: string; elevation?: string; elevationGain?: string; ascent?: string };
+              return {
+                day: String(routeDay.day),
+                title: routeDay.title,
+                distance: numberFrom(routeDay.distance),
+                ascent: numberFrom(routeDay.elevation || routeDay.elevationGain || routeDay.ascent),
+              };
+            });
+            const climbStages = stages.filter((stage) => stage.ascent !== null);
+            const distanceStages = stages.filter((stage) => stage.distance !== null);
+            const totalDistance = distanceStages.reduce((sum, stage) => sum + stage.distance, 0);
+            const totalAscent = climbStages.reduce((sum, stage) => sum + stage.ascent, 0);
+            const highestClimb = climbStages.length ? Math.max(...climbStages.map((stage) => stage.ascent)) : null;
+            const lowestClimb = climbStages.length ? Math.min(...climbStages.map((stage) => stage.ascent)) : null;
+            let coveredDistance = 0;
+            const points = stages.map((stage, index) => {
+              coveredDistance += stage.distance || 0;
+              const x = totalDistance ? 80 + (coveredDistance / totalDistance) * 900 : 80 + (index / Math.max(stages.length - 1, 1)) * 900;
+              const y = stage.ascent === null ? 240 : 245 - (stage.ascent / (highestClimb || 1)) * 190;
+              return { ...stage, x: Math.min(980, x), y, index };
+            });
+            const plottedPoints = points.filter((point) => point.ascent !== null);
+            const profileCoordinates = plottedPoints.map((point) => String(point.x) + "," + String(point.y)).join(" ");
+            const areaCoordinates = "80,260 " + profileCoordinates + " 980,260";
+            const chart = climbStages.length > 1 ? (
+              <svg className="at-elevation-chart" viewBox="0 0 1000 300" role="img" aria-label="Indicative daily elevation gain over the tour distance">
+                {[50, 120, 190, 260].map((y) => <line key={"h" + y} x1="80" y1={y} x2="980" y2={y} />)}
+                {[260, 440, 620, 800].map((x) => <line key={"v" + x} className="at-elevation-vertical-grid" x1={x} y1="30" x2={x} y2="260" />)}
+                <polygon className="at-elevation-area" points={areaCoordinates} />
+                <polyline points={profileCoordinates} />
+                {plottedPoints.map((point) => <circle key={point.day} cx={point.x} cy={point.y} r="5"><title>{"Day " + point.day + ": " + point.ascent + " m ascent" + (point.distance ? ", " + point.distance + " km" : "")}</title></circle>)}
+                <text x="0" y="55">{highestClimb ? Math.round(highestClimb) + " m" : ""}</text>
+                <text x="0" y="125">{highestClimb ? Math.round(highestClimb * .66) + " m" : ""}</text>
+                <text x="0" y="195">{highestClimb ? Math.round(highestClimb * .33) + " m" : ""}</text>
+                <text x="0" y="265">0 m</text>
+                {[0, 1, 2, 3, 4, 5].map((tick) => <text key={tick} x={80 + tick * 180} y="292" textAnchor="middle">{totalDistance ? Math.round(totalDistance * tick / 5) + " km" : "Day " + Math.round(stages.length * tick / 5)}</text>)}
+              </svg>
+            ) : <p className="at-elevation-note">The itinerary does not yet include enough day-by-day elevation figures to draw a meaningful profile. Confirm route measurements with the final GPX track.</p>;
+            return <>
+              <div className="at-elevation-metrics">
+                <div className="at-elevation-metric"><span>Total distance</span><strong>{totalDistance ? "≈ " + Math.round(totalDistance) + " km" : "To be confirmed"}</strong></div>
+                <div className="at-elevation-metric"><span>Total ascent</span><strong>{climbStages.length ? "≈ " + Math.round(totalAscent) + " m" : "To be confirmed"}</strong></div>
+                <div className="at-elevation-metric"><span>Highest daily gain</span><strong>{highestClimb !== null ? "≈ " + Math.round(highestClimb) + " m" : "To be confirmed"}</strong></div>
+                <div className="at-elevation-metric"><span>Lowest daily gain</span><strong>{lowestClimb !== null ? "≈ " + Math.round(lowestClimb) + " m" : "To be confirmed"}</strong></div>
+              </div>
+              {chart}
+              <p className="at-elevation-note">The line represents approximate daily climbing, not surveyed altitude. Figures are indicative where the itinerary uses estimates or ranges; check the final route file for exact measurements.</p>
+            </>;
+          })()}
+        </div></div>
       </section>
 
       <section className="at-section" id="included">
@@ -875,14 +333,13 @@ export default function AtlasToSaharaRoadCyclingExpeditionPage() {
           <div className="at-section-head">
             <div>
               <span className="at-eyebrow">YOUR TRIP ARRANGEMENTS</span>
-              <h2 className="at-heading">What Is Included in Your Expedition?</h2>
+              <h2 className="at-heading">What Is Included in Your Atlas to Sahara Road Expedition?</h2>
             </div>
             <p>
-              Final inclusions are confirmed in
-              your booking proposal. Check your
-              personalised itinerary for services,
-              accommodation, transport and
-              support included in your experience.
+              Final inclusions are confirmed in your
+              booking proposal. Review the services
+              listed below and check your personalised
+              itinerary before confirming your trip.
             </p>
           </div>
           <div className="at-inclusions-grid">
@@ -904,68 +361,30 @@ export default function AtlasToSaharaRoadCyclingExpeditionPage() {
             </div>
           </div>
         </div>
+
+
+
       </section>
 
-      <section className="at-section at-prep-section" id="preparation">
+
+
+
+
+
+
+      <section className="at-section at-packing-section" id="packing-list" aria-labelledby="packing-list-heading">
         <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">BEFORE YOU RIDE</span>
-              <h2 className="at-heading">Preparing for Your Atlas to Sahara Expedition</h2>
-            </div>
-            <p>
-              Prepare your bicycle, fitness
-              and equipment for eight days
-              of road cycling through the
-              changing landscapes of Morocco.
-            </p>
-          </div>
-          <div className="at-prep-grid">
-            {preparation.map((item) => (
-              <article className="at-prep-card" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="at-section">
-        <div className="at-container at-difficulty-grid">
-          <div className="at-difficulty-image">
-            <img src={images.cycling} alt="Road cycling through the landscapes of Morocco" loading="lazy" />
-          </div>
-          <div>
-            <span className="at-eyebrow">RIDE AT YOUR LEVEL</span>
-            <h2 className="at-heading">Difficulty and Cycling Experience</h2>
-            <p className="at-copy">
-              An eight-day road cycling expedition
-              requires suitable fitness and the
-              ability to manage consecutive days
-              on the bicycle. The selected route
-              may include mountain climbs,
-              long riding stages and changing
-              weather conditions.
-            </p>
-            <p className="at-copy">
-              Previous road cycling experience
-              is recommended. Tell us about
-              the distances you normally ride,
-              your climbing experience and
-              your preferred pace so we can
-              discuss suitable arrangements
-              for your expedition.
-            </p>
-            <div className="at-difficulty-note">
-              <strong>Important:</strong> Final difficulty,
-              daily riding distance, elevation gain,
-              road conditions and overnight arrangements
-              must be checked against the actual
-              itinerary before booking. This page
-              does not promise fixed mileage or
-              elevation figures.
-            </div>
+          <div className="at-packing-card">
+            <h2 id="packing-list-heading"><span aria-hidden="true">♧ </span>Packing List</h2>
+            <ul className="at-packing-list">
+              <li>Cycling kit suited to the trip length and expected weather</li>
+              <li>Helmet, padded gloves and comfortable cycling shoes</li>
+              <li>Lightweight waterproof layer and warm layer for cool evenings</li>
+              <li>Sunglasses, sunscreen and any personal medication</li>
+              <li>Reusable water bottles or a hydration pack</li>
+              <li>Small day bag and personal essentials</li>
+            </ul>
+            <p className="at-packing-note">Ask us about bike rental, e-bike charging and specialist equipment for your chosen route.</p>
           </div>
         </div>
       </section>
@@ -976,11 +395,10 @@ export default function AtlasToSaharaRoadCyclingExpeditionPage() {
             <span className="at-eyebrow">GOOD TO KNOW</span>
             <h2 className="at-heading">Frequently Asked Questions</h2>
             <p className="at-copy">
-              Find answers to common questions
-              about the Atlas to Sahara Road
-              Cycling Expedition. Contact our
-              team if you need more details
-              before planning your journey.
+              Find answers to common questions about
+              the Atlas to Sahara Road Cycling Expedition. Contact
+              our team if you need more details before
+              planning your journey.
             </p>
             <a className="at-text-link" href="/contact">Ask Us a Question →</a>
           </div>
@@ -995,45 +413,57 @@ export default function AtlasToSaharaRoadCyclingExpeditionPage() {
         </div>
       </section>
 
-      <section className="at-final-cta">
-        <div className="at-final-image">
-          <img src={images.final} alt="Road cycling landscapes in Morocco" />
-        </div>
-        <div className="at-final-shade" />
-        <div className="at-final-content">
-          <span className="at-eyebrow">YOUR MOROCCAN CYCLING EXPEDITION STARTS HERE</span>
-          <h2>Ready to Ride from the Atlas Towards the Sahara?</h2>
-          <p>
-            Tell us your preferred dates,
-            group size, cycling experience
-            and bicycle requirements.
-            We can discuss the route,
-            daily distances, accommodation,
-            support and arrangements for
-            your eight-day expedition.
-          </p>
-          <a className="at-button" href="/contact">Plan Your Atlas to Sahara Expedition <span>→</span></a>
+      <section className="at-section at-rider-reviews" id="rider-testimonials" aria-labelledby="rider-testimonials-heading">
+        <div className="at-rider-reviews-inner">
+          <div className="at-rider-reviews-heading"><h2 id="rider-testimonials-heading">What our riders say</h2><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <div className="at-rider-review-grid"><article className="at-rider-review-card">
+              <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
+              <span className="at-rider-review-quote" aria-hidden="true">“</span>
+              <h3>Fun and beautiful!</h3>
+              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
+            </article>
+            <article className="at-rider-review-card">
+              <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
+              <span className="at-rider-review-quote" aria-hidden="true">“</span>
+              <h3>An authentic Atlas experience</h3>
+              <blockquote>A week-long guided mountain bike tour through the Atlas Mountains was described as a fantastic, authentic experience, with excellent organisation from arrival through to departure.</blockquote>
+              <p className="at-rider-review-author"><strong>catherine c</strong><span>· Apr 2026</span></p>
+            </article>
+            <article className="at-rider-review-card">
+              <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
+              <span className="at-rider-review-quote" aria-hidden="true">“</span>
+              <h3>A great ride in the mountains</h3>
+              <blockquote>The reviewer enjoyed a ride with Abdul and mentioned the mountain scenery and a stop along the route.</blockquote>
+              <p className="at-rider-review-author"><strong>Stuart H</strong><span>· Dec 2025</span></p>
+            </article></div>
+          <p className="at-rider-reviews-note">These are concise summaries of rider reviews on TripAdvisor. Read the original reviews and latest ratings on <a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor</a>.</p>
         </div>
       </section>
 
-      <section className="at-section at-enquiry-section" id="enquire">
-        <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">PLAN YOUR JOURNEY</span>
-              <h2 className="at-heading">
-                Enquire About the Atlas to Sahara Road Cycling Expedition
-              </h2>
-            </div>
-            <p>
-              Tell us your preferred dates, group size and riders' cycling experience so we can help plan your eight-day road cycling expedition.
-            </p>
-          </div>
-          <ContactEnquiryForm
-            tourName="Atlas to Sahara Road Cycling Expedition – 8 Days"
-            destination="Atlas Mountains and Sahara region"
-            cyclingType="Road Cycling"
-          />
+
+
+        </div>
+      </div>
+
+
+
+<section className="at-final-cta">
+        <div className="at-final-image">
+          <img src={images.final} alt="Atlas High Atlas village cycling landscape in Morocco" />
+        </div>
+        <div className="at-final-shade" />
+        <div className="at-final-content">
+          <span className="at-eyebrow">YOUR ATLAS TO SAHARA ROAD ADVENTURE STARTS HERE</span>
+          <h2>Ready to Ride from the Atlas to the Sahara?</h2>
+          <p>
+            Tell us your preferred dates, group size,
+            cycling experience and bicycle requirements.
+            We can organise this eight-day road cycling
+            adventure around your group, riding level and
+            preferred equipment.
+          </p>
+          <a className="at-button" href="/contact">Plan Your Atlas to Sahara Expedition <span>→</span></a>
         </div>
       </section>
 
@@ -1041,31 +471,95 @@ export default function AtlasToSaharaRoadCyclingExpeditionPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">EXPLORE MORE</span>
-              <h2 className="at-heading">More Road Cycling Adventures in Morocco</h2>
+              <h2 className="at-heading">More Cycling Adventures in Morocco</h2>
             </div>
-            <p>
-              Discover more ways to experience
-              Morocco by road bike, from the
-              mountain roads of the High Atlas
-              to longer cycling journeys.
-            </p>
           </div>
-          <div className="at-related-grid">
-            {relatedTours.map((tour) => (
-              <article className="at-related-card" key={tour.title}>
-                <div className="at-related-image">
-                  <img src={tour.image} alt={tour.title} loading="lazy" />
+          <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
+        {relatedTours.map((tour) => (
+          <article className="cycling-home__tour-card" key={tour.title}>
+            <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
+              <img src={tour.image} alt={tour.title} loading="lazy" />
+              <span className="cycling-home__tour-badge">{tour.category}</span>
+              <span className="cycling-home__tour-local">Local Guides</span>
+            </a>
+            <div className="cycling-home__tour-content">
+              <h3><a href={tour.href}>{tour.title}</a></h3>
+              <p>{tour.text}</p>
+              <div className="cycling-home__tour-included">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 10 3.2 3.2L15 6.8" /></svg>
+                <span>Guided Cycling Experience</span>
+              </div>
+              <div className="cycling-home__tour-bottom">
+                <div className="cycling-home__tour-info">
+                  <span className="cycling-home__tour-info-label">TOUR TYPE</span>
+                  <strong>{tour.category}</strong>
+                  <span className="cycling-home__tour-info-duration">Ask us about dates and duration</span>
                 </div>
-                <div className="at-related-content">
-                  <span className="at-eyebrow">{tour.category}</span>
-                  <h3>{tour.title}</h3>
-                  <p>{tour.text}</p>
-                  <a href={tour.href}>Discover This Tour →</a>
+                <div className="cycling-home__tour-actions">
+                  <a className="cycling-home__tour-contact" href="/contact" aria-label={`Contact us about ${tour.title}`}>
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" /><path d="M9 9.2c.5 2 1.8 3.3 3.8 4" /></svg>
+                  </a>
+                  <a className="cycling-home__tour-view" href={tour.href}><span>View Tour</span><span className="cycling-home__tour-arrow" aria-hidden="true">→</span></a>
                 </div>
-              </article>
-            ))}
-          </div>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+        </div>
+      </section>
+
+      <a className="at-button at-floating-enquiry" href="https://wa.me/212707222426?text=Hello%20Mountain%20Bike%20Morocco!%20I%20would%20like%20to%20check%20availability%20for%20the%20atlas%20to%20sahara%20road%20cycling%20expedition%208%20day%20tour." target="_blank" rel="noopener noreferrer" aria-label="Check availability for this tour on WhatsApp"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 11.7a8.3 8.3 0 0 1-12.3 7.2L3.5 20l1.1-4.2A8.3 8.3 0 1 1 20.2 11.7Z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><path d="M8.3 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.6 1.4-.4.4-1 .6-1.7.5-.9-.1-2-.6-3.3-1.7-1.1-.9-1.8-2-2.2-3-.4-1.1-.1-2 .3-2.8Z" fill="currentColor"/></svg><span>Check availability on WhatsApp</span></a>
+
+      <div id="enquiry" className="at-enquiry-section at-enquiry-popover" popover="auto" role="dialog" aria-label="Tour enquiry">
+        <div className="at-enquiry-toolbar">
+          <button type="button" popoverTarget="enquiry" popoverTargetAction="hide">Close <span aria-hidden="true">×</span></button>
+        </div>
+        <ContactEnquiryForm
+          tourName="Atlas to Sahara Road Cycling Expedition – 8 Days"
+          destination="High Atlas, Ait Benhaddou, Dades, Sahara and Ouarzazate, Morocco"
+          cyclingType="Road Cycling"
+        />
+      </div>
+
+      <section className="at-section at-available-departures" id="available-departures" aria-labelledby="available-departures-heading">
+        <div className="at-container at-available-departures-heading">
+          <h2 id="available-departures-heading">Available Departures</h2>
+          <a href="#overview-form">Ask about other dates <span aria-hidden="true">↗</span></a>
+        </div>
+        <div className="at-container at-available-departures-inner">
+          <span className="at-available-departures-icon" aria-hidden="true">▦</span>
+          <h3>Private Departures Available Year-Round</h3>
+          <p>This tour can be arranged as a private departure on dates that suit your group. Share your preferred travel window and we’ll confirm availability and the best schedule for your ride.</p>
+          <a className="at-available-departures-link" href="#overview-form">Request Custom Dates <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section className="at-section at-private-bike-offer" id="private-bike-tours" aria-labelledby="private-bike-offer-heading">
+        <div className="at-private-bike-offer-inner">
+          <h2 id="private-bike-offer-heading">Now Offering 100% Private Bike Tours</h2>
+          <p className="at-private-bike-offer-lead">Ride Morocco on a trip planned around your own group, dates and cycling style. Contact us to discuss a private mountain bike, e-bike, gravel or road cycling experience.</p>
+          <div className="at-private-bike-benefits"><article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">⌁</span>
+              <strong>Personalised itineraries</strong><p>Discuss the terrain, distance and pace that suit your group.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">♙</span>
+              <strong>Dedicated guide and support</strong><p>Ask about local guide and on-route support for your itinerary.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">▦</span>
+              <strong>Flexible schedule</strong><p>Choose preferred dates and talk through the daily programme.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">♡</span>
+              <strong>Privacy and comfort</strong><p>Ride with your own family, friends or cycling group.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">⚙</span>
+              <strong>Bike and equipment planning</strong><p>Confirm bicycle type, sizing and equipment before travel.</p>
+            </article></div>
+          <a className="at-private-bike-offer-link" href="#overview-form">Plan a private bike tour <span aria-hidden="true">→</span></a>
         </div>
       </section>
 
@@ -1084,9 +578,8 @@ export default function AtlasToSaharaRoadCyclingExpeditionPage() {
             <div className="at-footer-links">
               <a href="/cycling-trips">All Cycling Tours</a>
               <a href="/cycling-trips/mtb">Mountain Bike Tours</a>
-              <a href="/cycling-trips/e-mtb">E-MTB Tours</a>
-              <a href="/cycling-trips/gravel">Gravel Cycling</a>
-              <a href="/cycling-trips/road">Road Cycling</a>
+              <a href="/cycling-trips/e-mtb">Cycling Tours</a>
+              <a href="/cycling-trips/e-mtb">Guided Cycling</a>
             </div>
           </div>
           <div>
@@ -1094,6 +587,7 @@ export default function AtlasToSaharaRoadCyclingExpeditionPage() {
             <div className="at-footer-links">
               <a href="/destinations">All Destinations</a>
               <a href="/destinations/atlas-mountains">Atlas Mountains</a>
+              <a href="/destinations/imlil">Imlil</a>
               <a href="/destinations/marrakech">Marrakech</a>
             </div>
           </div>
@@ -1112,6 +606,8 @@ export default function AtlasToSaharaRoadCyclingExpeditionPage() {
           <span>Ride the Atlas. Feel the Freedom.</span>
         </div>
       </footer>
+    
+      <a className="at-button at-floating-enquiry" href="https://wa.me/212707222426?text=Hello%20Mountain%20Bike%20Morocco%21%20I%20would%20like%20to%20check%20availability%20for%20the%20atlas%20to%20sahara%20road%20cycling%20expedition%208%20day%20tour." target="_blank" rel="noopener noreferrer" aria-label="Check availability for this tour on WhatsApp"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 11.7a8.3 8.3 0 0 1-12.3 7.2L3.5 20l1.1-4.2A8.3 8.3 0 1 1 20.2 11.7Z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><path d="M8.3 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.6 1.4-.4.4-1 .6-1.7.5-.9-.1-2-.6-3.3-1.7-1.1-.9-1.8-2-2.2-3-.4-1.1-.1-2 .3-2.8Z" fill="currentColor"/></svg><span>Check availability on WhatsApp</span></a>
     </main>
   );
 }

@@ -163,10 +163,76 @@ const faqs = [
   },
 ];
 
+function LuxuryMtbTourCard({ tour }: { tour: (typeof tours)[number] }) {
+  const href = tour.href;
+  const enquiryHref = {
+    pathname: "/contact",
+    query: { tour: tour.title, request: "booking" },
+  };
+  return (
+    <article className="luxury-mtb-guide-page__card">
+      <Link href={href} className="luxury-mtb-guide-page__card-image">
+        <img src={tour.image} alt={tour.title} loading="lazy" />
+
+        <span className="luxury-mtb-guide-page__card-badge">
+          {tour.label}
+        </span>
+      </Link>
+
+      <div className="luxury-mtb-guide-page__card-content">
+        <h3>
+          <Link href={href}>{tour.title}</Link>
+        </h3>
+
+        <p>{tour.description}</p>
+
+        <div className="luxury-mtb-guide-page__card-included">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="m5 10 3.2 3.2L15 6.8" />
+          </svg>
+          <span>Luxury MTB · {tour.destination}</span>
+        </div>
+
+        <div className="luxury-mtb-guide-page__card-bottom">
+          <div className="luxury-mtb-guide-page__card-info">
+            <span className="luxury-mtb-guide-page__card-info-label">
+              LOCATION
+            </span>
+            <strong>{tour.destination}</strong>
+            {tour.duration && (
+              <span className="luxury-mtb-guide-page__card-info-duration">{tour.duration}</span>
+            )}
+          </div>
+
+          <div className="luxury-mtb-guide-page__card-actions">
+            <Link
+              className="luxury-mtb-guide-page__card-contact"
+              href={enquiryHref}
+              aria-label={`Book ${tour.title}`}
+            >
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" />
+                <path d="M9 9.2c.5 2 1.8 3.3 3.8 4" />
+              </svg>
+            </Link>
+
+            <Link className="luxury-mtb-guide-page__card-view" href={href}>
+              <span>More Details</span>
+              <span className="luxury-mtb-guide-page__card-arrow" aria-hidden="true">
+                →
+              </span>
+            </Link>
+          </div>
+        </div>
+      </div>
+    </article>
+  );
+}
+
 export default function LuxuryMountainBikingTourPage() {
   return (
     <>
-      <main className="cycling-listing gravel-page">
+      <main className="cycling-listing gravel-page luxury-mtb-guide-page">
         <section className="cl-hero">
           <img
             className="cl-hero__image"
@@ -314,74 +380,9 @@ export default function LuxuryMountainBikingTourPage() {
               </p>
             </div>
 
-            <div className="cl-tour-grid">
+            <div className="luxury-mtb-guide-page__card-grid">
               {tours.map((tour) => (
-                <article className="home-tour-card" key={tour.number}>
-                  <Link
-                    className="home-tour-card__image"
-                    href={tour.href}
-                    aria-label={`More details about ${tour.title}`}
-                  >
-                    <img
-                      src={tour.image}
-                      alt={tour.title}
-                      loading="lazy"
-                    />
-                    <span className="home-tour-card__category">
-                      {tour.label}
-                    </span>
-                    <span className="home-tour-card__level">
-                      {tour.destination}
-                    </span>
-                  </Link>
-
-                  <div className="home-tour-card__body">
-                    <p className="home-tour-card__eyebrow">
-                      LUXURY MOUNTAIN BIKE · {tour.destination}
-                    </p>
-
-                    <h3 className="home-tour-card__title">
-                      <Link href={tour.href}>{tour.title}</Link>
-                    </h3>
-
-                    <p className="home-tour-card__description">
-                      {tour.description}
-                    </p>
-
-                    <div className="home-tour-card__meta">
-                      <span className="home-tour-card__meta-item">
-                        <span
-                          className="home-tour-card__meta-icon"
-                          aria-hidden="true"
-                        >
-                          ◷
-                        </span>
-                        {tour.duration}
-                      </span>
-                    </div>
-
-                    <div className="home-tour-card__actions">
-                      <Link
-                        className="home-tour-card__button"
-                        href={tour.href}
-                      >
-                        More Details
-                      </Link>
-                      <Link
-                        className="home-tour-card__link"
-                        href={{
-                          pathname: "/contact",
-                          query: {
-                            tour: tour.title,
-                            request: "booking",
-                          },
-                        }}
-                      >
-                        Enquire
-                      </Link>
-                    </div>
-                  </div>
-                </article>
+                <LuxuryMtbTourCard key={tour.number} tour={tour} />
               ))}
             </div>
 
@@ -491,56 +492,19 @@ export default function LuxuryMountainBikingTourPage() {
             </p>
           </div>
 
-          <div className="cl-region-grid">
-            {destinations.map((destination) => (
-              <article className="home-tour-card" key={destination.title}>
-                <Link
-                  className="home-tour-card__image"
-                  href={destination.href}
-                  aria-label={destination.title}
-                >
-                  <img
-                    src={destination.image}
-                    alt={destination.title}
-                    loading="lazy"
-                  />
-                  <span className="home-tour-card__category">
-                    LUXURY CYCLING DESTINATION
-                  </span>
-                  <span className="home-tour-card__level">
-                    {destination.title}
-                  </span>
+          <div className="luxury-mtb-guide-page__card-grid">
+            {destinations.map((region) => (
+              <article className="luxury-mtb-guide-page__card" key={region.title}>
+                <Link href={region.href} className="luxury-mtb-guide-page__card-image">
+                  <img src={region.image} alt={region.title} loading="lazy" />
+                  <span className="luxury-mtb-guide-page__region-badge">Luxury MTB destination</span>
                 </Link>
-
-                <div className="home-tour-card__body">
-                  <p className="home-tour-card__eyebrow">
-                    PRIVATE CYCLING · {destination.title}
-                  </p>
-
-                  <h3 className="home-tour-card__title">
-                    <Link href={destination.href}>
-                      {destination.title}
-                    </Link>
-                  </h3>
-
-                  <p className="home-tour-card__description">
-                    {destination.text}
-                  </p>
-
-                  <div className="home-tour-card__actions">
-                    <Link
-                      className="home-tour-card__button"
-                      href={destination.href}
-                    >
-                      Explore Region
-                    </Link>
-                    <Link
-                      className="home-tour-card__link"
-                      href={destination.href}
-                    >
-                      Discover
-                    </Link>
-                  </div>
+                <div className="luxury-mtb-guide-page__region-content">
+                  <h3><Link href={region.href}>{region.title}</Link></h3>
+                  <p>{region.text}</p>
+                  <Link className="luxury-mtb-guide-page__region-link" href={region.href}>
+                    Explore Region <span aria-hidden="true">↗</span>
+                  </Link>
                 </div>
               </article>
             ))}
@@ -681,74 +645,6 @@ export default function LuxuryMountainBikingTourPage() {
                 </p>
               </article>
             </div>
-          </div>
-        </section>
-
-        <section className="cl-planning cl-wrap">
-          <div className="cl-section-heading">
-            <div>
-              <p className="cl-eyebrow cl-eyebrow--dark">
-                PLAN YOUR LUXURY MTB HOLIDAY
-              </p>
-
-              <h2>
-                How to organise your private mountain biking experience.
-              </h2>
-            </div>
-
-            <p>
-              Start with your travel dates, group size and
-              preferred riding experience. You do not need
-              to have every detail decided before making
-              an enquiry. Sharing your expectations for
-              trails, accommodation and travel arrangements
-              helps establish the options for your journey
-              through Morocco.
-            </p>
-          </div>
-
-          <div className="cl-steps">
-            <article>
-              <span>STEP 01</span>
-
-              <h3>Tell us about your plans</h3>
-
-              <p>
-                Share your preferred dates, group size,
-                riding experience, fitness and the type
-                of mountain biking you enjoy. Include
-                your accommodation expectations and
-                any special interests for the trip.
-              </p>
-            </article>
-
-            <article>
-              <span>STEP 02</span>
-
-              <h3>Discuss your private itinerary</h3>
-
-              <p>
-                Explore suitable destinations, routes,
-                daily distances and trail difficulty.
-                Discuss accommodation options, transfers
-                and the balance between cycling and
-                discovering the region.
-              </p>
-            </article>
-
-            <article>
-              <span>STEP 03</span>
-
-              <h3>Review the arrangements</h3>
-
-              <p>
-                Go through the itinerary, accommodation,
-                transport and support arrangements before
-                confirming your journey. Check what is
-                included, what is not included and
-                the practical details for your trip.
-              </p>
-            </article>
           </div>
         </section>
 
@@ -898,6 +794,585 @@ export default function LuxuryMountainBikingTourPage() {
           <span>Morocco cycling adventures, thoughtfully planned.</span>
         </div>
       </footer>
+
+      <style>{`
+        .luxury-mtb-guide-page {
+          --luxury-mtb-guide-ink: #202a23;
+          --luxury-mtb-guide-muted: #525d54;
+          --luxury-mtb-guide-paper: #fbfaf6;
+          --luxury-mtb-guide-sand: #f2eee5;
+          --luxury-mtb-guide-green: #19392d;
+          --luxury-mtb-guide-gold: #e6bd79;
+          --luxury-mtb-guide-line: #e8e3d9;
+          --luxury-mtb-guide-display: var(--serif, Georgia, serif);
+          background: var(--luxury-mtb-guide-paper);
+          color: var(--luxury-mtb-guide-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .luxury-mtb-guide-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .luxury-mtb-guide-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .luxury-mtb-guide-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .luxury-mtb-guide-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .luxury-mtb-guide-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--luxury-mtb-guide-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .luxury-mtb-guide-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .luxury-mtb-guide-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .luxury-mtb-guide-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--luxury-mtb-guide-gold);
+        }
+
+        .luxury-mtb-guide-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .luxury-mtb-guide-page .cl-button--gold {
+          background: var(--luxury-mtb-guide-gold);
+          border-color: var(--luxury-mtb-guide-gold);
+          color: var(--luxury-mtb-guide-ink);
+        }
+
+        .luxury-mtb-guide-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--luxury-mtb-guide-ink);
+        }
+
+        .luxury-mtb-guide-page .cl-button--dark {
+          background: var(--luxury-mtb-guide-green);
+          color: #fff;
+        }
+
+        .luxury-mtb-guide-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--luxury-mtb-guide-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .luxury-mtb-guide-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .luxury-mtb-guide-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .luxury-mtb-guide-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--luxury-mtb-guide-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .luxury-mtb-guide-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--luxury-mtb-guide-line);
+        }
+
+        .luxury-mtb-guide-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--luxury-mtb-guide-sand);
+        }
+
+        .luxury-mtb-guide-page .cl-dark-band {
+          background: var(--luxury-mtb-guide-green);
+        }
+
+        .luxury-mtb-guide-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .luxury-mtb-guide-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .luxury-mtb-guide-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .luxury-mtb-guide-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .luxury-mtb-guide-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .luxury-mtb-guide-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .luxury-mtb-guide-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .luxury-mtb-guide-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .luxury-mtb-guide-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .luxury-mtb-guide-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .luxury-mtb-guide-page #luxury-mtb-tours {
+          scroll-margin-top: 96px;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-grid + .cl-section-heading {
+          margin-top: clamp(36px, 6vw, 80px);
+        }
+
+        /* TOUR CARDS */
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card:hover .luxury-mtb-guide-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--luxury-mtb-guide-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--luxury-mtb-guide-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--luxury-mtb-guide-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .luxury-mtb-guide-page .luxury-mtb-guide-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .luxury-mtb-guide-page :is(.luxury-mtb-guide-page__region-link, .luxury-mtb-guide-page__region-content h3 a):hover {
+          color: var(--luxury-mtb-guide-green);
+          text-decoration: underline;
+        }
+
+        .luxury-mtb-guide-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .luxury-mtb-guide-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .luxury-mtb-guide-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .luxury-mtb-guide-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .luxury-mtb-guide-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .luxury-mtb-guide-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .luxury-mtb-guide-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .luxury-mtb-guide-page :is(.luxury-mtb-guide-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .luxury-mtb-guide-page :is(.luxury-mtb-guide-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .luxury-mtb-guide-page .luxury-mtb-guide-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .luxury-mtb-guide-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .luxury-mtb-guide-page .cl-button,
+          .luxury-mtb-guide-page .luxury-mtb-guide-page__card:hover,
+          .luxury-mtb-guide-page .luxury-mtb-guide-page__card:hover .luxury-mtb-guide-page__card-image img,
+          .luxury-mtb-guide-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+      `}</style>
     </>
   );
 }

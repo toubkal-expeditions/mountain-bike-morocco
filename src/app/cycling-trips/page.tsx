@@ -128,6 +128,77 @@ const faqs = [
   },
 ];
 
+const cyclingRegions = [
+  {
+    href: "/destinations/atlas-mountains",
+    image: "/images/atlas-mountains-cycling-tour-morocco.jpg",
+    alt: "Cycling in the Atlas Mountains",
+    title: "Atlas Mountains",
+    description: "Mountain scenery, climbs, rural tracks and routes linking valleys and villages.",
+  },
+  {
+    href: "/destinations/marrakech",
+    image: "/images/Atlas-Mountains-Bike-trip-From-Marrakech.jpg",
+    alt: "Cycling route beginning near Marrakech",
+    title: "Marrakech & Foothills",
+    description: "A practical base for countryside rides, day trips and journeys towards the mountains.",
+  },
+  {
+    href: "/destinations/sahara-desert",
+    image: "/images/atlas-to-desert-biking-tour.jpg",
+    alt: "Open landscapes on a cycling route through southern Morocco",
+    title: "Southern Morocco",
+    description: "Open horizons and longer journeys that require careful planning for heat, water and transfers.",
+  },
+  {
+    href: "/destinations/atlantic-coast",
+    image: "/images/atlantic-coast-cycling-tour-morocco.jpg",
+    alt: "Cycling landscapes along Morocco's Atlantic coast",
+    title: "Atlantic Coast",
+    description: "Coastal countryside and open routes where wind, surfaces and season help shape the ride.",
+  },
+];
+
+function CyclingCategoryCard({ category }: { category: CyclingCategory }) {
+  return (
+    <article className="cycling-directory__card">
+      <Link href={category.href} className="cycling-directory__card-image">
+        <img src={category.image} alt={category.title} loading="lazy" />
+        <span className="cycling-directory__card-badge">{category.label}</span>
+        <span className="cycling-directory__card-local">Morocco</span>
+      </Link>
+      <div className="cycling-directory__card-content">
+        <h3><Link href={category.href}>{category.title}</Link></h3>
+        <p>{category.description}</p>
+        <div className="cycling-directory__card-included">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="m5 10 3.2 3.2L15 6.8" />
+          </svg>
+          <span>Cycling holidays in Morocco</span>
+        </div>
+        <div className="cycling-directory__card-bottom">
+          <div className="cycling-directory__card-actions">
+            <Link
+              className="cycling-directory__card-contact"
+              href={`/contact?request=cycling-tour-planning&category=${encodeURIComponent(category.title)}`}
+              aria-label={`Enquire about ${category.title}`}
+            >
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" />
+                <path d="M9 9.2c.5 2 1.8 3.3 3.8 4" />
+              </svg>
+            </Link>
+            <Link className="cycling-directory__card-view" href={category.href}>
+              <span>{category.linkText}</span>
+              <span className="cycling-directory__card-arrow" aria-hidden="true">→</span>
+            </Link>
+          </div>
+        </div>
+      </div>
+    </article>
+  );
+}
+
 export default function AllCyclingToursPage() {
   return (
     <>
@@ -215,73 +286,9 @@ export default function AllCyclingToursPage() {
               </p>
             </div>
 
-            <div className="cl-tour-grid">
+            <div className="cycling-directory__card-grid">
               {cyclingCategories.map((category) => (
-                <article
-                  className="home-tour-card"
-                  key={category.href}
-                >
-                  <Link
-                    className="home-tour-card__image"
-                    href={category.href}
-                    aria-label={category.title}
-                  >
-                    <img
-                      src={category.image}
-                      alt={category.title}
-                      loading="lazy"
-                    />
-                    <span className="home-tour-card__category">
-                      {category.label}
-                    </span>
-                    <span className="home-tour-card__level">
-                      {category.number} · MOROCCO
-                    </span>
-                  </Link>
-
-                  <div className="home-tour-card__body">
-                    <p className="home-tour-card__eyebrow">
-                      CYCLING HOLIDAYS · MOROCCO
-                    </p>
-
-                    <h3 className="home-tour-card__title">
-                      <Link href={category.href}>
-                        {category.title}
-                      </Link>
-                    </h3>
-
-                    <p className="home-tour-card__description">
-                      {category.description}
-                    </p>
-
-                    <div className="home-tour-card__meta">
-                      <span className="home-tour-card__meta-item">
-                        <span
-                          className="home-tour-card__meta-icon"
-                          aria-hidden="true"
-                        >
-                          ◆
-                        </span>
-                        {category.label}
-                      </span>
-                    </div>
-
-                    <div className="home-tour-card__actions">
-                      <Link
-                        className="home-tour-card__button"
-                        href={category.href}
-                      >
-                        {category.linkText}
-                      </Link>
-                      <Link
-                        className="home-tour-card__link"
-                        href={`/contact?request=cycling-tour-planning&category=${encodeURIComponent(category.title)}`}
-                      >
-                        Enquire <span aria-hidden="true">↗</span>
-                      </Link>
-                    </div>
-                  </div>
-                </article>
+                <CyclingCategoryCard category={category} key={category.href} />
               ))}
             </div>
           </div>
@@ -325,198 +332,22 @@ export default function AllCyclingToursPage() {
             </p>
           </div>
 
-          <div className="cl-region-grid">
-            <article className="home-tour-card">
-              <Link
-                className="home-tour-card__image"
-                href="/destinations/atlas-mountains"
-                aria-label="Atlas Mountains"
-              >
-                <img
-                  src="/images/atlas-mountains-cycling-tour-morocco.jpg"
-                  alt="Cycling in the Atlas Mountains"
-                  loading="lazy"
-                />
-                <span className="home-tour-card__category">
-                  CYCLING DESTINATION
-                </span>
-                <span className="home-tour-card__level">
-                  Atlas Mountains
-                </span>
-              </Link>
-              <div className="home-tour-card__body">
-                <p className="home-tour-card__eyebrow">
-                  CYCLING IN MOROCCO
-                </p>
-                <h3 className="home-tour-card__title">
-                  <Link href="/destinations/atlas-mountains">
-                    Atlas Mountains
-                  </Link>
-                </h3>
-                <p className="home-tour-card__description">
-                  Mountain scenery, climbs, rural tracks and routes linking
-                  valleys and villages.
-                </p>
-                <div className="home-tour-card__actions">
-                  <Link
-                    className="home-tour-card__button"
-                    href="/destinations/atlas-mountains"
-                  >
-                    Explore Region
-                  </Link>
-                  <Link
-                    className="home-tour-card__link"
-                    href="/destinations/atlas-mountains"
-                  >
-                    Discover <span aria-hidden="true">↗</span>
+          <div className="cycling-directory__card-grid">
+            {cyclingRegions.map((region) => (
+              <article className="cycling-directory__card" key={region.href}>
+                <Link href={region.href} className="cycling-directory__card-image">
+                  <img src={region.image} alt={region.alt} loading="lazy" />
+                  <span className="cycling-directory__region-badge">Cycling destination</span>
+                </Link>
+                <div className="cycling-directory__region-content">
+                  <h3><Link href={region.href}>{region.title}</Link></h3>
+                  <p>{region.description}</p>
+                  <Link className="cycling-directory__region-link" href={region.href}>
+                    Explore Region <span aria-hidden="true">↗</span>
                   </Link>
                 </div>
-              </div>
-            </article>
-
-            <article className="home-tour-card">
-              <Link
-                className="home-tour-card__image"
-                href="/destinations/marrakech"
-                aria-label="Marrakech and the foothills"
-              >
-                <img
-                  src="/images/Atlas-Mountains-Bike-trip-From-Marrakech.jpg"
-                  alt="Cycling route beginning near Marrakech"
-                  loading="lazy"
-                />
-                <span className="home-tour-card__category">
-                  CYCLING DESTINATION
-                </span>
-                <span className="home-tour-card__level">
-                  Marrakech & Foothills
-                </span>
-              </Link>
-              <div className="home-tour-card__body">
-                <p className="home-tour-card__eyebrow">
-                  CYCLING IN MOROCCO
-                </p>
-                <h3 className="home-tour-card__title">
-                  <Link href="/destinations/marrakech">
-                    Marrakech & Foothills
-                  </Link>
-                </h3>
-                <p className="home-tour-card__description">
-                  A practical base for countryside rides, day trips and
-                  journeys towards the mountains.
-                </p>
-                <div className="home-tour-card__actions">
-                  <Link
-                    className="home-tour-card__button"
-                    href="/destinations/marrakech"
-                  >
-                    Explore Region
-                  </Link>
-                  <Link
-                    className="home-tour-card__link"
-                    href="/destinations/marrakech"
-                  >
-                    Discover <span aria-hidden="true">↗</span>
-                  </Link>
-                </div>
-              </div>
-            </article>
-
-            <article className="home-tour-card">
-              <Link
-                className="home-tour-card__image"
-                href="/destinations/sahara-desert"
-                aria-label="Southern Morocco"
-              >
-                <img
-                  src="/images/atlas-to-desert-biking-tour.jpg"
-                  alt="Open landscapes on a cycling route through southern Morocco"
-                  loading="lazy"
-                />
-                <span className="home-tour-card__category">
-                  CYCLING DESTINATION
-                </span>
-                <span className="home-tour-card__level">
-                  Southern Morocco
-                </span>
-              </Link>
-              <div className="home-tour-card__body">
-                <p className="home-tour-card__eyebrow">
-                  CYCLING IN MOROCCO
-                </p>
-                <h3 className="home-tour-card__title">
-                  <Link href="/destinations/sahara-desert">
-                    Southern Morocco
-                  </Link>
-                </h3>
-                <p className="home-tour-card__description">
-                  Open horizons and longer journeys that require careful
-                  planning for heat, water and transfers.
-                </p>
-                <div className="home-tour-card__actions">
-                  <Link
-                    className="home-tour-card__button"
-                    href="/destinations/sahara-desert"
-                  >
-                    Explore Region
-                  </Link>
-                  <Link
-                    className="home-tour-card__link"
-                    href="/destinations/sahara-desert"
-                  >
-                    Discover <span aria-hidden="true">↗</span>
-                  </Link>
-                </div>
-              </div>
-            </article>
-
-            <article className="home-tour-card">
-              <Link
-                className="home-tour-card__image"
-                href="/destinations/atlantic-coast"
-                aria-label="Atlantic Coast"
-              >
-                <img
-                  src="/images/atlantic-coast-cycling-tour-morocco.jpg"
-                  alt="Cycling landscapes along Morocco's Atlantic coast"
-                  loading="lazy"
-                />
-                <span className="home-tour-card__category">
-                  CYCLING DESTINATION
-                </span>
-                <span className="home-tour-card__level">
-                  Atlantic Coast
-                </span>
-              </Link>
-              <div className="home-tour-card__body">
-                <p className="home-tour-card__eyebrow">
-                  CYCLING IN MOROCCO
-                </p>
-                <h3 className="home-tour-card__title">
-                  <Link href="/destinations/atlantic-coast">
-                    Atlantic Coast
-                  </Link>
-                </h3>
-                <p className="home-tour-card__description">
-                  Coastal countryside and open routes where wind, surfaces and
-                  season help shape the ride.
-                </p>
-                <div className="home-tour-card__actions">
-                  <Link
-                    className="home-tour-card__button"
-                    href="/destinations/atlantic-coast"
-                  >
-                    Explore Region
-                  </Link>
-                  <Link
-                    className="home-tour-card__link"
-                    href="/destinations/atlantic-coast"
-                  >
-                    Discover <span aria-hidden="true">↗</span>
-                  </Link>
-                </div>
-              </div>
-            </article>
+              </article>
+            ))}
           </div>
         </section>
 
@@ -670,6 +501,523 @@ export default function AllCyclingToursPage() {
           <span>Morocco cycling adventures, thoughtfully planned.</span>
         </div>
       </footer>
+
+      <style>{`
+        .all-cycling-tours-page {
+          --directory-ink: #202a23;
+          --directory-muted: #525d54;
+          --directory-paper: #fbfaf6;
+          --directory-sand: #f2eee5;
+          --directory-green: #19392d;
+          --directory-gold: #e6bd79;
+          --directory-line: #e8e3d9;
+          --directory-display: var(--serif, Georgia, serif);
+          background: var(--directory-paper);
+          color: var(--directory-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .all-cycling-tours-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .all-cycling-tours-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .all-cycling-tours-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .all-cycling-tours-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .all-cycling-tours-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--directory-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .all-cycling-tours-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .all-cycling-tours-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .all-cycling-tours-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--directory-gold);
+        }
+
+        .all-cycling-tours-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .all-cycling-tours-page .cl-button--gold {
+          background: var(--directory-gold);
+          border-color: var(--directory-gold);
+          color: var(--directory-ink);
+        }
+
+        .all-cycling-tours-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--directory-ink);
+        }
+
+        .all-cycling-tours-page .cl-button--dark {
+          background: var(--directory-green);
+          color: #fff;
+        }
+
+        .all-cycling-tours-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--directory-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .all-cycling-tours-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .all-cycling-tours-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .all-cycling-tours-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--directory-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .all-cycling-tours-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--directory-line);
+        }
+
+        .all-cycling-tours-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--directory-sand);
+        }
+
+        .all-cycling-tours-page .cl-dark-band {
+          background: var(--directory-green);
+        }
+
+        .all-cycling-tours-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .all-cycling-tours-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .all-cycling-tours-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .all-cycling-tours-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .all-cycling-tours-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .all-cycling-tours-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .all-cycling-tours-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .all-cycling-tours-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .all-cycling-tours-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .all-cycling-tours-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .all-cycling-tours-page #cycling-styles {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .all-cycling-tours-page .cycling-directory__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card:hover .cycling-directory__card-image img {
+          transform: scale(1.055);
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 125px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-local {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          right: 14px;
+          padding: 8px 11px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 4px;
+          background: rgba(36, 59, 44, .94);
+          color: #fff;
+          font-size: 9px;
+          font-weight: 800;
+          letter-spacing: .07em;
+          text-transform: uppercase;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--directory-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-local {
+          max-width: 100px;
+          overflow-wrap: anywhere;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-bottom {
+          min-height: 0;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-actions {
+          width: 100%;
+          flex-wrap: wrap;
+        }
+
+        .all-cycling-tours-page .cycling-directory__card-view {
+          max-width: 100%;
+          font-size: 13px;
+        }
+
+        .all-cycling-tours-page .cycling-directory__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .all-cycling-tours-page .cycling-directory__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .all-cycling-tours-page .cycling-directory__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--directory-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .all-cycling-tours-page .cycling-directory__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .all-cycling-tours-page .cycling-directory__region-content p {
+          margin: 0 0 17px;
+          color: var(--directory-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .all-cycling-tours-page .cycling-directory__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .all-cycling-tours-page :is(.cycling-directory__region-link, .cycling-directory__region-content h3 a):hover {
+          color: var(--directory-green);
+          text-decoration: underline;
+        }
+
+        @media (max-width: 1000px) {
+          .all-cycling-tours-page .cycling-directory__card-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .all-cycling-tours-page .cycling-directory__card-grid {
+            grid-template-columns: minmax(0, 1fr);
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .all-cycling-tours-page .cl-button:hover,
+          .all-cycling-tours-page .cycling-directory__card:hover,
+          .all-cycling-tours-page .cycling-directory__card:hover img {
+            transform: none;
+            transition: none;
+          }
+        }
+      `}</style>
     </>
   );
 }

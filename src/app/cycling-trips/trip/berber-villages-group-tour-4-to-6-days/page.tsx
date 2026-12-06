@@ -4,676 +4,326 @@ import ContactEnquiryForm from "@/app/contact/ContactEnquiryForm";
 export const metadata: Metadata = {
   title: "Berber Villages Group Tour – 4 to 6 Days | Mountain Bike Morocco",
   description:
-    "Explore traditional Berber villages and High Atlas valleys on a guided 4 to 6day group cycling journey. Ride selected rural tracks, enjoy mountain scenery and discover the character of Morocco’s mountain communities.",
-  alternates: {
-    canonical: "/cycling-trips/trip/berber-villages-group-tour-4-to-6-days",
-  },
-};
+    "Explore traditional Berber villages and High Atlas valleys on a guided four-to-six-day group cycling journey. Ride selected rural tracks, enjoy mountain scenery and discover the character of Morocco’s mountain communities.",
+  alternates: { canonical: "/cycling-trips/trip/berber-villages-group-tour-4-to-6-days" },
+}
 
 const images = {
   hero: "/images/berber-villages-cycling-expeditions.jpg",
   overview: "/images/atlas-berber-valley-bike.JPG",
-  mountains: "/images/atlas-mountains-cycling-expedition.jpg",
-  road: "/images/adventure-cycling-morocco.jpg",
-  village: "/images/morocco-berbre-villages.jpg",
+  atlas: "/images/atlas-mountains-cycling-expedition.jpg",
   valley: "/images/atlas-valley-cycling-morocco.jpg",
+  village: "/images/morocco-berbre-villages.jpg",
   cycling: "/images/group-cycling-atlas-mountains.jpg",
+  trail: "/images/adventure-cycling-morocco.jpg",
+  coast: "/images/group-cycling-tour-morocco 2.jpg",
   final: "/images/group-cycling-tour-morocco 2.jpg",
-};
+}
 
 const facts = [
-  ["Duration", "4 to 6 days"],
+  ["Tour format", "Guided four-to-six-day group journey"],
   ["Destination", "High Atlas villages and valleys"],
-  ["Region", "High Atlas Mountains, Morocco"],
-  ["Starting point", "Marrakech – to be confirmed"],
-  ["Cycling style", "Guided group mountain biking"],
-  ["Difficulty", "To be agreed according to the selected routes"],
-  ["Experience", "For groups of recreational and experienced riders; route suitability to be discussed"],
-  ["Tour format", "Group cycling journey"],
-  ["Best season", "Spring and autumn, subject to conditions"],
+  ["Starting point", "Marrakesh – meeting point to be confirmed"],
+  ["Main areas", "Imlil, Ouirgane, Azzaden and Amizmiz"],
+  ["Cycling style", "Group mountain biking on rural tracks"],
+  ["Difficulty", "Adapted to the group’s agreed riding level"],
+  ["Experience", "Recreational and experienced riders"],
+  ["Duration", "4 to 6 days / 3 to 5 nights"],
+  ["Best season", "Spring and autumn"],
 ];
 
 const highlights = [
-  { number: "01", title: "Ride Between Traditional Berber Villages", text: "Spend four to six days exploring the rural landscapes of the High Atlas. Follow selected tracks through valley scenery and village surroundings, with time to appreciate the architecture and everyday atmosphere of traditional mountain communities." },
-  { number: "02", title: "A Group Journey at a Considered Pace", text: "Share the experience with your cycling group. The daily pace, route choice and length of each ride will be discussed around the group's experience, confidence and preferred style of riding." },
-  { number: "03", title: "High Atlas Valleys and Mountain Scenery", text: "Discover the changing landscapes of the Atlas foothills, open countryside, rural paths and valley tracks. The exact route will be selected and confirmed during trip planning." },
-  { number: "04", title: "Four Days with Optional Extensions", text: "Begin with a four-day group cycling programme and extend the journey to five or six days. Additional riding days can be planned around the group's interests and the routes available for the agreed dates." },
+  { number: "01", title: "Ride Between Traditional Berber Villages", text: "Spend four to six days exploring the rural landscapes of the High Atlas, following selected tracks through valley scenery and village surroundings." },
+  { number: "02", title: "A Group Journey at a Considered Pace", text: "Share the experience with your cycling group. The daily pace, route choice and length of each ride are planned around the group’s experience and confidence." },
+  { number: "03", title: "High Atlas Valleys and Mountain Scenery", text: "Discover changing landscapes of foothills, open countryside, rural paths and valley tracks, with the exact route confirmed before departure." },
+  { number: "04", title: "Four Days with Optional Extensions", text: "Begin with a four-day group programme and extend the journey to five or six days with additional riding planned around your group’s interests." },
 ];
 
 const beyondTrail = [
-  { title: "The Character of Berber Villages", text: "Depending on the selected route, pass through or near traditional settlements and discover the architecture and everyday atmosphere of rural mountain communities." },
-  { title: "High Atlas Valley Landscapes", text: "Explore a setting of mountain foothills, open countryside and rural tracks. The specific valleys and villages visited will depend on the itinerary confirmed for your group." },
-  { title: "Time Beyond the Bike", text: "A multi-day journey creates room for scenic pauses, photographs and time to appreciate the surroundings rather than treating every ride as a race." },
-  { title: "A Shared Group Experience", text: "Bring friends, a cycling club or an organised group together for a guided journey. The riding plan and arrangements will be discussed before departure." },
+  { title: "The character of Berber villages", text: "Pass through or near traditional settlements and discover the architecture and everyday atmosphere of rural mountain communities." },
+  { title: "High Atlas valley landscapes", text: "Explore mountain foothills, open countryside and rural tracks. The specific valleys and villages visited depend on the itinerary confirmed for your group." },
+  { title: "Time beyond the bike", text: "A multi-day journey creates room for scenic pauses, photographs and time to appreciate the surroundings rather than treating every ride as a race." },
+  { title: "A shared group experience", text: "Bring friends, a cycling club or an organised group together for a guided journey planned around the group’s pace and practical needs." },
 ];
 
 const itinerary = [
-  { day: "01", title: "Meet Your Guide and Ride into the Atlas Countryside", location: "Marrakech – High Atlas villages", distance: "To be confirmed", riding: "Group MTB ride – selected route", image: images.overview, text: "Meet your guide at the agreed starting point in Marrakech or at the confirmed meeting location. Travel to the Atlas villages area according to the arrangements confirmed for your group. Review the riding plan, check bicycles and equipment, and begin the first selected ride through valley surroundings and rural countryside. The route and pace will reflect the group's experience and local trail conditions. Enjoy regular breaks and scenic stops before finishing at the agreed point. Accommodation and evening arrangements will follow the final proposal.", details: ["Meet your guide at the agreed starting point", "Transfer to the confirmed Atlas riding area if included", "Review the route and group riding plan", "Check bicycles, helmets and personal equipment", "Begin the first selected village and valley ride", "Enjoy scenic stops and regular breaks", "Finish the ride and follow the agreed overnight arrangements"] },
-  { day: "02", title: "Explore More Village and Valley Tracks", location: "High Atlas villages and valleys", distance: "To be confirmed", riding: "Group MTB ride – selected route", image: images.village, text: "After breakfast according to your accommodation arrangements, meet your guide and prepare for another day of group cycling. Follow a selected route through the rural landscapes of the High Atlas, discovering more valley scenery and village surroundings. The terrain, distance and riding duration will depend on the route agreed for your group. Allow time for photographs, refreshments and breaks before completing the day's ride.", details: ["Prepare for the day's cycling programme", "Review route conditions and the riding plan", "Check bicycles and equipment before departure", "Ride selected rural tracks and village surroundings", "Discover more of the valley landscape", "Enjoy rest stops and time for photographs", "Complete the ride at the agreed finishing point"] },
-  { day: "03", title: "A Further Day Among the Atlas Mountain Communities", location: "High Atlas – selected village route", distance: "To be confirmed", riding: "Group MTB ride – route to be agreed", image: images.valley, text: "Continue your group journey with a route selected to reveal another perspective on the Atlas countryside. Ride suitable tracks and paths in the agreed area, with the guide adapting the pace to the group's needs and the conditions encountered. The exact villages, route profile and riding time will be confirmed during planning. Enjoy a relaxed finish and the overnight arrangements included in your programme.", details: ["Meet the guide and review the day's route", "Prepare bicycles and personal riding equipment", "Set out on the selected village and valley route", "Enjoy mountain and countryside scenery", "Take breaks at suitable points along the ride", "Finish at the agreed location", "Continue with the confirmed accommodation arrangements"] },
-  { day: "04", title: "Complete the Four-Day Berber Villages Group Journey", location: "High Atlas – return arrangements to be confirmed", distance: "To be confirmed", riding: "Group MTB ride – selected final-day route", image: images.mountains, text: "Enjoy the final day of the four-day programme with a ride chosen around the group's interests and experience. After breakfast and a route briefing, set out through selected rural tracks and mountain scenery. The distance, climbing and riding time will be agreed in advance and adjusted to local conditions. Complete the ride at the confirmed finishing point before following the return or onward transfer arrangements in your proposal. Groups extending to five or six days continue with the additional programme below.", details: ["Review the final route of the four-day programme", "Prepare bicycles and equipment", "Ride selected tracks through the Atlas countryside", "Enjoy time for scenic stops and group photographs", "Finish the four-day core programme", "Follow the confirmed return or onward transfer arrangements"] },
-  { day: "05", title: "Optional Extension – Discover More of the Atlas Countryside", location: "High Atlas – area to be confirmed", distance: "To be confirmed", riding: "Optional group MTB ride", image: images.road, text: "For groups choosing the five-day option, add another day of guided cycling in an area agreed during trip planning. The route may focus on further village surroundings, valley scenery or suitable rural tracks, depending on availability and conditions. The day's distance, terrain and riding duration will be confirmed with your group before departure.", details: ["Continue with the five-day extension", "Review the additional route with your guide", "Ride selected countryside tracks and village surroundings", "Allow time for breaks and photographs", "Finish at the agreed point and follow the overnight plan"] },
-  { day: "06", title: "Optional Extension – A Final Ride in the High Atlas", location: "High Atlas – return to Marrakech as agreed", distance: "To be confirmed", riding: "Optional final group MTB ride", image: images.cycling, text: "Choose the six-day option for one more day of riding and time in the Atlas region. Your guide will lead a final route selected around the group's experience, interests and local conditions. After the ride, complete the journey at the agreed finishing point and follow the transfer arrangements confirmed in your itinerary.", details: ["Begin the final day of the six-day extension", "Confirm the route and conditions with your guide", "Enjoy a final selected ride in the Atlas countryside", "Take time for a last group stop and photographs", "Complete the journey and follow confirmed transfer arrangements"] },
+  { day: "1", title: "Marrakech to Imlil and Ouirgane", location: "Marrakesh · Imlil Valley · Ouirgane", distance: "≈ 32 km", elevation: "≈ 650 m gain · high point approximately 2,000 m", riding: "4–5 hours · group MTB ride through villages and terraces", image: images.overview, text: "Meet the group in Marrakesh and travel to the Imlil Valley. After a bike check and route briefing, ride between terraced slopes, walnut trees and traditional villages before descending towards Ouirgane. The guide keeps the group together with regular regrouping and scenic breaks. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Meet the guide and review the four-to-six-day programme", "Transfer to the Imlil riding start", "Check bicycles, helmets and equipment", "Ride through Imlil villages and mountain terraces", "Dinner · Guesthouse or lodge in Ouirgane"] },
+  { day: "2", title: "Ouirgane to the Azzaden Valley", location: "Ouirgane · Atlas foothills · Azzaden Valley", distance: "≈ 38 km", elevation: "≈ 850 m gain", riding: "5 hours · village tracks, valley climbs and flowing descents", image: images.village, text: "Ride deeper into the Atlas from Ouirgane, following rural tracks through villages, olive groves and open foothills. A steady climb leads towards the Azzaden Valley, followed by a sequence of manageable descents and short rises. The route is paced around the group’s confidence and preferred rhythm. Settle into the rhythm of the route and use the first climb to find a steady pace. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Breakfast and review of the day’s route", "Ride through village paths and olive groves", "Regroup at planned viewpoints and water stops", "Climb gradually towards the Azzaden Valley", "Breakfast, lunch and dinner · Mountain guesthouse"] },
+  { day: "3", title: "Azzaden Valley to the Amizmiz Valley", location: "Azzaden Valley · Ouirgane · Amizmiz Valley", distance: "≈ 42 km", elevation: "≈ 700 m gain", riding: "4–5 hours · rural tracks and changing valley scenery", image: images.valley, text: "Continue west through the Atlas foothills on a varied group stage linking the Azzaden and Amizmiz valleys. Ride quiet roads and suitable tracks between villages, with time for tea, photographs and a relaxed lunch. Support and regrouping points keep the day enjoyable for mixed-ability riders. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Prepare bicycles and review the support plan", "Ride selected valley tracks and village roads", "Pass cultivated slopes and traditional settlements", "Stop for lunch and local refreshments", "Breakfast, lunch and dinner · Guesthouse in the Amizmiz Valley"] },
+  { day: "4", title: "Amizmiz Valley to Kik Plateau and Return", location: "Amizmiz Valley · Kik Plateau · Marrakesh", distance: "≈ 40 km", elevation: "≈ 600 m gain", riding: "4–5 hours · final scenic ride and return transfer", image: images.atlas, text: "Complete the core four-day programme with a scenic ride from the Amizmiz Valley towards the Kik Plateau. Open countryside, rolling foothills and broad views towards the Atlas create a rewarding final stage. After lunch, pack the bikes and follow the agreed return or onward transfer arrangements. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Review the final core-programme route", "Climb gradually towards the Kik Plateau", "Enjoy panoramic viewpoints and group photographs", "Complete the four-day group journey", "Breakfast, lunch and return transfer as confirmed"] },
+  { day: "5", title: "Optional Extension – More Atlas Village Tracks", location: "High Atlas · selected village route", distance: "≈ 35 km", elevation: "≈ 650 m gain", riding: "4–5 hours · optional group MTB extension", image: images.trail, text: "Groups choosing the five-day option can add another guided ride in an area selected during planning. The route may focus on further village surroundings, valley scenery or gentle rural tracks, with distance and climbing adjusted to the group’s interests and energy. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Review the additional route with the guide", "Ride selected countryside tracks and village surroundings", "Allow time for breaks and photographs", "Regroup for refreshments and local views", "Overnight arrangements as confirmed"] },
+  { day: "6", title: "Optional Extension – Final High Atlas Ride", location: "High Atlas · return to Marrakesh", distance: "≈ 38 km", elevation: "≈ 550 m gain", riding: "4 hours · final optional group MTB ride", image: images.cycling, text: "Choose the six-day option for one more relaxed day in the Atlas. Your guide selects a final route around the group’s experience, interests and local conditions, before the journey concludes at the agreed finishing point and transfer back to Marrakesh. Build toward the final scenic section, then regroup before the planned finish or transfer. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Confirm the final route and conditions", "Enjoy a last selected ride in the Atlas countryside", "Take a final group stop and photographs", "Pack bicycles and luggage", "Transfer to Marrakesh or onward destination as confirmed"] },
 ];
 
-const inclusions = [
-  "Four-to-six-day group cycling programme as confirmed in your proposal",
-  "Route planning based on the group's riding experience and agreed dates",
-  "Local cycling guide when specified in your proposal",
-  "Accommodation only when listed in your confirmed itinerary",
-  "Bicycle rental if specifically included",
-  "Helmets and protective equipment only when confirmed",
-  "Transfers from Marrakech if specified in your proposal",
-  "Meals and refreshments only when listed in your proposal",
-  "Support arrangements only when specified in your booking details",
-];
-
-const exclusions = [
-  "International flights", "Travel insurance and emergency assistance cover", "Bicycles unless included in your proposal", "Personal cycling clothing and equipment", "Helmets and protective equipment unless confirmed", "Transfers unless specifically included", "Accommodation unless listed in your proposal", "Meals and drinks not specified in your itinerary", "Personal expenses and tips", "Additional activities not listed in your proposal", "Services not specifically listed in your proposal",
-];
-
+const inclusions = ["Four-to-six-day group cycling programme as confirmed in your proposal", "Route planning based on the group’s riding experience and agreed dates", "Local cycling guide when specified in your proposal", "Accommodation only when listed in your confirmed itinerary", "Mountain-bike rental if specifically included", "Helmets and protective equipment only when confirmed", "Transfers from Marrakesh if specified in your proposal", "Meals and refreshments only when listed in your proposal"];
+const exclusions = ["International flights and airport services", "Travel insurance and emergency assistance cover", "Bicycle and personal cycling equipment unless agreed", "Meals and drinks not specified in the itinerary", "Personal expenses and tips", "Additional nights and transfers not included", "Services not specifically listed in your confirmed booking"];
 const preparation = [
-  { title: "Share the Group's Riding Experience", text: "Before booking, tell us the number of riders, their mountain-bike experience and the type of terrain they are comfortable riding. This helps us discuss suitable routes and a realistic pace for the group." },
-  { title: "Choose Suitable Mountain Bikes", text: "Bicycles should be correctly sized and in good mechanical condition, with reliable brakes and tyres suitable for the selected routes. Discuss rental availability and sizes before confirming your trip." },
-  { title: "Bring Essential Riding Equipment", text: "Bring a correctly fitting helmet, comfortable cycling clothing, gloves, suitable footwear, water bottles and personal sun protection. Confirm any additional protective equipment before departure." },
-  { title: "Pack for a Multi-Day Mountain Journey", text: "Bring a practical overnight bag, personal essentials and clothing for changing temperatures. Conditions can vary between valleys and surrounding foothills, so an extra layer is useful." },
+  { title: "Share the Group’s Riding Experience", text: "Tell us the number of riders, their mountain-bike experience and the terrain they are comfortable riding. This helps us plan suitable routes and a realistic group pace." },
+  { title: "Choose Suitable Mountain Bikes", text: "Bicycles should be correctly sized and in good mechanical condition, with reliable brakes and tyres for the selected routes. Discuss rental availability before booking." },
+  { title: "Hydration and Sun Protection", text: "The Atlas can be warm and exposed during the day, while mornings and evenings are cooler. Carry water, sun protection and a light warm layer." },
+  { title: "Pack for a Multi-Day Mountain Journey", text: "Bring a practical overnight bag and clothing for changing temperatures. Conditions can vary between valleys and foothills, so an extra layer is useful." },
 ];
-
 const faqs = [
-  { q: "How long is the Berber Villages Group Tour?", a: "The journey is offered as a four-to-six-day group cycling programme. The four-day itinerary is the core option, with optional extensions to five or six days. Exact daily routes and arrangements will be confirmed in your proposal." },
-  { q: "Which villages and valleys will we visit?", a: "The tour focuses on traditional Berber villages and High Atlas valley landscapes. The exact villages and route locations will depend on the selected itinerary, local conditions and arrangements confirmed for your group." },
-  { q: "Is this a group tour or a private tour?", a: "This page describes a group journey. Group size, departure dates and whether the departure is shared or organised for a private group should be confirmed when you enquire." },
-  { q: "What kind of terrain will we ride?", a: "Depending on the selected route, riding may include countryside tracks, rural paths and suitable mountain-bike trails. Trail surfaces, gradients and technical difficulty will be discussed before the trip." },
-  { q: "How difficult is the tour?", a: "A fixed difficulty level has not been specified. It will depend on the selected routes, gradients, surfaces and daily distances. Share the group's experience so that suitable options can be discussed." },
-  { q: "How far will we cycle each day?", a: "Daily distances have not been fixed on this page. They will depend on the selected routes, the group's ability and the agreed pace. Your proposed distances and riding times will be discussed before booking." },
-  { q: "Can we choose four, five or six days?", a: "Yes. The four-day programme is the core option. You can discuss extending the journey to five or six days, with additional riding days planned around the group's interests and the routes available for your dates." },
-  { q: "Where does the tour start?", a: "Marrakech is the proposed starting point, but the exact meeting location and transfer arrangements must be confirmed in your itinerary." },
-  { q: "Is accommodation included?", a: "Accommodation depends on the selected programme and final proposal. Check your personalised itinerary for the overnight locations, accommodation type and services included." },
-  { q: "Are mountain bikes available to rent?", a: "Bicycle rental availability and sizes need to be confirmed before booking. Please provide the height or approximate bicycle size required for each rider so suitable equipment can be discussed." },
-  { q: "Are helmets included?", a: "Helmet availability and inclusion depend on the equipment arrangements confirmed in your proposal. Every rider should have a correctly fitting helmet suitable for mountain biking." },
-  { q: "Are transfers from Marrakech included?", a: "Transfers depend on your selected programme and final proposal. Mention your accommodation location and transport needs when enquiring so the available arrangements can be discussed." },
-  { q: "Are meals included during the tour?", a: "Meals and refreshments depend on the arrangements confirmed in your proposal. Check your personalised itinerary for the meals included and any additional refreshment arrangements." },
-  { q: "What is the best season for cycling in the High Atlas?", a: "Spring and autumn can offer pleasant conditions for cycling in the region. Weather and temperatures vary throughout the year, so routes and departure times should be checked for your dates." },
-  { q: "Can our cycling club or friends book as a group?", a: "You can enquire as a cycling club, group of friends or organised party. Share your preferred dates, group size and riding experience so that the format and route options can be discussed." },
-  { q: "What should we bring?", a: "Bring a correctly fitting helmet, comfortable cycling clothing, gloves, suitable footwear, water and sun protection. For a multi-day trip, also bring personal overnight essentials and an extra layer for cooler conditions." },
+  { q: "How long is the Berber Villages Group Tour?", a: "The journey is offered as a four-to-six-day group cycling programme. The four-day itinerary is the core option, with optional extensions to five or six days." },
+  { q: "How much riding is planned each day?", a: "The core stages are approximately 32 km, 38 km, 42 km and 40 km, with optional extension stages of approximately 35 km and 38 km. Elevation is shown for each day in the itinerary." },
+  { q: "What type of bicycle is used?", a: "The journey is designed around suitable mountain bikes for rural roads, village tracks and gentle trails. Bicycle and rental arrangements are confirmed in your proposal." },
+  { q: "Is the route suitable for beginners?", a: "The route can suit recreational and mixed-ability groups when the stages are planned appropriately. Share the group’s experience so the guide can adapt distance, surfaces, pacing and breaks." },
+  { q: "Are the daily distances fixed?", a: "The figures shown are planned route targets. Final distances and elevation can change slightly with weather, road conditions, access, transfers and group pace." },
+  { q: "Are accommodation, meals and transfers included?", a: "The programme includes the accommodation and meals listed in the itinerary when confirmed in your proposal. Transfers, luggage support and bicycle arrangements are also detailed before booking." },
+  { q: "Can we choose four, five or six days?", a: "Yes. The four-day programme is the core option. You can discuss extending the journey to five or six days, with additional riding days planned around the group’s interests and available routes." },
 ];
-
 const relatedTours = [
-  { category: "GROUP MOUNTAIN BIKING", title: "High Atlas Group MTB Adventure", text: "Ride selected Atlas trails and mountain landscapes on a guided group mountain-bike journey.", image: "/images/group-adventure-cycling-morocco.jpg", href: "/cycling-trips/trip/high-atlas-group-mtb-adventure-5-day" },
-  { category: "ATLAS CYCLING", title: "Atlas Cycling Club Tour", text: "Discover Morocco's mountain scenery and rural tracks on a multi-day cycling experience.", image: "/images/group-cycling-atlas-mountains.jpg", href: "/cycling-trips/trip/atlas-cycling-club-tour-4-day" },
-  { category: "MOUNTAIN BIKING", title: "Atlas Mountains Mountain Bike Tour", text: "Explore the mountain landscapes of Morocco on a guided MTB adventure through selected Atlas trails, valleys and traditional villages.", image: "/images/singletrack-mtb-atlas-mountains.jpg", href: "/cycling-trips/mtb" },
+  { category: "ATLAS E-BIKE", title: "Atlas Berber Valley E-Bike Tour – 2 Days", text: "Enjoy a relaxed e-bike escape through mountain valleys, villages and scenic Atlas roads.", image: "/images/atlas-valley-cycling-morocco.jpg", href: "/cycling-trips/trip/atlas-berber-valley-e-bike-tour-2-day" },
+  { category: "FAMILY CYCLING", title: "Ouirgane Valley Family MTB Escape – 2 Days", text: "Ride gentle village tracks and quiet valley roads with a flexible family-friendly programme.", image: "/images/group-cycling-tour-morocco.jpg", href: "/cycling-trips/trip/ouirgane-valley-family-mtb-escape-2-day" },
+  { category: "HIGH ATLAS MTB", title: "Atlas Villages and Gentle Trails – 3 Days", text: "Discover Imlil, Ouirgane, Amizmiz and the Kik Plateau on a relaxed private MTB escape.", image: "/images/morocco-berbre-villages.jpg", href: "/cycling-trips/trip/atlas-villages-and-gentle-trails-3-day" },
 ];
 
-export default function BerberVillagesGroupTour4To6DaysPage() {
+export default function BerberVillagesGroupTourPage() {
   return (
-    <main className="atlas-tour">
-      <style>{`
-        .atlas-tour {
-          --paper: #f4f2eb;
-          --paper-deep: #eae6db;
-          --ink: #20241f;
-          --muted: #62665d;
-          --gold: #c6a05b;
-          --gold-light: #dfc17f;
-          --green: #21372b;
-          --line: #dedbd1;
-          background: var(--paper);
-          color: var(--ink);
-          font-family: Arial, Helvetica, sans-serif;
-          font-size: 16px;
-          line-height: 1.8;
-          overflow: hidden;
-        }
-        .atlas-tour * { box-sizing: border-box; }
-        .atlas-tour img { display: block; width: 100%; height: 100%; object-fit: cover; }
-        .atlas-tour a { color: inherit; }
-        .atlas-tour .at-container { width: min(1240px, calc(100% - 64px)); margin-inline: auto; }
-        .atlas-tour .at-eyebrow { display: block; color: #946c30; font-size: 11px; font-weight: 700; letter-spacing: 2px; line-height: 1.6; text-transform: uppercase; }
-        .atlas-tour .at-heading { margin: 12px 0 20px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(32px, 3.5vw, 48px); font-weight: 400; letter-spacing: -1.25px; line-height: 1.14; }
-        .atlas-tour .at-section { padding: 86px 0; }
-        .atlas-tour .at-section-head { display: grid; grid-template-columns: 1.15fr .85fr; align-items: end; gap: 44px; margin-bottom: 36px; }
-        .atlas-tour .at-section-head .at-heading { margin-bottom: 0; }
-        .atlas-tour .at-section-head > p { max-width: 480px; margin: 0 0 4px auto; color: var(--muted); font-size: 15px; line-height: 1.85; }
-        .atlas-tour .at-copy { color: #5f6359; font-size: 16px; line-height: 1.95; }
-        .atlas-tour .at-button { display: inline-flex; min-height: 49px; align-items: center; justify-content: center; gap: 15px; padding: 13px 22px; border: 1px solid var(--gold); background: var(--gold); color: #1f211b; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-decoration: none; text-transform: uppercase; transition: background .2s ease, color .2s ease; }
-        .atlas-tour .at-button:hover { background: #a98343; border-color: #a98343; color: #fff; }
-        .atlas-tour .at-button-dark { background: transparent; color: var(--ink); }
-        .atlas-tour .at-button-dark:hover { background: var(--ink); color: white; }
-        .atlas-tour .at-text-link { display: inline-block; margin-top: 20px; border-bottom: 1px solid var(--gold); padding-bottom: 5px; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-decoration: none; text-transform: uppercase; }
-        .atlas-tour .at-hero { position: relative; display: flex; min-height: 680px; align-items: flex-end; background: #202a22; color: #fff; isolation: isolate; }
-        .atlas-tour .at-hero-image, .atlas-tour .at-hero-shade { position: absolute; inset: 0; }
-        .atlas-tour .at-hero-image { z-index: -2; }
-        .atlas-tour .at-hero-image img { object-position: center 48%; }
-        .atlas-tour .at-hero-shade { z-index: -1; background: linear-gradient(90deg, rgba(9,14,10,.88) 0%, rgba(9,14,10,.64) 43%, rgba(9,14,10,.22) 100%), linear-gradient(0deg, rgba(9,14,10,.78) 0%, rgba(9,14,10,.08) 72%); }
-        .atlas-tour .at-hero-content { position: relative; z-index: 1; width: min(1240px, calc(100% - 64px)); margin: 0 auto; padding: 110px 0 65px; color: #fff !important; }
-        .atlas-tour .at-hero .at-eyebrow { color: #f0ce88 !important; font-size: 12px; }
-        .atlas-tour .at-hero h1 { max-width: 850px; margin: 19px 0 22px; color: #fff !important; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(48px, 6.5vw, 84px); font-weight: 400; letter-spacing: -2.7px; line-height: 1.02; text-shadow: 0 2px 20px rgba(0,0,0,.3); }
-        .atlas-tour .at-hero-description { max-width: 570px; margin: 0; color: #fff !important; font-size: 17px; line-height: 1.85; text-shadow: 0 1px 8px rgba(0,0,0,.4); }
-        .atlas-tour .at-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 30px; }
-        .atlas-tour .at-hero .at-button { background: #d1ac67; border-color: #d1ac67; color: #191d17 !important; }
-        .atlas-tour .at-hero .at-button:hover { background: #f0d59b; border-color: #f0d59b; color: #191d17 !important; }
-        .atlas-tour .at-hero-back { color: #fff !important; font-size: 13px; font-weight: 600; letter-spacing: .4px; text-decoration: none; text-shadow: 0 1px 8px rgba(0,0,0,.5); }
-        .atlas-tour .at-hero-back:hover { color: #f0ce88 !important; }
-        .atlas-tour .at-hero-bottom { display: flex; flex-wrap: wrap; gap: 34px; margin-top: 53px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.36); }
-        .atlas-tour .at-hero-bottom div { min-width: 105px; }
-        .atlas-tour .at-hero-bottom strong { display: block; color: #fff !important; font-size: 13px; letter-spacing: 1.3px; }
-        .atlas-tour .at-hero-bottom span { color: #eeeae1 !important; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
-        .atlas-tour .at-fact-strip { position: relative; z-index: 2; background: #fffefa; border-bottom: 1px solid var(--line); }
-        .atlas-tour .at-fact-strip-inner { display: grid; grid-template-columns: repeat(4, 1fr); }
-        .atlas-tour .at-fact { min-height: 104px; padding: 23px 25px; border-right: 1px solid var(--line); }
-        .atlas-tour .at-fact:last-child { border-right: 0; }
-        .atlas-tour .at-fact span { display: block; margin-bottom: 5px; color: #8b7652; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
-        .atlas-tour .at-fact strong { display: block; color: var(--ink); font-family: Georgia, 'Times New Roman', serif; font-size: 17px; font-weight: 400; line-height: 1.4; }
-        .atlas-tour .at-subnav { background: var(--green); color: #fff; }
-        .atlas-tour .at-subnav-inner { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px 30px; padding: 16px 0; }
-        .atlas-tour .at-subnav a { color: #eee9dc; font-size: 10px; font-weight: 700; letter-spacing: 1.3px; text-decoration: none; text-transform: uppercase; transition: color .2s ease; }
-        .atlas-tour .at-subnav a:hover { color: var(--gold-light); }
-        .atlas-tour .at-overview-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 75px; }
-        .atlas-tour .at-overview-image { position: relative; min-height: 570px; }
-        .atlas-tour .at-overview-image img { position: absolute; inset: 0; }
-        .atlas-tour .at-overview-image::after { position: absolute; right: -18px; bottom: -18px; z-index: -1; width: 48%; height: 48%; border: 1px solid var(--gold); content: ""; }
-        .atlas-tour .at-overview-content { padding: 25px 0; }
-        .atlas-tour .at-overview-content .at-copy { margin: 0 0 17px; }
-        .atlas-tour .at-booking-card { padding: 32px; background: #fffefa; border: 1px solid var(--line); box-shadow: 0 15px 45px rgba(32,36,31,.06); }
-        .atlas-tour .at-booking-card h3 { margin: 8px 0 12px; font-family: Georgia, 'Times New Roman', serif; font-size: 27px; font-weight: 400; line-height: 1.25; }
-        .atlas-tour .at-booking-card p { color: var(--muted); font-size: 14px; line-height: 1.8; }
-        .atlas-tour .at-booking-list { margin: 22px 0; padding: 0; list-style: none; }
-        .atlas-tour .at-booking-list li { display: flex; justify-content: space-between; gap: 15px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
-        .atlas-tour .at-booking-list span { color: var(--muted); }
-        .atlas-tour .at-booking-list strong { text-align: right; }
-        .atlas-tour .at-booking-card .at-button { width: 100%; }
-        .atlas-tour .at-highlight-section { background: #eae6db; }
-        .atlas-tour .at-highlight-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: #d8d2c5; border: 1px solid #d8d2c5; }
-        .atlas-tour .at-highlight { min-height: 245px; padding: 31px 25px; background: var(--paper); }
-        .atlas-tour .at-highlight-number { display: block; margin-bottom: 28px; color: #b28a4c; font-family: Georgia, 'Times New Roman', serif; font-size: 25px; }
-        .atlas-tour .at-highlight h3 { margin: 0 0 12px; font-family: Georgia, 'Times New Roman', serif; font-size: 22px; font-weight: 400; line-height: 1.25; }
-        .atlas-tour .at-highlight p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
-        .atlas-tour .at-terrain-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 70px; }
-        .atlas-tour .at-terrain-image { height: 490px; overflow: hidden; }
-        .atlas-tour .at-terrain-image img { transition: transform .6s ease; }
-        .atlas-tour .at-terrain-image:hover img { transform: scale(1.035); }
-        .atlas-tour .at-terrain-points { margin: 28px 0 0; padding: 0; list-style: none; }
-        .atlas-tour .at-terrain-points li { display: grid; grid-template-columns: 32px 1fr; gap: 13px; padding: 15px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-        .atlas-tour .at-terrain-points span { color: #a27b40; font-weight: 700; }
-        .atlas-tour .at-facts-section { background: #fffefa; }
-        .atlas-tour .at-facts-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 75px; }
-        .atlas-tour .at-facts-table { border-top: 1px solid var(--line); }
-        .atlas-tour .at-facts-row { display: grid; grid-template-columns: .7fr 1.3fr; gap: 25px; padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
-        .atlas-tour .at-facts-row span { color: var(--muted); }
-        .atlas-tour .at-facts-row strong { font-weight: 600; }
-        .atlas-tour .at-culture { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; background: var(--green); color: #fff; }
-        .atlas-tour .at-culture-image { min-height: 520px; }
-        .atlas-tour .at-culture-content { align-self: center; padding: 70px clamp(35px, 7vw, 100px); }
-        .atlas-tour .at-culture .at-eyebrow { color: var(--gold-light); }
-        .atlas-tour .at-culture .at-heading { color: #fff; }
-        .atlas-tour .at-culture .at-copy { color: #e1e2d8; }
-        .atlas-tour .at-culture-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-top: 30px; }
-        .atlas-tour .at-culture-item { padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); }
-        .atlas-tour .at-culture-item h3 { margin: 0 0 7px; color: #f1d49a; font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: 400; }
-        .atlas-tour .at-culture-item p { margin: 0; color: #d7dbd1; font-size: 12px; line-height: 1.8; }
-        .atlas-tour .at-gallery-grid { display: grid; grid-template-columns: 1.25fr .75fr .75fr; grid-template-rows: 245px 245px; gap: 14px; }
-        .atlas-tour .at-gallery-item { overflow: hidden; }
-        .atlas-tour .at-gallery-item:first-child { grid-row: span 2; }
-        .atlas-tour .at-gallery-item img { transition: transform .6s ease; }
-        .atlas-tour .at-gallery-item:hover img { transform: scale(1.04); }
-        .atlas-tour .at-itinerary-section { background: #eae6db; }
-        .atlas-tour .at-itinerary-intro { max-width: 700px; margin: 0 0 42px; color: var(--muted); font-size: 15px; line-height: 1.9; }
-        .atlas-tour .at-itinerary-list { display: grid; gap: 22px; }
-        .atlas-tour .at-day { display: grid; grid-template-columns: 1fr 1fr; min-height: 370px; background: #fffefa; border: 1px solid #e0dcd1; }
-        .atlas-tour .at-day:nth-child(even) .at-day-image { order: 2; }
-        .atlas-tour .at-day-image { min-height: 370px; }
-        .atlas-tour .at-day-content { align-self: center; padding: 40px clamp(25px, 5vw, 65px); }
-        .atlas-tour .at-day-number { color: #a27b40; font-family: Georgia, 'Times New Roman', serif; font-size: 38px; line-height: 1; }
-        .atlas-tour .at-day-content h3 { margin: 12px 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(24px, 2.6vw, 32px); font-weight: 400; line-height: 1.2; }
-        .atlas-tour .at-day-location { margin-bottom: 16px; color: #927344; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
-        .atlas-tour .at-day-content > p { color: var(--muted); font-size: 14px; line-height: 1.85; }
-        .atlas-tour .at-day-meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 18px 0; padding: 13px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: #62665d; font-size: 11px; }
-        .atlas-tour .at-day-content ul { display: grid; gap: 7px; margin: 15px 0 0; padding-left: 18px; color: #62665d; font-size: 12px; }
-        .atlas-tour .at-inclusions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
-        .atlas-tour .at-inclusion-card { padding: 38px; background: #fffefa; border: 1px solid var(--line); }
-        .atlas-tour .at-inclusion-card h3 { margin: 0 0 22px; font-family: Georgia, 'Times New Roman', serif; font-size: 29px; font-weight: 400; }
-        .atlas-tour .at-inclusion-card ul { display: grid; gap: 13px; margin: 0; padding: 0; list-style: none; }
-        .atlas-tour .at-inclusion-card li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; color: var(--muted); font-size: 14px; line-height: 1.7; }
-        .atlas-tour .at-inclusion-card li span { color: #a27b40; font-weight: 700; }
-        .atlas-tour .at-prep-section { background: #eae6db; }
-        .atlas-tour .at-prep-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
-        .atlas-tour .at-prep-card { padding: 28px 24px; background: var(--paper); border-top: 2px solid var(--gold); }
-        .atlas-tour .at-prep-card h3 { margin: 0 0 13px; font-family: Georgia, 'Times New Roman', serif; font-size: 21px; font-weight: 400; }
-        .atlas-tour .at-prep-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.85; }
-        .atlas-tour .at-difficulty-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 75px; align-items: center; }
-        .atlas-tour .at-difficulty-image { height: 430px; }
-        .atlas-tour .at-difficulty-note { margin-top: 25px; padding: 22px 25px; background: #eae6db; border-left: 3px solid var(--gold); color: var(--muted); font-size: 13px; line-height: 1.85; }
-        .atlas-tour .at-faq-section { background: #fffefa; }
-        .atlas-tour .at-faq-layout { display: grid; grid-template-columns: .7fr 1.3fr; gap: 75px; }
-        .atlas-tour .at-faq-list { border-top: 1px solid var(--line); }
-        .atlas-tour .at-faq-list details { padding: 19px 0; border-bottom: 1px solid var(--line); }
-        .atlas-tour .at-faq-list summary { position: relative; padding-right: 35px; color: var(--ink); cursor: pointer; font-family: Georgia, 'Times New Roman', serif; font-size: 19px; line-height: 1.45; list-style: none; }
-        .atlas-tour .at-faq-list summary::-webkit-details-marker { display: none; }
-        .atlas-tour .at-faq-list summary::after { position: absolute; top: 0; right: 3px; color: #a27b40; content: "+"; font-family: Arial, sans-serif; font-size: 23px; }
-        .atlas-tour .at-faq-list details[open] summary::after { content: "−"; }
-        .atlas-tour .at-faq-list details p { max-width: 690px; margin: 13px 0 0; color: var(--muted); font-size: 14px; line-height: 1.85; }
-        .atlas-tour .at-final-cta { position: relative; display: flex; min-height: 500px; align-items: center; background: #1e2a22; color: #fff; isolation: isolate; }
-        .atlas-tour .at-final-image, .atlas-tour .at-final-shade { position: absolute; inset: 0; }
-        .atlas-tour .at-final-image { z-index: -2; }
-        .atlas-tour .at-final-shade { z-index: -1; background: linear-gradient(90deg, rgba(10,17,12,.88), rgba(10,17,12,.35)); }
-        .atlas-tour .at-final-content { width: min(1240px, calc(100% - 64px)); margin: 0 auto; padding: 90px 0; }
-        .atlas-tour .at-final-content .at-eyebrow { color: #f0ce88; }
-        .atlas-tour .at-final-content h2 { max-width: 750px; margin: 15px 0 20px; color: #fff; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(38px, 5.5vw, 68px); font-weight: 400; letter-spacing: -1.8px; line-height: 1.1; }
-        .atlas-tour .at-final-content p { max-width: 580px; margin-bottom: 28px; color: #f0eee6; font-size: 16px; line-height: 1.85; }
-        .atlas-tour .at-enquiry-section {
-          background: var(--green);
-          color: #fff;
-        }
-        .atlas-tour .at-enquiry-section .at-eyebrow {
-          color: var(--gold-light);
-        }
-        .atlas-tour .at-enquiry-section .at-heading {
-          color: #fff;
-        }
-        .atlas-tour .at-enquiry-section .at-section-head > p {
-          color: #e1e2d8;
-        }
-        .atlas-tour .at-related-section { padding: 86px 0; }
-        .atlas-tour .at-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
-        .atlas-tour .at-related-card { background: #fffefa; border: 1px solid var(--line); }
-        .atlas-tour .at-related-image { height: 255px; overflow: hidden; }
-        .atlas-tour .at-related-image img { transition: transform .5s ease; }
-        .atlas-tour .at-related-card:hover .at-related-image img { transform: scale(1.04); }
-        .atlas-tour .at-related-content { padding: 25px; }
-        .atlas-tour .at-related-content .at-eyebrow { font-size: 9px; letter-spacing: 1.4px; }
-        .atlas-tour .at-related-content h3 { margin: 10px 0; font-family: Georgia, 'Times New Roman', serif; font-size: 24px; font-weight: 400; line-height: 1.25; }
-        .atlas-tour .at-related-content p { color: var(--muted); font-size: 13px; line-height: 1.8; }
-        .atlas-tour .at-related-content a { display: inline-block; margin-top: 8px; padding-bottom: 4px; border-bottom: 1px solid var(--gold); font-size: 11px; font-weight: 700; letter-spacing: 1px; text-decoration: none; text-transform: uppercase; }
-        .atlas-tour .at-footer { background: #171d18; color: #eeeae1; }
-        .atlas-tour .at-footer-main { display: grid; grid-template-columns: 1.3fr .8fr .9fr 1fr; gap: 45px; padding: 65px 0 50px; }
-        .atlas-tour .at-footer-brand img { width: 190px; height: auto; object-fit: contain; object-position: left center; }
-        .atlas-tour .at-footer-brand p { max-width: 300px; margin-top: 20px; color: #b9beb5; font-size: 13px; line-height: 1.9; }
-        .atlas-tour .at-footer h3 { margin: 0 0 19px; color: #e4c78c; font-size: 11px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; }
-        .atlas-tour .at-footer-links { display: grid; gap: 11px; }
-        .atlas-tour .at-footer-links a { color: #c4c8c0; font-size: 13px; text-decoration: none; transition: color .2s ease; }
-        .atlas-tour .at-footer-links a:hover { color: #e4c78c; }
-        .atlas-tour .at-footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding: 20px 0; border-top: 1px solid rgba(255,255,255,.15); color: #9fa69c; font-size: 11px; }
-        @media (max-width: 1000px) {
-          .atlas-tour .at-overview-grid, .atlas-tour .at-terrain-grid, .atlas-tour .at-facts-layout, .atlas-tour .at-difficulty-grid, .atlas-tour .at-faq-layout { gap: 40px; }
-          .atlas-tour .at-highlight-grid { grid-template-columns: repeat(2, 1fr); }
-          .atlas-tour .at-prep-grid { grid-template-columns: repeat(2, 1fr); }
-          .atlas-tour .at-footer-main { grid-template-columns: 1.2fr 1fr; }
-        }
-        @media (max-width: 700px) {
-          .atlas-tour .at-container { width: min(100% - 40px, 1240px); }
-          .atlas-tour .at-section { padding: 65px 0; }
-          .atlas-tour .at-hero { min-height: 650px; }
-          .atlas-tour .at-hero-content { width: calc(100% - 40px); padding: 90px 0 42px; }
-          .atlas-tour .at-hero h1 { font-size: clamp(43px, 12vw, 62px); letter-spacing: -1.8px; }
-          .atlas-tour .at-hero-description { font-size: 15px; }
-          .atlas-tour .at-hero-bottom { gap: 18px 25px; margin-top: 38px; }
-          .atlas-tour .at-fact-strip-inner { grid-template-columns: repeat(2, 1fr); }
-          .atlas-tour .at-fact { min-height: 90px; padding: 17px 15px; }
-          .atlas-tour .at-fact:nth-child(2) { border-right: 0; }
-          .atlas-tour .at-fact:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
-          .atlas-tour .at-subnav-inner { justify-content: flex-start; gap: 12px 20px; }
-          .atlas-tour .at-subnav a { font-size: 9px; }
-          .atlas-tour .at-section-head { grid-template-columns: 1fr; gap: 14px; }
-          .atlas-tour .at-section-head > p { margin: 0; }
-          .atlas-tour .at-overview-grid, .atlas-tour .at-terrain-grid, .atlas-tour .at-facts-layout, .atlas-tour .at-difficulty-grid, .atlas-tour .at-faq-layout { grid-template-columns: 1fr; gap: 35px; }
-          .atlas-tour .at-overview-image { min-height: 390px; margin-right: 12px; }
-          .atlas-tour .at-booking-card { padding: 25px; }
-          .atlas-tour .at-highlight-grid { grid-template-columns: 1fr 1fr; }
-          .atlas-tour .at-highlight { min-height: 230px; padding: 23px 17px; }
-          .atlas-tour .at-highlight h3 { font-size: 19px; }
-          .atlas-tour .at-highlight p { font-size: 12px; }
-          .atlas-tour .at-terrain-image { height: 350px; }
-          .atlas-tour .at-culture { grid-template-columns: 1fr; }
-          .atlas-tour .at-culture-image { min-height: 330px; }
-          .atlas-tour .at-culture-content { padding: 55px 25px; }
-          .atlas-tour .at-culture-grid { gap: 20px 15px; }
-          .atlas-tour .at-gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 250px 170px 170px; }
-          .atlas-tour .at-gallery-item:first-child { grid-column: span 2; grid-row: auto; }
-          .atlas-tour .at-day { grid-template-columns: 1fr; }
-          .atlas-tour .at-day:nth-child(even) .at-day-image { order: 0; }
-          .atlas-tour .at-day-image { min-height: 260px; }
-          .atlas-tour .at-day-content { padding: 28px 23px; }
-          .atlas-tour .at-inclusions-grid { grid-template-columns: 1fr; }
-          .atlas-tour .at-inclusion-card { padding: 28px 23px; }
-          .atlas-tour .at-prep-grid { grid-template-columns: 1fr; }
-          .atlas-tour .at-difficulty-image { height: 330px; }
-          .atlas-tour .at-final-content { width: calc(100% - 40px); padding: 75px 0; }
-          .atlas-tour .at-related-grid { grid-template-columns: 1fr; }
-          .atlas-tour .at-related-image { height: 240px; }
-          .atlas-tour .at-footer-main { grid-template-columns: 1fr 1fr; gap: 35px 22px; padding: 50px 0 35px; }
-          .atlas-tour .at-footer-bottom { flex-direction: column; gap: 8px; }
-        }
-        @media (max-width: 420px) {
-          .atlas-tour .at-highlight-grid { grid-template-columns: 1fr; }
-          .atlas-tour .at-highlight { min-height: auto; }
-          .atlas-tour .at-facts-row { grid-template-columns: 1fr; gap: 3px; }
-          .atlas-tour .at-footer-main { grid-template-columns: 1fr; }
-        }
-      `}</style>
+    <main className="atlas-tour at-editorial-tour">
 
-      <section className="at-hero">
-        <div className="at-hero-image">
-          <img src={images.hero} alt="Scenic Berber villages and High Atlas valleys in the High Atlas Mountains of Morocco" />
-        </div>
-        <div className="at-hero-shade" />
-        <div className="at-hero-content">
-          <span className="at-eyebrow">MOROCCO · HIGH ATLAS · BERBER VILLAGES · GROUP MTB · 4 TO 6 DAYS</span>
-          <h1>Berber Villages Group Tour</h1>
-          <p className="at-hero-description">
-            Escape to the Atlas Mountains
-            for four to six days of cycling
-            in beautiful Berber villages and High Atlas valleys.
-            Discover rural tracks, traditional
-            villages and mountain scenery
-            on a guided experience planned
-            around your group's experience levels,
-            confidence and riding ability.
-          </p>
-          <div className="at-hero-actions">
-            <a className="at-button" href="/contact">Plan Your Group Cycling Tour <span>→</span></a>
-            <a className="at-hero-back" href="/cycling-trips">Explore All Cycling Tours</a>
-          </div>
-          <div className="at-hero-bottom">
-            <div><strong>04–06 DAYS</strong><span>Group cycling journey</span></div>
-            <div><strong>HIGH ATLAS</strong><span>Atlas Valley</span></div>
-            <div><strong>GROUP</strong><span>Ride together</span></div>
-            <div><strong>MTB</strong><span>Guided riding</span></div>
+      <section className="at-hero at-landscape-hero">
+        <figure className="at-landscape-photo">
+          <img src={images.hero} alt="Gravel cyclists travelling through Morocco’s Atlas and desert landscapes" fetchPriority="high" />
+        </figure>
+        <div className="at-hero-shade" aria-hidden="true" />
+        <div className="at-container at-landscape-layout">
+          <div className="at-landscape-copy">
+            <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
+            <span className="at-eyebrow">GUIDED GROUP MTB · BERBER VILLAGES · MOROCCO</span>
+            <h1>Berber Villages Group Tour</h1>
+            <p className="at-landscape-lead">Four to six days through the High Atlas valleys, villages and rural mountain tracks.</p>
+            <p className="at-hero-description">
+              Ride between traditional Berber villages and High Atlas valleys on a guided
+              group journey planned around your group’s experience, preferred pace and
+              interests.
+            </p>
+            <div className="at-hero-actions">
+              <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
+              <a className="at-hero-itinerary" href="#itinerary">Tour details</a>
+            </div>
           </div>
         </div>
       </section>
 
-      <section className="at-fact-strip">
-        <div className="at-container at-fact-strip-inner">
-          <div className="at-fact"><span>Duration</span><strong>4–6 Days</strong></div>
-          <div className="at-fact"><span>Destination</span><strong>Berber villages and High Atlas valleys</strong></div>
-          <div className="at-fact"><span>Experience</span><strong>MTB Escape</strong></div>
-          <div className="at-fact"><span>Tour style</span><strong>Guided Mountain Biking</strong></div>
+      <section className="at-trip-summary" aria-label="Tour summary">
+        <div className="at-trip-duration" aria-label="6 Days">
+          <strong>6</strong><span>Days</span>
+        </div>
+        <div className="at-trip-summary-copy">
+          <h2>Berber Villages Group Tour</h2>
+          <div className="at-trip-proof"><span>High Atlas villages and valleys</span>
+              <span>Group mountain biking on rural tracks</span>
+              <span>Guided four-to-six-day group journey</span></div>
+        </div>
+        <div className="at-trip-actions">
+          <span className="at-trip-save" aria-hidden="true">♡</span>
+          <a className="at-trip-action" href="#itinerary">Customise Trip</a>
+          <a className="at-trip-action at-trip-action-primary" href="#overview-form">Reserve Now <span aria-hidden="true">→</span></a>
         </div>
       </section>
 
-      <nav className="at-subnav">
-        <div className="at-container at-subnav-inner">
-          <a href="#overview">Overview</a>
-          <a href="#highlights">Highlights</a>
-          <a href="#route">Route &amp; Terrain</a>
-          <a href="#itinerary">Itinerary</a>
-          <a href="#included">Included</a>
-          <a href="#preparation">Preparation</a>
-          <a href="#faqs">FAQs</a>
-        </div>
-      </nav>
+      <div className="at-container at-tour-body">
+        <div className="at-tour-detail">
 
-      <section className="at-section" id="overview">
-        <div className="at-container at-overview-grid">
-          <div className="at-overview-image">
-            <img src={images.overview} alt="Mountain landscapes and countryside in Berber villages and High Atlas valleys" />
+          <section className="at-section at-summary-section at-overview-v2" id="overview">
+        <div className="at-container at-overview-v2-grid">
+          <div className="at-overview-v2-main">
+            <section className="at-tour-information-card" aria-labelledby="tour-information-heading">
+              <h2 id="tour-information-heading">Tour Information</h2>
+              <div className="at-tour-information-grid"><div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">⌖</span>
+                <div><span>Destination</span><strong>High Atlas villages and valleys</strong></div>
+              </div>
+              <div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">◷</span>
+                <div><span>Duration</span><strong>4 to 6 days / 3 to 5 nights</strong></div>
+              </div>
+              <div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">△</span>
+                <div><span>Difficulty</span><strong>Adapted to the group’s agreed riding level</strong></div>
+              </div>
+              <div className="at-tour-information-item">
+                <span className="at-tour-information-icon" aria-hidden="true">◇</span>
+                <div><span>Tour Type</span><strong>Guided four-to-six-day group journey</strong></div>
+              </div></div>
+            </section>
+            <section className="at-tour-highlights-card" aria-labelledby="tour-highlights-heading">
+              <h2 id="tour-highlights-heading">Tour Highlights</h2>
+              <ul>{highlights.map((item, index) => (
+                <li key={index}>
+                  <span className="at-tour-highlight-check" aria-hidden="true">✓</span>
+                  <span>{item.title ? <><strong>{item.title}</strong>{item.text ? <> — {item.text}</> : null}</> : item.text || item}</span>
+                </li>
+              ))}</ul>
+            </section>
+            <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
+                    This four-to-six-day group journey explores Imlil, Ouirgane, Azzaden,
+                    Amizmiz and selected High Atlas village routes.
+                  </p>
+<p className="at-copy">
+                    Follow quiet mountain roads, rural tracks and gentle village trails with
+                    a local guide managing support, water, luggage and regrouping. Each stage
+                    reveals a different landscape, from terraced slopes to open valleys.
+                  </p>
+<p className="at-copy">
+                    The four-day core itinerary includes approximately 152 km of riding and
+                    2,800 m of elevation gain, with optional fifth and sixth stages available.
+                  </p>
+<p className="at-copy">
+                    Begin in Marrakesh, ride through Imlil and Ouirgane, continue across the
+                    Azzaden and Amizmiz valleys, then extend the journey if your group wishes.
+                  </p>
+<p className="at-copy">
+                    Share your cycling experience, preferred pace and equipment needs.
+                    Your confirmed plan sets out daily routes, accommodation, meals, transfers,
+                    regrouping points and support services for your group.
+                  </p></div>
           </div>
-          <div className="at-overview-content">
-            <span className="at-eyebrow">A FOUR-TO-SIX-DAY GROUP MTB ESCAPE</span>
-            <h2 className="at-heading">Discover Berber Villages and High Atlas Valleys by Bike</h2>
-            <p className="at-copy">
-              The Berber Villages Group Tour is a four-to-six-day
-              mountain-bike journey for cycling groups
-              looking to explore the High Atlas
-              countryside together.
-            </p>
-            <p className="at-copy">
-              Discover selected tracks,
-              rural landscapes and
-              traditional villages while
-              enjoying the scenery of
-              Berber villages, High Atlas valleys and their
-              surrounding foothills.
-            </p>
-            <p className="at-copy">
-              All riding days' routes, distances,
-              riding durations, accommodation,
-              meeting point and transfer
-              arrangements will be discussed
-              and confirmed after we
-              understand your group's
-              experience and needs.
-            </p>
-            <a className="at-text-link" href="#itinerary">Discover the four-to-six-day journey →</a>
-          </div>
-        </div>
-      </section>
-
-      <section className="at-section" style={{ paddingTop: 0 }}>
-        <div className="at-container at-overview-grid">
-          <div>
-            <span className="at-eyebrow">YOUR FOUR-TO-SIX-DAY GROUP ESCAPE</span>
-            <h2 className="at-heading">Four to Six Days of Cycling, Valley Landscapes and Time Together</h2>
-            <p className="at-copy">
-              Leave the city behind and
-              enjoy a rider-focused
-              mountain-bike escape in
-              the beautiful surroundings
-              of Berber villages and High Atlas valleys.
-            </p>
-            <p className="at-copy">
-              Explore selected routes
-              over four to six days, with time
-              for scenic stops, rural
-              discoveries and group
-              breaks. The programme
-              is planned around the
-              experience and ability
-              of everyone joining.
-            </p>
-          </div>
-          <aside className="at-booking-card">
-            <span className="at-eyebrow">TRIP AT A GLANCE</span>
-            <h3>Berber Villages Group Tour</h3>
-            <p>A four-to-six-day group mountain-bike journey through selected Berber village and High Atlas valley routes.</p>
-            <ul className="at-booking-list">
-              <li><span>Duration</span><strong>4–6 days</strong></li>
-              <li><span>Destination</span><strong>Berber villages and High Atlas valleys</strong></li>
-              <li><span>Tour format</span><strong>Group cycling journey</strong></li>
-              <li><span>Route style</span><strong>Selected valley trails</strong></li>
-              <li><span>Travel style</span><strong>Group-focused experience</strong></li>
-            </ul>
-            <a className="at-button" href="/contact">Enquire About This Tour <span>→</span></a>
+          <aside className="at-overview-form" id="overview-form" aria-label="Tour enquiry form">
+            <div className="at-overview-form-intro">
+              <span className="at-overview-form-intro-icon" aria-hidden="true">▣</span>
+              <div><strong>Plan your trip around your dates</strong><p>Tell us your dates, group size and riding preferences. We’ll reply with availability and next steps.</p></div>
+            </div>
+            <ContactEnquiryForm tourName={"Berber Villages Group Tour"} destination={"High Atlas villages and valleys"} cyclingType={"Mixed Cycling Tour"} />
           </aside>
         </div>
       </section>
 
-      <section className="at-section at-highlight-section" id="highlights">
-        <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">THE EXPERIENCE</span>
-              <h2 className="at-heading">Highlights of Your Berber Villages Group Tour</h2>
-            </div>
-            <p>
-              Enjoy four to six days of group
-              cycling through Atlas scenery
-              and rural landscapes
-              on a guided programme
-              designed around your group.
-            </p>
-          </div>
-          <div className="at-highlight-grid">
-            {highlights.map((item) => (
-              <article className="at-highlight" key={item.number}>
-                <span className="at-highlight-number">{item.number}</span>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="at-section" id="route">
-        <div className="at-container at-terrain-grid">
-          <div className="at-terrain-image">
-            <img src={images.road} alt="Rural cycling track in the Atlas foothills near Berber villages" />
-          </div>
-          <div>
-            <span className="at-eyebrow">THE ROUTE &amp; TERRAIN</span>
-            <h2 className="at-heading">Explore the Valley and Surrounding Atlas Foothills</h2>
-            <p className="at-copy">
-              The group journey focuses on
-              routes selected according
-              to the experience and ability
-              of your group. Depending
-              on the agreed programme,
-              the terrain may include
-              countryside tracks, rural
-              paths and suitable
-              mountain-bike trails.
-            </p>
-            <p className="at-copy">
-              Trail surfaces, gradients
-              and distances will depend
-              on the selected routes and
-              local conditions. The aim
-              is to create a rewarding multi-day
-              group cycling journey at a
-              comfortable pace for
-              everyone in your group.
-            </p>
-            <ul className="at-terrain-points">
-              <li><span>01</span>Four-to-six-day group mountain-bike journey</li>
-              <li><span>02</span>Routes selected around group experience and riding ability</li>
-              <li><span>03</span>Traditional Berber villages and Atlas foothill scenery</li>
-              <li><span>04</span>Flexible pace with time for rest stops</li>
-            </ul>
-          </div>
-        </div>
-      </section>
 
-      <section className="at-section at-facts-section">
-        <div className="at-container at-facts-layout">
-          <div>
-            <span className="at-eyebrow">PLAN YOUR ESCAPE</span>
-            <h2 className="at-heading">Tour Information</h2>
-            <p className="at-copy">
-              Review the main details
-              of this four-to-six-day group
-              mountain-bike experience
-              in Berber villages and High Atlas valleys.
-              Exact distances, riding times,
-              accommodation, meeting point
-              and transfers will be confirmed
-              in your trip proposal.
-            </p>
-          </div>
-          <div className="at-facts-table">
-            {facts.map(([label, value]) => (
-              <div className="at-facts-row" key={label}>
-                <span>{label}</span>
-                <strong>{value}</strong>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="at-culture">
-        <div className="at-culture-image">
-          <img src={images.village} alt="Traditional village and rural scenery in the Atlas Mountains" />
-        </div>
-        <div className="at-culture-content">
-          <span className="at-eyebrow">BEYOND THE RIDE</span>
-          <h2 className="at-heading">Discover the Rural Character of Berber Villages</h2>
-          <p className="at-copy">
-            Your cycling escape is about
-            more than mountain biking.
-            Across four to six days, discover
-            the landscapes and rural
-            atmosphere of Berber villages and High Atlas valleys.
-            Enjoy time outdoors, explore
-            selected village surroundings
-            and appreciate the scenery
-            of the Atlas foothills.
-          </p>
-          <div className="at-culture-grid">
-            {beyondTrail.map((item) => (
-              <div className="at-culture-item" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
-      <section className="at-section">
-        <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">GROUP MTB MOMENTS</span>
-              <h2 className="at-heading">Explore the Scenery of Berber villages and High Atlas valleys</h2>
-            </div>
-            <p>
-              Discover Atlas foothills,
-              countryside tracks, rural
-              villages and memorable
-              landscapes during your
-              four-to-six-day cycling escape.
-            </p>
-          </div>
-          <div className="at-gallery-grid">
-            <div className="at-gallery-item"><img src={images.mountains} alt="High Atlas mountain scenery in Morocco" /></div>
-            <div className="at-gallery-item"><img src={images.road} alt="Rural cycling track in the Atlas foothills" /></div>
-            <div className="at-gallery-item"><img src={images.village} alt="Traditional rural village in the Atlas region" /></div>
-            <div className="at-gallery-item"><img src={images.valley} alt="Valley landscape in the High Atlas Mountains" /></div>
-            <div className="at-gallery-item"><img src={images.cycling} alt="Group mountain-bike ride in Morocco" /></div>
-          </div>
-        </div>
-      </section>
+
+
+
+
+
 
       <section className="at-section at-itinerary-section" id="itinerary">
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">FOUR TO SIX DAYS IN THE HIGH ATLAS</span>
+              <span className="at-eyebrow">FOUR TO SIX DAYS IN MOROCCO</span>
               <h2 className="at-heading">Berber Villages Group Tour Itinerary</h2>
             </div>
             <p>
-              Four to six days of group mountain
-              biking through selected
-              valley landscapes. Daily
-              routes, distances and riding
-              durations are confirmed
-              during planning.
+              Four core days connecting Marrakesh,
+              Imlil, Ouirgane, Azzaden and Amizmiz,
+              with optional fifth and sixth stages.
             </p>
           </div>
           <p className="at-itinerary-intro">
-            This itinerary outlines a four-day core journey with optional extensions to five or six days. The exact
-            routes, distances, riding times,
-            accommodation, meeting point,
-            finishing point and transfer
-            arrangements depend on the
-            final programme agreed with
-            your group and the riding
-            experience of everyone joining.
+            The itinerary below gives the planned route, approximate riding distance and elevation
+            gain for each day. The four core stages total approximately 152 km with 2,800 m
+            of elevation gain; optional extension days are listed separately below.
           </p>
-          <div className="at-itinerary-list">
-            {itinerary.map((day) => (
-              <article className="at-day" key={day.day}>
-                <div className="at-day-image">
-                  <img src={day.image} alt={day.title} loading="lazy" />
-                </div>
-                <div className="at-day-content">
-                  <span className="at-day-number">{day.day}</span>
-                  <h3>{day.title}</h3>
-                  <div className="at-day-location">{day.location}</div>
-                  <p>{day.text}</p>
-                  <div className="at-day-meta">
-                    <span>Distance: {day.distance}</span>
-                    <span>{day.riding}</span>
-                  </div>
-                  <ul>
-                    {day.details.map((detail) => <li key={detail}>{detail}</li>)}
-                  </ul>
-                </div>
-              </article>
-            ))}
+          <div className="at-itinerary-table-head"><span>Day</span><span>Stage &amp; Highlights</span></div>
+          <div className="at-programme">
+            <nav className="at-programme-nav" aria-label="Itinerary stages">
+              <ol>
+                {itinerary.map((day) => (
+                  <li key={day.day}>
+                    <a href={`#itinerary-day-${day.day}`}>Day {day.day}</a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+            <div className="at-itinerary-list">
+              {itinerary.map((day) => (
+                <article className="at-day" id={`itinerary-day-${day.day}`} key={day.day}>
+                  <details className="at-stage" open>
+                    <summary>
+                      <span className="at-stage-index">Day {day.day}</span>
+                      <span className="at-stage-heading">
+                        <span className="at-stage-title">{day.title}</span>
+                        <span className="at-stage-location">{day.location}</span>
+                      </span>
+                      <span className="at-stage-toggle" aria-hidden="true" />
+                      <span className="at-stage-route-note">{day.riding}</span>
+                    </summary>
+                    <div className="at-day-content">
+                      <dl className="at-day-stats">
+                        <div><dt>Ride distance</dt><dd>{day.distance}</dd></div>
+                        <div><dt>Elevation gain</dt><dd>{day.elevation}</dd></div>
+                      </dl>
+                      <p>{day.text}</p>
+                      <div className="at-day-image"><img src={day.image} alt={day.title} loading="lazy" /></div>
+                      <h4 className="at-day-agenda">What to expect</h4>
+                      <ul>{day.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
+                    </div>
+                  </details>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
+      </section>
+
+      <section className="at-section at-elevation-profile" id="elevation-profile" aria-labelledby="elevation-profile-heading">
+        <div className="at-elevation-heading-wrap">
+          <h2 id="elevation-profile-heading">Elevation Profile</h2>
+          <p className="at-elevation-lead">Indicative day-by-day elevation chart generated from tour metrics. Hover over a point to see the day's ascent and distance.</p>
+        </div>
+        <div className="at-container"><div className="at-elevation-panel">
+          {(() => {
+            const numberFrom = (value) => {
+              const text = String(value || "");
+              const matches = [...text.matchAll(/[\d,.]+/g)].map((item) => Number(item[0].replace(/,/g, "")));
+              if (!matches.length) return null;
+              return matches.length > 1 && /\d\s*[-–—]\s*\d/.test(text) ? (matches[0] + matches[1]) / 2 : matches[0];
+            };
+            const stages = itinerary.map((day) => {
+              const routeDay = day as { day: string | number; title: string; distance?: string; elevation?: string; elevationGain?: string; ascent?: string };
+              return {
+                day: String(routeDay.day),
+                title: routeDay.title,
+                distance: numberFrom(routeDay.distance),
+                ascent: numberFrom(routeDay.elevation || routeDay.elevationGain || routeDay.ascent),
+              };
+            });
+            const climbStages = stages.filter((stage) => stage.ascent !== null);
+            const distanceStages = stages.filter((stage) => stage.distance !== null);
+            const totalDistance = distanceStages.reduce((sum, stage) => sum + stage.distance, 0);
+            const totalAscent = climbStages.reduce((sum, stage) => sum + stage.ascent, 0);
+            const highestClimb = climbStages.length ? Math.max(...climbStages.map((stage) => stage.ascent)) : null;
+            const lowestClimb = climbStages.length ? Math.min(...climbStages.map((stage) => stage.ascent)) : null;
+            let coveredDistance = 0;
+            const points = stages.map((stage, index) => {
+              coveredDistance += stage.distance || 0;
+              const x = totalDistance ? 80 + (coveredDistance / totalDistance) * 900 : 80 + (index / Math.max(stages.length - 1, 1)) * 900;
+              const y = stage.ascent === null ? 240 : 245 - (stage.ascent / (highestClimb || 1)) * 190;
+              return { ...stage, x: Math.min(980, x), y, index };
+            });
+            const plottedPoints = points.filter((point) => point.ascent !== null);
+            const profileCoordinates = plottedPoints.map((point) => String(point.x) + "," + String(point.y)).join(" ");
+            const areaCoordinates = "80,260 " + profileCoordinates + " 980,260";
+            const chart = climbStages.length > 1 ? (
+              <svg className="at-elevation-chart" viewBox="0 0 1000 300" role="img" aria-label="Indicative daily elevation gain over the tour distance">
+                {[50, 120, 190, 260].map((y) => <line key={"h" + y} x1="80" y1={y} x2="980" y2={y} />)}
+                {[260, 440, 620, 800].map((x) => <line key={"v" + x} className="at-elevation-vertical-grid" x1={x} y1="30" x2={x} y2="260" />)}
+                <polygon className="at-elevation-area" points={areaCoordinates} />
+                <polyline points={profileCoordinates} />
+                {plottedPoints.map((point) => <circle key={point.day} cx={point.x} cy={point.y} r="5"><title>{"Day " + point.day + ": " + point.ascent + " m ascent" + (point.distance ? ", " + point.distance + " km" : "")}</title></circle>)}
+                <text x="0" y="55">{highestClimb ? Math.round(highestClimb) + " m" : ""}</text>
+                <text x="0" y="125">{highestClimb ? Math.round(highestClimb * .66) + " m" : ""}</text>
+                <text x="0" y="195">{highestClimb ? Math.round(highestClimb * .33) + " m" : ""}</text>
+                <text x="0" y="265">0 m</text>
+                {[0, 1, 2, 3, 4, 5].map((tick) => <text key={tick} x={80 + tick * 180} y="292" textAnchor="middle">{totalDistance ? Math.round(totalDistance * tick / 5) + " km" : "Day " + Math.round(stages.length * tick / 5)}</text>)}
+              </svg>
+            ) : <p className="at-elevation-note">The itinerary does not yet include enough day-by-day elevation figures to draw a meaningful profile. Confirm route measurements with the final GPX track.</p>;
+            return <>
+              <div className="at-elevation-metrics">
+                <div className="at-elevation-metric"><span>Total distance</span><strong>{totalDistance ? "≈ " + Math.round(totalDistance) + " km" : "To be confirmed"}</strong></div>
+                <div className="at-elevation-metric"><span>Total ascent</span><strong>{climbStages.length ? "≈ " + Math.round(totalAscent) + " m" : "To be confirmed"}</strong></div>
+                <div className="at-elevation-metric"><span>Highest daily gain</span><strong>{highestClimb !== null ? "≈ " + Math.round(highestClimb) + " m" : "To be confirmed"}</strong></div>
+                <div className="at-elevation-metric"><span>Lowest daily gain</span><strong>{lowestClimb !== null ? "≈ " + Math.round(lowestClimb) + " m" : "To be confirmed"}</strong></div>
+              </div>
+              {chart}
+              <p className="at-elevation-note">The line represents approximate daily climbing, not surveyed altitude. Figures are indicative where the itinerary uses estimates or ranges; check the final route file for exact measurements.</p>
+            </>;
+          })()}
+        </div></div>
       </section>
 
       <section className="at-section" id="included">
@@ -681,16 +331,13 @@ export default function BerberVillagesGroupTour4To6DaysPage() {
           <div className="at-section-head">
             <div>
               <span className="at-eyebrow">YOUR TRIP ARRANGEMENTS</span>
-              <h2 className="at-heading">What Is Included in Your Group Cycling Tour?</h2>
+              <h2 className="at-heading">What Is Included in Your Berber Villages Group Tour?</h2>
             </div>
             <p>
-              Final inclusions are confirmed
-              in your booking proposal.
-              Check your personalised itinerary
-              for guiding, bicycles, equipment,
-              accommodation, transport
-              and meals included in your
-              four-to-six-day experience.
+              Final inclusions are confirmed in your
+              booking proposal. Review the services
+              listed below and check your personalised
+              itinerary before confirming your trip.
             </p>
           </div>
           <div className="at-inclusions-grid">
@@ -712,72 +359,30 @@ export default function BerberVillagesGroupTour4To6DaysPage() {
             </div>
           </div>
         </div>
+
+
+
       </section>
 
-      <section className="at-section at-prep-section" id="preparation">
+
+
+
+
+
+
+      <section className="at-section at-packing-section" id="packing-list" aria-labelledby="packing-list-heading">
         <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">BEFORE YOU RIDE</span>
-              <h2 className="at-heading">Preparing for Your Berber Villages Group Tour</h2>
-            </div>
-            <p>
-              Prepare your bicycles,
-              equipment and overnight
-              essentials for four to six days
-              of mountain biking in
-              the Atlas countryside.
-            </p>
-          </div>
-          <div className="at-prep-grid">
-            {preparation.map((item) => (
-              <article className="at-prep-card" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="at-section">
-        <div className="at-container at-difficulty-grid">
-          <div className="at-difficulty-image">
-            <img src={images.cycling} alt="Mountain-bike group enjoying a guided ride in Morocco" loading="lazy" />
-          </div>
-          <div>
-            <span className="at-eyebrow">A ROUTE FOR YOUR GROUP</span>
-            <h2 className="at-heading">Difficulty and Cycling Experience</h2>
-            <p className="at-copy">
-              The journey is planned as
-              a group mountain-bike
-              experience, with an intended
-              easy-to-moderate level depending
-              on the selected routes.
-              Actual difficulty will depend
-              on gradients, surfaces, daily
-              distances and local conditions.
-            </p>
-            <p className="at-copy">
-              Before confirming the routes,
-              we need to understand the
-              riders' experience, their
-              cycling confidence and the
-              experience of the adults.
-              This helps us discuss suitable
-              terrain and a comfortable pace
-              throughout the journey.
-            </p>
-            <div className="at-difficulty-note">
-              <strong>Important:</strong> Riders
-              should be confident bicycle riders
-              before joining a mountain-bike
-              route. Final suitability, route
-              difficulty, daily distances,
-              equipment and supervision
-              arrangements must be discussed
-              and confirmed before booking.
-            </div>
+          <div className="at-packing-card">
+            <h2 id="packing-list-heading"><span aria-hidden="true">♧ </span>Packing List</h2>
+            <ul className="at-packing-list">
+              <li>Cycling kit suited to the trip length and expected weather</li>
+              <li>Helmet, padded gloves and comfortable cycling shoes</li>
+              <li>Lightweight waterproof layer and warm layer for cool evenings</li>
+              <li>Sunglasses, sunscreen and any personal medication</li>
+              <li>Reusable water bottles or a hydration pack</li>
+              <li>Small day bag and personal essentials</li>
+            </ul>
+            <p className="at-packing-note">Ask us about bike rental, e-bike charging and specialist equipment for your chosen route.</p>
           </div>
         </div>
       </section>
@@ -788,12 +393,10 @@ export default function BerberVillagesGroupTour4To6DaysPage() {
             <span className="at-eyebrow">GOOD TO KNOW</span>
             <h2 className="at-heading">Frequently Asked Questions</h2>
             <p className="at-copy">
-              Find answers to common questions
-              about the Berber villages and High Atlas valleys
-              MTB Escape. Contact
-              our team if you need more
-              details before planning
-              your four-to-six-day cycling trip.
+              Find answers to common questions about
+              the Berber Villages Group Tour. Contact
+              our team if you need more details before
+              planning your journey.
             </p>
             <a className="at-text-link" href="/contact">Ask Us a Question →</a>
           </div>
@@ -808,47 +411,57 @@ export default function BerberVillagesGroupTour4To6DaysPage() {
         </div>
       </section>
 
-      <section className="at-final-cta">
-        <div className="at-final-image">
-          <img src={images.final} alt="Mountain biking adventure in Morocco's Atlas Mountains" />
-        </div>
-        <div className="at-final-shade" />
-        <div className="at-final-content">
-          <span className="at-eyebrow">YOUR HIGH ATLAS GROUP ESCAPE STARTS HERE</span>
-          <h2>Ready to Plan Your Four-to-Six-Day MTB Escape?</h2>
-          <p>
-            Tell us your preferred dates,
-            group size, riders' experience
-            and cycling experience.
-            We can discuss suitable routes,
-            daily riding durations,
-            equipment, accommodation
-            and transfers for your
-            four-to-six-day Berber villages and High Atlas valleys
-            cycling adventure.
-          </p>
-          <a className="at-button" href="/contact">Plan Your Group Cycling Tour <span>→</span></a>
+      <section className="at-section at-rider-reviews" id="rider-testimonials" aria-labelledby="rider-testimonials-heading">
+        <div className="at-rider-reviews-inner">
+          <div className="at-rider-reviews-heading"><h2 id="rider-testimonials-heading">What our riders say</h2><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span></div>
+          <div className="at-rider-review-grid"><article className="at-rider-review-card">
+              <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
+              <span className="at-rider-review-quote" aria-hidden="true">“</span>
+              <h3>Fun and beautiful!</h3>
+              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
+            </article>
+            <article className="at-rider-review-card">
+              <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
+              <span className="at-rider-review-quote" aria-hidden="true">“</span>
+              <h3>An authentic Atlas experience</h3>
+              <blockquote>A week-long guided mountain bike tour through the Atlas Mountains was described as a fantastic, authentic experience, with excellent organisation from arrival through to departure.</blockquote>
+              <p className="at-rider-review-author"><strong>catherine c</strong><span>· Apr 2026</span></p>
+            </article>
+            <article className="at-rider-review-card">
+              <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
+              <span className="at-rider-review-quote" aria-hidden="true">“</span>
+              <h3>A great ride in the mountains</h3>
+              <blockquote>The reviewer enjoyed a ride with Abdul and mentioned the mountain scenery and a stop along the route.</blockquote>
+              <p className="at-rider-review-author"><strong>Stuart H</strong><span>· Dec 2025</span></p>
+            </article></div>
+          <p className="at-rider-reviews-note">These are concise summaries of rider reviews on TripAdvisor. Read the original reviews and latest ratings on <a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor</a>.</p>
         </div>
       </section>
 
-      <section className="at-section at-enquiry-section" id="enquire">
-        <div className="at-container">
-          <div className="at-section-head">
-            <div>
-              <span className="at-eyebrow">PLAN YOUR JOURNEY</span>
-              <h2 className="at-heading">
-                Enquire About Berber Villages Group Tour
-              </h2>
-            </div>
-            <p>
-              Tell us your preferred dates, group size and cycling experience so we can help plan your four-to-six-day Atlas group cycling journey.
-            </p>
-          </div>
-          <ContactEnquiryForm
-            tourName="Berber Villages Group Tour – 4 to 6 Days"
-            destination="High Atlas villages and valleys"
-            cyclingType="Mountain Biking"
-          />
+
+
+        </div>
+      </div>
+
+
+
+<section className="at-final-cta">
+        <div className="at-final-image">
+          <img src={images.final} alt="Atlas High Atlas village cycling landscape in Morocco" />
+        </div>
+        <div className="at-final-shade" />
+        <div className="at-final-content">
+          <span className="at-eyebrow">YOUR BERBER VILLAGES ADVENTURE STARTS HERE</span>
+          <h2>Ready to Ride the High Atlas Together?</h2>
+          <p>
+            Tell us your preferred dates, group size,
+            cycling experience and bicycle requirements.
+            We can organise this four-to-six-day guided group
+            adventure around your group, riding level and
+            preferred equipment.
+          </p>
+          <a className="at-button" href="/contact">Plan Your Berber Villages Tour <span>→</span></a>
         </div>
       </section>
 
@@ -856,33 +469,95 @@ export default function BerberVillagesGroupTour4To6DaysPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">EXPLORE MORE</span>
-              <h2 className="at-heading">More Village and Mountain Bike Adventures in Morocco</h2>
+              <h2 className="at-heading">More Cycling Adventures in Morocco</h2>
             </div>
-            <p>
-              Discover more ways to explore
-              Morocco by bike, from group
-              cycling days around Marrakech
-              to mountain-bike weekends
-              in the Atlas Mountains and
-              guided MTB adventures.
-            </p>
           </div>
-          <div className="at-related-grid">
-            {relatedTours.map((tour) => (
-              <article className="at-related-card" key={tour.title}>
-                <div className="at-related-image">
-                  <img src={tour.image} alt={tour.title} loading="lazy" />
+          <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
+        {relatedTours.map((tour) => (
+          <article className="cycling-home__tour-card" key={tour.title}>
+            <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
+              <img src={tour.image} alt={tour.title} loading="lazy" />
+              <span className="cycling-home__tour-badge">{tour.category}</span>
+              <span className="cycling-home__tour-local">Local Guides</span>
+            </a>
+            <div className="cycling-home__tour-content">
+              <h3><a href={tour.href}>{tour.title}</a></h3>
+              <p>{tour.text}</p>
+              <div className="cycling-home__tour-included">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 10 3.2 3.2L15 6.8" /></svg>
+                <span>Guided Cycling Experience</span>
+              </div>
+              <div className="cycling-home__tour-bottom">
+                <div className="cycling-home__tour-info">
+                  <span className="cycling-home__tour-info-label">TOUR TYPE</span>
+                  <strong>{tour.category}</strong>
+                  <span className="cycling-home__tour-info-duration">Ask us about dates and duration</span>
                 </div>
-                <div className="at-related-content">
-                  <span className="at-eyebrow">{tour.category}</span>
-                  <h3>{tour.title}</h3>
-                  <p>{tour.text}</p>
-                  <a href={tour.href}>Discover This Tour →</a>
+                <div className="cycling-home__tour-actions">
+                  <a className="cycling-home__tour-contact" href="/contact" aria-label={`Contact us about ${tour.title}`}>
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" /><path d="M9 9.2c.5 2 1.8 3.3 3.8 4" /></svg>
+                  </a>
+                  <a className="cycling-home__tour-view" href={tour.href}><span>View Tour</span><span className="cycling-home__tour-arrow" aria-hidden="true">→</span></a>
                 </div>
-              </article>
-            ))}
-          </div>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+        </div>
+      </section>
+
+      <a className="at-button at-floating-enquiry" href="https://wa.me/212707222426?text=Hello%20Mountain%20Bike%20Morocco!%20I%20would%20like%20to%20check%20availability%20for%20the%20berber%20villages%20group%20tour%204%20to%206%20days%20tour." target="_blank" rel="noopener noreferrer" aria-label="Check availability for this tour on WhatsApp"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 11.7a8.3 8.3 0 0 1-12.3 7.2L3.5 20l1.1-4.2A8.3 8.3 0 1 1 20.2 11.7Z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><path d="M8.3 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.6 1.4-.4.4-1 .6-1.7.5-.9-.1-2-.6-3.3-1.7-1.1-.9-1.8-2-2.2-3-.4-1.1-.1-2 .3-2.8Z" fill="currentColor"/></svg><span>Check availability on WhatsApp</span></a>
+
+      <div id="enquiry" className="at-enquiry-section at-enquiry-popover" popover="auto" role="dialog" aria-label="Tour enquiry">
+        <div className="at-enquiry-toolbar">
+          <button type="button" popoverTarget="enquiry" popoverTargetAction="hide">Close <span aria-hidden="true">×</span></button>
+        </div>
+        <ContactEnquiryForm
+          tourName="Berber Villages Group Tour – 4 to 6 Days"
+          destination="High Atlas villages, Imlil, Ouirgane, Azzaden and Amizmiz, Morocco"
+          cyclingType="Mountain Bike"
+        />
+      </div>
+
+      <section className="at-section at-available-departures" id="available-departures" aria-labelledby="available-departures-heading">
+        <div className="at-container at-available-departures-heading">
+          <h2 id="available-departures-heading">Available Departures</h2>
+          <a href="#overview-form">Ask about other dates <span aria-hidden="true">↗</span></a>
+        </div>
+        <div className="at-container at-available-departures-inner">
+          <span className="at-available-departures-icon" aria-hidden="true">▦</span>
+          <h3>Private Departures Available Year-Round</h3>
+          <p>This tour can be arranged as a private departure on dates that suit your group. Share your preferred travel window and we’ll confirm availability and the best schedule for your ride.</p>
+          <a className="at-available-departures-link" href="#overview-form">Request Custom Dates <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section className="at-section at-private-bike-offer" id="private-bike-tours" aria-labelledby="private-bike-offer-heading">
+        <div className="at-private-bike-offer-inner">
+          <h2 id="private-bike-offer-heading">Now Offering 100% Private Bike Tours</h2>
+          <p className="at-private-bike-offer-lead">Ride Morocco on a trip planned around your own group, dates and cycling style. Contact us to discuss a private mountain bike, e-bike, gravel or road cycling experience.</p>
+          <div className="at-private-bike-benefits"><article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">⌁</span>
+              <strong>Personalised itineraries</strong><p>Discuss the terrain, distance and pace that suit your group.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">♙</span>
+              <strong>Dedicated guide and support</strong><p>Ask about local guide and on-route support for your itinerary.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">▦</span>
+              <strong>Flexible schedule</strong><p>Choose preferred dates and talk through the daily programme.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">♡</span>
+              <strong>Privacy and comfort</strong><p>Ride with your own family, friends or cycling group.</p>
+            </article>
+            <article className="at-private-bike-benefit">
+              <span className="at-private-bike-benefit-icon" aria-hidden="true">⚙</span>
+              <strong>Bike and equipment planning</strong><p>Confirm bicycle type, sizing and equipment before travel.</p>
+            </article></div>
+          <a className="at-private-bike-offer-link" href="#overview-form">Plan a private bike tour <span aria-hidden="true">→</span></a>
         </div>
       </section>
 
@@ -901,9 +576,8 @@ export default function BerberVillagesGroupTour4To6DaysPage() {
             <div className="at-footer-links">
               <a href="/cycling-trips">All Cycling Tours</a>
               <a href="/cycling-trips/mtb">Mountain Bike Tours</a>
-              <a href="/cycling-trips/e-mtb">E-MTB Tours</a>
-              <a href="/cycling-trips/gravel">Gravel Cycling</a>
-              <a href="/cycling-trips/road">Road Cycling</a>
+              <a href="/cycling-trips/e-mtb">Cycling Tours</a>
+              <a href="/cycling-trips/e-mtb">Guided Cycling</a>
             </div>
           </div>
           <div>
@@ -911,7 +585,7 @@ export default function BerberVillagesGroupTour4To6DaysPage() {
             <div className="at-footer-links">
               <a href="/destinations">All Destinations</a>
               <a href="/destinations/atlas-mountains">Atlas Mountains</a>
-              <a href="/destinations/anti-atlas">Anti-Atlas</a>
+              <a href="/destinations/imlil">Imlil</a>
               <a href="/destinations/marrakech">Marrakech</a>
             </div>
           </div>
@@ -927,9 +601,11 @@ export default function BerberVillagesGroupTour4To6DaysPage() {
         </div>
         <div className="at-container at-footer-bottom">
           <span>© {2026} Mountain Bike Morocco. All rights reserved.</span>
-          <span> Ride the Atlas. Feel the Freedom.</span>
+          <span>Ride the Atlas. Feel the Freedom.</span>
         </div>
       </footer>
+    
+      <a className="at-button at-floating-enquiry" href="https://wa.me/212707222426?text=Hello%20Mountain%20Bike%20Morocco%21%20I%20would%20like%20to%20check%20availability%20for%20the%20berber%20villages%20group%20tour%204%20to%206%20days%20tour." target="_blank" rel="noopener noreferrer" aria-label="Check availability for this tour on WhatsApp"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 11.7a8.3 8.3 0 0 1-12.3 7.2L3.5 20l1.1-4.2A8.3 8.3 0 1 1 20.2 11.7Z" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/><path d="M8.3 8.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.2.2-.2.4 0 .7.5.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .4-.2 1.1-.6 1.4-.4.4-1 .6-1.7.5-.9-.1-2-.6-3.3-1.7-1.1-.9-1.8-2-2.2-3-.4-1.1-.1-2 .3-2.8Z" fill="currentColor"/></svg><span>Check availability on WhatsApp</span></a>
     </main>
   );
 }

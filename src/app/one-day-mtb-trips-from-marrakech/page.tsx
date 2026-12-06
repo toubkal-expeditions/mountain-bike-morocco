@@ -138,10 +138,76 @@ const faqs = [
   },
 ];
 
+function OneDayMtbTourCard({ tour }: { tour: (typeof tours)[number] }) {
+  const href = tour.href;
+  const enquiryHref = {
+    pathname: "/contact",
+    query: { tour: tour.title, request: "booking" },
+  };
+  return (
+    <article className="one-day-mtb-page__card">
+      <Link href={href} className="one-day-mtb-page__card-image">
+        <img src={tour.image} alt={tour.title} loading="lazy" />
+
+        <span className="one-day-mtb-page__card-badge">
+          {tour.label}
+        </span>
+      </Link>
+
+      <div className="one-day-mtb-page__card-content">
+        <h3>
+          <Link href={href}>{tour.title}</Link>
+        </h3>
+
+        <p>{tour.description}</p>
+
+        <div className="one-day-mtb-page__card-included">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="m5 10 3.2 3.2L15 6.8" />
+          </svg>
+          <span>Mountain bike tour</span>
+        </div>
+
+        <div className="one-day-mtb-page__card-bottom">
+          <div className="one-day-mtb-page__card-info">
+            <span className="one-day-mtb-page__card-info-label">
+              LOCATION
+            </span>
+            <strong>{tour.destination}</strong>
+            {tour.duration && (
+              <span className="one-day-mtb-page__card-info-duration">{tour.duration}</span>
+            )}
+          </div>
+
+          <div className="one-day-mtb-page__card-actions">
+            <Link
+              className="one-day-mtb-page__card-contact"
+              href={enquiryHref}
+              aria-label={`Book ${tour.title}`}
+            >
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" />
+                <path d="M9 9.2c.5 2 1.8 3.3 3.8 4" />
+              </svg>
+            </Link>
+
+            <Link className="one-day-mtb-page__card-view" href={href}>
+              <span>Explore Tour</span>
+              <span className="one-day-mtb-page__card-arrow" aria-hidden="true">
+                →
+              </span>
+            </Link>
+          </div>
+        </div>
+      </div>
+    </article>
+  );
+}
+
 export default function OneDayMtbTripsFromMarrakechPage() {
   return (
     <>
-      <main className="cycling-listing atlas-mtb-page">
+      <main className="cycling-listing atlas-mtb-page one-day-mtb-page">
         <section className="cl-hero">
           <img
             className="cl-hero__image"
@@ -264,75 +330,9 @@ export default function OneDayMtbTripsFromMarrakechPage() {
               </p>
             </div>
 
-            <div className="cl-tour-grid">
+            <div className="one-day-mtb-page__card-grid">
               {tours.map((tour) => (
-                <article className="home-tour-card" key={tour.number}>
-                  <Link
-                    className="home-tour-card__image"
-                    href={tour.href}
-                    aria-label={`More details about ${tour.title}`}
-                  >
-                    <img
-                      src={tour.image}
-                      alt={tour.title}
-                      loading="lazy"
-                    />
-                    <span className="home-tour-card__category">
-                      {tour.label}
-                    </span>
-                    <span className="home-tour-card__level">
-                      {tour.destination}
-                    </span>
-                  </Link>
-
-                  <div className="home-tour-card__body">
-                    <p className="home-tour-card__eyebrow">
-                      MOUNTAIN BIKE TOUR
-                    </p>
-
-                    <h3 className="home-tour-card__title">
-                      <Link href={tour.href}>{tour.title}</Link>
-                    </h3>
-
-                    <p className="home-tour-card__description">
-                      {tour.description}
-                    </p>
-
-                    <div className="home-tour-card__meta">
-                      <span className="home-tour-card__meta-item">
-                        <span
-                          className="home-tour-card__meta-icon"
-                          aria-hidden="true"
-                        >
-                          ◷
-                        </span>
-                        {tour.duration}
-                      </span>
-                    </div>
-
-                    <div className="home-tour-card__actions">
-                      <Link
-                        className="home-tour-card__button"
-                        href={tour.href}
-                      >
-                        Explore Tour
-                      </Link>
-
-                      <Link
-                        className="home-tour-card__link"
-                        href={{
-                          pathname: "/contact",
-                          query: {
-                            tour: tour.title,
-                            request: "booking",
-                          },
-                        }}
-                      >
-                        Enquire Now
-                      </Link>
-                    </div>
-                  </div>
-                </article>
+                <OneDayMtbTourCard key={tour.number} tour={tour} />
               ))}
             </div>
           </div>
@@ -396,57 +396,19 @@ export default function OneDayMtbTripsFromMarrakechPage() {
             </p>
           </div>
 
-          <div className="cl-region-grid">
-            {destinations.map((destination, index) => (
-              <article className="home-tour-card" key={destination.title}>
-                <Link
-                  className="home-tour-card__image"
-                  href={destination.href}
-                  aria-label={destination.title}
-                >
-                  <img
-                    src={destination.image}
-                    alt={destination.title}
-                    loading="lazy"
-                  />
-                  <span className="home-tour-card__category">
-                    CYCLING DESTINATION
-                  </span>
-                  <span className="home-tour-card__level">
-                    0{index + 1}
-                  </span>
+          <div className="one-day-mtb-page__card-grid">
+            {destinations.map((region) => (
+              <article className="one-day-mtb-page__card" key={region.title}>
+                <Link href={region.href} className="one-day-mtb-page__card-image">
+                  <img src={region.image} alt={region.title} loading="lazy" />
+                  <span className="one-day-mtb-page__region-badge">Cycling destination</span>
                 </Link>
-
-                <div className="home-tour-card__body">
-                  <p className="home-tour-card__eyebrow">
-                    WHERE TO RIDE
-                  </p>
-
-                  <h3 className="home-tour-card__title">
-                    <Link href={destination.href}>
-                      {destination.title}
-                    </Link>
-                  </h3>
-
-                  <p className="home-tour-card__description">
-                    {destination.text}
-                  </p>
-
-                  <div className="home-tour-card__actions">
-                    <Link
-                      className="home-tour-card__button"
-                      href={destination.href}
-                    >
-                      Explore Destination
-                    </Link>
-
-                    <Link
-                      className="home-tour-card__link"
-                      href={destination.href}
-                    >
-                      Discover More
-                    </Link>
-                  </div>
+                <div className="one-day-mtb-page__region-content">
+                  <h3><Link href={region.href}>{region.title}</Link></h3>
+                  <p>{region.text}</p>
+                  <Link className="one-day-mtb-page__region-link" href={region.href}>
+                    Explore Destination <span aria-hidden="true">↗</span>
+                  </Link>
                 </div>
               </article>
             ))}
@@ -560,58 +522,6 @@ export default function OneDayMtbTripsFromMarrakechPage() {
                 </p>
               </article>
             </div>
-          </div>
-        </section>
-
-        <section className="cl-planning cl-wrap">
-          <div className="cl-section-heading">
-            <div>
-              <p className="cl-eyebrow cl-eyebrow--dark">
-                START PLANNING
-              </p>
-              <h2>
-                How to organise your one-day MTB trip from Marrakech.
-              </h2>
-            </div>
-
-            <p>
-              Share your travel date and riding preferences.
-              From there, discuss possible destinations,
-              route options and the practical arrangements
-              for your mountain biking day trip.
-            </p>
-          </div>
-
-          <div className="cl-steps">
-            <article>
-              <span>STEP 01</span>
-              <h3>Tell us about your ride</h3>
-              <p>
-                Share your preferred date, group size,
-                cycling experience and the type of terrain
-                you would like to explore.
-              </p>
-            </article>
-
-            <article>
-              <span>STEP 02</span>
-              <h3>Choose your destination</h3>
-              <p>
-                Discuss the Atlas Mountains, Imlil and
-                other riding areas according to your
-                available time and preferences.
-              </p>
-            </article>
-
-            <article>
-              <span>STEP 03</span>
-              <h3>Confirm your arrangements</h3>
-              <p>
-                Review the route, riding schedule, transfers,
-                bike arrangements and other practical details
-                before confirming your trip.
-              </p>
-            </article>
           </div>
         </section>
 
@@ -762,6 +672,585 @@ export default function OneDayMtbTripsFromMarrakechPage() {
           <span>Morocco cycling adventures, thoughtfully planned.</span>
         </div>
       </footer>
+
+      <style>{`
+        .one-day-mtb-page {
+          --one-day-mtb-ink: #202a23;
+          --one-day-mtb-muted: #525d54;
+          --one-day-mtb-paper: #fbfaf6;
+          --one-day-mtb-sand: #f2eee5;
+          --one-day-mtb-green: #19392d;
+          --one-day-mtb-gold: #e6bd79;
+          --one-day-mtb-line: #e8e3d9;
+          --one-day-mtb-display: var(--serif, Georgia, serif);
+          background: var(--one-day-mtb-paper);
+          color: var(--one-day-mtb-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .one-day-mtb-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .one-day-mtb-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .one-day-mtb-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .one-day-mtb-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .one-day-mtb-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--one-day-mtb-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .one-day-mtb-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .one-day-mtb-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .one-day-mtb-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--one-day-mtb-gold);
+        }
+
+        .one-day-mtb-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .one-day-mtb-page .cl-button--gold {
+          background: var(--one-day-mtb-gold);
+          border-color: var(--one-day-mtb-gold);
+          color: var(--one-day-mtb-ink);
+        }
+
+        .one-day-mtb-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--one-day-mtb-ink);
+        }
+
+        .one-day-mtb-page .cl-button--dark {
+          background: var(--one-day-mtb-green);
+          color: #fff;
+        }
+
+        .one-day-mtb-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--one-day-mtb-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .one-day-mtb-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .one-day-mtb-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .one-day-mtb-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--one-day-mtb-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .one-day-mtb-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--one-day-mtb-line);
+        }
+
+        .one-day-mtb-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--one-day-mtb-sand);
+        }
+
+        .one-day-mtb-page .cl-dark-band {
+          background: var(--one-day-mtb-green);
+        }
+
+        .one-day-mtb-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .one-day-mtb-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .one-day-mtb-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .one-day-mtb-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .one-day-mtb-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .one-day-mtb-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .one-day-mtb-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .one-day-mtb-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .one-day-mtb-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .one-day-mtb-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .one-day-mtb-page #one-day-mtb-tours {
+          scroll-margin-top: 96px;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-grid + .cl-section-heading {
+          margin-top: clamp(36px, 6vw, 80px);
+        }
+
+        /* TOUR CARDS */
+
+        .one-day-mtb-page .one-day-mtb-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card:hover .one-day-mtb-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--one-day-mtb-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--one-day-mtb-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--one-day-mtb-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .one-day-mtb-page .one-day-mtb-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .one-day-mtb-page :is(.one-day-mtb-page__region-link, .one-day-mtb-page__region-content h3 a):hover {
+          color: var(--one-day-mtb-green);
+          text-decoration: underline;
+        }
+
+        .one-day-mtb-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .one-day-mtb-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .one-day-mtb-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .one-day-mtb-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .one-day-mtb-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .one-day-mtb-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .one-day-mtb-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .one-day-mtb-page :is(.one-day-mtb-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .one-day-mtb-page :is(.one-day-mtb-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .one-day-mtb-page .one-day-mtb-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .one-day-mtb-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .one-day-mtb-page .cl-button,
+          .one-day-mtb-page .one-day-mtb-page__card:hover,
+          .one-day-mtb-page .one-day-mtb-page__card:hover .one-day-mtb-page__card-image img,
+          .one-day-mtb-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+      `}</style>
     </>
   );
 }

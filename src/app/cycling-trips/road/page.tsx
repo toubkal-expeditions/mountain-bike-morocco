@@ -222,6 +222,69 @@ function contactHref(tourTitle: string, request: "details" | "booking") {
   return `/contact?tour=${encodeURIComponent(tourTitle)}&request=${request}`;
 }
 
+function RoadTourCard({ tour }: { tour: Tour }) {
+  const href = tourDetailHref(tour.slug);
+  const enquiryHref = contactHref(tour.title, "booking");
+  return (
+    <article className="road-page__card">
+      <Link href={href} className="road-page__card-image">
+        <img src={tour.image} alt={tour.title} loading="lazy" />
+
+        <span className="road-page__card-badge">
+          {tour.label}
+        </span>
+      </Link>
+
+      <div className="road-page__card-content">
+        <h3>
+          <Link href={href}>{tour.title}</Link>
+        </h3>
+
+        <p>{tour.description}</p>
+
+        <div className="road-page__card-included">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="m5 10 3.2 3.2L15 6.8" />
+          </svg>
+          <span>Road cycling · {tour.destination}</span>
+        </div>
+
+        <div className="road-page__card-bottom">
+          <div className="road-page__card-info">
+            <span className="road-page__card-info-label">
+              LOCATION
+            </span>
+            <strong>{tour.destination}</strong>
+            {tour.duration && (
+              <span className="road-page__card-info-duration">{tour.duration}</span>
+            )}
+          </div>
+
+          <div className="road-page__card-actions">
+            <Link
+              className="road-page__card-contact"
+              href={enquiryHref}
+              aria-label={`Book ${tour.title}`}
+            >
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" />
+                <path d="M9 9.2c.5 2 1.8 3.3 3.8 4" />
+              </svg>
+            </Link>
+
+            <Link className="road-page__card-view" href={href}>
+              <span>More Details</span>
+              <span className="road-page__card-arrow" aria-hidden="true">
+                →
+              </span>
+            </Link>
+          </div>
+        </div>
+      </div>
+    </article>
+  );
+}
+
 export default function RoadCyclingToursPage() {
   return (
     <>
@@ -307,70 +370,9 @@ export default function RoadCyclingToursPage() {
                 your fitness, available time and preferred daily mileage.
               </p>
             </div>
-            <div className="cl-tour-grid">
+            <div className="road-page__card-grid">
               {roadTours.map((tour) => (
-                <article className="home-tour-card" key={tour.number}>
-                  <Link
-                    className="home-tour-card__image"
-                    href={tourDetailHref(tour.slug)}
-                    aria-label={`More details about ${tour.title}`}
-                  >
-                    <img
-                      src={tour.image}
-                      alt={tour.title}
-                      loading="lazy"
-                    />
-                    <span className="home-tour-card__category">
-                      {tour.label}
-                    </span>
-                    <span className="home-tour-card__level">
-                      {tour.destination}
-                    </span>
-                  </Link>
-
-                  <div className="home-tour-card__body">
-                    <p className="home-tour-card__eyebrow">
-                      ROAD CYCLING · {tour.destination}
-                    </p>
-
-                    <h3 className="home-tour-card__title">
-                      <Link href={tourDetailHref(tour.slug)}>
-                        {tour.title}
-                      </Link>
-                    </h3>
-
-                    <p className="home-tour-card__description">
-                      {tour.description}
-                    </p>
-
-                    <div className="home-tour-card__meta">
-                      <span className="home-tour-card__meta-item">
-                        <span
-                          className="home-tour-card__meta-icon"
-                          aria-hidden="true"
-                        >
-                          ◆
-                        </span>
-                        {tour.duration}
-                      </span>
-                    </div>
-
-                    <div className="home-tour-card__actions">
-                      <Link
-                        className="home-tour-card__button"
-                        href={tourDetailHref(tour.slug)}
-                      >
-                        More Details
-                      </Link>
-                      <Link
-                        className="home-tour-card__link"
-                        href={contactHref(tour.title, "booking")}
-                      >
-                        Booking <span aria-hidden="true">↗</span>
-                      </Link>
-                    </div>
-                  </div>
-                </article>
+                <RoadTourCard key={tour.number} tour={tour} />
               ))}
             </div>
           </div>
@@ -411,56 +413,19 @@ export default function RoadCyclingToursPage() {
               where to ride.
             </p>
           </div>
-          <div className="cl-region-grid">
-            {destinations.map((destination) => (
-              <article className="home-tour-card" key={destination.title}>
-                <Link
-                  className="home-tour-card__image"
-                  href={destination.href}
-                  aria-label={destination.title}
-                >
-                  <img
-                    src={destination.image}
-                    alt={destination.title}
-                    loading="lazy"
-                  />
-                  <span className="home-tour-card__category">
-                    ROAD CYCLING DESTINATION
-                  </span>
-                  <span className="home-tour-card__level">
-                    {destination.title}
-                  </span>
+          <div className="road-page__card-grid">
+            {destinations.map((region) => (
+              <article className="road-page__card" key={region.title}>
+                <Link href={region.href} className="road-page__card-image">
+                  <img src={region.image} alt={region.title} loading="lazy" />
+                  <span className="road-page__region-badge">Road cycling destination</span>
                 </Link>
-
-                <div className="home-tour-card__body">
-                  <p className="home-tour-card__eyebrow">
-                    ROAD CYCLING · {destination.title}
-                  </p>
-
-                  <h3 className="home-tour-card__title">
-                    <Link href={destination.href}>
-                      {destination.title}
-                    </Link>
-                  </h3>
-
-                  <p className="home-tour-card__description">
-                    {destination.text}
-                  </p>
-
-                  <div className="home-tour-card__actions">
-                    <Link
-                      className="home-tour-card__button"
-                      href={destination.href}
-                    >
-                      Explore Region
-                    </Link>
-                    <Link
-                      className="home-tour-card__link"
-                      href={destination.href}
-                    >
-                      Discover <span aria-hidden="true">↗</span>
-                    </Link>
-                  </div>
+                <div className="road-page__region-content">
+                  <h3><Link href={region.href}>{region.title}</Link></h3>
+                  <p>{region.text}</p>
+                  <Link className="road-page__region-link" href={region.href}>
+                    Explore Region <span aria-hidden="true">↗</span>
+                  </Link>
                 </div>
               </article>
             ))}
@@ -547,46 +512,6 @@ export default function RoadCyclingToursPage() {
                 </p>
               </article>
             </div>
-          </div>
-        </section>
-
-        <section className="cl-planning cl-wrap">
-          <div className="cl-section-heading">
-            <div>
-              <p className="cl-eyebrow cl-eyebrow--dark">PLAN YOUR ROAD CYCLING HOLIDAY</p>
-              <h2>Three steps to start planning your Morocco ride.</h2>
-            </div>
-            <p>
-              You do not need every detail decided before making an enquiry.
-              Start with your dates, riding goals and preferred regions, then
-              discuss the route and practical arrangements that fit your trip.
-            </p>
-          </div>
-          <div className="cl-steps">
-            <article>
-              <span>STEP 01</span>
-              <h3>Share your riding experience</h3>
-              <p>
-                Tell us about your fitness, typical daily distance, climbing
-                experience, group size and preferred pace.
-              </p>
-            </article>
-            <article>
-              <span>STEP 02</span>
-              <h3>Discuss the route</h3>
-              <p>
-                Compare regions, road conditions, elevation, stage length,
-                season and the amount of time available.
-              </p>
-            </article>
-            <article>
-              <span>STEP 03</span>
-              <h3>Review the details</h3>
-              <p>
-                Discuss itinerary, accommodation, transfers, bike requirements
-                and inclusions before final arrangements are made.
-              </p>
-            </article>
           </div>
         </section>
 
@@ -692,6 +617,581 @@ export default function RoadCyclingToursPage() {
           <span>Morocco cycling adventures, thoughtfully planned.</span>
         </div>
       </footer>
+
+      <style>{`
+        .road-page {
+          --road-ink: #202a23;
+          --road-muted: #525d54;
+          --road-paper: #fbfaf6;
+          --road-sand: #f2eee5;
+          --road-green: #19392d;
+          --road-gold: #e6bd79;
+          --road-line: #e8e3d9;
+          --road-display: var(--serif, Georgia, serif);
+          background: var(--road-paper);
+          color: var(--road-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .road-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .road-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .road-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .road-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .road-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--road-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .road-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .road-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .road-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--road-gold);
+        }
+
+        .road-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .road-page .cl-button--gold {
+          background: var(--road-gold);
+          border-color: var(--road-gold);
+          color: var(--road-ink);
+        }
+
+        .road-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--road-ink);
+        }
+
+        .road-page .cl-button--dark {
+          background: var(--road-green);
+          color: #fff;
+        }
+
+        .road-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--road-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .road-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .road-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .road-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--road-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .road-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--road-line);
+        }
+
+        .road-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--road-sand);
+        }
+
+        .road-page .cl-dark-band {
+          background: var(--road-green);
+        }
+
+        .road-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .road-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .road-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .road-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .road-page .road-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .road-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .road-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .road-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .road-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .road-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .road-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .road-page #road-options {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .road-page .road-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .road-page .road-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .road-page .road-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .road-page .road-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .road-page .road-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .road-page .road-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .road-page .road-page__card:hover .road-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .road-page .road-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .road-page .road-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .road-page .road-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .road-page .road-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .road-page .road-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .road-page .road-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .road-page .road-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .road-page .road-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .road-page .road-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .road-page .road-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .road-page .road-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .road-page .road-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .road-page .road-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .road-page .road-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .road-page .road-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .road-page .road-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .road-page .road-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .road-page .road-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--road-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .road-page .road-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .road-page .road-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .road-page .road-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .road-page .road-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .road-page .road-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .road-page .road-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .road-page .road-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .road-page .road-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--road-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .road-page .road-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .road-page .road-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--road-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .road-page .road-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .road-page :is(.road-page__region-link, .road-page__region-content h3 a):hover {
+          color: var(--road-green);
+          text-decoration: underline;
+        }
+
+        .road-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .road-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .road-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .road-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .road-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .road-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .road-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .road-page :is(.road-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .road-page :is(.road-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .road-page .road-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .road-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .road-page .cl-button,
+          .road-page .road-page__card:hover,
+          .road-page .road-page__card:hover .road-page__card-image img,
+          .road-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+      `}</style>
     </>
   );
 }

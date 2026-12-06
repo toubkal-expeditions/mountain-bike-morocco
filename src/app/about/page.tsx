@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Mountain Bike Morocco | Cycling Tours & Adventures",
+  title: "About Mountain Bike Morocco | Local Cycling Guides & Adventures",
   description:
-    "Meet MTB Morocco, a local cycling team based at the foot of the High Atlas. Explore our MTB, E-MTB, gravel, road, luxury cycling and private group tours, bike fleet, responsible travel approach, safety support and rider reviews.",
+    "Get to know Mountain Bike Morocco, a locally based Moroccan cycling company creating guided MTB, E-MTB, gravel, road and private cycling adventures across the Atlas Mountains and beyond.",
 };
 
 const cyclingStyles = [
@@ -13,7 +13,7 @@ const cyclingStyles = [
     label: "TECHNICAL TRAILS · MOUNTAIN SCENERY",
     title: "Mountain Bike Tours",
     description:
-      "Follow mountain paths, rocky descents and rural tracks through Morocco’s varied terrain. We help match the route, technical difficulty, daily riding time and support plan to the people taking part, whether the goal is a focused MTB break or a longer trail journey.",
+      "Explore Morocco's mountain trails with guides who understand the terrain, villages and changing conditions. From flowing valley tracks to challenging rocky descents, each MTB journey should match your riding experience, confidence and ambitions.",
     image: "/images/mountain-biking-atlas-mountains-morocco.jpg",
     href: "/cycling-trips/mtb",
     action: "Explore MTB Tours",
@@ -25,7 +25,7 @@ const cyclingStyles = [
     label: "ELECTRIC ASSIST · BIGGER DAYS OUT",
     title: "E-MTB Tours",
     description:
-      "Electric mountain bikes can help riders manage longer climbs and explore more of a region. An E-MTB itinerary still needs thoughtful planning around terrain, battery range, charging, bike fit and technical support, so the ride remains practical as well as enjoyable.",
+      "Discover more of Morocco with the assistance of an electric mountain bike. Explore mountain valleys, climb towards remote villages and enjoy longer days on the trails, with route planning that considers battery range, charging and rider ability.",
     image: "/images/e-mtb-tour-morocco.jpg",
     href: "/cycling-trips/e-mtb",
     action: "Explore E-MTB Tours",
@@ -37,7 +37,7 @@ const cyclingStyles = [
     label: "QUIET TRACKS · LONG DISTANCES",
     title: "Gravel Cycling",
     description:
-      "Gravel journeys connect backroads, village lanes and unpaved tracks, often taking riders away from busier routes. We consider surfaces, distance, resupply, luggage, navigation and support when shaping a route to suit a group’s goals and experience.",
+      "Travel beyond the familiar roads and discover Morocco's quieter backroads, mountain tracks and rural landscapes. Our gravel journeys bring together distance, scenery and local discovery, with practical planning for surfaces, elevation and support.",
     image: "/images/gravel-cycling-morocco.jpg",
     href: "/cycling-trips/gravel",
     action: "Explore Gravel Tours",
@@ -49,7 +49,7 @@ const cyclingStyles = [
     label: "OPEN ROADS · STAGE RIDING",
     title: "Road Cycling",
     description:
-      "For riders who love steady kilometres, challenging climbs and changing landscapes, Morocco offers a rewarding variety of road rides. A good road programme balances stage length, elevation, traffic conditions, recovery time and the level of support agreed for the trip.",
+      "Experience Morocco from the saddle through mountain climbs, open countryside and spectacular changing landscapes. Whether you prefer challenging mountain stages or longer scenic rides, the itinerary should reflect your fitness, experience and preferred pace.",
     image: "/images/road-cycling-morocco.jpg",
     href: "/cycling-trips/road",
     action: "Explore Road Tours",
@@ -61,7 +61,7 @@ const cyclingStyles = [
     label: "COMFORT · EXCLUSIVE EXPERIENCES",
     title: "Luxury Cycling",
     description:
-      "Combine rewarding days in the saddle with a more considered approach to accommodation, transfers, meals and personal service. Luxury cycling journeys can be shaped around your preferred riding style, pace and places you would like to discover, with the arrangements confirmed for your chosen itinerary.",
+      "Enjoy the freedom of exploring Morocco by bike with additional attention to comfort, accommodation and personal service. Combine rewarding riding days with carefully considered transfers, places to stay and experiences that make your holiday memorable.",
     image: "/images/mountain-bike-morocco-hero.jpg",
     href: "/cycling-trips/luxury",
     action: "Explore Luxury Cycling",
@@ -73,7 +73,7 @@ const cyclingStyles = [
     label: "PRIVATE DEPARTURES · YOUR OWN PACE",
     title: "Private Group Cycling",
     description:
-      "Plan a cycling journey for friends, family, clubs or a group of like-minded riders. Discuss your preferred dates, group size, cycling experience and route interests so the itinerary and support arrangements can be considered around your group.",
+      "Bring friends, family, cycling clubs or colleagues together for a private Moroccan cycling adventure. Discuss your preferred dates, group size, riding style and interests to shape a journey around the people taking part.",
     image: "/images/group-cycling-atlas-mountains.jpg",
     href: "/cycling-trips/private-groups",
     action: "Explore Private Groups",
@@ -84,26 +84,38 @@ const cyclingStyles = [
 
 const destinations = [
   {
-    title: "Atlas Mountains & Imlil",
-    text: "Mountain villages, high passes, valley tracks and views towards the High Atlas. Routes should be chosen with altitude, weather, terrain and rider experience in mind.",
+    title: "Atlas Mountains",
+    text: "Explore Morocco's spectacular High Atlas Mountains, with challenging mountain climbs, flowing trails, traditional Berber villages and breathtaking scenery.",
     image: "/images/Atlas-Mountains-Bike-trip-From-Marrakech.jpg",
     href: "/destinations/atlas-mountains",
   },
   {
-    title: "Marrakech & Agafay",
-    text: "A practical starting point for day rides, rocky desert scenery and journeys towards the foothills. The right route depends on the season, surface conditions and how much time you have.",
-    image: "/images/Agafay-desert-morocco.jpg",
+    title: "Imlil & Toubkal",
+    text: "Discover the mountain villages around Imlil and Mount Toubkal, with spectacular valleys, traditional communities and rewarding mountain cycling routes.",
+    image: "/images/mountain-biking-atlas-mountains-morocco.jpg",
+    href: "/destinations/toubkal",
+  },
+  {
+    title: "Marrakech",
+    text: "Combine the atmosphere of Marrakech with cycling adventures through surrounding countryside, mountain foothills and traditional rural landscapes.",
+    image: "/images/mountain-bike-morocco-hero.jpg",
     href: "/destinations/marrakech",
   },
   {
+    title: "Agafay Desert",
+    text: "Ride through the dramatic rocky landscapes of Agafay, discovering desert tracks, open horizons and spectacular views towards the High Atlas.",
+    image: "/images/Agafay-desert-morocco.jpg",
+    href: "/destinations/agafay-desert",
+  },
+  {
     title: "Sahara & Southern Morocco",
-    text: "Longer expeditions can combine remote-feeling landscapes, desert-edge tracks and changing stages. Heat, water, support vehicles and overnight arrangements need careful planning.",
+    text: "Experience Morocco's southern landscapes through desert-edge trails, remote villages, wide-open spaces and unforgettable multi-day cycling adventures.",
     image: "/images/south-morocco-cycling-expedition.jpg",
     href: "/destinations/sahara-desert",
   },
   {
     title: "Atlantic Coast",
-    text: "Coastal roads and rural tracks bring a different rhythm to a cycling holiday. Wind, surface type, daily mileage and accommodation all influence the route plan.",
+    text: "Discover Morocco's Atlantic coastline through quiet roads, coastal villages, ocean views and scenic gravel routes combining cycling and coastal culture.",
     image: "/images/atlantic-coast-cycling-tour-morocco.jpg",
     href: "/destinations/atlantic-coast",
   },
@@ -113,22 +125,22 @@ const principles = [
   {
     number: "01",
     title: "Local guides who know the terrain",
-    text: "Mountain weather, trail surfaces and route options can change quickly. Local guiding and thoughtful route choices help the group make sensible decisions based on the conditions, rider ability and goals for the day.",
+    text: "Our local perspective helps us understand the mountain trails, valleys, villages and changing conditions that shape a cycling day. We want riders to experience more than a route on a map.",
   },
   {
     number: "02",
     title: "A plan for remote riding",
-    text: "Before heading into mountain valleys or quieter tracks, discuss the planned route, expected riding time, weather, water, meeting points and what happens if the group needs to shorten or change the ride.",
+    text: "Mountain and rural journeys deserve careful preparation. Route choices, weather, expected riding times, water, meeting points and alternative arrangements all form part of responsible trip planning.",
   },
   {
     number: "03",
     title: "Mechanical support that travels with you",
-    text: "A support vehicle, tools and common spare parts help address many everyday mechanical problems. The exact support arrangement depends on the tour and should be confirmed as part of your trip briefing.",
+    text: "A well-prepared ride needs suitable tools, common spare parts and a plan for mechanical problems. Support vehicles and assistance depend on the route and the services confirmed for your tour.",
   },
   {
     number: "04",
     title: "Clear communication and preparation",
-    text: "Riders should share relevant experience and concerns before departure, wear a properly fitted helmet, carry the agreed essentials and have suitable travel insurance for their planned cycling activities.",
+    text: "We encourage riders to share their experience, fitness, expectations and concerns before travelling. Understanding the group helps us discuss suitable routes and prepare everyone for the journey.",
   },
 ];
 
@@ -136,37 +148,37 @@ const whyRideWithUs = [
   {
     number: "01",
     title: "Local Experience",
-    text: "Our knowledge of Morocco’s mountain trails, valleys and rural routes helps us plan cycling journeys around the terrain, local conditions and the experience you want.",
+    text: "Discover Morocco with a team based in the country and familiar with its mountain landscapes, rural communities and cycling regions.",
     icon: "experience",
   },
   {
     number: "02",
     title: "Professional Guides",
-    text: "Ride with local guides who understand the region and help you navigate the routes, discover the landscapes and enjoy the journey at a suitable pace.",
+    text: "Enjoy the journey with local guides who help you navigate the terrain, understand the surroundings and experience Morocco beyond the usual tourist routes.",
     icon: "guides",
   },
   {
     number: "03",
     title: "Trust & Safety",
-    text: "Good preparation, clear communication and suitable support arrangements are important parts of every ride, particularly when exploring remote mountain and rural areas.",
+    text: "We believe good preparation, honest communication and appropriate support arrangements are essential to a rewarding cycling experience.",
     icon: "safety",
   },
   {
     number: "04",
     title: "Local Knowledge",
-    text: "Discover more than the main attractions. Our local perspective helps bring mountain villages, hidden valleys and the everyday culture of Morocco into your cycling journey.",
+    text: "Meet the landscapes and communities that make Morocco special, from traditional Atlas villages to remote valleys and southern desert regions.",
     icon: "knowledge",
   },
   {
     number: "05",
     title: "Flexible Cycling Tours",
-    text: "Discuss your preferred dates, group size, cycling style and experience. Private journeys can be planned around your interests and the practical needs of your group.",
+    text: "Choose a cycling style and discuss your preferred dates, group size and experience. Private journeys can be considered around your own interests.",
     icon: "flexibility",
   },
   {
     number: "06",
     title: "Transparent Pricing",
-    text: "Understand what is included in your chosen tour before booking. We encourage clear discussions about services, equipment, accommodation, transfers and any additional costs.",
+    text: "We believe you should understand what is included before booking, with clear discussions about accommodation, transfers, equipment and additional services.",
     icon: "pricing",
   },
 ];
@@ -196,7 +208,7 @@ const riderReviews = [
   {
     title: "A memorable group cycling day",
     summary:
-      "A group of five enjoyed a birthday cycling trip, praising the transfer arrangements, the guide’s enthusiasm and the overall experience.",
+      "A group of five enjoyed a birthday cycling trip, praising the transfer arrangements, the guide's enthusiasm and the overall experience.",
     name: "Dominic H",
     date: "Nov 2025",
   },
@@ -221,34 +233,44 @@ const tripAdvisorUrl =
 
 const faqs = [
   {
-    question: "What kinds of cycling tours can I explore?",
+    question: "Who is Mountain Bike Morocco?",
     answer:
-      "The website is organised around mountain biking, E-MTB, gravel, road cycling and luxury cycling. You can also enquire about private group trips and longer cycling expeditions. Depending on the route and trip format, options can include day rides and multi-day holidays. Ask about the specific route, services and availability for your dates.",
+      "Mountain Bike Morocco is a locally based Moroccan cycling company focused on helping travellers discover the country by bike. Our cycling experiences cover mountain biking, E-MTB, gravel, road cycling, private groups and personalised cycling holidays.",
   },
   {
-    question: "Do I need to be an expert cyclist?",
+    question: "Where is your team based?",
     answer:
-      "Not every cycling holiday requires the same level of experience. The right option depends on fitness, handling skills, route surface and daily distance. Share an honest picture of your riding experience so the proposed trip can be assessed against your needs.",
+      "Our cycling experiences are centred around Morocco, particularly the Atlas Mountains and the region around Marrakech and Imlil. We also offer journeys and routes in other parts of the country, depending on the tour.",
   },
   {
-    question: "Can a tour be customised for my group?",
+    question: "What kinds of cycling tours do you organise?",
     answer:
-      "You can enquire about private group or tailored trips. Useful details include your dates, group size, preferred cycling style, experience, target distance and the places you hope to visit. A final programme depends on route conditions and the services that can be arranged.",
+      "Our cycling styles include mountain biking, E-MTB, gravel cycling, road cycling, luxury cycling holidays and private group adventures. Depending on the itinerary, trips can range from day rides to longer multi-day expeditions.",
   },
   {
-    question: "Can I arrange a luxury cycling holiday?",
+    question: "Do I need to be an experienced cyclist?",
     answer:
-      "You can enquire about a more personalised cycling holiday and discuss your preferred accommodation, transfers, riding programme and support arrangements. The services available and what is included should be confirmed for your chosen itinerary before booking.",
+      "Different tours require different levels of fitness and riding ability. Some routes involve technical mountain terrain, steep climbs or long distances, while others are more relaxed. Tell us about your experience so we can discuss an appropriate option.",
   },
   {
-    question: "Can I start a ride from Marrakech?",
+    question: "Can you organise a private cycling holiday?",
     answer:
-      "Marrakech can be a useful base for rides in the surrounding countryside, the Agafay area and journeys towards the Atlas Mountains. The best starting point and transfers depend on the selected route and duration.",
+      "Yes, you can enquire about private trips for friends, families, clubs and groups. Share your dates, group size, preferred cycling discipline and experience so the possible itinerary and arrangements can be discussed.",
   },
   {
-    question: "Are all tours guaranteed to run on the dates I choose?",
+    question: "Can I arrange a bike for my trip?",
     answer:
-      "No. Availability, route access and seasonal conditions need to be checked for the requested dates. Treat a trip as confirmed only after the itinerary, services, price and booking arrangements have been agreed directly.",
+      "Bike availability depends on the discipline, model, size and requested dates. Contact us with your height, riding style and preferred bike type so we can discuss the available options before you travel.",
+  },
+  {
+    question: "Do your cycling tours include accommodation and transfers?",
+    answer:
+      "The inclusions depend on the particular tour. Some itineraries may include accommodation, meals, transfers, guiding and support services. Please check the details of your chosen tour and confirm all inclusions before booking.",
+  },
+  {
+    question: "How do I start planning a cycling adventure?",
+    answer:
+      "Contact us with your preferred dates, group size, cycling experience and the kind of adventure you have in mind. We can then discuss possible routes, trip length, services, availability and the next steps.",
   },
 ];
 
@@ -265,56 +287,83 @@ export default function AboutPage() {
           />
           <div className="cl-hero__shade" />
           <div className="cl-wrap cl-hero__content">
-            <p className="cl-eyebrow">ABOUT US · CYCLING HOLIDAYS · MOROCCO</p>
-            <h1>Discover Morocco One Ride at a Time</h1>
+            <p className="cl-eyebrow">ABOUT US · LOCAL GUIDES · MOROCCO</p>
+            <h1>Local Knowledge. Real Moroccan Adventures.</h1>
             <p className="cl-hero__intro">
-              Mountain Bike Morocco brings together ideas for exploring the country by bike—from mountain trails and electric-assisted adventures to gravel tracks, open roads, luxury cycling holidays and private group journeys towards the desert. Our aim is to help you find a ride that fits your interests, experience and travel plans.
+              We are Mountain Bike Morocco, a locally based cycling team with a
+              passion for sharing the country's extraordinary landscapes.
+              From the trails of the High Atlas to the open roads, gravel
+              tracks and desert regions, we create opportunities to experience
+              Morocco from a different perspective: the saddle of a bike.
             </p>
             <div className="cl-actions">
               <Link className="cl-button cl-button--gold" href="/cycling-trips">
                 Explore Cycling Tours
               </Link>
               <Link className="cl-button cl-button--outline" href="/contact">
-                Talk About Your Trip
+                Meet Our Team
               </Link>
             </div>
             <div className="cl-hero__meta">
-              <span>MTB &amp; E-MTB</span>
-              <span>Gravel &amp; Road</span>
-              <span>Luxury &amp; Private Groups</span>
+              <span>LOCALLY BASED IN MOROCCO</span>
+              <span>MTB · E-MTB · GRAVEL · ROAD</span>
+              <span>PRIVATE CYCLING ADVENTURES</span>
             </div>
           </div>
         </section>
 
         <section className="cl-intro cl-wrap">
           <div className="cl-intro__heading">
-            <p className="cl-eyebrow cl-eyebrow--dark">WHO WE ARE</p>
-            <h2>A cycling holiday should feel personal, not one-size-fits-all.</h2>
+            <p className="cl-eyebrow cl-eyebrow--dark">OUR STORY</p>
+            <h2>
+              We know Morocco as home. We want you to experience it as an
+              adventure.
+            </h2>
           </div>
           <div className="cl-intro__copy">
             <p>
-              Mountain Bike Morocco is built around a simple idea: the best way to discover a place is to choose the right journey through it. Morocco offers a remarkable mix of high mountains, dry plateaus, rural valleys, coastal landscapes and desert regions. Cycling makes it possible to experience those changes at a human pace, with time to notice the terrain and places along the way.
+              Mountain Bike Morocco was built around a love of cycling and a
+              connection to the landscapes, trails and communities of Morocco.
+              We believe that travelling by bike offers something different:
+              the chance to move at a natural pace, explore beyond the main
+              roads and experience the character of a place along the way.
             </p>
             <p>
-              We present different ways to ride so you can compare the kind of experience you want. Some travellers are looking for technical mountain trails. Others prefer the extra range offered by an electric mountain bike, the quieter routes of gravel cycling, or a road itinerary built around climbs and longer stages. You can also enquire about a luxury cycling holiday or a private group journey shaped around your preferred pace, travel style and interests. The best starting point is an honest conversation about your ability, interests, dates and expectations.
+              Our focus is the incredible variety of riding Morocco offers.
+              The High Atlas brings mountain trails, traditional villages and
+              demanding climbs. Around Marrakech, riders can discover rocky
+              countryside and open landscapes. Further south, the scenery
+              changes towards desert regions, remote tracks and wide horizons.
+              Along the coast, quieter roads and rural routes offer another
+              way to explore.
             </p>
             <p>
-              Our pages are designed to help you explore possible tours and destinations, understand what each style involves, and prepare useful questions before making an enquiry. Specific routes, dates, inclusions, equipment and support arrangements should always be confirmed for the trip you choose.
+              We are not interested in making every journey look the same.
+              Some riders come for technical singletrack, others for long
+              gravel distances, road climbs, electric-assisted exploration or
+              a private holiday with family and friends. Our role is to help
+              you find the right way to experience Morocco, with honest
+              conversations about the route, the riding and the practical
+              arrangements.
             </p>
             <Link className="cl-text-link" href="/contact">
-              Tell us what kind of ride you have in mind <span aria-hidden="true">↗</span>
+              Tell us what kind of ride you have in mind{" "}
+              <span aria-hidden="true">↗</span>
             </Link>
           </div>
         </section>
 
-        {/* WHY RIDE WITH US */}
         <section className="about-why">
           <div className="cl-wrap">
             <div className="about-why__heading">
-              <p>WHY RIDE WITH US</p>
-              <h2>MOROCCO BIKE TOURS</h2>
+              <p>THE MOUNTAIN BIKE MOROCCO DIFFERENCE</p>
+              <h2>More than just a bike tour</h2>
               <div className="about-why__intro">
-                Discover Morocco by bike with local knowledge, carefully considered routes and cycling experiences shaped around your group. From the Atlas Mountains to the desert and coast, we help you find the right journey for your riding style.
+                We bring together local knowledge, a love of the outdoors and
+                a practical approach to organising cycling adventures. We want
+                every journey to be about more than covering kilometres: it
+                should be about the landscapes, people and experiences along
+                the way.
               </div>
             </div>
 
@@ -330,8 +379,20 @@ export default function AboutPage() {
                     {item.icon === "guides" && (
                       <svg viewBox="0 0 80 80" fill="none">
                         <circle cx="40" cy="40" r="32" />
-                        <circle cx="29" cy="33" r="3" fill="currentColor" stroke="none" />
-                        <circle cx="51" cy="33" r="3" fill="currentColor" stroke="none" />
+                        <circle
+                          cx="29"
+                          cy="33"
+                          r="3"
+                          fill="currentColor"
+                          stroke="none"
+                        />
+                        <circle
+                          cx="51"
+                          cy="33"
+                          r="3"
+                          fill="currentColor"
+                          stroke="none"
+                        />
                         <path d="M27 48C30 54 35 57 40 57C45 57 50 54 53 48" />
                       </svg>
                     )}
@@ -344,7 +405,13 @@ export default function AboutPage() {
                     )}
                     {item.icon === "knowledge" && (
                       <svg viewBox="0 0 80 80" fill="none">
-                        <circle cx="40" cy="17" r="7" fill="currentColor" stroke="none" />
+                        <circle
+                          cx="40"
+                          cy="17"
+                          r="7"
+                          fill="currentColor"
+                          stroke="none"
+                        />
                         <path d="M40 34V69" />
                         <path d="M28 42H40V69H28" />
                         <path d="M40 42H52" />
@@ -372,9 +439,9 @@ export default function AboutPage() {
             </div>
 
             <div className="about-why__footer">
-              <p>Let’s find the right Moroccan cycling adventure for you.</p>
+              <p>Come and discover Morocco with people who call it home.</p>
               <Link className="about-why__button" href="/contact">
-                BOOK YOUR BIKE TOUR
+                PLAN YOUR CYCLING ADVENTURE
               </Link>
             </div>
           </div>
@@ -390,18 +457,35 @@ export default function AboutPage() {
               />
             </div>
             <div className="about-page__split-copy">
-              <p className="cl-eyebrow cl-eyebrow--dark">EQUIPMENT &amp; FLEET</p>
-              <h2>Well-maintained bikes, real spares, on-trail repairs.</h2>
+              <p className="cl-eyebrow cl-eyebrow--dark">
+                OUR BIKES &amp; EQUIPMENT
+              </p>
+              <h2>The right equipment makes every ride better.</h2>
               <p>
-                A bike should be ready for the terrain before the ride begins. On mountain routes, small mechanical issues can become major interruptions if there is no plan to deal with them. Bike checks, correct fit and the right tools are part of sensible preparation—not optional extras.
+                We understand that the bike is an important part of the
+                experience. The right setup can make a big difference on
+                Morocco's varied terrain, whether you are riding mountain
+                trails, exploring gravel roads or tackling long mountain
+                stages.
               </p>
               <p>
-                Our tour planning includes discussing the bike you will ride, size and fit, the type of terrain, and what support is available on your chosen itinerary. Mechanical support and spare parts help the team respond to common trail-side problems, while a support vehicle can assist where the route and tour format allow.
+                Before travelling, we encourage every rider to consider bike
+                fit, suspension setup, tyres, brakes and the equipment needed
+                for their chosen discipline. Mechanical preparation is
+                particularly important when riding in remote mountain areas.
               </p>
               <p>
-                If you need a supplied bike, tell us your height, preferred discipline and riding experience when enquiring. Bike models, sizes, E-MTB availability and the exact equipment included should be confirmed for your dates. If you bring your own bike, arrange a service before travelling and let us know about any specialist parts it may require.
+                If you need a supplied bike, tell us your height, preferred
+                discipline and riding experience when enquiring. Bike models,
+                sizes, E-MTB availability and the exact equipment included
+                should be confirmed for your dates. Riders bringing their own
+                bikes should arrange a service before travelling and let us
+                know about any specialist parts they may require.
               </p>
-              <Link className="cl-button cl-button--dark" href="/contact?request=equipment-and-bike-availability">
+              <Link
+                className="cl-button cl-button--dark"
+                href="/contact?request=equipment-and-bike-availability"
+              >
                 Ask About Bikes &amp; Equipment
               </Link>
             </div>
@@ -417,16 +501,28 @@ export default function AboutPage() {
             />
           </div>
           <div className="cl-editorial__content">
-            <p className="cl-eyebrow cl-eyebrow--dark">WHY TRAVEL BY BIKE?</p>
-            <h2>See the spaces between the destinations.</h2>
+            <p className="cl-eyebrow cl-eyebrow--dark">
+              THE PEOPLE &amp; PLACES
+            </p>
+            <h2>Discover the Morocco that exists beyond the main roads.</h2>
             <p>
-              A cycling trip is not only about reaching a summit, crossing a valley or finishing a stage. It is also about the changing light on the landscape, the feel of a road as it climbs, the contrast between a mountain morning and a warm desert afternoon, and the small stops that make a journey memorable.
+              For us, cycling is one of the best ways to experience the
+              character of Morocco. It brings you closer to the landscapes,
+              the changing scenery and the everyday life of the places you
+              travel through.
             </p>
             <p>
-              Morocco rewards a flexible approach. A route that looks straightforward on a map can feel very different once elevation, road surface, wind, heat and distance are considered. We encourage travellers to plan around the conditions and people taking part—not just the number of kilometres they hope to cover.
+              In the Atlas Mountains, a ride can take you past traditional
+              villages, terraced fields and dramatic mountain scenery. In
+              other parts of the country, the experience may be shaped by
+              open plateaus, desert landscapes, coastal roads or quiet rural
+              tracks.
             </p>
             <p>
-              Whether you have a few hours or several days, start with the experience you want and build the practical details around it.
+              We want riders to have time to appreciate these places rather
+              than simply pass through them. A good cycling holiday is
+              remembered for the journey, the people you meet and the
+              moments between the planned stages.
             </p>
             <Link className="cl-button cl-button--dark" href="/destinations">
               Explore Moroccan Destinations
@@ -434,43 +530,53 @@ export default function AboutPage() {
           </div>
         </section>
 
+        {/* CYCLING STYLE CARDS — HOMEPAGE STYLE CARD STRUCTURE */}
         <section className="cl-tours" id="cycling-styles">
           <div className="cl-wrap">
             <div className="cl-section-heading">
               <div>
-                <p className="cl-eyebrow cl-eyebrow--dark">WAYS TO RIDE</p>
-                <h2>Six cycling styles. A country full of different terrain.</h2>
+                <p className="cl-eyebrow cl-eyebrow--dark">
+                  OUR CYCLING EXPERIENCES
+                </p>
+                <h2>Different ways to discover Morocco by bike.</h2>
               </div>
               <p>
-                Pick the discipline or trip format that matches your interests and then compare routes, trip length and the support that may be needed. Not every style suits every destination, so the final choice should reflect the terrain and your experience.
+                Every rider has a different idea of the perfect cycling
+                adventure. We offer different cycling styles and trip formats
+                so you can explore the experience that suits your interests,
+                ability and travel plans.
               </p>
             </div>
-            <div className="cl-tour-grid">
+
+            <div className="about-page__style-grid">
               {cyclingStyles.map((style) => (
-                <article className="home-tour-card" key={style.number}>
-                  <Link
-                    className="home-tour-card__image"
-                    href={style.href}
-                    aria-label={style.title}
-                  >
-                    <img src={style.image} alt={style.title} loading="lazy" />
-                    <span className="home-tour-card__category">{style.label}</span>
-                    <span className="home-tour-card__level">{style.destination}</span>
+                <article
+                  className="about-page__style-card"
+                  key={style.number}
+                >
+                  <Link href={style.href} className="about-page__style-image">
+                    <img
+                      src={style.image}
+                      alt={style.title}
+                      loading="lazy"
+                    />
+                    <span>{style.label}</span>
                   </Link>
-                  <div className="home-tour-card__body">
-                    <p className="home-tour-card__eyebrow">{style.eyebrow}</p>
-                    <h3 className="home-tour-card__title">
+
+                  <div className="about-page__style-content">
+                    <span className="about-page__style-number">
+                      {style.number}
+                    </span>
+                    <h3>
                       <Link href={style.href}>{style.title}</Link>
                     </h3>
-                    <p className="home-tour-card__description">{style.description}</p>
-                    <div className="home-tour-card__actions">
-                      <Link className="home-tour-card__button" href={style.href}>
-                        {style.action}
-                      </Link>
-                      <Link className="home-tour-card__link" href="/contact">
-                        Ask a Question
-                      </Link>
-                    </div>
+                    <p>{style.description}</p>
+                    <Link
+                      className="about-page__card-link"
+                      href={style.href}
+                    >
+                      Explore tours <span aria-hidden="true">↗</span>
+                    </Link>
                   </div>
                 </article>
               ))}
@@ -481,12 +587,19 @@ export default function AboutPage() {
         <section className="cl-dark-band">
           <div className="cl-wrap cl-dark-band__inner">
             <div>
-              <p className="cl-eyebrow">A ROUTE FOR YOUR RIDING STYLE</p>
-              <h2>From an easy-going day out to a demanding multi-day expedition.</h2>
+              <p className="cl-eyebrow">OUR APPROACH</p>
+              <h2>
+                Every adventure starts with understanding the people taking
+                part.
+              </h2>
             </div>
             <div>
               <p>
-                Distance alone does not tell you how difficult a ride will be. Elevation, altitude, technical terrain, heat, surface quality and the amount of support all matter. When comparing tours, look beyond the headline distance and ask how the actual riding days are expected to feel.
+                We believe the best trips are built around the riders, not
+                simply a fixed route. Your experience, fitness, interests,
+                preferred pace and available time all help determine the kind
+                of journey worth planning. We want you to understand what
+                your chosen ride involves before setting off.
               </p>
               <Link className="cl-button cl-button--gold" href="/contact">
                 Help Me Choose a Tour
@@ -495,42 +608,49 @@ export default function AboutPage() {
           </div>
         </section>
 
+        {/* DESTINATION CARDS — HOMEPAGE DESTINATION CARD STRUCTURE */}
         <section className="cl-regions cl-wrap">
           <div className="cl-section-heading">
             <div>
-              <p className="cl-eyebrow cl-eyebrow--dark">WHERE WE RIDE</p>
-              <h2>Explore Morocco’s changing landscapes.</h2>
+              <p className="cl-eyebrow cl-eyebrow--dark">OUR MOROCCO</p>
+              <h2>A country of mountains, deserts, valleys and coastlines.</h2>
             </div>
             <p>
-              Every region brings different scenery and practical considerations. Browse the destination pages for ideas, then confirm route details and availability for your preferred dates.
+              Morocco is a country of remarkable contrasts. These are some of
+              the regions that inspire our cycling journeys, each with its
+              own scenery, character and riding possibilities.
             </p>
           </div>
-          <div className="cl-region-grid">
-            {destinations.map((destination, index) => (
-              <article className="home-tour-card" key={destination.title}>
+
+          <div className="about-page__destination-grid">
+            {destinations.map((destination) => (
+              <article
+                className="about-page__destination-card"
+                key={destination.title}
+              >
                 <Link
-                  className="home-tour-card__image"
                   href={destination.href}
-                  aria-label={destination.title}
+                  className="about-page__destination-image"
                 >
-                  <img src={destination.image} alt={destination.title} loading="lazy" />
-                  <span className="home-tour-card__category">CYCLING DESTINATION</span>
-                  <span className="home-tour-card__level">0{index + 1}</span>
+                  <img
+                    src={destination.image}
+                    alt={destination.title}
+                    loading="lazy"
+                  />
+                  <span>CYCLING DESTINATION</span>
                 </Link>
-                <div className="home-tour-card__body">
-                  <p className="home-tour-card__eyebrow">WHERE TO RIDE</p>
-                  <h3 className="home-tour-card__title">
+
+                <div>
+                  <h3>
                     <Link href={destination.href}>{destination.title}</Link>
                   </h3>
-                  <p className="home-tour-card__description">{destination.text}</p>
-                  <div className="home-tour-card__actions">
-                    <Link className="home-tour-card__button" href={destination.href}>
-                      Explore Destination
-                    </Link>
-                    <Link className="home-tour-card__link" href={destination.href}>
-                      Discover More
-                    </Link>
-                  </div>
+                  <p>{destination.text}</p>
+                  <Link
+                    className="about-page__card-link"
+                    href={destination.href}
+                  >
+                    Explore destination <span aria-hidden="true">↗</span>
+                  </Link>
                 </div>
               </article>
             ))}
@@ -540,22 +660,37 @@ export default function AboutPage() {
         <section className="about-page__responsible-section">
           <div className="cl-wrap about-page__responsible-grid">
             <div className="about-page__responsible-copy">
-              <p className="cl-eyebrow cl-eyebrow--dark">RESPONSIBLE TOURISM</p>
-              <h2>Ride with respect for the places and people that make Morocco special.</h2>
+              <p className="cl-eyebrow cl-eyebrow--dark">
+                RESPONSIBLE TOURISM
+              </p>
+              <h2>
+                Respect for Morocco is at the heart of every good journey.
+              </h2>
               <p>
-                The best cycling journeys leave more than a photograph behind. We encourage riders to treat mountain trails, village lanes, farmland, coastlines and desert environments with care, and to remember that these landscapes are part of people’s everyday lives.
+                Morocco's mountains, villages, valleys and desert environments
+                are more than beautiful places to ride. They are home to
+                communities, families, farmers and traditions that deserve
+                respect. We believe that travelling responsibly should be
+                part of every cycling adventure.
               </p>
               <p>
-                Responsible travel starts with small decisions: follow the guide’s route advice, stay on appropriate tracks, carry litter out, use water thoughtfully, ask before photographing people and respect homes, livestock, crops and local customs. Where possible, choose local services and make time to learn from the communities along the route.
+                We encourage riders to follow appropriate routes, respect
+                private property and farmland, carry litter out, use water
+                thoughtfully and ask before photographing local people.
+                Small decisions can make a meaningful difference to the
+                places we visit.
               </p>
               <p>
-                Group size, access and seasonal conditions can affect how and where a ride should take place. We encourage flexible planning and respectful behaviour so the experience works for riders and the places they visit.
+                We also believe in the value of local knowledge and local
+                services. Taking time to appreciate the communities along
+                the route helps make a cycling holiday more meaningful and
+                creates a better connection with the country.
               </p>
             </div>
             <div className="about-page__responsible-image">
               <img
                 src="/images/group-cycling-atlas-mountains.jpg"
-                alt="Cyclists exploring a rural route in Morocco’s Atlas Mountains"
+                alt="Cyclists exploring a rural route in Morocco's Atlas Mountains"
                 loading="lazy"
               />
               <div className="about-page__image-caption">
@@ -566,21 +701,24 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="cl-why">
+        <section className="about-safety" aria-labelledby="about-safety-title">
           <div className="cl-wrap">
-            <div className="cl-section-heading cl-section-heading--light">
+            <div className="about-safety__heading">
               <div>
                 <p className="cl-eyebrow">SAFETY &amp; SUPPORT</p>
-                <h2>Riding remote mountains demands a serious safety culture.</h2>
+                <h2 id="about-safety-title">How we prepare for your ride</h2>
               </div>
               <p>
-                Remote routes call for preparation, clear communication and sensible decisions on the day. Our guides and support planning are there to help the group manage the real conditions of riding in mountains and rural areas.
+                Cycling in Morocco can take you into remote mountain areas,
+                quiet rural landscapes and challenging terrain. We believe
+                every journey should begin with an appropriate understanding
+                of the route, the conditions and the people taking part.
               </p>
             </div>
-            <div className="cl-why-grid">
+            <div className="about-safety__grid">
               {principles.map((principle) => (
                 <article key={principle.number}>
-                  <span>{principle.number}</span>
+                  <span aria-hidden="true">{principle.number}</span>
                   <h3>{principle.title}</h3>
                   <p>{principle.text}</p>
                 </article>
@@ -592,75 +730,100 @@ export default function AboutPage() {
         <section className="about-reviews" id="reviews">
           <div className="cl-wrap">
             <div className="about-reviews__header">
-              <p className="cl-eyebrow cl-eyebrow--dark">TRUSTED BY RIDERS WORLDWIDE</p>
-              <h2>Real reviews from real cyclists</h2>
-              <div className="about-reviews__score" aria-label="4.8 out of 5 bubbles on TripAdvisor">
+              <p className="cl-eyebrow cl-eyebrow--dark">
+                SHARED BY OUR RIDERS
+              </p>
+              <h2>Experiences that make the journey memorable.</h2>
+              <div
+                className="about-reviews__score"
+                aria-label="4.8 out of 5 bubbles on TripAdvisor"
+              >
                 <strong>4.8</strong>
-                <span className="about-reviews__stars" aria-hidden="true">★★★★★</span>
+                <span className="about-reviews__stars" aria-hidden="true">
+                  ★★★★★
+                </span>
               </div>
-              <p className="about-reviews__summary">4.8 out of 5 · 149 TripAdvisor reviews</p>
+              <p className="about-reviews__summary">
+                4.8 out of 5 · 149 TripAdvisor reviews
+              </p>
               <a
                 className="about-reviews__all-link"
                 href={tripAdvisorUrl}
                 target="_blank"
                 rel="noreferrer"
               >
-                Read all 149 reviews on TripAdvisor <span aria-hidden="true">↗</span>
+                Read all 149 reviews on TripAdvisor{" "}
+                <span aria-hidden="true">↗</span>
               </a>
             </div>
+
             <div className="about-reviews__grid">
               {riderReviews.map((review) => (
                 <article className="about-review-card" key={review.name}>
                   <div className="about-review-card__topline">
-                    <span className="about-reviews__stars" aria-label="5 out of 5 bubbles">★★★★★</span>
-                    <a href={tripAdvisorUrl} target="_blank" rel="noreferrer" className="about-review-card__source">
+                    <span
+                      className="about-reviews__stars"
+                      aria-label="5 out of 5 bubbles"
+                    >
+                      ★★★★★
+                    </span>
+                    <a
+                      href={tripAdvisorUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="about-review-card__source"
+                    >
                       TripAdvisor <span aria-hidden="true">↗</span>
                     </a>
                   </div>
-                  <span className="about-review-card__quote-mark" aria-hidden="true">“</span>
+                  <span
+                    className="about-review-card__quote-mark"
+                    aria-hidden="true"
+                  >
+                    “
+                  </span>
                   <h3 className="about-review-card__title">{review.title}</h3>
                   <blockquote>{review.summary}</blockquote>
                   <p className="about-review-card__author">
-                    <strong>{review.name}</strong><span> · {review.date}</span>
+                    <strong>{review.name}</strong>
+                    <span> · {review.date}</span>
                   </p>
                 </article>
               ))}
             </div>
-            <p className="about-reviews__note">
-              Review cards are concise summaries of recent customer reviews displayed on TripAdvisor. Read the original reviews and latest ratings on TripAdvisor.
-            </p>
-          </div>
-        </section>
 
-        <section className="cl-planning cl-wrap">
-          <div className="cl-section-heading">
-            <div>
-              <p className="cl-eyebrow cl-eyebrow--dark">HOW TO GET STARTED</p>
-              <h2>Let’s turn your first idea into a practical plan.</h2>
-            </div>
-            <p>
-              You do not need a completed itinerary to start an enquiry. A few details help narrow the options and identify the questions that need to be resolved before a trip is confirmed.
+            <p className="about-reviews__note">
+              Review cards are concise summaries of customer reviews displayed
+              on TripAdvisor. Read the original reviews and latest ratings
+              directly on TripAdvisor.
             </p>
-          </div>
-          <div className="cl-steps">
-            <article><span>STEP 01</span><h3>Tell us about your riding</h3><p>Share your preferred cycling style, experience, fitness, group size and the kind of terrain you enjoy.</p></article>
-            <article><span>STEP 02</span><h3>Choose a region and timeframe</h3><p>Let us know when you hope to travel, how many days you have and which Moroccan landscapes interest you most.</p></article>
-            <article><span>STEP 03</span><h3>Review the trip details</h3><p>Ask about the route, daily distances, equipment, accommodation, transfers, support, inclusions and availability before confirming.</p></article>
           </div>
         </section>
 
         <section className="cl-faq">
           <div className="cl-wrap cl-faq__inner">
             <div className="cl-faq__intro">
-              <p className="cl-eyebrow cl-eyebrow--dark">ABOUT MOUNTAIN BIKE MOROCCO</p>
+              <p className="cl-eyebrow cl-eyebrow--dark">GET TO KNOW US</p>
               <h2>Frequently asked questions</h2>
-              <p>Use these answers as a starting point, and contact us to discuss the details of a particular tour.</p>
-              <Link className="cl-text-link" href="/contact">Ask us a question <span aria-hidden="true">↗</span></Link>
+              <p>
+                Learn more about Mountain Bike Morocco, our cycling
+                experiences and how to start planning your adventure.
+              </p>
+              <Link className="cl-text-link" href="/contact">
+                Ask us a question <span aria-hidden="true">↗</span>
+              </Link>
             </div>
             <div className="cl-faq-list">
               {faqs.map((faq, index) => (
-                <details className="cl-faq-item" key={faq.question} open={index === 0}>
-                  <summary>{faq.question}<span aria-hidden="true">+</span></summary>
+                <details
+                  className="cl-faq-item"
+                  key={faq.question}
+                  open={index === 0}
+                >
+                  <summary>
+                    {faq.question}
+                    <span aria-hidden="true">+</span>
+                  </summary>
                   <p>{faq.answer}</p>
                 </details>
               ))}
@@ -671,21 +834,31 @@ export default function AboutPage() {
         <section className="cl-final-cta">
           <img
             src="/images/group-cycling-atlas-mountains.jpg"
-            alt="Cycling group riding through Morocco’s mountain landscape"
+            alt="Cycling group riding through Morocco's mountain landscape"
             loading="lazy"
           />
           <div className="cl-final-cta__overlay" />
           <div className="cl-wrap cl-final-cta__content">
-            <p className="cl-eyebrow">YOUR MOROCCO CYCLING STORY STARTS HERE</p>
-            <h2>Tell us what you want from your next ride.</h2>
+            <p className="cl-eyebrow">YOUR MOROCCAN CYCLING ADVENTURE</p>
+            <h2>Come and discover Morocco with us.</h2>
             <p>
-              Whether you are planning a trail-focused MTB break, an E-MTB journey, a gravel expedition, a road cycling holiday, a luxury cycling experience or a private group trip, start with your preferred dates, experience and ideas. We can then discuss suitable options and the practical details that need to be confirmed.
+              Whether you dream of riding the High Atlas, exploring quiet
+              gravel tracks, climbing mountain roads or sharing a private
+              cycling holiday with friends, we would love to hear about your
+              plans. Tell us what inspires you and let's start discussing
+              your next adventure in Morocco.
             </p>
             <div className="cl-actions">
-              <Link className="cl-button cl-button--gold" href="/contact?request=plan-cycling-trip">
+              <Link
+                className="cl-button cl-button--gold"
+                href="/contact?request=plan-cycling-trip"
+              >
                 Plan Your Trip
               </Link>
-              <Link className="cl-button cl-button--outline" href="/cycling-trips">
+              <Link
+                className="cl-button cl-button--outline"
+                href="/cycling-trips"
+              >
                 View All Cycling Tours
               </Link>
             </div>
@@ -693,15 +866,27 @@ export default function AboutPage() {
         </section>
       </main>
 
+      {/* FOOTER — PRESERVED SITE FOOTER STRUCTURE */}
       <footer className="site-footer cycling-listing__footer">
         <div className="page-width footer-grid">
           <div className="footer-brand">
             <Link className="brand" href="/">
-              <img className="brand__logo" src="/images/mountain-bike-morocco-logo.png" alt="Mountain Bike Morocco" />
-              <span>MOUNTAIN BIKE <em>MOROCCO</em></span>
+              <img
+                className="brand__logo"
+                src="/images/mountain-bike-morocco-logo.png"
+                alt="Mountain Bike Morocco"
+              />
+              <span>
+                MOUNTAIN BIKE <em>MOROCCO</em>
+              </span>
             </Link>
-            <p>Guided mountain biking, E-MTB, gravel, road, luxury cycling and private group experiences across Morocco. Discover the landscapes, trails and local culture at your own pace.</p>
+            <p>
+              Guided mountain biking, E-MTB, gravel, road, luxury cycling and
+              private group experiences across Morocco. Discover the
+              landscapes, trails and local culture at your own pace.
+            </p>
           </div>
+
           <div>
             <h3>Explore</h3>
             <Link href="/cycling-trips">All Cycling Tours</Link>
@@ -712,14 +897,18 @@ export default function AboutPage() {
             <Link href="/cycling-trips/luxury">Luxury Cycling</Link>
             <Link href="/cycling-trips/private-groups">Private Groups</Link>
           </div>
+
           <div>
             <h3>Destinations</h3>
             <Link href="/destinations/atlas-mountains">Atlas Mountains</Link>
             <Link href="/destinations/toubkal">Imlil &amp; Toubkal</Link>
             <Link href="/destinations/marrakech">Marrakech</Link>
             <Link href="/destinations/agafay-desert">Agafay Desert</Link>
+            <Link href="/destinations/sahara-desert">Sahara Desert</Link>
+            <Link href="/destinations/atlantic-coast">Atlantic Coast</Link>
             <Link href="/destinations">All Destinations</Link>
           </div>
+
           <div>
             <h3>Let's Plan</h3>
             <Link href="/about">About Us</Link>
@@ -729,6 +918,7 @@ export default function AboutPage() {
             <Link href="/contact">Plan Your Trip</Link>
           </div>
         </div>
+
         <div className="page-width footer-bottom">
           <span>© 2026 Mountain Bike Morocco</span>
           <span>Morocco cycling adventures, thoughtfully planned.</span>
@@ -736,6 +926,169 @@ export default function AboutPage() {
       </footer>
 
       <style>{`
+
+        /* ABOUT PAGE — INDEPENDENT CYCLING STYLE & DESTINATION CARDS */
+        .about-page__style-grid,
+        .about-page__destination-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 26px;
+          width: 100%;
+          margin-top: 42px;
+          align-items: stretch;
+        }
+        .about-page__style-card,
+        .about-page__destination-card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e7e3dc;
+          border-radius: 12px;
+          background: #fff;
+          box-shadow: 0 8px 28px rgba(32, 36, 31, .055);
+          transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease;
+        }
+        .about-page__style-card:hover,
+        .about-page__destination-card:hover {
+          transform: translateY(-5px);
+          border-color: #d5c5a7;
+          box-shadow: 0 17px 38px rgba(32, 36, 31, .12);
+        }
+        .about-page__style-image,
+        .about-page__destination-image {
+          position: relative;
+          display: block;
+          height: auto;
+          aspect-ratio: 1.42 / 1;
+          overflow: hidden;
+          background: #e5e1d8;
+          text-decoration: none;
+        }
+        .about-page__style-image::after,
+        .about-page__destination-image::after {
+          position: absolute;
+          inset: 35% 0 0;
+          background: linear-gradient(180deg, transparent 0%, rgba(13, 20, 15, .68) 100%);
+          content: "";
+          pointer-events: none;
+        }
+        .about-page__style-image img,
+        .about-page__destination-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .65s cubic-bezier(.2,.7,.2,1);
+        }
+        .about-page__style-card:hover .about-page__style-image img,
+        .about-page__destination-card:hover .about-page__destination-image img {
+          transform: scale(1.055);
+        }
+        .about-page__style-image > span,
+        .about-page__destination-image > span {
+          position: absolute;
+          z-index: 1;
+          right: 18px;
+          bottom: 17px;
+          left: 18px;
+          color: #fff;
+          font-size: 10px;
+          font-weight: 700;
+          letter-spacing: .15em;
+          line-height: 1.4;
+          text-transform: uppercase;
+        }
+        .about-page__style-content,
+        .about-page__destination-card > div {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 25px 25px 24px;
+        }
+        .about-page__style-number {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          min-width: 35px;
+          height: 29px;
+          margin-bottom: 15px;
+          padding: 0 9px;
+          border: 1px solid #e4d7c0;
+          border-radius: 3px;
+          color: #8a7046;
+          font-size: 11px;
+          font-weight: 700;
+          letter-spacing: .08em;
+        }
+        .about-page__style-content h3,
+        .about-page__destination-card h3 {
+          margin: 0 0 12px;
+          color: #20241f;
+          font-family: inherit;
+          font-size: clamp(21px, 2vw, 25px);
+          font-weight: 650;
+          letter-spacing: -.035em;
+          line-height: 1.2;
+        }
+        .about-page__style-content h3 a,
+        .about-page__destination-card h3 a {
+          color: inherit;
+          text-decoration: none;
+          transition: color .2s ease;
+        }
+        .about-page__style-content h3 a:hover,
+        .about-page__destination-card h3 a:hover { color: #967746; }
+        .about-page__style-content p,
+        .about-page__destination-card p {
+          margin: 0 0 23px;
+          color: #686b63;
+          font-size: 15px;
+          line-height: 1.75;
+        }
+        .about-page__card-link {
+          display: inline-flex;
+          align-items: center;
+          gap: 10px;
+          margin-top: auto;
+          padding-top: 14px;
+          border-top: 1px solid #e9e5de;
+          color: #283d30;
+          font-size: 11px;
+          font-weight: 750;
+          letter-spacing: .09em;
+          line-height: 1.4;
+          text-decoration: none;
+          text-transform: uppercase;
+          transition: color .2s ease, gap .2s ease;
+        }
+        .about-page__card-link:hover {
+          gap: 15px;
+          color: #a47d43;
+        }
+        .about-page__card-link span {
+          font-size: 16px;
+          line-height: 1;
+        }
+        @media (max-width: 1000px) {
+          .about-page__style-grid,
+          .about-page__destination-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 680px) {
+          .about-page__style-grid,
+          .about-page__destination-grid {
+            grid-template-columns: 1fr;
+            gap: 19px;
+            margin-top: 28px;
+          }
+          .about-page__style-image,
+          .about-page__destination-image { aspect-ratio: 1.55 / 1; }
+          .about-page__style-content,
+          .about-page__destination-card > div { padding: 22px 21px 21px; }
+          .about-page__style-content h3,
+          .about-page__destination-card h3 { font-size: 23px; }
+        }
         .about-why {
           position: relative;
           isolation: isolate;
@@ -943,7 +1296,10 @@ export default function AboutPage() {
           font-weight: 800;
           letter-spacing: .18em;
         }
-        .about-page__image-caption strong { font-size: 18px; line-height: 1.3; }
+        .about-page__image-caption strong {
+          font-size: 18px;
+          line-height: 1.3;
+        }
         .about-reviews {
           padding: clamp(75px, 8.5vw, 118px) 0;
           background: #f8f7f5;
@@ -984,7 +1340,11 @@ export default function AboutPage() {
           letter-spacing: 1px;
           white-space: nowrap;
         }
-        .about-reviews__summary { margin: 0 0 18px; color: #79756f; font-size: 15px; }
+        .about-reviews__summary {
+          margin: 0 0 18px;
+          color: #79756f;
+          font-size: 15px;
+        }
         .about-reviews__all-link {
           display: inline-flex;
           min-height: 43px;
@@ -1001,7 +1361,10 @@ export default function AboutPage() {
           text-transform: uppercase;
           transition: background .2s ease, border-color .2s ease;
         }
-        .about-reviews__all-link:hover { border-color: #c8794e; background: #fff8f2; }
+        .about-reviews__all-link:hover {
+          border-color: #c8794e;
+          background: #fff8f2;
+        }
         .about-reviews__grid {
           display: grid;
           grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1016,22 +1379,73 @@ export default function AboutPage() {
           background: #fff;
           box-shadow: 0 2px 7px rgba(25, 21, 16, .045);
         }
-        .about-review-card__topline { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-        .about-review-card__topline .about-reviews__stars { font-size: 18px; }
-        .about-review-card__source { color: #716c66; font-size: 12px; font-weight: 700; white-space: nowrap; }
-        .about-review-card__quote-mark { display: block; height: 30px; margin-top: 11px; color: #27231f; font-family: Georgia, serif; font-size: 40px; font-weight: 700; line-height: 1; }
-        .about-review-card__title { margin: 0 0 10px; color: #24211e; font-size: 17px; line-height: 1.35; }
-        .about-review-card blockquote { margin: 0 0 19px; color: #4d4945; font-size: 16px; line-height: 1.72; }
-        .about-review-card__author { margin: 0; color: #89817a; font-size: 14px; line-height: 1.5; }
-        .about-review-card__author strong { color: #24211e; font-weight: 700; }
-        .about-reviews__note { margin: 24px 0 0; color: #79756f; font-size: 12px; text-align: center; }
+        .about-review-card__topline {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 12px;
+        }
+        .about-review-card__topline .about-reviews__stars {
+          font-size: 18px;
+        }
+        .about-review-card__source {
+          color: #716c66;
+          font-size: 12px;
+          font-weight: 700;
+          white-space: nowrap;
+        }
+        .about-review-card__quote-mark {
+          display: block;
+          height: 30px;
+          margin-top: 11px;
+          color: #27231f;
+          font-family: Georgia, serif;
+          font-size: 40px;
+          font-weight: 700;
+          line-height: 1;
+        }
+        .about-review-card__title {
+          margin: 0 0 10px;
+          color: #24211e;
+          font-size: 17px;
+          line-height: 1.35;
+        }
+        .about-review-card blockquote {
+          margin: 0 0 19px;
+          color: #4d4945;
+          font-size: 16px;
+          line-height: 1.72;
+        }
+        .about-review-card__author {
+          margin: 0;
+          color: #89817a;
+          font-size: 14px;
+          line-height: 1.5;
+        }
+        .about-review-card__author strong {
+          color: #24211e;
+          font-weight: 700;
+        }
+        .about-reviews__note {
+          margin: 24px 0 0;
+          color: #79756f;
+          font-size: 12px;
+          text-align: center;
+        }
         @media (max-width: 1000px) {
-          .about-why__grid { column-gap: 25px; row-gap: 34px; }
-          .about-reviews__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+          .about-why__grid {
+            column-gap: 25px;
+            row-gap: 34px;
+          }
+          .about-reviews__grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
           .about-page__split { gap: 34px; }
-          .about-page__split-image, .about-page__split-image img { min-height: 430px; }
+          .about-page__split-image,
+          .about-page__split-image img { min-height: 430px; }
           .about-page__responsible-grid { gap: 34px; }
-          .about-page__responsible-image, .about-page__responsible-image img { min-height: 430px; }
+          .about-page__responsible-image,
+          .about-page__responsible-image img { min-height: 430px; }
         }
         @media (max-width: 680px) {
           .about-why {
@@ -1059,11 +1473,305 @@ export default function AboutPage() {
           .about-reviews__grid,
           .about-page__split,
           .about-page__responsible-grid { grid-template-columns: 1fr; }
-          .about-page__split-image, .about-page__split-image img,
-          .about-page__responsible-image, .about-page__responsible-image img { min-height: 300px; }
+          .about-page__split-image,
+          .about-page__split-image img,
+          .about-page__responsible-image,
+          .about-page__responsible-image img { min-height: 300px; }
           .about-review-card { padding: 23px; }
           .about-reviews__header { margin-bottom: 36px; }
-          .about-reviews__header h2 { font-size: clamp(36px, 10vw, 46px); }
+          .about-reviews__header h2 {
+            font-size: clamp(36px, 10vw, 46px);
+          }
+        }
+
+        .about-page {
+          --about-ink: #202a23;
+          --about-muted: #525d54;
+          --about-paper: #fbfaf6;
+          --about-sand: #f2eee5;
+          --about-green: #19392d;
+          --about-gold: #e6bd79;
+          --about-line: #e8e3d9;
+          --about-display: var(--serif, Georgia, serif);
+          background: var(--about-paper);
+          color: var(--about-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .about-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .about-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .about-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .about-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .about-page .cl-hero h1 {
+          max-width: 16ch;
+          color: #fff;
+          font-family: var(--about-display);
+          font-size: clamp(52px, 7.4vw, 112px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .about-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .about-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .about-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--about-gold);
+        }
+
+        .about-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .about-page .cl-button--gold {
+          background: var(--about-gold);
+          border-color: var(--about-gold);
+          color: var(--about-ink);
+        }
+
+        .about-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--about-ink);
+        }
+
+        .about-page .cl-button--dark {
+          background: var(--about-green);
+          color: #fff;
+        }
+
+        .about-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content,
+          .about-why__heading, .about-reviews__header) h2 {
+          font-family: var(--about-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .about-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .about-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .about-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--about-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .about-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--about-line);
+        }
+
+        .about-page .about-why__heading > p {
+          margin-bottom: 15px;
+          color: #79511f;
+          font-size: .75rem;
+          font-weight: 800;
+          letter-spacing: .15em;
+        }
+
+        .about-page .about-why__heading h2 {
+          color: var(--about-ink);
+        }
+
+        .about-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--about-sand);
+        }
+
+        .about-page .cl-dark-band {
+          background: var(--about-green);
+        }
+
+        .about-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .about-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .about-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .about-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .about-page :is(.about-page__style-image, .about-page__destination-image):focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .about-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .about-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .about-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .about-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .about-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .about-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .about-page .cl-button,
+          .about-page :is(.about-page__style-card, .about-page__destination-card):hover,
+          .about-page :is(.about-page__style-card, .about-page__destination-card) img {
+            transition: none;
+            transform: none;
+          }
+
+          .about-page :is(.about-page__style-card, .about-page__destination-card):hover img {
+            transform: none;
+          }
+        }
+
+        .about-page .about-safety {
+          padding-block: clamp(60px, 8vw, 112px);
+          background: var(--about-green);
+          color: #fff;
+        }
+
+        .about-page .about-safety__heading {
+          display: grid;
+          grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+          align-items: end;
+          gap: clamp(20px, 5vw, 72px);
+          margin-bottom: clamp(28px, 4vw, 52px);
+        }
+
+        .about-page .about-safety__heading .cl-eyebrow {
+          color: var(--about-gold);
+        }
+
+        .about-page .about-safety__heading h2 {
+          margin: 0;
+          color: #fff;
+          font-family: var(--about-display);
+          font-size: clamp(36px, 5vw, 68px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.06;
+          text-wrap: balance;
+        }
+
+        .about-page .about-safety__heading > p {
+          max-width: 53ch;
+          margin: 0;
+          color: #e0e9e3;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .about-page .about-safety__grid {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 1px;
+          overflow: hidden;
+          border: 1px solid #526d61;
+          border-radius: 16px;
+          background: #526d61;
+        }
+
+        .about-page .about-safety__grid article {
+          display: grid;
+          grid-template-columns: auto minmax(0, 1fr);
+          align-content: start;
+          gap: 10px 18px;
+          min-width: 0;
+          padding: clamp(20px, 3vw, 34px);
+          background: #234638;
+        }
+
+        .about-page .about-safety__grid article > span {
+          margin-top: .3em;
+          color: var(--about-gold);
+          font-size: .8125rem;
+          font-weight: 800;
+          letter-spacing: .08em;
+        }
+
+        .about-page .about-safety__grid h3 {
+          margin: 0;
+          color: #fff;
+          font-size: clamp(1.125rem, 2vw, 1.375rem);
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .about-page .about-safety__grid p {
+          grid-column: 2;
+          margin: 0;
+          color: #e0e9e3;
+          font-size: 1rem;
+          line-height: 1.7;
+        }
+
+        @media (max-width: 720px) {
+          .about-page .about-safety__heading,
+          .about-page .about-safety__grid {
+            grid-template-columns: 1fr;
+          }
         }
       `}</style>
     </>
