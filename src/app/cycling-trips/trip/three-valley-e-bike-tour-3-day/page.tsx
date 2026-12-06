@@ -425,7 +425,7 @@ export default function ThreeValleyEBikeTour3DayPage() {
                       <p>{day.text}</p>
                       <div className="at-day-image"><img src={day.image} alt={day.title} loading="lazy" /></div>
                       <h4 className="at-day-agenda">What to expect</h4>
-                      <ul>{day.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
+                      <ul>{day.details.map((detail) => <li key={detail}>{renderTourHighlight(detail)}</li>)}</ul>
                     </div>
                   </details>
                 </article>
@@ -494,7 +494,7 @@ export default function ThreeValleyEBikeTour3DayPage() {
                 <div className="at-elevation-metric"><span>Highest daily gain</span><strong>{highestClimb !== null ? "≈ " + Math.round(highestClimb) + " m" : "To be confirmed"}</strong></div>
                 <div className="at-elevation-metric"><span>Lowest daily gain</span><strong>{lowestClimb !== null ? "≈ " + Math.round(lowestClimb) + " m" : "To be confirmed"}</strong></div>
               </div>
-              {chart}
+              {renderTourHighlight(chart)}
               <p className="at-elevation-note">The line represents approximate daily climbing, not surveyed altitude. Figures are indicative where the itinerary uses estimates or ranges; check the final route file for exact measurements.</p>
             </>;
           })()}
@@ -520,7 +520,7 @@ export default function ThreeValleyEBikeTour3DayPage() {
               <h3>Included</h3>
               <ul>
                 {inclusions.map((item) => (
-                  <li key={item}><span>+</span>{item}</li>
+                  <li key={item}><span>+</span>{renderTourHighlight(item)}</li>
                 ))}
               </ul>
             </div>
@@ -528,7 +528,7 @@ export default function ThreeValleyEBikeTour3DayPage() {
               <h3>Not Included</h3>
               <ul>
                 {exclusions.map((item) => (
-                  <li key={item}><span>−</span>{item}</li>
+                  <li key={item}><span>−</span>{renderTourHighlight(item)}</li>
                 ))}
               </ul>
             </div>

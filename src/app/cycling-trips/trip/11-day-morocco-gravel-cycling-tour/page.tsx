@@ -9,6 +9,29 @@ export const metadata: Metadata = {
 
 import ContactEnquiryForm from "@/app/contact/ContactEnquiryForm";
 
+import { isValidElement, type ReactNode } from "react";
+
+function renderTourHighlight(item: unknown): ReactNode {
+  if (isValidElement(item)) return item;
+  if (typeof item === "string" || typeof item === "number") return item;
+  if (Array.isArray(item)) return item.map(renderTourHighlight);
+  if (item && typeof item === "object") {
+    const highlight = item as { title?: unknown; text?: unknown };
+    if (typeof highlight.title === "string") {
+      return (
+        <>
+          <strong>{highlight.title}</strong>
+          {typeof highlight.text === "string" ? <> — {highlight.text}</> : null}
+        </>
+      );
+    }
+    if (typeof highlight.text === "string") return highlight.text;
+  }
+  return null;
+}
+
+
+
 export type TourStage = {
   day: number;
   title: string;
@@ -89,7 +112,7 @@ function makeChart(stages: TourStage[]) {
           <title>{`Day ${stage.day}: ${stage.ascentM} m ascent · ${stage.distanceKm} km`}</title>
         </circle>
       ))}
-      <text x="4" y="70">{maxAscent} m</text>
+      <text x="4" y="70">{renderTourHighlight(maxAscent)} m</text>
       <text x="4" y="200">0 m</text>
       {[0, 1, 2, 3, 4, 5].map((tick) => (
         <text key={`distance-${tick}`} x={70 + tick * 180} y="292" textAnchor="middle">
@@ -156,8 +179,8 @@ function TourDetailPage({ tour }: { tour: TourDetail }) {
                   ["◇", "Tour type", tour.cyclingType],
                 ].map(([icon, label, value]) => (
                   <div className="at-tour-information-item" key={label}>
-                    <span className="at-tour-information-icon" aria-hidden="true">{icon}</span>
-                    <div><span>{label}</span><strong>{value}</strong></div>
+                    <span className="at-tour-information-icon" aria-hidden="true">{renderTourHighlight(icon)}</span>
+                    <div><span>{renderTourHighlight(label)}</span><strong>{renderTourHighlight(value)}</strong></div>
                   </div>
                 ))}
               </div>
@@ -168,7 +191,7 @@ function TourDetailPage({ tour }: { tour: TourDetail }) {
             </section>
             <section className="at-overview-copy-card">
               <h2>About This Tour</h2>
-              {tour.overview.map((paragraph) => <p className="at-copy" key={paragraph}>{paragraph}</p>)}
+              {tour.overview.map((paragraph) => <p className="at-copy" key={paragraph}>{renderTourHighlight(paragraph)}</p>)}
               <p className="at-copy">The itinerary below gives indicative daily distance and elevation. Final route figures should be checked against the agreed route and current conditions before travel.</p>
             </section>
           </div>
@@ -191,7 +214,7 @@ function TourDetailPage({ tour }: { tour: TourDetail }) {
                   <summary><span className="at-stage-index">Day {stage.day}</span><span className="at-stage-heading"><span className="at-stage-title">{stage.title}</span><span className="at-stage-location">{stage.route}</span></span><span className="at-stage-toggle" aria-hidden="true"/><span className="at-stage-route-note">Guided {tour.cyclingType.toLowerCase()}</span></summary>
                   <div className="at-day-content">
                     <dl className="at-day-stats"><div><dt>Ride distance</dt><dd>≈ {stage.distanceKm} km</dd></div><div><dt>Elevation gain</dt><dd>≈ {stage.ascentM} m</dd></div></dl>
-                    <p>{stage.description}</p><h4 className="at-day-agenda">Day plan</h4><ul>{stage.dailyPlan.map((item) => <li key={item}>{item}</li>)}</ul>
+                    <p>{stage.description}</p><h4 className="at-day-agenda">Day plan</h4><ul>{stage.dailyPlan.map((item) => <li key={item}>{renderTourHighlight(item)}</li>)}</ul>
                   </div>
                 </details>
               </article>
@@ -204,10 +227,10 @@ function TourDetailPage({ tour }: { tour: TourDetail }) {
         <div className="at-elevation-heading-wrap"><h2 id="elevation-profile-heading">Elevation Profile</h2><p className="at-elevation-lead">Indicative day-by-day climbing based on the proposed itinerary.</p></div>
         <div className="at-container"><div className="at-elevation-panel">
           <div className="at-elevation-metrics">
-            <div className="at-elevation-metric"><span>Total distance</span><strong>≈ {totalDistance} km</strong></div>
-            <div className="at-elevation-metric"><span>Total ascent</span><strong>≈ {totalAscent} m</strong></div>
-            <div className="at-elevation-metric"><span>Highest daily gain</span><strong>≈ {highestAscent} m</strong></div>
-            <div className="at-elevation-metric"><span>Lowest daily gain</span><strong>≈ {lowestAscent} m</strong></div>
+            <div className="at-elevation-metric"><span>Total distance</span><strong>≈ {renderTourHighlight(totalDistance)} km</strong></div>
+            <div className="at-elevation-metric"><span>Total ascent</span><strong>≈ {renderTourHighlight(totalAscent)} m</strong></div>
+            <div className="at-elevation-metric"><span>Highest daily gain</span><strong>≈ {renderTourHighlight(highestAscent)} m</strong></div>
+            <div className="at-elevation-metric"><span>Lowest daily gain</span><strong>≈ {renderTourHighlight(lowestAscent)} m</strong></div>
           </div>
           {makeChart(tour.stages)}
           <p className="at-elevation-note">Indicative daily ascent only; actual route altitude and climbing depend on the final track.</p>
@@ -216,7 +239,7 @@ function TourDetailPage({ tour }: { tour: TourDetail }) {
 
       <section className="at-section" id="included">
         <div className="at-container"><div className="at-section-head"><div><span className="at-eyebrow">YOUR TRIP ARRANGEMENTS</span><h2 className="at-heading">What Is Included?</h2></div><p>Confirm the final services and costs in your written proposal before booking.</p></div>
-          <div className="at-inclusions-grid"><div className="at-inclusion-card"><h3>Included when listed in your proposal</h3><ul>{included.map((item) => <li key={item}><span>+</span>{item}</li>)}</ul></div><div className="at-inclusion-card"><h3>Not included unless agreed</h3><ul>{excluded.map((item) => <li key={item}><span>−</span>{item}</li>)}</ul></div></div>
+          <div className="at-inclusions-grid"><div className="at-inclusion-card"><h3>Included when listed in your proposal</h3><ul>{included.map((item) => <li key={item}><span>+</span>{renderTourHighlight(item)}</li>)}</ul></div><div className="at-inclusion-card"><h3>Not included unless agreed</h3><ul>{excluded.map((item) => <li key={item}><span>−</span>{renderTourHighlight(item)}</li>)}</ul></div></div>
         </div>
       </section>
 

@@ -1,6 +1,29 @@
 import type { Metadata } from "next";
 import ContactEnquiryForm from "@/app/contact/ContactEnquiryForm";
 
+import { isValidElement, type ReactNode } from "react";
+
+function renderTourHighlight(item: unknown): ReactNode {
+  if (isValidElement(item)) return item;
+  if (typeof item === "string" || typeof item === "number") return item;
+  if (Array.isArray(item)) return item.map(renderTourHighlight);
+  if (item && typeof item === "object") {
+    const highlight = item as { title?: unknown; text?: unknown };
+    if (typeof highlight.title === "string") {
+      return (
+        <>
+          <strong>{highlight.title}</strong>
+          {typeof highlight.text === "string" ? <> — {highlight.text}</> : null}
+        </>
+      );
+    }
+    if (typeof highlight.text === "string") return highlight.text;
+  }
+  return null;
+}
+
+
+
 export const metadata: Metadata = {
   title: "Agafay Desert Cycling Tour – 1 Day",
   description:
@@ -310,7 +333,7 @@ export default function AgafayDesertCyclingTourPage() {
                       <p>{day.text}</p>
                       <div className="at-day-image"><img src={day.image} alt={day.title} loading="lazy" /></div>
                       <h4 className="at-day-agenda">What to expect</h4>
-                      <ul>{day.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
+                      <ul>{day.details.map((detail) => <li key={detail}>{renderTourHighlight(detail)}</li>)}</ul>
                     </div>
                   </details>
                 </article>
@@ -379,7 +402,7 @@ export default function AgafayDesertCyclingTourPage() {
                 <div className="at-elevation-metric"><span>Highest daily gain</span><strong>{highestClimb !== null ? "≈ " + Math.round(highestClimb) + " m" : "To be confirmed"}</strong></div>
                 <div className="at-elevation-metric"><span>Lowest daily gain</span><strong>{lowestClimb !== null ? "≈ " + Math.round(lowestClimb) + " m" : "To be confirmed"}</strong></div>
               </div>
-              {chart}
+              {renderTourHighlight(chart)}
               <p className="at-elevation-note">The line represents approximate daily climbing, not surveyed altitude. Figures are indicative where the itinerary uses estimates or ranges; check the final route file for exact measurements.</p>
             </>;
           })()}
@@ -408,7 +431,7 @@ export default function AgafayDesertCyclingTourPage() {
                     {inclusions.map((item) => (
                       <li key={item}>
                         <span>+</span>
-                        {item}
+                        {renderTourHighlight(item)}
                       </li>
                     ))}
                   </ul>
@@ -419,7 +442,7 @@ export default function AgafayDesertCyclingTourPage() {
                     {exclusions.map((item) => (
                       <li key={item}>
                         <span>−</span>
-                        {item}
+                        {renderTourHighlight(item)}
                       </li>
                     ))}
                   </ul>
