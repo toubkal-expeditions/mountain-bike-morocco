@@ -1,0 +1,11 @@
+Mountain Bike Morocco — trip page TypeScript fix
+
+This patch replaces the 110 trip-page page.tsx files with the corrected types. It fixes implicit-any callbacks, nullable distance/ascent calculations, and highlight values that were not valid React children.
+
+Apply from the project root (the folder containing package.json):
+  unzip -o ./mountain-bike-morocco-trip-types-fix.zip -d .
+  rm -f src/app/sitemap.ts
+
+The project already generates public/sitemap.xml with scripts/generate-sitemap.mjs during npm run build. Remove the extra App Router sitemap route to avoid the duplicate /sitemap.xml conflict.
+
+Build verification used a temporary RESEND_API_KEY=re_test placeholder because the shared source copy does not contain production secrets. Do not replace your real Hostinger Resend environment variables with the placeholder.

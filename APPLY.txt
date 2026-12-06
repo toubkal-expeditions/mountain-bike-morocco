@@ -1,0 +1,3 @@
+Extract this ZIP from the project root (the folder containing package.json): unzip -o ./mountain-bike-morocco-contact-page-visual-update.zip -d .
+
+Keep src/app/contact/ContactEnquiryForm.tsx in place; page.tsx imports it and the included contact-page.css.

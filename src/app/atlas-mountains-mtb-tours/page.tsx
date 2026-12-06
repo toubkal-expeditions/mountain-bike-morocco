@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 
@@ -42,7 +41,7 @@ const tours = [
     destination: "HIGH ATLAS MOUNTAINS",
     title: "Atlas Enduro MTB Tour",
     description:
-      "Discover the mountain trails and descents of the Atlas region on a five-day enduro mountain biking adventure. Ride through rugged mountain landscapes and explore varied terrain with a guided itinerary designed for riders who enjoy technical trails, challenging descents and genuine mountain biking.",
+      "Ride technical High Atlas trails, mountain passes and long descents on a guided enduro journey designed for experienced riders.",
     image: "/images/enduro-cycling-expeditions-morocco.jpg",
     href: "/cycling-trips/trip/atlas-enduro-mtb-tour-5-day",
   },
@@ -53,7 +52,7 @@ const tours = [
     destination: "HIGH ATLAS MOUNTAINS",
     title: "Atlas Mountains Cycling Tour",
     description:
-      "Experience six days of cycling through the spectacular Atlas Mountains. Discover mountain roads, traditional villages and beautiful valleys while exploring the region at a rewarding pace. This journey is an opportunity to experience the landscapes and culture of the High Atlas on two wheels.",
+      "Cycle through Atlas villages, valleys and high passes with a local guide, discovering the region beyond the trail.",
     image: "/images/atlas-mountains-cycling-tour-morocco.jpg",
     href: "/cycling-trips/trip/atlas-mountains-cycling-tour-6-day",
   },
@@ -64,7 +63,7 @@ const tours = [
     destination: "HIGH ATLAS SINGLETRACK",
     title: "Atlas Singletrack Mountain Bike Tour",
     description:
-      "Explore the High Atlas on a six-day guided mountain biking adventure. Ride selected singletrack and mountain trails through remote valleys and traditional Amazigh villages, with an itinerary planned around the group's technical ability, fitness and preferred riding style.",
+      "Ride selected Atlas singletrack through remote valleys and Amazigh villages, with stages matched to your group's ability.",
     image: "/images/singletrack-mtb-atlas-mountains.jpg",
     href: "/cycling-trips/trip/atlas-singletrack-mountain-bike-tour-6-day",
   },
@@ -259,67 +258,59 @@ export default function AtlasMountainsMtbToursPage() {
               </p>
             </div>
 
-            <div className="cl-tour-grid">
+            <div className="atlas-mtb-page__card-grid">
               {tours.map((tour) => (
-                <article className="home-tour-card" key={tour.number}>
-                  <Link
-                    className="home-tour-card__image"
-                    href={tour.href}
-                    aria-label={`More details about ${tour.title}`}
-                  >
+                <article className="atlas-mtb-page__card" key={tour.number}>
+                  <Link className="atlas-mtb-page__card-image" href={tour.href}>
                     <img
                       src={tour.image}
                       alt={tour.title}
                       loading="lazy"
                     />
-                    <span className="home-tour-card__category">
-                      {tour.label}
-                    </span>
-                    <span className="home-tour-card__level">
-                      {tour.destination}
-                    </span>
+                    <span className="atlas-mtb-page__card-badge">{tour.label}</span>
                   </Link>
 
-                  <div className="home-tour-card__body">
-                    <p className="home-tour-card__eyebrow">
-                      ATLAS MTB · {tour.destination}
-                    </p>
-
-                    <h3 className="home-tour-card__title">
+                  <div className="atlas-mtb-page__card-content">
+                    <h3>
                       <Link href={tour.href}>{tour.title}</Link>
                     </h3>
 
-                    <p className="home-tour-card__description">
-                      {tour.description}
-                    </p>
+                    <p>{tour.description}</p>
 
-                    <div className="home-tour-card__meta">
-                      <span className="home-tour-card__meta-item">
-                        <span className="home-tour-card__meta-icon" aria-hidden="true">◷</span>
-                        {tour.duration}
-                      </span>
+                    <div className="atlas-mtb-page__card-included">
+                      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="m5 10 3.2 3.2L15 6.8" />
+                      </svg>
+                      <span>Mountain bike tour</span>
                     </div>
 
-                    <div className="home-tour-card__actions">
-                      <Link
-                        className="home-tour-card__button"
-                        href={tour.href}
-                      >
-                        More Details
-                      </Link>
+                    <div className="atlas-mtb-page__card-bottom">
+                      <div className="atlas-mtb-page__card-info">
+                        <span className="atlas-mtb-page__card-info-label">LOCATION</span>
+                        <strong>{tour.destination}</strong>
+                        <span className="atlas-mtb-page__card-info-duration">{tour.duration}</span>
+                      </div>
 
-                      <Link
-                        className="home-tour-card__link"
-                        href={{
-                          pathname: "/contact",
-                          query: {
-                            tour: tour.title,
-                            request: "booking",
-                          },
-                        }}
-                      >
-                        Enquire
-                      </Link>
+                      <div className="atlas-mtb-page__card-actions">
+                        <Link
+                          className="atlas-mtb-page__card-contact"
+                          href={{
+                            pathname: "/contact",
+                            query: { tour: tour.title, request: "booking" },
+                          }}
+                          aria-label={`Contact us about ${tour.title}`}
+                        >
+                          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" />
+                            <path d="M9 9.2c.5 2 1.8 3.3 3.8 4" />
+                          </svg>
+                        </Link>
+
+                        <Link className="atlas-mtb-page__card-view" href={tour.href}>
+                          <span>Explore Tour</span>
+                          <span className="atlas-mtb-page__card-arrow" aria-hidden="true">→</span>
+                        </Link>
+                      </div>
                     </div>
                   </div>
                 </article>
@@ -388,11 +379,11 @@ export default function AtlasMountainsMtbToursPage() {
             </p>
           </div>
 
-          <div className="cl-region-grid">
+          <div className="atlas-mtb-page__card-grid">
             {destinations.map((destination) => (
-              <article className="home-tour-card" key={destination.title}>
+              <article className="atlas-mtb-page__card" key={destination.title}>
                 <Link
-                  className="home-tour-card__image"
+                  className="atlas-mtb-page__card-image"
                   href={destination.href}
                   aria-label={destination.title}
                 >
@@ -401,44 +392,24 @@ export default function AtlasMountainsMtbToursPage() {
                     alt={destination.title}
                     loading="lazy"
                   />
-                  <span className="home-tour-card__category">
-                    MTB DESTINATION
-                  </span>
-                  <span className="home-tour-card__level">
-                    {destination.title}
-                  </span>
+                  <span className="atlas-mtb-page__region-badge">MTB DESTINATION</span>
                 </Link>
 
-                <div className="home-tour-card__body">
-                  <p className="home-tour-card__eyebrow">
-                    ATLAS MTB · {destination.title}
-                  </p>
-
-                  <h3 className="home-tour-card__title">
+                <div className="atlas-mtb-page__region-content">
+                  <h3>
                     <Link href={destination.href}>
                       {destination.title}
                     </Link>
                   </h3>
 
-                  <p className="home-tour-card__description">
-                    {destination.text}
-                  </p>
-
-                  <div className="home-tour-card__actions">
-                    <Link
-                      className="home-tour-card__button"
-                      href={destination.href}
-                    >
-                      Explore Region
-                    </Link>
+                  <p>{destination.text}</p>
 
                     <Link
-                      className="home-tour-card__link"
+                      className="atlas-mtb-page__region-link"
                       href={destination.href}
                     >
-                      Discover
+                      Explore Region <span aria-hidden="true">↗</span>
                     </Link>
-                  </div>
                 </div>
               </article>
             ))}
@@ -551,58 +522,6 @@ export default function AtlasMountainsMtbToursPage() {
                 </p>
               </article>
             </div>
-          </div>
-        </section>
-
-        <section className="cl-planning cl-wrap">
-          <div className="cl-section-heading">
-            <div>
-              <p className="cl-eyebrow cl-eyebrow--dark">
-                START PLANNING
-              </p>
-              <h2>
-                How to plan your Atlas Mountains MTB tour.
-              </h2>
-            </div>
-
-            <p>
-              Start with your travel dates, group details and riding
-              preferences. From there, discuss suitable mountain
-              routes and the practical arrangements needed for your
-              trip. The itinerary will depend on your experience,
-              the season and the areas you want to explore.
-            </p>
-          </div>
-
-          <div className="cl-steps">
-            <article>
-              <span>STEP 01</span>
-              <h3>Tell us about your riding</h3>
-              <p>
-                Share your travel dates, group size, previous mountain
-                biking experience and the type of trails you enjoy.
-              </p>
-            </article>
-
-            <article>
-              <span>STEP 02</span>
-              <h3>Choose your riding area</h3>
-              <p>
-                Consider Imlil, the Toubkal Valley and the wider High
-                Atlas according to the landscapes and mountain biking
-                experience you want to discover.
-              </p>
-            </article>
-
-            <article>
-              <span>STEP 03</span>
-              <h3>Review your itinerary</h3>
-              <p>
-                Discuss route difficulty, daily riding time, transfers,
-                equipment, accommodation and support arrangements
-                before confirming your trip.
-              </p>
-            </article>
           </div>
         </section>
 
@@ -751,6 +670,584 @@ export default function AtlasMountainsMtbToursPage() {
           <span>Morocco cycling adventures, thoughtfully planned.</span>
         </div>
       </footer>
+      <style>{`
+.atlas-mtb-page {
+          --atlas-mtb-ink: #202a23;
+          --atlas-mtb-muted: #525d54;
+          --atlas-mtb-paper: #fbfaf6;
+          --atlas-mtb-sand: #f2eee5;
+          --atlas-mtb-green: #19392d;
+          --atlas-mtb-gold: #e6bd79;
+          --atlas-mtb-line: #e8e3d9;
+          --atlas-mtb-display: var(--serif, Georgia, serif);
+          background: var(--atlas-mtb-paper);
+          color: var(--atlas-mtb-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .atlas-mtb-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .atlas-mtb-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .atlas-mtb-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .atlas-mtb-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .atlas-mtb-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--atlas-mtb-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .atlas-mtb-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .atlas-mtb-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .atlas-mtb-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--atlas-mtb-gold);
+        }
+
+        .atlas-mtb-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .atlas-mtb-page .cl-button--gold {
+          background: var(--atlas-mtb-gold);
+          border-color: var(--atlas-mtb-gold);
+          color: var(--atlas-mtb-ink);
+        }
+
+        .atlas-mtb-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--atlas-mtb-ink);
+        }
+
+        .atlas-mtb-page .cl-button--dark {
+          background: var(--atlas-mtb-green);
+          color: #fff;
+        }
+
+        .atlas-mtb-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--atlas-mtb-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .atlas-mtb-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .atlas-mtb-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .atlas-mtb-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--atlas-mtb-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .atlas-mtb-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--atlas-mtb-line);
+        }
+
+        .atlas-mtb-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--atlas-mtb-sand);
+        }
+
+        .atlas-mtb-page .cl-dark-band {
+          background: var(--atlas-mtb-green);
+        }
+
+        .atlas-mtb-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .atlas-mtb-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .atlas-mtb-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .atlas-mtb-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .atlas-mtb-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .atlas-mtb-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .atlas-mtb-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .atlas-mtb-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .atlas-mtb-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .atlas-mtb-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .atlas-mtb-page #atlas-mtb-tours {
+          scroll-margin-top: 96px;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-grid + .cl-section-heading {
+          margin-top: clamp(36px, 6vw, 80px);
+        }
+
+        /* TOUR CARDS */
+
+        .atlas-mtb-page .atlas-mtb-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card:hover .atlas-mtb-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--atlas-mtb-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--atlas-mtb-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--atlas-mtb-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .atlas-mtb-page .atlas-mtb-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .atlas-mtb-page :is(.atlas-mtb-page__region-link, .atlas-mtb-page__region-content h3 a):hover {
+          color: var(--atlas-mtb-green);
+          text-decoration: underline;
+        }
+
+        .atlas-mtb-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .atlas-mtb-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .atlas-mtb-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .atlas-mtb-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .atlas-mtb-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .atlas-mtb-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .atlas-mtb-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .atlas-mtb-page :is(.atlas-mtb-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .atlas-mtb-page :is(.atlas-mtb-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .atlas-mtb-page .atlas-mtb-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .atlas-mtb-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .atlas-mtb-page .cl-button,
+          .atlas-mtb-page .atlas-mtb-page__card:hover,
+          .atlas-mtb-page .atlas-mtb-page__card:hover .atlas-mtb-page__card-image img,
+          .atlas-mtb-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+      `}</style>
     </>
   );
 }

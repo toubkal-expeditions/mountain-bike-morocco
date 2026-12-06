@@ -1,0 +1,1 @@
+Journal index and all 46 article pages now use a consistent shared editorial style. Article copy, metadata, internal links, and image choices are preserved. Shared styles are in src/app/globals.css. Extract over the project source.

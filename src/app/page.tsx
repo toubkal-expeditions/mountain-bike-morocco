@@ -121,6 +121,146 @@ const tours = [
     image: "/images/gravel-bike-atlas-mountains.JPG",
     href: "/cycling-trips/gravel",
   },
+  {
+    category: "MTB ADVENTURE",
+    title: "2-Day Atlas Mountains MTB Tour",
+    description:
+      "Ride Atlas mountain tracks, village paths and scenic descents on a two-day guided escape from Marrakech.",
+    duration: "2 days",
+    level: "Intermediate",
+    image: "/images/atlas-mountains-cycling-tour-morocco.jpg",
+    href: "/cycling-trips/trip/2-day-atlas-mountains-mtb-tour",
+  },
+  {
+    category: "MTB ADVENTURE",
+    title: "Atlas Biking Expedition 3-Day",
+    description:
+      "A three-day mountain biking journey through High Atlas trails, traditional villages and rugged valley scenery.",
+    duration: "3 days",
+    level: "Intermediate",
+    image: "/images/singletrack-mtb-atlas-mountains.jpg",
+    href: "/cycling-trips/trip/atlas-biking-expedition-3-day",
+  },
+  {
+    category: "MTB ADVENTURE",
+    title: "Imlil Enduro Biking Day Tour",
+    description:
+      "Spend a day riding enduro trails around Imlil, with mountain views and route choices suited to your experience.",
+    duration: "1 day",
+    level: "Advanced",
+    image: "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
+    href: "/cycling-trips/trip/imlil-enduro-biking-day-tour",
+  },
+  {
+    category: "MTB ADVENTURE",
+    title: "8-Day Atlas Mountains MTB Tour",
+    description:
+      "Link remote valleys, high passes and village trails on a week-long guided mountain biking expedition.",
+    duration: "8 days",
+    level: "Experienced",
+    image: "/images/atlas-mountains-cycling-tour-morocco.jpg",
+    href: "/cycling-trips/trip/8-day-atlas-mountains-mtb-tour",
+  },
+  {
+    category: "E-MTB EXPERIENCE",
+    title: "6-Day e-Bike Tour in the Atlas Mountains",
+    description:
+      "Explore Atlas climbs and mountain villages over six days, with electric assistance for the longer stages.",
+    duration: "6 days",
+    level: "Intermediate",
+    image: "/images/eBike-tour-atlas-mountains-morocco.jpg",
+    href: "/cycling-trips/trip/6-day-ebike-tour-atlas-mountains",
+  },
+  {
+    category: "MTB ADVENTURE",
+    title: "8-Day Luxury Mountain Bike Morocco",
+    description:
+      "Pair a week of Atlas mountain biking with considered accommodation, private support and time to enjoy local culture.",
+    duration: "8 days",
+    level: "Intermediate",
+    image: "/images/morocco-luxury-bike-tour.jpg",
+    href: "/cycling-trips/trip/8-day-luxury-mountain-bike-morocco",
+  },
+  {
+    category: "GRAVEL CYCLING",
+    title: "Marrakech to Essaouira Gravel Bike Tour – 5 Days",
+    description:
+      "Ride five days from Marrakech toward the Atlantic, following quieter roads and gravel tracks across changing landscapes.",
+    duration: "5 days",
+    level: "Intermediate",
+    image: "/images/gravel-adventure-bike-morocco.jpg",
+    href: "/cycling-trips/trip/marrakech-to-essaouira-gravel-bike-tour-5-day",
+  },
+  {
+    category: "GRAVEL CYCLING",
+    title: "Anti-Atlas Gravel Tour: Tafraoute to Legzira – 5 Days",
+    description:
+      "Cross the Anti-Atlas over five days on remote gravel roads between Tafraoute, mountain villages and the Atlantic coast.",
+    duration: "5 days",
+    level: "Experienced",
+    image: "/images/anti-atlas-cycling-tour.jpg",
+    href: "/cycling-trips/trip/anti-atlas-gravel-tour-tafraoute-to-legzira-5-day",
+  },
+  {
+    category: "GRAVEL CYCLING",
+    title: "Marrakech to Taroudant Gravel Bike Tour – 6 Days",
+    description:
+      "Connect Marrakech and Taroudant on a six-day gravel journey through foothills, rural tracks and southern valleys.",
+    duration: "6 days",
+    level: "Intermediate",
+    image: "/images/south-morocco-cycling-trips.jpg",
+    href: "/cycling-trips/trip/6-day-gravel-bike-tour-marrakech-to-taroudant",
+  },
+  {
+    category: "GRAVEL CYCLING",
+    title: "8-Day Atlas to Desert Gravel Cycling Tour",
+    description:
+      "Ride from the Atlas toward the desert over eight days, linking mountain roads, gravel tracks and open southern scenery.",
+    duration: "8 days",
+    level: "Experienced",
+    image: "/images/atlas-to-desert-biking-tour.jpg",
+    href: "/cycling-trips/trip/8-day-gravel-cycling-tour-atlas-to-desert",
+  },
+  {
+    category: "GRAVEL CYCLING",
+    title: "11-Day Morocco Gravel Cycling Tour",
+    description:
+      "Take a longer gravel journey across Morocco, with varied terrain, village stops and stages planned around your group.",
+    duration: "11 days",
+    level: "Experienced",
+    image: "/images/gravel-cycling-morocco.jpg",
+    href: "/cycling-trips/trip/11-day-morocco-gravel-cycling-tour",
+  },
+  {
+    category: "MTB ADVENTURE",
+    title: "7-Day Hike & Bike Morocco",
+    description:
+      "Combine guided mountain biking with selected walks to experience Atlas trails, villages and landscapes at different paces.",
+    duration: "7 days",
+    level: "Flexible",
+    image: "/images/group-cycling-atlas-mountains.jpg",
+    href: "/cycling-trips/trip/7-day-hike-and-bike-morocco",
+  },
+  {
+    category: "MTB ADVENTURE",
+    title: "Enduro: 3-Day Atlas Descent",
+    description:
+      "Ride three days of Atlas enduro terrain, with technical descents, mountain scenery and local guide support.",
+    duration: "3 days",
+    level: "Advanced",
+    image: "/images/enduro-morrocco-cycling-tour.jpg",
+    href: "/cycling-trips/trip/enduro-3-day-atlas-descent",
+  },
+  {
+    category: "E-MTB EXPERIENCE",
+    title: "5-Day Atlas Villages by E-Bike",
+    description:
+      "Explore Atlas villages, mountain tracks and valley scenery on a five-day electric bike journey.",
+    duration: "5 days",
+    level: "Flexible",
+    image: "/images/atlas-mountains-ebike-tour.jpg",
+    href: "/cycling-trips/trip/5-day-atlas-villages-by-ebike",
+  },
 ];
 
 const destinations = [

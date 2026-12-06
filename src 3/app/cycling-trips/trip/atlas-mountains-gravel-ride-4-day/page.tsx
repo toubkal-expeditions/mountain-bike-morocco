@@ -1,0 +1,1942 @@
+import type { Metadata } from "next";
+import ContactEnquiryForm from "@/app/contact/ContactEnquiryForm";
+
+export const metadata: Metadata = {
+  title: "Atlas Mountains Gravel Ride Morocco – 4 Days | Mountain Bike Morocco",
+  description:
+    "Ride through the Atlas Mountains on a four-day private gravel cycling adventure in Morocco. Discover mountain roads, remote valleys, traditional Amazigh villages and spectacular landscapes.",
+  alternates: { canonical: "/cycling-trips/trip/atlas-mountains-gravel-ride-4-day" },
+}
+
+const images = {
+  hero: "/images/gravel-cycling-atlas-mountains.jpg",
+  overview: "/images/gravel-bike-atlas-mountains.JPG",
+  atlas: "/images/gravel-adventure-bike-morocco.jpg",
+  valley: "/images/gravel-biking-atlas-morocco.jpg",
+  village: "/images/berber-villages-cycling-expeditions.jpg",
+  cycling: "/images/gravel-scott-bike-morocco.jpg",
+  trail: "/images/gravel-cycling-tour-morocco.jpg",
+  final: "/images/morocco-gravel-cycling-tour.jpg",
+}
+
+const facts = [
+  ["Tour format", "Private four-day guided gravel adventure"],
+  ["Destination", "Atlas Mountains, Morocco"],
+  ["Starting point", "Marrakech – agreed meeting point"],
+  ["Main areas", "Imlil, Azzaden, Ouirgane and Amizmiz"],
+  ["Cycling style", "Gravel roads and rural tracks"],
+  ["Difficulty", "Moderate to challenging, adapted to the route"],
+  ["Experience", "Road or gravel cycling experience recommended"],
+  ["Duration", "4 days / 3 nights"],
+  ["Travel dates", "On request"],
+];
+
+const highlights = [
+  { number: "01", title: "Ride the Atlas Mountain Roads", text: "Leave Marrakech behind and follow quiet paved roads, high passes and rural tracks into the dramatic landscapes of the Atlas." },
+  { number: "02", title: "Remote Valleys and High Passes", text: "Connect mountain valleys, traditional settlements and open viewpoints on long gravel stages planned around your group." },
+  { number: "03", title: "Amazigh Villages and Local Life", text: "Ride through cultivated slopes, walnut groves and traditional villages while discovering the everyday landscapes of rural Morocco." },
+  { number: "04", title: "Private Gravel Adventure", text: "Enjoy a private programme built around your riding level, preferred surfaces, group pace and support requirements." },
+];
+
+const beyondTrail = [
+  { title: "Traditional mountain villages", text: "Discover rural communities, traditional houses and everyday life in villages scattered throughout the Atlas Mountains." },
+  { title: "Spectacular mountain scenery", text: "Experience rugged slopes, open valleys and impressive views as you explore the region by gravel bicycle." },
+  { title: "Quiet roads and gravel tracks", text: "Follow a considered mix of paved mountain roads, rural tracks and quiet valley lanes selected for your group." },
+  { title: "Moroccan hospitality", text: "Discover local traditions, regional food and the hospitality that makes travelling through the Atlas memorable." },
+];
+
+const itinerary = [
+  { day: "1", title: "Marrakech to Lalla Takerkoust and Amizmiz", location: "Marrakech · Lalla Takerkoust · Amizmiz", distance: "≈ 78 km", elevation: "≈ 950 m", riding: "Lake roads and foothill gravel", image: images.overview, text: "Leave Marrakech on quiet lanes towards Lalla Takerkoust, then continue around the lake and into the Amizmiz foothills. The opening stage mixes smooth paved roads with compact gravel and broad views across the western Atlas, finishing among olive groves and Amazigh villages.", details: ["Welcome and route briefing in Marrakech", "Ride towards Lalla Takerkoust lake", "Follow rural roads and compact gravel tracks", "Stop for lunch overlooking the foothills", "Arrive in Amizmiz and settle in for the night"] },
+  { day: "2", title: "Amizmiz to Ouirgane via the Kik Plateau", location: "Amizmiz · Kik Plateau · Ouirgane", distance: "≈ 70 km", elevation: "≈ 1,150 m", riding: "High plateau roads and rural tracks", image: images.atlas, text: "Climb out of Amizmiz towards the Kik Plateau and cross a changing landscape of open stone, cultivated terraces and distant mountain views. Descend through quiet villages and olive country towards Ouirgane, with a long, varied day on the bicycle and carefully chosen gravel sections.", details: ["Breakfast and bicycle check in Amizmiz", "Climb towards the Kik Plateau", "Ride open plateau roads and gravel lanes", "Pause at high viewpoints and village cafés", "Descend towards Ouirgane for the overnight stay"] },
+  { day: "3", title: "Ouirgane to Imlil through Asni and the Mountain Valleys", location: "Ouirgane · Asni · Imlil", distance: "≈ 64 km", elevation: "≈ 1,250 m", riding: "Valley roads and mountain village riding", image: images.valley, text: "Ride east from Ouirgane through the Asni valley and towards Imlil. The route links quiet roads, farm tracks and traditional settlements, with steady climbing towards the High Atlas and rewarding views of the surrounding peaks. Finish in Imlil, where the guide reviews the final stage and weather conditions.", details: ["Depart Ouirgane after breakfast", "Ride through Asni and cultivated valley landscapes", "Link rural tracks with quiet mountain roads", "Stop for lunch in a traditional village", "Climb towards Imlil and prepare for the final day"] },
+  { day: "4", title: "Imlil to Marrakech via the Atlas Foothills", location: "Imlil · Moulay Brahim · Marrakech", distance: "≈ 58 km", elevation: "≈ 550 m", riding: "Final descent and return to Marrakech", image: images.final, text: "Complete the loop from Imlil towards Marrakech by way of Moulay Brahim and the Atlas foothills. After a final mountain descent, ride quiet connecting roads through villages and fields before finishing with lunch and the return transfer into the city.", details: ["Breakfast and final bicycle preparation", "Descend from Imlil towards Moulay Brahim", "Ride foothill lanes and village roads", "Enjoy a final lunch and regrouping stop", "Return to Marrakech and finish the tour"] },
+];
+
+const inclusions = ["Trip planning and route coordination", "Local gravel cycling guide and route support as specified in your proposal", "Three nights of accommodation according to your confirmed package", "Meals explicitly listed in your confirmed itinerary", "Gravel bicycle rental if specifically included", "Support vehicle and transfers specified in your proposal", "Luggage assistance where agreed", "On-trip coordination and practical assistance"];
+const exclusions = ["International flights and airport services", "Travel insurance and emergency assistance cover", "Gravel bicycle and personal cycling equipment unless agreed", "Meals and drinks not specified in the itinerary", "Personal expenses and tips", "Additional nights and transfers not included", "Services not specifically listed in your confirmed booking"];
+const preparation = [
+  { title: "Choose the Right Gravel Bicycle", text: "Your gravel bicycle should be suitable for the confirmed roads and tracks. Discuss tyre choice, gearing, comfort and luggage setup with the team before travelling." },
+  { title: "Clothing and Equipment", text: "Bring a helmet, gloves, cycling glasses, comfortable riding clothing, footwear, sun protection and enough capacity for water and personal essentials." },
+  { title: "Fitness and Riding Experience", text: "Prepare for several consecutive days with sustained climbs and mixed surfaces. Share your cycling experience so the guide can plan appropriate daily stages." },
+  { title: "Mixed-Surface Riding", text: "Expect a considered combination of paved mountain roads, compact gravel and rural tracks. Conditions can change with weather, maintenance and local access." },
+];
+const faqs = [
+  { q: "How long is the Atlas Mountains Gravel Ride?", a: "The tour is planned over four days and three nights, combining Marrakech with selected mountain roads, gravel tracks and rural valleys in the Atlas." },
+  { q: "How much riding is planned each day?", a: "Day 1 is approximately 78 km / 950 m, Day 2 approximately 70 km / 1,150 m, Day 3 approximately 64 km / 1,250 m and Day 4 approximately 58 km / 550 m. The planned total is approximately 270 km and 3,900 m of elevation gain." },
+  { q: "What type of bicycle is used?", a: "The experience is designed around a gravel or suitable adventure bicycle. The exact bicycle, tyre setup, gearing, rental arrangements and luggage options are confirmed in your trip proposal." },
+  { q: "Do I need previous gravel cycling experience?", a: "Road or gravel cycling experience is recommended. Riders should be comfortable with sustained climbs, changing surfaces and long days in the saddle. The guide adapts the route to the group." },
+  { q: "Are the daily distances fixed?", a: "The figures shown are the planned route targets for this four-day itinerary. Final distances and elevation can change slightly with weather, road access, surface conditions and group pace." },
+  { q: "Are accommodation, meals and transfers included?", a: "These services are included only when listed in your confirmed proposal. The final itinerary specifies accommodation, meals, transfers, bicycle rental and luggage support." },
+  { q: "Can the four-day itinerary be customised?", a: "Yes. Travel dates, riding level, route style, accommodation preferences, bicycle setup and support services can be discussed before booking." },
+];
+const relatedTours = [
+  { category: "E-MTB ADVENTURE", title: "Atlas Mountains e-MTB Tours – Flexible Duration", text: "Build a private electric mountain bike journey around your dates, riding level and preferred route length.", image: "/images/atlas-mountains-ebike-tour.jpg", href: "/cycling-trips/trip/atlas-mountains-emtb-tours-flexible-duration" },
+  { category: "MOUNTAIN BIKE ADVENTURE", title: "Atlas Mountains Enduro Tour – 3 Days", text: "Discover natural singletrack, technical sections and rewarding descents in the High Atlas.", image: "/images/toubkal-imlil-enduro-mtb-expedition.jpg", href: "/cycling-trips/trip/atlas-mountains-enduro-tour-3-day" },
+  { category: "ATLAS CYCLING EXPERIENCE", title: "Atlas Mountains Cycling Tour – 6 Days", text: "Ride through Imlil, Azzaden, Ouirgane and Amizmiz on a private multi-day mountain cycling journey.", image: "/images/atlas-mountains-cycling-tour-morocco.jpg", href: "/cycling-trips/trip/atlas-mountains-cycling-tour-6-day" },
+];
+
+export default function AtlasMountainsGravelRide4DayPage() {
+  return (
+    <main className="atlas-tour at-editorial-tour">
+      <style>{`
+        .atlas-tour {
+          --paper: #f4f2eb;
+          --paper-deep: #eae6db;
+          --ink: #20241f;
+          --muted: #62665d;
+          --gold: #c6a05b;
+          --gold-light: #dfc17f;
+          --green: #21372b;
+          --line: #dedbd1;
+          background: var(--paper);
+          color: var(--ink);
+          font-family: Arial, Helvetica, sans-serif;
+          font-size: 16px;
+          line-height: 1.8;
+          overflow: hidden;
+        }
+        .atlas-tour * { box-sizing: border-box; }
+        .atlas-tour img { display: block; width: 100%; height: 100%; object-fit: cover; }
+        .atlas-tour a { color: inherit; }
+        .atlas-tour .at-container { width: min(1240px, calc(100% - 64px)); margin-inline: auto; }
+        .atlas-tour .at-eyebrow { display: block; color: #946c30; font-size: 11px; font-weight: 700; letter-spacing: 2px; line-height: 1.6; text-transform: uppercase; }
+        .atlas-tour .at-heading { margin: 12px 0 20px; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(32px, 3.5vw, 48px); font-weight: 400; letter-spacing: -1.25px; line-height: 1.14; }
+        .atlas-tour .at-section { padding: 86px 0; }
+        .atlas-tour .at-section-head { display: grid; grid-template-columns: 1.15fr .85fr; align-items: end; gap: 44px; margin-bottom: 36px; }
+        .atlas-tour .at-section-head .at-heading { margin-bottom: 0; }
+        .atlas-tour .at-section-head > p { max-width: 480px; margin: 0 0 4px auto; color: var(--muted); font-size: 15px; line-height: 1.85; }
+        .atlas-tour .at-copy { color: #5f6359; font-size: 16px; line-height: 1.95; }
+        .atlas-tour .at-button { display: inline-flex; min-height: 49px; align-items: center; justify-content: center; gap: 15px; padding: 13px 22px; border: 1px solid var(--gold); background: var(--gold); color: #1f211b; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-decoration: none; text-transform: uppercase; transition: background .2s ease, color .2s ease; }
+        .atlas-tour .at-button:hover { background: #a98343; border-color: #a98343; color: #fff; }
+        .atlas-tour .at-button-dark { background: transparent; color: var(--ink); }
+        .atlas-tour .at-button-dark:hover { background: var(--ink); color: white; }
+        .atlas-tour .at-text-link { display: inline-block; margin-top: 20px; border-bottom: 1px solid var(--gold); padding-bottom: 5px; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-decoration: none; text-transform: uppercase; }
+        .atlas-tour .at-hero { position: relative; display: flex; min-height: 680px; align-items: flex-end; background: #202a22; color: #fff; isolation: isolate; }
+        .atlas-tour .at-hero-image, .atlas-tour .at-hero-shade { position: absolute; inset: 0; }
+        .atlas-tour .at-hero-image { z-index: -2; }
+        .atlas-tour .at-hero-image img { object-position: center 48%; }
+        .atlas-tour .at-hero-shade { z-index: -1; background: linear-gradient(90deg, rgba(9,14,10,.88) 0%, rgba(9,14,10,.64) 43%, rgba(9,14,10,.22) 100%), linear-gradient(0deg, rgba(9,14,10,.78) 0%, rgba(9,14,10,.08) 72%); }
+        .atlas-tour .at-hero-content { position: relative; z-index: 1; width: min(1240px, calc(100% - 64px)); margin: 0 auto; padding: 110px 0 65px; color: #fff !important; }
+        .atlas-tour .at-hero .at-eyebrow { color: #f0ce88 !important; font-size: 12px; }
+        .atlas-tour .at-hero h1 { max-width: 850px; margin: 19px 0 22px; color: #fff !important; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(48px, 6.5vw, 84px); font-weight: 400; letter-spacing: -2.7px; line-height: 1.02; text-shadow: 0 2px 20px rgba(0,0,0,.3); }
+        .atlas-tour .at-hero-description { max-width: 570px; margin: 0; color: #fff !important; font-size: 17px; line-height: 1.85; text-shadow: 0 1px 8px rgba(0,0,0,.4); }
+        .atlas-tour .at-hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 30px; }
+        .atlas-tour .at-hero .at-button { background: #d1ac67; border-color: #d1ac67; color: #191d17 !important; }
+        .atlas-tour .at-hero .at-button:hover { background: #f0d59b; border-color: #f0d59b; color: #191d17 !important; }
+        .atlas-tour .at-hero-back { color: #fff !important; font-size: 13px; font-weight: 600; letter-spacing: .4px; text-decoration: none; text-shadow: 0 1px 8px rgba(0,0,0,.5); }
+        .atlas-tour .at-hero-back:hover { color: #f0ce88 !important; }
+        .atlas-tour .at-hero-bottom { display: flex; flex-wrap: wrap; gap: 34px; margin-top: 53px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.36); }
+        .atlas-tour .at-hero-bottom div { min-width: 105px; }
+        .atlas-tour .at-hero-bottom strong { display: block; color: #fff !important; font-size: 13px; letter-spacing: 1.3px; }
+        .atlas-tour .at-hero-bottom span { color: #eeeae1 !important; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+        .atlas-tour .at-fact-strip { position: relative; z-index: 2; background: #fffefa; border-bottom: 1px solid var(--line); }
+        .atlas-tour .at-fact-strip-inner { display: grid; grid-template-columns: repeat(4, 1fr); }
+        .atlas-tour .at-fact { min-height: 104px; padding: 23px 25px; border-right: 1px solid var(--line); }
+        .atlas-tour .at-fact:last-child { border-right: 0; }
+        .atlas-tour .at-fact span { display: block; margin-bottom: 5px; color: #8b7652; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+        .atlas-tour .at-fact strong { display: block; color: var(--ink); font-family: Georgia, 'Times New Roman', serif; font-size: 17px; font-weight: 400; line-height: 1.4; }
+        .atlas-tour .at-subnav { background: var(--green); color: #fff; }
+        .atlas-tour .at-subnav-inner { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px 30px; padding: 16px 0; }
+        .atlas-tour .at-subnav a { color: #eee9dc; font-size: 10px; font-weight: 700; letter-spacing: 1.3px; text-decoration: none; text-transform: uppercase; transition: color .2s ease; }
+        .atlas-tour .at-subnav a:hover { color: var(--gold-light); }
+        .atlas-tour .at-overview-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 75px; }
+        .atlas-tour .at-overview-image { position: relative; min-height: 570px; }
+        .atlas-tour .at-overview-image img { position: absolute; inset: 0; }
+        .atlas-tour .at-overview-image::after { position: absolute; right: -18px; bottom: -18px; z-index: -1; width: 48%; height: 48%; border: 1px solid var(--gold); content: ""; }
+        .atlas-tour .at-overview-content { padding: 25px 0; }
+        .atlas-tour .at-overview-content .at-copy { margin: 0 0 17px; }
+        .atlas-tour .at-booking-card { padding: 32px; background: #fffefa; border: 1px solid var(--line); box-shadow: 0 15px 45px rgba(32,36,31,.06); }
+        .atlas-tour .at-booking-card h3 { margin: 8px 0 12px; font-family: Georgia, 'Times New Roman', serif; font-size: 27px; font-weight: 400; line-height: 1.25; }
+        .atlas-tour .at-booking-card p { color: var(--muted); font-size: 14px; line-height: 1.8; }
+        .atlas-tour .at-booking-list { margin: 22px 0; padding: 0; list-style: none; }
+        .atlas-tour .at-booking-list li { display: flex; justify-content: space-between; gap: 15px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+        .atlas-tour .at-booking-list span { color: var(--muted); }
+        .atlas-tour .at-booking-list strong { text-align: right; }
+        .atlas-tour .at-booking-card .at-button { width: 100%; }
+        .atlas-tour .at-highlight-section { background: #eae6db; }
+        .atlas-tour .at-highlight-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: #d8d2c5; border: 1px solid #d8d2c5; }
+        .atlas-tour .at-highlight { min-height: 245px; padding: 31px 25px; background: var(--paper); }
+        .atlas-tour .at-highlight-number { display: block; margin-bottom: 28px; color: #b28a4c; font-family: Georgia, 'Times New Roman', serif; font-size: 25px; }
+        .atlas-tour .at-highlight h3 { margin: 0 0 12px; font-family: Georgia, 'Times New Roman', serif; font-size: 22px; font-weight: 400; line-height: 1.25; }
+        .atlas-tour .at-highlight p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+        .atlas-tour .at-terrain-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 70px; }
+        .atlas-tour .at-terrain-image { height: 490px; overflow: hidden; }
+        .atlas-tour .at-terrain-image img { transition: transform .6s ease; }
+        .atlas-tour .at-terrain-image:hover img { transform: scale(1.035); }
+        .atlas-tour .at-terrain-points { margin: 28px 0 0; padding: 0; list-style: none; }
+        .atlas-tour .at-terrain-points li { display: grid; grid-template-columns: 32px 1fr; gap: 13px; padding: 15px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+        .atlas-tour .at-terrain-points span { color: #a27b40; font-weight: 700; }
+        .atlas-tour .at-facts-section { background: #fffefa; }
+        .atlas-tour .at-facts-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 75px; }
+        .atlas-tour .at-facts-table { border-top: 1px solid var(--line); }
+        .atlas-tour .at-facts-row { display: grid; grid-template-columns: .7fr 1.3fr; gap: 25px; padding: 16px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+        .atlas-tour .at-facts-row span { color: var(--muted); }
+        .atlas-tour .at-facts-row strong { font-weight: 600; }
+        .atlas-tour .at-culture { display: grid; grid-template-columns: 1fr 1fr; min-height: 520px; background: var(--green); color: #fff; }
+        .atlas-tour .at-culture-image { min-height: 520px; }
+        .atlas-tour .at-culture-content { align-self: center; padding: 70px clamp(35px, 7vw, 100px); }
+        .atlas-tour .at-culture .at-eyebrow { color: var(--gold-light); }
+        .atlas-tour .at-culture .at-heading { color: #fff; }
+        .atlas-tour .at-culture .at-copy { color: #e1e2d8; }
+        .atlas-tour .at-culture-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; margin-top: 30px; }
+        .atlas-tour .at-culture-item { padding-top: 16px; border-top: 1px solid rgba(255,255,255,.25); }
+        .atlas-tour .at-culture-item h3 { margin: 0 0 7px; color: #f1d49a; font-family: Georgia, 'Times New Roman', serif; font-size: 19px; font-weight: 400; }
+        .atlas-tour .at-culture-item p { margin: 0; color: #d7dbd1; font-size: 12px; line-height: 1.8; }
+        .atlas-tour .at-gallery-grid { display: grid; grid-template-columns: 1.25fr .75fr .75fr; grid-template-rows: 245px 245px; gap: 14px; }
+        .atlas-tour .at-gallery-item { overflow: hidden; }
+        .atlas-tour .at-gallery-item:first-child { grid-row: span 2; }
+        .atlas-tour .at-gallery-item img { transition: transform .6s ease; }
+        .atlas-tour .at-gallery-item:hover img { transform: scale(1.04); }
+        .atlas-tour .at-itinerary-section { background: #eae6db; }
+        .atlas-tour .at-itinerary-intro { max-width: 700px; margin: 0 0 42px; color: var(--muted); font-size: 15px; line-height: 1.9; }
+        .atlas-tour .at-itinerary-list { display: grid; gap: 22px; }
+        .atlas-tour .at-day { display: grid; grid-template-columns: 1fr 1fr; min-height: 370px; background: #fffefa; border: 1px solid #e0dcd1; }
+        .atlas-tour .at-day:nth-child(even) .at-day-image { order: 2; }
+        .atlas-tour .at-day-image { min-height: 370px; }
+        .atlas-tour .at-day-content { align-self: center; padding: 40px clamp(25px, 5vw, 65px); }
+        .atlas-tour .at-day-number { color: #a27b40; font-family: Georgia, 'Times New Roman', serif; font-size: 38px; line-height: 1; }
+        .atlas-tour .at-day-content h3 { margin: 12px 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(24px, 2.6vw, 32px); font-weight: 400; line-height: 1.2; }
+        .atlas-tour .at-day-location { margin-bottom: 16px; color: #927344; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
+        .atlas-tour .at-day-content > p { color: var(--muted); font-size: 14px; line-height: 1.85; }
+        .atlas-tour .at-itinerary-section .at-day {
+          border-radius: 16px;
+          overflow: hidden;
+          box-shadow: 0 6px 24px rgba(38, 34, 24, .06);
+        }
+        .atlas-tour .at-itinerary-section .at-day-content > p {
+          font-size: 15px;
+        }
+        .atlas-tour .at-day-stats {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 1px;
+          margin: 20px 0 12px;
+          overflow: hidden;
+          border: 1px solid #527064;
+          border-radius: 10px;
+          background: #527064;
+        }
+        .atlas-tour .at-day-stats > div {
+          min-width: 0;
+          padding: 12px clamp(10px, 2vw, 20px);
+          background: #19392d;
+        }
+        .atlas-tour .at-day-stats dt {
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.45;
+        }
+        .atlas-tour .at-day-stats dd {
+          margin: 3px 0 0;
+          color: #fff;
+          font-size: clamp(16px, 2.1vw, 22px);
+          font-weight: 700;
+          font-variant-numeric: tabular-nums;
+          line-height: 1.3;
+        }
+        .atlas-tour .at-day-terrain {
+          margin: 0 0 18px;
+          color: var(--muted);
+          font-size: 13px;
+          line-height: 1.5;
+        }
+        .atlas-tour .at-day-agenda {
+          margin: 20px 0 0;
+          font-size: 14px;
+          font-weight: 700;
+        }
+        .atlas-tour .at-itinerary-section .at-day-content ul {
+          margin-top: 8px;
+          font-size: 14px;
+          line-height: 1.55;
+        }
+        @media (max-width: 380px) {
+          .atlas-tour .at-day-stats {
+            grid-template-columns: 1fr;
+          }
+        }
+        .atlas-tour .at-day-content ul { display: grid; gap: 7px; margin: 15px 0 0; padding-left: 18px; color: #62665d; font-size: 12px; }
+        .atlas-tour .at-inclusions-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        .atlas-tour .at-inclusion-card { padding: 38px; background: #fffefa; border: 1px solid var(--line); }
+        .atlas-tour .at-inclusion-card h3 { margin: 0 0 22px; font-family: Georgia, 'Times New Roman', serif; font-size: 29px; font-weight: 400; }
+        .atlas-tour .at-inclusion-card ul { display: grid; gap: 13px; margin: 0; padding: 0; list-style: none; }
+        .atlas-tour .at-inclusion-card li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; color: var(--muted); font-size: 14px; line-height: 1.7; }
+        .atlas-tour .at-inclusion-card li span { color: #a27b40; font-weight: 700; }
+        .atlas-tour .at-prep-section { background: #eae6db; }
+        .atlas-tour .at-prep-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+        .atlas-tour .at-prep-card { padding: 28px 24px; background: var(--paper); border-top: 2px solid var(--gold); }
+        .atlas-tour .at-prep-card h3 { margin: 0 0 13px; font-family: Georgia, 'Times New Roman', serif; font-size: 21px; font-weight: 400; }
+        .atlas-tour .at-prep-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.85; }
+        .atlas-tour .at-difficulty-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 75px; align-items: center; }
+        .atlas-tour .at-difficulty-image { height: 430px; }
+        .atlas-tour .at-difficulty-note { margin-top: 25px; padding: 22px 25px; background: #eae6db; border-left: 3px solid var(--gold); color: var(--muted); font-size: 13px; line-height: 1.85; }
+        .atlas-tour .at-faq-section { background: #fffefa; }
+        .atlas-tour .at-faq-layout { display: grid; grid-template-columns: .7fr 1.3fr; gap: 75px; }
+        .atlas-tour .at-faq-list { border-top: 1px solid var(--line); }
+        .atlas-tour .at-faq-list details { padding: 19px 0; border-bottom: 1px solid var(--line); }
+        .atlas-tour .at-faq-list summary { position: relative; padding-right: 35px; color: var(--ink); cursor: pointer; font-family: Georgia, 'Times New Roman', serif; font-size: 19px; line-height: 1.45; list-style: none; }
+        .atlas-tour .at-faq-list summary::-webkit-details-marker { display: none; }
+        .atlas-tour .at-faq-list summary::after { position: absolute; top: 0; right: 3px; color: #a27b40; content: "+"; font-family: Arial, sans-serif; font-size: 23px; }
+        .atlas-tour .at-faq-list details[open] summary::after { content: "−"; }
+        .atlas-tour .at-faq-list details p { max-width: 690px; margin: 13px 0 0; color: var(--muted); font-size: 14px; line-height: 1.85; }
+        .atlas-tour .at-final-cta { position: relative; display: flex; min-height: 500px; align-items: center; background: #1e2a22; color: #fff; isolation: isolate; }
+        .atlas-tour .at-final-image, .atlas-tour .at-final-shade { position: absolute; inset: 0; }
+        .atlas-tour .at-final-image { z-index: -2; }
+        .atlas-tour .at-final-shade { z-index: -1; background: linear-gradient(90deg, rgba(10,17,12,.88), rgba(10,17,12,.35)); }
+        .atlas-tour .at-final-content { width: min(1240px, calc(100% - 64px)); margin: 0 auto; padding: 90px 0; }
+        .atlas-tour .at-final-content .at-eyebrow { color: #f0ce88; }
+        .atlas-tour .at-final-content h2 { max-width: 750px; margin: 15px 0 20px; color: #fff; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(38px, 5.5vw, 68px); font-weight: 400; letter-spacing: -1.8px; line-height: 1.1; }
+        .atlas-tour .at-final-content p { max-width: 580px; margin-bottom: 28px; color: #f0eee6; font-size: 16px; line-height: 1.85; }
+        .atlas-tour .at-related-section { padding: 86px 0; }
+        .atlas-tour .at-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+        .atlas-tour .at-related-card { background: #fffefa; border: 1px solid var(--line); }
+        .atlas-tour .at-related-image { height: 255px; overflow: hidden; }
+        .atlas-tour .at-related-image img { transition: transform .5s ease; }
+        .atlas-tour .at-related-card:hover .at-related-image img { transform: scale(1.04); }
+        .atlas-tour .at-related-content { padding: 25px; }
+        .atlas-tour .at-related-content .at-eyebrow { font-size: 9px; letter-spacing: 1.4px; }
+        .atlas-tour .at-related-content h3 { margin: 10px 0; font-family: Georgia, 'Times New Roman', serif; font-size: 24px; font-weight: 400; line-height: 1.25; }
+        .atlas-tour .at-related-content p { color: var(--muted); font-size: 13px; line-height: 1.8; }
+        .atlas-tour .at-related-content a { display: inline-block; margin-top: 8px; padding-bottom: 4px; border-bottom: 1px solid var(--gold); font-size: 11px; font-weight: 700; letter-spacing: 1px; text-decoration: none; text-transform: uppercase; }
+        .atlas-tour .at-footer { background: #171d18; color: #eeeae1; }
+        .atlas-tour .at-footer-main { display: grid; grid-template-columns: 1.3fr .8fr .9fr 1fr; gap: 45px; padding: 65px 0 50px; }
+        .atlas-tour .at-footer-brand img { width: 190px; height: auto; object-fit: contain; object-position: left center; }
+        .atlas-tour .at-footer-brand p { max-width: 300px; margin-top: 20px; color: #b9beb5; font-size: 13px; line-height: 1.9; }
+        .atlas-tour .at-footer h3 { margin: 0 0 19px; color: #e4c78c; font-size: 11px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; }
+        .atlas-tour .at-footer-links { display: grid; gap: 11px; }
+        .atlas-tour .at-footer-links a { color: #c4c8c0; font-size: 13px; text-decoration: none; transition: color .2s ease; }
+        .atlas-tour .at-footer-links a:hover { color: #e4c78c; }
+        .atlas-tour .at-footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding: 20px 0; border-top: 1px solid rgba(255,255,255,.15); color: #9fa69c; font-size: 11px; }
+        @media (max-width: 1000px) {
+          .atlas-tour .at-overview-grid, .atlas-tour .at-terrain-grid, .atlas-tour .at-facts-layout, .atlas-tour .at-difficulty-grid, .atlas-tour .at-faq-layout { gap: 40px; }
+          .atlas-tour .at-highlight-grid { grid-template-columns: repeat(2, 1fr); }
+          .atlas-tour .at-prep-grid { grid-template-columns: repeat(2, 1fr); }
+          .atlas-tour .at-footer-main { grid-template-columns: 1.2fr 1fr; }
+        }
+        @media (max-width: 700px) {
+          .atlas-tour .at-container { width: min(100% - 40px, 1240px); }
+          .atlas-tour .at-section { padding: 65px 0; }
+          .atlas-tour .at-hero { min-height: 650px; }
+          .atlas-tour .at-hero-content { width: calc(100% - 40px); padding: 90px 0 42px; }
+          .atlas-tour .at-hero h1 { font-size: clamp(43px, 12vw, 62px); letter-spacing: -1.8px; }
+          .atlas-tour .at-hero-description { font-size: 15px; }
+          .atlas-tour .at-hero-bottom { gap: 18px 25px; margin-top: 38px; }
+          .atlas-tour .at-fact-strip-inner { grid-template-columns: repeat(2, 1fr); }
+          .atlas-tour .at-fact { min-height: 90px; padding: 17px 15px; }
+          .atlas-tour .at-fact:nth-child(2) { border-right: 0; }
+          .atlas-tour .at-fact:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+          .atlas-tour .at-subnav-inner { justify-content: flex-start; gap: 12px 20px; }
+          .atlas-tour .at-subnav a { font-size: 9px; }
+          .atlas-tour .at-section-head { grid-template-columns: 1fr; gap: 14px; }
+          .atlas-tour .at-section-head > p { margin: 0; }
+          .atlas-tour .at-overview-grid, .atlas-tour .at-terrain-grid, .atlas-tour .at-facts-layout, .atlas-tour .at-difficulty-grid, .atlas-tour .at-faq-layout { grid-template-columns: 1fr; gap: 35px; }
+          .atlas-tour .at-overview-image { min-height: 390px; margin-right: 12px; }
+          .atlas-tour .at-booking-card { padding: 25px; }
+          .atlas-tour .at-highlight-grid { grid-template-columns: 1fr 1fr; }
+          .atlas-tour .at-highlight { min-height: 230px; padding: 23px 17px; }
+          .atlas-tour .at-highlight h3 { font-size: 19px; }
+          .atlas-tour .at-highlight p { font-size: 12px; }
+          .atlas-tour .at-terrain-image { height: 350px; }
+          .atlas-tour .at-culture { grid-template-columns: 1fr; }
+          .atlas-tour .at-culture-image { min-height: 330px; }
+          .atlas-tour .at-culture-content { padding: 55px 25px; }
+          .atlas-tour .at-culture-grid { gap: 20px 15px; }
+          .atlas-tour .at-gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 250px 170px 170px; }
+          .atlas-tour .at-gallery-item:first-child { grid-column: span 2; grid-row: auto; }
+          .atlas-tour .at-day { grid-template-columns: 1fr; }
+          .atlas-tour .at-day:nth-child(even) .at-day-image { order: 0; }
+          .atlas-tour .at-day-image { min-height: 260px; }
+          .atlas-tour .at-day-content { padding: 28px 23px; }
+          .atlas-tour .at-inclusions-grid { grid-template-columns: 1fr; }
+          .atlas-tour .at-inclusion-card { padding: 28px 23px; }
+          .atlas-tour .at-prep-grid { grid-template-columns: 1fr; }
+          .atlas-tour .at-difficulty-image { height: 330px; }
+          .atlas-tour .at-final-content { width: calc(100% - 40px); padding: 75px 0; }
+          .atlas-tour .at-related-grid { grid-template-columns: 1fr; }
+          .atlas-tour .at-related-image { height: 240px; }
+          .atlas-tour .at-footer-main { grid-template-columns: 1fr 1fr; gap: 35px 22px; padding: 50px 0 35px; }
+          .atlas-tour .at-footer-bottom { flex-direction: column; gap: 8px; }
+        }
+        @media (max-width: 420px) {
+          .atlas-tour .at-highlight-grid { grid-template-columns: 1fr; }
+          .atlas-tour .at-highlight { min-height: auto; }
+          .atlas-tour .at-facts-row { grid-template-columns: 1fr; gap: 3px; }
+          .atlas-tour .at-footer-main { grid-template-columns: 1fr; }
+        }
+        .atlas-tour .at-tour-summary { align-items: start; grid-template-columns: minmax(0, 1fr) minmax(280px, .48fr); gap: clamp(24px, 5vw, 72px); }
+        .atlas-tour .at-booking-card { border-radius: 14px; }
+        .atlas-tour .at-gallery-grid { gap: 6px; overflow: hidden; border-radius: 14px; }
+        .atlas-tour .at-itinerary-section { background: #f3efe6; }
+        .atlas-tour .at-programme { display: grid; grid-template-columns: minmax(0, .32fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 76px); align-items: start; }
+        .atlas-tour .at-programme-nav { position: sticky; top: 100px; padding: 22px; background: #fffefa; border: 1px solid var(--line); border-radius: 14px; }
+        .atlas-tour .at-programme-nav h3 { margin: 0 0 10px; font-family: Georgia, serif; font-size: 22px; }
+        .atlas-tour .at-programme-nav ol { list-style: none; margin: 0 0 20px; padding: 0; }
+        .atlas-tour .at-programme-nav li + li { border-top: 1px solid var(--line); }
+        .atlas-tour .at-programme-nav li a { display: flex; gap: 10px; padding: 10px 0; color: #19392d; font-size: 14px; line-height: 1.4; }
+        .atlas-tour .at-programme-nav li a:hover { text-decoration: underline; }
+        .atlas-tour .at-programme-nav li span { color: #795620; font-weight: 700; }
+        .atlas-tour .at-programme-nav .at-button { width: 100%; text-align: center; white-space: normal; }
+        .atlas-tour .at-itinerary-list { position: relative; gap: 18px; padding-left: 24px; border-left: 1px solid #9aaca2; }
+        .atlas-tour .at-itinerary-section .at-day { position: relative; display: block; min-height: 0; overflow: visible; scroll-margin-top: 112px; }
+        .atlas-tour .at-itinerary-section .at-day::before { content: ""; position: absolute; top: 30px; left: -31px; width: 13px; height: 13px; border: 2px solid #f3efe6; border-radius: 50%; background: #246044; }
+        .atlas-tour .at-day-content { padding: clamp(18px, 3.3vw, 36px); }
+        .atlas-tour .at-day-number { color: #27533d; font-family: inherit; font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+        .atlas-tour .at-day-content h3 { margin: 7px 0 9px; }
+        .atlas-tour .at-day-content .at-day-image { min-height: 0; aspect-ratio: 2.15 / 1; margin-top: 18px; overflow: hidden; border-radius: 8px; }
+        .atlas-tour .at-day-content .at-day-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+        .atlas-tour .at-day-stats { border-color: #d9e4da; background: #d9e4da; }
+        .atlas-tour .at-day-stats > div { background: #eef4ed; }
+        .atlas-tour .at-day-stats dt { color: #466050; }
+        .atlas-tour .at-day-stats dd { color: #19392d; font-size: 15px; }
+        @media (max-width: 860px) {
+          .atlas-tour .at-tour-summary, .atlas-tour .at-programme { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+          .atlas-tour .at-programme-nav { position: static; }
+        }
+        @media (max-width: 480px) {
+          .atlas-tour .at-itinerary-list { padding-left: 14px; }
+          .atlas-tour .at-itinerary-section .at-day::before { left: -21px; }
+          .atlas-tour .at-day-content .at-day-image { aspect-ratio: 1.55 / 1; }
+        }
+        .atlas-tour { background: #f7f5ef; overflow: clip; }
+        .atlas-tour .at-container,
+        .atlas-tour .at-hero-content { width: min(1136px, calc(100% - 48px)); }
+        .atlas-tour .at-section { padding: clamp(44px, 6vw, 78px) 0; }
+        .atlas-tour section[id] { scroll-margin-top: 84px; }
+        .atlas-tour .at-heading {
+          font-size: clamp(29px, 3.2vw, 43px);
+          color: #19392d;
+          text-wrap: balance;
+        }
+        .atlas-tour .at-section-head { gap: 24px; margin-bottom: 24px; }
+        .atlas-tour .at-copy { line-height: 1.75; }
+        .atlas-tour .at-button {
+          border-color: #24553b;
+          border-radius: 7px;
+          background: #24553b;
+          color: #fff;
+          font-size: 13px;
+          letter-spacing: .015em;
+          text-transform: none;
+        }
+        .atlas-tour .at-button:hover { border-color: #173b29; background: #173b29; color: #fff; }
+        .atlas-tour .at-hero { min-height: clamp(430px, 59svh, 600px); }
+        .atlas-tour .at-hero-shade {
+          background: linear-gradient(90deg, rgba(13, 25, 19, .88), rgba(13, 25, 19, .45) 65%, rgba(13, 25, 19, .18)),
+            linear-gradient(0deg, rgba(13, 25, 19, .65), transparent 68%);
+        }
+        .atlas-tour .at-hero-content { padding: 84px 0 36px; }
+        .atlas-tour .at-hero h1 { max-width: 19ch; margin: 12px 0; font-size: clamp(38px, 6.5vw, 76px); letter-spacing: -.04em; }
+        .atlas-tour .at-hero-description { font-size: 16px; line-height: 1.55; }
+        .atlas-tour .at-hero-actions { margin-top: 20px; gap: 14px 22px; }
+        .atlas-tour .at-hero-bottom { margin-top: 26px; padding-top: 14px; gap: 12px 24px; }
+        .atlas-tour .at-fact-strip { background: #eef1e9; }
+        .atlas-tour .at-fact { min-height: 0; padding: 16px; }
+        .atlas-tour .at-subnav { background: #19392d; }
+        .atlas-tour .at-subnav-inner { justify-content: flex-start; padding: 13px 0; }
+        .atlas-tour .at-subnav a { font-size: 12px; letter-spacing: 0; text-transform: none; }
+
+        .atlas-tour .at-tour-summary { display: grid; }
+        .atlas-tour .at-summary-copy { min-width: 0; }
+        .atlas-tour .at-overview-content { padding: 0 0 28px; }
+        .atlas-tour .at-summary-copy > div + div { padding-top: 24px; border-top: 1px solid var(--line); }
+        .atlas-tour .at-booking-card { padding: 20px; background: #fff; }
+        .atlas-tour .at-booking-photo { aspect-ratio: 1.8 / 1; margin: 9px 0 14px; overflow: hidden; border-radius: 8px; }
+        .atlas-tour .at-booking-list li { padding: 8px 0; }
+        .atlas-tour .at-itinerary-intro { margin-bottom: 24px; }
+
+        .atlas-tour #included,
+        .atlas-tour .at-facts-section,
+        .atlas-tour .at-faq-section { background: #f7f5ef; }
+        .atlas-tour .at-inclusions-grid { gap: 16px; }
+        .atlas-tour :is(.at-inclusion-card, .at-highlight, .at-prep-card, .at-related-card) {
+          background: #fff;
+          border: 1px solid #e2e6dc;
+          border-radius: 14px;
+          overflow: hidden;
+        }
+        .atlas-tour .at-inclusion-card { padding: clamp(20px, 3vw, 30px); }
+        .atlas-tour .at-inclusion-card h3 { color: #19392d; margin-bottom: 14px; }
+        .atlas-tour .at-inclusion-card li span { color: #397151; }
+        .atlas-tour .at-inclusion-card:nth-child(2) li span { color: #97453b; }
+        .atlas-tour :is(.at-terrain-image, .at-difficulty-image) { overflow: hidden; border-radius: 14px; }
+        .atlas-tour .at-facts-table { border: 1px solid #e2e6dc; border-radius: 14px; overflow: hidden; background: #fff; }
+        .atlas-tour .at-facts-row { padding: 12px 18px; }
+        .atlas-tour .at-facts-row:last-child { border-bottom: 0; }
+        .atlas-tour .at-facts-row:nth-child(even) { background: #f0f4ed; }
+        .atlas-tour .at-culture { background: #eef1e9; }
+        .atlas-tour .at-culture .at-heading { color: #19392d; }
+        .atlas-tour .at-culture :is(.at-copy, .at-culture-item p) { color: #405247; }
+        .atlas-tour .at-culture-item h3 { color: #19392d; }
+
+        .atlas-tour .at-faq-list { display: grid; gap: 8px; border: 0; }
+        .atlas-tour .at-faq-list details { padding: 14px 16px; background: #fff; border: 1px solid #e2e6dc; border-radius: 9px; }
+        .atlas-tour .at-faq-list details[open] { background: #f0f5ee; }
+        .atlas-tour .at-final-cta { min-height: 360px; }
+        .atlas-tour .at-final-content { padding-block: 52px; }
+        .atlas-tour .at-related-section { padding: clamp(44px, 6vw, 72px) 0; background: #eef1e9; }
+        .atlas-tour .at-related-image { height: 190px; }
+        .atlas-tour .at-related-content { padding: 18px; }
+        .atlas-tour .at-footer { background: #19392d; }
+        .atlas-tour .at-footer-main { padding-top: 44px; padding-bottom: 32px; }
+        .atlas-tour a:focus-visible, .atlas-tour summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+        @media (max-width: 760px) {
+          .atlas-tour .at-container, .atlas-tour .at-hero-content { width: calc(100% - 32px); }
+          .atlas-tour .at-hero-content { padding-top: 68px; }
+          .atlas-tour .at-hero-shade { background: linear-gradient(0deg, rgba(13, 25, 19, .92), rgba(13, 25, 19, .57)); }
+          .atlas-tour .at-section-head { grid-template-columns: minmax(0, 1fr); gap: 9px; }
+          .atlas-tour .at-section-head > p { margin-left: 0; }
+          .atlas-tour .at-fact { padding: 12px; }
+          .atlas-tour .at-subnav-inner { gap: 9px 15px; }
+        }
+        .atlas-tour .at-enquiry-section {
+          background-image: radial-gradient(ellipse at top, #2d543f 0%, transparent 70%);
+        }
+        .atlas-tour .at-enquiry-section .contact-enquiry-form {
+          box-sizing: border-box;
+          margin-inline: auto;
+          padding: clamp(20px, 4vw, 40px);
+          border: 1px solid #e4dccb;
+          border-radius: 16px;
+          background: #fffefa;
+          color: #19392d;
+          box-shadow: 0 18px 46px rgba(9, 27, 18, .22);
+        }
+        .atlas-tour .at-enquiry-section .contact-enquiry-form__heading {
+          margin-bottom: 24px;
+          padding-bottom: 16px;
+          border-bottom: 1px solid #e9e2d5;
+        }
+        .atlas-tour .at-enquiry-section .contact-enquiry-form__heading h3 {
+          margin: 8px 0 10px;
+          color: #19392d;
+          font: 400 clamp(26px, 4vw, 38px)/1.17 Georgia, serif;
+        }
+        .atlas-tour .at-enquiry-section .contact-enquiry-form :is(input, select, textarea) {
+          width: 100%;
+          border: 1px solid #d7ded3;
+          border-radius: 8px;
+          background: #fff;
+          color: #23372c;
+        }
+        .atlas-tour .at-enquiry-section .contact-enquiry-form :is(input, select, textarea):focus-visible {
+          outline: 2px solid #387757;
+          outline-offset: 2px;
+        }
+        .atlas-tour .at-enquiry-section .contact-enquiry-form__submit {
+          border: 1px solid #24553b;
+          border-radius: 8px;
+          background: #24553b;
+          color: #fff;
+        }
+        .atlas-tour .at-enquiry-section .contact-enquiry-form__submit:not(:disabled):hover {
+          background: #19392d;
+        }
+        .atlas-tour .at-related-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        .atlas-tour .at-related-card { display: flex; flex-direction: column; border-color: #e9e4da; border-radius: 16px; box-shadow: 0 3px 12px rgba(34, 39, 31, .045); }
+        .atlas-tour .at-related-image { position: relative; display: block; height: 235px; }
+        .atlas-tour .at-related-badge {
+          position: absolute;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+        }
+        .atlas-tour .at-related-content { display: flex; flex: 1; flex-direction: column; padding: 21px 21px 0; }
+        .atlas-tour .at-related-content h3 { margin: 0 0 10px; font: 700 17px/1.3 Arial, sans-serif; }
+        .atlas-tour .at-related-content h3 a { display: inline; margin: 0; padding: 0; border: 0; font: inherit; letter-spacing: normal; text-transform: none; }
+        .atlas-tour .at-related-content h3 a:hover { text-decoration: underline; }
+        .atlas-tour .at-related-content p { margin: 0 0 17px; font-size: 14px; line-height: 1.7; }
+        .atlas-tour .at-related-actions { display: flex; justify-content: flex-end; margin-top: auto; padding: 14px 0; border-top: 1px solid #eeeae2; }
+        .atlas-tour .at-related-actions .at-button { display: inline-flex; justify-content: space-between; min-width: 112px; margin: 0; padding: 10px 14px; border: 1px solid #24553b; border-radius: 6px; font-size: 13px; letter-spacing: normal; text-transform: none; }
+        @media (max-width: 960px) {
+          .atlas-tour .at-related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 680px) {
+          .atlas-tour .at-related-grid { grid-template-columns: minmax(0, 1fr); }
+          .atlas-tour .at-enquiry-section .contact-enquiry-form { padding: 20px 16px; }
+        }
+        .atlas-tour.at-editorial-tour {
+          --ink: #1e3027;
+          --muted: #4b5a51;
+          --line: #ded9cb;
+          background: #fbf8f1;
+        }
+        .at-editorial-tour .at-hero {
+          display: grid;
+          grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+          align-items: stretch;
+          min-height: 0;
+          background: #19392d;
+        }
+        .at-editorial-tour .at-hero-content {
+          width: auto;
+          margin: 0;
+          padding: clamp(32px, 6vw, 84px) clamp(24px, 5vw, 70px);
+          align-self: center;
+        }
+        .at-editorial-tour .at-hero-back {
+          display: inline-block;
+          margin-bottom: clamp(22px, 4vw, 44px);
+          text-shadow: none;
+        }
+        .at-editorial-tour .at-hero h1 {
+          max-width: 16ch;
+          margin: 14px 0 18px;
+          font-size: clamp(38px, 5.1vw, 76px);
+          line-height: 1.04;
+          text-shadow: none;
+        }
+        .at-editorial-tour .at-hero-description {
+          max-width: 43ch;
+          text-shadow: none;
+          line-height: 1.65;
+        }
+        .at-editorial-tour .at-hero-image {
+          position: relative;
+          z-index: auto;
+          min-height: 420px;
+        }
+        .at-editorial-tour .at-hero-image img { position: absolute; inset: 0; }
+        .at-editorial-tour .at-hero-actions { margin-top: 26px; }
+        .at-editorial-tour .at-hero-itinerary { font-size: 14px; font-weight: 700; text-underline-offset: 5px; }
+        .at-editorial-tour .at-subnav { background: #fbf8f1; border-bottom: 1px solid var(--line); }
+        .at-editorial-tour .at-subnav a { color: #274a38; font-size: 14px; padding: 4px 0; }
+        .at-editorial-tour .at-subnav a:hover { color: #795620; text-decoration: underline; }
+        .at-editorial-tour .at-summary-section { background: #fbf8f1; }
+        .at-editorial-tour .at-booking-card {
+          padding: clamp(18px, 3vw, 32px);
+          border: 1px solid #d9ded1;
+          background: #f0f3eb;
+          box-shadow: none;
+        }
+        .at-editorial-tour .at-booking-card h3 { color: #19392d; }
+        .at-editorial-tour .at-itinerary-section { background: #eaece2; }
+        .at-editorial-tour .at-programme-nav { border-color: #ced7c9; }
+        .at-editorial-tour .at-itinerary-section .at-day { background: #fffdf8; box-shadow: none; }
+        .at-editorial-tour .at-itinerary-section .at-day::before { border-color: #eaece2; }
+        .at-editorial-tour .at-day-stats { margin-block: 18px 12px; }
+        .at-editorial-tour .at-day-stats > div { background: #e9f0e6; }
+        .at-editorial-tour .at-day-content .at-day-image { aspect-ratio: 2.45 / 1; }
+        .at-editorial-tour #included { background: #fbf8f1; }
+        .at-editorial-tour .at-inclusion-card { border-top: 3px solid #47775b; }
+        .at-editorial-tour .at-inclusion-card:nth-child(2) { border-top-color: #a87949; }
+        .at-editorial-tour .at-faq-section { background: #f0eee5; }
+        .at-editorial-tour .at-enquiry-layout {
+          display: grid;
+          grid-template-columns: minmax(0, .52fr) minmax(0, 1fr);
+          align-items: start;
+          gap: clamp(24px, 5vw, 66px);
+        }
+        .at-editorial-tour .at-enquiry-intro { padding-top: 12px; color: #fff; }
+        .at-editorial-tour .at-enquiry-intro h2 { color: #fff; }
+        .at-editorial-tour .at-enquiry-intro p { color: #f2efe4; line-height: 1.65; }
+        .at-editorial-tour .at-enquiry-intro img { height: 210px; margin-top: 24px; border-radius: 12px; }
+        .at-editorial-tour .at-enquiry-layout .contact-enquiry-form { width: 100%; min-width: 0; }
+        .at-editorial-tour .at-related-section { background: #fbf8f1; }
+        @media (max-width: 860px) {
+          .at-editorial-tour .at-hero { grid-template-columns: minmax(0, 1fr); }
+          .at-editorial-tour .at-hero-image { min-height: clamp(230px, 53vw, 400px); }
+          .at-editorial-tour .at-enquiry-layout { grid-template-columns: minmax(0, 1fr); }
+          .at-editorial-tour .at-enquiry-intro img { display: none; }
+        }
+        @media (max-width: 480px) {
+          .at-editorial-tour .at-hero-content { padding-inline: 18px; }
+          .at-editorial-tour .at-hero h1 { font-size: clamp(34px, 10vw, 48px); }
+          .at-editorial-tour .at-day-content .at-day-image { aspect-ratio: 1.55 / 1; }
+        }
+        .at-editorial-tour .at-hero {
+          display: flex;
+          align-items: end;
+          min-height: clamp(460px, 66svh, 710px);
+          position: relative;
+        }
+        .at-editorial-tour .at-hero-image {
+          position: absolute;
+          inset: 0;
+          z-index: -2;
+          min-height: 0;
+        }
+        .at-editorial-tour .at-hero-shade {
+          background: linear-gradient(90deg, rgba(12, 24, 17, .86), rgba(12, 24, 17, .53) 56%, rgba(12, 24, 17, .17)),
+            linear-gradient(0deg, rgba(12, 24, 17, .64), transparent 74%);
+        }
+        .at-editorial-tour .at-hero-content {
+          width: min(1136px, calc(100% - 48px));
+          margin-inline: auto;
+          align-self: end;
+          padding: 88px 0 50px;
+        }
+        .at-editorial-tour .at-hero h1 { max-width: 18ch; text-wrap: balance; }
+        .at-editorial-tour .at-hero-description { max-width: 56ch; }
+        .at-editorial-tour .at-subnav-inner {
+          align-items: center;
+          flex-wrap: nowrap;
+          overflow-x: auto;
+          justify-content: flex-start;
+          scrollbar-width: thin;
+        }
+        .at-editorial-tour .at-subnav a { white-space: nowrap; }
+        .at-editorial-tour .at-subnav .at-subnav-enquiry {
+          margin-inline-start: auto;
+          padding: 6px 13px;
+          border-radius: 6px;
+          background: #19392d;
+          color: #fff;
+        }
+        .at-editorial-tour .at-itinerary-section { background: #f1eee5; }
+        .at-editorial-tour .at-itinerary-section .at-day::before { border-color: #f1eee5; }
+        .at-editorial-tour .at-stage > summary {
+          display: grid;
+          grid-template-columns: auto minmax(0, 1fr) auto;
+          align-items: center;
+          gap: clamp(9px, 2vw, 18px);
+          padding: clamp(13px, 2.2vw, 22px);
+          border-radius: 16px;
+          color: #19392d;
+          cursor: pointer;
+          list-style: none;
+        }
+        .at-editorial-tour .at-stage > summary::-webkit-details-marker { display: none; }
+        .at-editorial-tour .at-stage[open] > summary { background: #e9f0e6; border-radius: 16px 16px 0 0; }
+        .at-editorial-tour .at-stage-index {
+          padding: 5px 8px;
+          border-radius: 5px;
+          background: #19392d;
+          color: #fff;
+          font-size: 12px;
+          font-weight: 700;
+          white-space: nowrap;
+        }
+        .at-editorial-tour .at-stage-title {
+          display: block;
+          font: 400 clamp(18px, 2.5vw, 26px)/1.25 Georgia, serif;
+        }
+        .at-editorial-tour .at-stage-location {
+          display: block;
+          margin-top: 4px;
+          color: #4b5a51;
+          font-size: 13px;
+          line-height: 1.45;
+        }
+        .at-editorial-tour .at-stage-toggle::before { content: "+"; font-size: 23px; }
+        .at-editorial-tour .at-stage[open] .at-stage-toggle::before { content: "−"; }
+        .at-editorial-tour .at-stage .at-day-content { padding-top: 0; }
+        @media (max-width: 600px) {
+          .at-editorial-tour .at-hero { min-height: 485px; }
+          .at-editorial-tour .at-hero-content { width: calc(100% - 32px); padding-block: 65px 34px; }
+          .at-editorial-tour .at-hero-shade { background: linear-gradient(0deg, rgba(12, 24, 17, .96), rgba(12, 24, 17, .52)); }
+        }
+        .at-editorial-tour .at-booking-card .at-booking-note {
+          margin: 12px 0 0;
+          color: #45584b;
+          font-size: 13px;
+          line-height: 1.55;
+        }
+        .at-editorial-tour .at-hero-layout {
+          display: grid;
+          grid-template-columns: minmax(0, 1fr) minmax(260px, 330px);
+          align-items: end;
+          gap: clamp(24px, 6vw, 86px);
+          padding-block: clamp(54px, 8vw, 104px) 38px;
+        }
+        .at-editorial-tour .at-hero-layout .at-hero-content {
+          width: auto;
+          margin: 0;
+          padding: 0;
+        }
+        .at-editorial-tour .at-hero-layout .at-hero-back { margin-bottom: 22px; }
+        .at-editorial-tour .at-hero-layout h1 { font-size: clamp(40px, 5.5vw, 72px); }
+        .at-editorial-tour .at-availability {
+          position: relative;
+          padding: 24px;
+          border-top: 4px solid #d1ac67;
+          border-radius: 14px;
+          background: #fffaf1;
+          color: #19392d;
+          box-shadow: 0 12px 30px rgba(8, 24, 14, .25);
+        }
+        .at-editorial-tour .at-availability h2 {
+          margin: 0 0 15px;
+          font: 400 27px/1.15 Georgia, serif;
+        }
+        .at-editorial-tour .at-availability dl { display: grid; gap: 0; margin: 0 0 18px; }
+        .at-editorial-tour .at-availability dl > div { padding: 9px 0; border-bottom: 1px solid #ded9cb; }
+        .at-editorial-tour .at-availability dt { font-size: 13px; font-weight: 700; }
+        .at-editorial-tour .at-availability dd { margin: 1px 0 0; font-size: 14px; color: #4b5a51; }
+        .at-editorial-tour .at-hero .at-availability .at-button {
+          width: 100%;
+          justify-content: space-between;
+          border-color: #24553b;
+          background: #24553b;
+          color: #fff !important;
+        }
+        .at-editorial-tour .at-hero .at-availability .at-button:hover {
+          border-color: #19392d;
+          background: #19392d;
+        }
+        .at-editorial-tour .at-availability p { margin: 11px 0 0; color: #45584b; font-size: 13px; line-height: 1.5; }
+        .at-editorial-tour .at-booking-card {
+          padding: 0;
+          overflow: hidden;
+          background: #fffefa;
+          box-shadow: 0 12px 30px rgba(31, 52, 38, .09);
+        }
+        .at-editorial-tour .at-booking-card .at-booking-photo {
+          aspect-ratio: 1.85 / 1;
+          margin: 0;
+          border-radius: 0;
+        }
+        .at-editorial-tour .at-booking-body { padding: clamp(18px, 2.6vw, 29px); }
+        .at-editorial-tour .at-booking-card .at-booking-list { margin: 18px 0; border-top: 1px solid var(--line); }
+        .at-editorial-tour .at-booking-card .at-booking-list li { display: grid; grid-template-columns: minmax(82px, .44fr) minmax(0, 1fr); gap: 10px; padding: 10px 0; }
+        .at-editorial-tour .at-booking-card .at-booking-list strong { text-align: left; }
+        .at-editorial-tour .at-enquiry-section .contact-enquiry-form {
+          border-top: 4px solid #d1ac67;
+          box-shadow: 0 24px 54px rgba(9, 27, 18, .26);
+        }
+        .at-editorial-tour .at-enquiry-section .contact-enquiry-form__submit { min-height: 48px; }
+        @media (max-width: 860px) {
+          .at-editorial-tour .at-hero-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+          .at-editorial-tour .at-availability { max-width: 480px; }
+          .at-editorial-tour .at-availability dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+        }
+        @media (max-width: 480px) {
+          .at-editorial-tour .at-hero-layout { padding-block: 36px 20px; }
+          .at-editorial-tour .at-hero-layout h1 { font-size: clamp(34px, 10vw, 46px); }
+          .at-editorial-tour .at-availability { padding: 16px; }
+          .at-editorial-tour .at-availability h2 { font-size: 23px; }
+        }
+        /* Agafay tour presentation */
+        .at-editorial-tour {
+          background: #f9f5ec;
+        }
+
+        .at-editorial-tour .at-hero {
+          width: min(1440px, calc(100% - 48px));
+          min-height: clamp(540px, 74svh, 780px);
+          margin: 24px auto 0;
+          overflow: hidden;
+          border-radius: 22px;
+        }
+
+        .at-editorial-tour .at-hero-shade {
+          background:
+            linear-gradient(90deg, rgba(9, 21, 15, .82), rgba(9, 21, 15, .47) 51%, transparent 82%),
+            linear-gradient(0deg, rgba(9, 21, 15, .82), transparent 69%);
+        }
+
+        .at-editorial-tour .at-hero-layout {
+          padding-block: clamp(54px, 8vw, 106px) clamp(34px, 5vw, 64px);
+        }
+
+        .at-editorial-tour .at-hero-layout h1 {
+          max-width: 15ch;
+          font-size: clamp(42px, 6vw, 86px);
+          line-height: .99;
+          letter-spacing: -.045em;
+        }
+
+        .at-editorial-tour .at-hero .at-eyebrow {
+          letter-spacing: .14em;
+        }
+
+        .at-editorial-tour .at-hero-itinerary {
+          display: inline-flex;
+          align-items: center;
+          min-height: 44px;
+          padding: 0 15px;
+          border: 1px solid rgba(255, 255, 255, .56);
+          border-radius: 7px;
+          text-decoration: none;
+        }
+
+        .at-editorial-tour .at-hero-itinerary:hover {
+          background: rgba(255, 255, 255, .15);
+        }
+
+        .at-editorial-tour .at-subnav {
+          background: #f9f5ec;
+          border-bottom-color: #e3d8c5;
+        }
+
+        .at-editorial-tour .at-subnav-inner {
+          gap: 12px clamp(16px, 3vw, 42px);
+          padding-block: 17px;
+        }
+
+        .at-editorial-tour .at-summary-section {
+          background: #f9f5ec;
+        }
+
+        .at-editorial-tour .at-summary-copy {
+          padding: 23px 0 0;
+          border-top: 2px solid #ad8248;
+        }
+
+        .at-editorial-tour .at-summary-copy .at-heading,
+        .at-editorial-tour .at-itinerary-section .at-heading,
+        .at-editorial-tour .at-related-section .at-heading {
+          font-size: clamp(34px, 4.5vw, 59px);
+          line-height: 1.05;
+          letter-spacing: -.04em;
+        }
+
+        .at-editorial-tour .at-itinerary-section {
+          background: #eee7d9;
+        }
+
+        .at-editorial-tour .at-itinerary-list {
+          gap: 21px;
+          border-color: #b7a98d;
+        }
+
+        .at-editorial-tour .at-itinerary-section .at-day {
+          border-color: #ded3be;
+          background: #fffdf8;
+        }
+
+        .at-editorial-tour .at-itinerary-section .at-day::before {
+          border-color: #eee7d9;
+          background: #38624b;
+        }
+
+        .at-editorial-tour .at-stage[open] > summary {
+          background: #f7f2e7;
+          border-bottom: 1px solid #e7ddca;
+        }
+
+        .at-editorial-tour .at-stage-title {
+          font-size: clamp(19px, 2.4vw, 29px);
+        }
+
+        .at-editorial-tour .at-day-stats {
+          border-color: #d9dfd2;
+          background: #d9dfd2;
+        }
+
+        .at-editorial-tour .at-day-stats > div {
+          background: #eef2e9;
+        }
+
+        .at-editorial-tour .at-day-content .at-day-image {
+          margin-block: 22px 16px;
+          aspect-ratio: 2.15 / 1;
+          border-radius: 12px;
+        }
+
+        .at-editorial-tour .at-inclusion-card {
+          background: #fffdf8;
+          border-inline-color: #ded3be;
+          border-bottom-color: #ded3be;
+        }
+
+        .at-editorial-tour .at-culture {
+          width: min(1136px, calc(100% - 48px));
+          margin-inline: auto;
+          overflow: hidden;
+          border-radius: 18px;
+          background: #e8eee5;
+        }
+
+        .at-editorial-tour .at-faq-section {
+          margin-top: clamp(44px, 6vw, 78px);
+          background: #f3eee3;
+        }
+
+        .at-editorial-tour .at-final-cta {
+          width: min(1440px, calc(100% - 48px));
+          margin: clamp(36px, 5vw, 66px) auto;
+          overflow: hidden;
+          border-radius: 18px;
+        }
+
+        .at-editorial-tour .at-related-section {
+          background: #f9f5ec;
+        }
+
+        @media (max-width: 760px) {
+          .at-editorial-tour .at-hero,
+          .at-editorial-tour .at-culture,
+          .at-editorial-tour .at-final-cta {
+            width: calc(100% - 24px);
+            border-radius: 14px;
+          }
+
+          .at-editorial-tour .at-hero {
+            margin-top: 12px;
+          }
+
+          .at-editorial-tour .at-hero-layout {
+            padding-block: 38px 22px;
+          }
+
+          .at-editorial-tour .at-hero-layout h1 {
+            font-size: clamp(34px, 8.6vw, 57px);
+          }
+
+          .at-editorial-tour .at-hero-shade {
+            background: linear-gradient(0deg, rgba(9, 21, 15, .94), rgba(9, 21, 15, .53));
+          }
+
+          .at-editorial-tour .at-day-content .at-day-image {
+            aspect-ratio: 1.58 / 1;
+          }
+        }
+        /* Expedition-inspired tour presentation */
+        .at-editorial-tour .at-hero {
+          width: 100%;
+          min-height: clamp(490px, 68svh, 680px);
+          margin: 0;
+          border-radius: 0;
+        }
+        .at-editorial-tour .at-hero-layout {
+          width: min(1100px, calc(100% - 48px));
+          grid-template-columns: minmax(0, 1fr) minmax(260px, 310px);
+          padding-block: 62px 44px;
+        }
+        .at-editorial-tour .at-hero-layout h1 {
+          max-width: 18ch;
+          font-size: clamp(38px, 5.7vw, 76px);
+          line-height: 1.02;
+        }
+        .at-editorial-tour .at-availability {
+          border-top-color: #ac8049;
+          background: #fffdf8;
+        }
+        .at-editorial-tour .at-subnav {
+          background: #fff;
+          border-bottom-color: #e1dfd5;
+        }
+        .at-editorial-tour .at-subnav-inner {
+          width: min(1100px, calc(100% - 48px));
+          padding-block: 10px;
+        }
+        .at-editorial-tour :is(.at-summary-section, .at-itinerary-section, #included, .at-faq-section, .at-related-section) {
+          background: #f3f2ee;
+        }
+        .at-editorial-tour :is(.at-summary-section, .at-itinerary-section, #included, .at-faq-section, .at-related-section) > .at-container {
+          width: min(1100px, calc(100% - 48px));
+        }
+        .at-editorial-tour .at-summary-copy {
+          padding: clamp(20px, 3vw, 38px);
+          border: 1px solid #e1dfd5;
+          border-top: 3px solid #b18a55;
+          border-radius: 10px;
+          background: #fff;
+        }
+        .at-editorial-tour :is(.at-summary-copy, .at-itinerary-section, .at-related-section) .at-heading {
+          font-size: clamp(28px, 3.4vw, 48px);
+        }
+        .at-editorial-tour .at-booking-card {
+          border-radius: 10px;
+          box-shadow: 0 5px 16px rgba(25, 57, 45, .07);
+        }
+        .at-editorial-tour .at-programme { gap: clamp(20px, 3.5vw, 44px); }
+        .at-editorial-tour .at-programme-nav { background: #fff; border-radius: 10px; }
+        .at-editorial-tour .at-itinerary-list { gap: 10px; padding-left: 0; border-left: 0; }
+        .at-editorial-tour .at-itinerary-section .at-day {
+          background: #fff;
+          border-color: #e1dfd5;
+          border-radius: 10px;
+        }
+        .at-editorial-tour .at-itinerary-section .at-day::before { content: none; }
+        .at-editorial-tour .at-stage > summary { border-radius: 10px; }
+        .at-editorial-tour .at-stage[open] > summary {
+          background: #e9efe7;
+          border-radius: 10px 10px 0 0;
+          border-bottom-color: #dce5d9;
+        }
+        .at-editorial-tour .at-stage-title { font-size: clamp(18px, 2.1vw, 25px); }
+        .at-editorial-tour .at-stage-location { font-size: 13px; }
+        .at-editorial-tour .at-day-stats { border-radius: 6px; }
+        .at-editorial-tour .at-day-content .at-day-image { border-radius: 8px; }
+        .at-editorial-tour .at-inclusion-card { border-radius: 10px; background: #fff; }
+        .at-editorial-tour .at-faq-list details { border-radius: 8px; }
+        @media (max-width: 860px) {
+          .at-editorial-tour .at-hero-layout { grid-template-columns: minmax(0, 1fr); padding-block: 48px 24px; }
+        }
+        @media (max-width: 560px) {
+          .at-editorial-tour .at-hero-layout,
+          .at-editorial-tour .at-subnav-inner,
+          .at-editorial-tour :is(.at-summary-section, .at-itinerary-section, #included, .at-faq-section, .at-related-section) > .at-container {
+            width: calc(100% - 28px);
+          }
+          .at-editorial-tour .at-hero-layout h1 { font-size: clamp(34px, 9.2vw, 49px); }
+          .at-editorial-tour .at-summary-copy { padding: 18px; }
+        }
+        /* Tour overview and full-width itinerary */
+        .at-editorial-tour .at-hero-layout {
+          display: block;
+          padding-block: clamp(58px, 9vw, 120px) 44px;
+        }
+
+        .at-editorial-tour .at-hero-layout .at-hero-content { max-width: 740px; }
+        .at-editorial-tour .at-hero-layout h1 { max-width: 15ch; }
+        .at-editorial-tour .at-hero-shade {
+          background:
+            linear-gradient(90deg, rgba(7, 17, 13, .86), rgba(7, 17, 13, .44) 60%, rgba(7, 17, 13, .13)),
+            linear-gradient(0deg, rgba(7, 17, 13, .65), transparent 78%);
+        }
+        .at-editorial-tour .at-overview-top { grid-column: 1 / -1; }
+        .at-editorial-tour .at-overview-top > .at-heading { margin-block: 0 16px; }
+        .at-editorial-tour .at-trip-options {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 14px;
+        }
+        .at-editorial-tour .at-trip-options > div {
+          padding: 16px 20px;
+          border: 1px solid #e1dfd5;
+          border-left: 3px solid #9d7847;
+          border-radius: 8px;
+          background: #fff;
+        }
+        .at-editorial-tour .at-trip-options h3 { margin: 0 0 4px; font-size: 16px; color: #19392d; }
+        .at-editorial-tour .at-trip-options p { margin: 0; color: #4b5a51; font-size: 14px; line-height: 1.55; }
+        .at-editorial-tour .at-summary-section .at-tour-summary { row-gap: 24px; }
+        .at-editorial-tour .at-itinerary-section .at-programme { display: block; }
+        .at-editorial-tour .at-programme-nav {
+          position: static;
+          padding: 0;
+          margin-bottom: 16px;
+          border: 0;
+          background: transparent;
+        }
+        .at-editorial-tour .at-programme-nav ol {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 8px;
+          margin: 0;
+        }
+        .at-editorial-tour .at-programme-nav li + li { border: 0; }
+        .at-editorial-tour .at-programme-nav li a {
+          padding: 8px 14px;
+          background: #fff;
+          border: 1px solid #d3ddd1;
+          border-radius: 6px;
+          font-weight: 700;
+        }
+        .at-editorial-tour .at-stage-route-note {
+          grid-column: 2;
+          color: #4b5a51;
+          font-size: 13px;
+          line-height: 1.45;
+        }
+        .at-editorial-tour .at-stage .at-day-content { padding-block: 7px 26px; }
+        .at-editorial-tour .at-day-stats { max-width: 640px; }
+        .at-editorial-tour .at-day-content .at-day-image {
+          max-height: 375px;
+          aspect-ratio: 2.6 / 1;
+        }
+        @media (max-width: 600px) {
+          .at-editorial-tour .at-hero-layout { padding-block: 58px 30px; }
+          .at-editorial-tour .at-trip-options { grid-template-columns: minmax(0, 1fr); }
+          .at-editorial-tour .at-day-content .at-day-image { aspect-ratio: 1.65 / 1; }
+        }
+        .at-editorial-tour .at-arch-hero {
+          display: block;
+          min-height: 0;
+          background: #102e27;
+        }
+        .at-editorial-tour .at-arch-layout {
+          display: grid;
+          width: min(1340px, calc(100% - 48px));
+          grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+          align-items: center;
+          gap: clamp(24px, 4vw, 60px);
+          padding-block: clamp(45px, 7vw, 98px);
+        }
+        .at-editorial-tour .at-arch-copy .at-hero-back { margin-bottom: 23px; }
+        .at-editorial-tour .at-arch-copy h1 {
+          max-width: 17ch;
+          margin: 12px 0 16px;
+          font-size: clamp(38px, 5vw, 72px);
+          line-height: 1.02;
+        }
+        .at-editorial-tour .at-arch-lead {
+          margin: 0 0 11px;
+          color: #f2cb81;
+          font-size: clamp(17px, 2vw, 22px);
+          font-weight: 700;
+          line-height: 1.4;
+        }
+        .at-editorial-tour .at-arch-copy .at-hero-description { max-width: 49ch; }
+        .at-editorial-tour .at-arch-photo {
+          aspect-ratio: 1.65 / 1;
+          margin: 0;
+          overflow: hidden;
+          border: 2px solid #d1ac67;
+          border-radius: 50% 50% 4px 4px / 34% 34% 4px 4px;
+          background: #213e32;
+        }
+        .at-editorial-tour .at-arch-photo img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: 50% 52%;
+        }
+        .at-editorial-tour .at-itinerary-section .at-itinerary-list {
+          gap: 0;
+          padding-left: 20px;
+          border-left: 1px solid #86a392;
+        }
+        .at-editorial-tour .at-itinerary-section .at-day {
+          border: 0;
+          border-bottom: 1px solid #d9dfd5;
+          border-radius: 0;
+          background: transparent;
+        }
+        .at-editorial-tour .at-itinerary-section .at-day::before {
+          content: "";
+          top: 23px;
+          left: -25px;
+          width: 9px;
+          height: 9px;
+          border: 0;
+          background: #2f6950;
+        }
+        .at-editorial-tour .at-stage > summary,
+        .at-editorial-tour .at-stage[open] > summary {
+          padding-inline: 12px;
+          border-radius: 0;
+        }
+        .at-editorial-tour .at-stage[open] > summary { background: #eaf0e9; }
+        .at-editorial-tour .at-stage .at-day-content { padding-inline: 12px; }
+        .at-editorial-tour .at-stage-index {
+          background: transparent;
+          color: #24553b;
+          padding-inline: 0;
+        }
+        @media (max-width: 760px) {
+          .at-editorial-tour .at-arch-layout {
+            width: calc(100% - 32px);
+            grid-template-columns: minmax(0, 1fr);
+            gap: 24px;
+            padding-block: 36px 30px;
+          }
+          .at-editorial-tour .at-arch-copy h1 { font-size: clamp(34px, 9vw, 55px); }
+          .at-editorial-tour .at-arch-photo {
+            width: 100%;
+            aspect-ratio: 1.5 / 1;
+            justify-self: center;
+          }
+        }
+        /* Tour content */
+        .at-editorial-tour .at-tour-body {
+          padding-block: clamp(30px, 5vw, 62px);
+        }
+        .at-editorial-tour .at-tour-detail {
+          display: grid;
+          gap: 28px;
+          min-width: 0;
+        }
+        .at-editorial-tour .at-tour-detail > section {
+          width: 100%;
+          margin: 0;
+          padding: clamp(19px, 3vw, 32px);
+          border: 1px solid #e1dfd5;
+          border-radius: 14px;
+          background: #fffdf8;
+        }
+        .at-editorial-tour .at-tour-detail > section > .at-container { width: 100%; }
+        .at-editorial-tour .at-tour-detail .at-section-head,
+        .at-editorial-tour .at-tour-detail .at-tour-summary,
+        .at-editorial-tour .at-tour-detail .at-faq-layout {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 16px;
+        }
+        .at-editorial-tour .at-tour-detail .at-section-head > p { max-width: 65ch; margin-left: 0; }
+        .at-editorial-tour .at-tour-detail .at-heading {
+          margin-block: 8px 14px;
+          font-size: clamp(27px, 3.2vw, 41px);
+          line-height: 1.1;
+        }
+        .at-editorial-tour .at-tour-detail .at-summary-copy {
+          padding: 16px 0 0;
+          border: 0;
+          border-top: 1px solid #ddd5c6;
+          border-radius: 0;
+          background: transparent;
+        }
+        .at-editorial-tour .at-tour-detail .at-booking-card {
+          display: grid;
+          grid-template-columns: minmax(0, .68fr) minmax(0, 1fr);
+          background: #eef3ec;
+          box-shadow: none;
+        }
+        .at-editorial-tour .at-tour-detail .at-booking-photo {
+          height: 100%;
+          aspect-ratio: auto;
+        }
+        .at-editorial-tour .at-tour-detail .at-itinerary-section { background: #f4f6ef; }
+        .at-editorial-tour .at-tour-detail .at-stage[open] > summary { background: #e7eee3; }
+        .at-editorial-tour .at-tour-detail .at-inclusion-card { padding: clamp(16px, 2.2vw, 24px); }
+        .at-editorial-tour .at-tour-detail .at-embedded-section {
+          width: 100%;
+          margin: 0;
+          padding: clamp(28px, 4vw, 48px) 0 0;
+          border-top: 1px solid rgba(31, 43, 35, .12);
+          background: transparent;
+        }
+        .at-editorial-tour .at-tour-detail .at-embedded-section > .at-container { width: 100%; }
+        .at-editorial-tour .at-culture-gallery {
+          margin-top: clamp(28px, 4vw, 44px);
+          padding-top: clamp(24px, 3vw, 34px);
+          border-top: 1px solid rgba(31, 43, 35, .12);
+        }
+        .at-editorial-tour .at-tour-detail .at-inclusion-card h3 { font-size: 23px; }
+        .at-editorial-tour .at-tour-detail > .at-culture {
+          grid-template-columns: minmax(0, 1fr);
+          padding: 0;
+          background: #e8eee5;
+        }
+        .at-editorial-tour .at-tour-detail .at-culture-image { min-height: 0; height: clamp(200px, 30vw, 345px); }
+        .at-editorial-tour .at-tour-detail .at-culture-content { padding: clamp(20px, 3vw, 34px); }
+        .at-editorial-tour .at-tour-detail > .at-final-cta {
+          min-height: clamp(300px, 40vw, 420px);
+          padding: 0;
+          border: 0;
+          background: #19392d;
+        }
+        .at-editorial-tour .at-tour-detail .at-final-content { width: calc(100% - 40px); }
+        .at-editorial-tour .at-tour-detail .at-final-content h2 { font-size: clamp(26px, 3.6vw, 44px); }
+
+        .at-editorial-tour .at-related-section { border-top: 1px solid #e1dfd5; }
+        @media (max-width: 650px) {
+          .at-editorial-tour .at-tour-detail .at-booking-card,
+          .at-editorial-tour .at-tour-detail .at-inclusions-grid { grid-template-columns: minmax(0, 1fr); }
+          .at-editorial-tour .at-tour-detail .at-booking-photo { height: 205px; }
+          .at-editorial-tour .at-tour-detail .at-stage .at-day-content { padding-inline: 8px; }
+        }
+        .at-editorial-tour button[popovertarget] { cursor: pointer; }
+        .at-editorial-tour .at-subnav .at-subnav-enquiry,
+        .at-editorial-tour button.at-text-link,
+        .at-editorial-tour .at-footer-links button {
+          font-family: inherit;
+          text-align: left;
+        }
+        .at-editorial-tour .at-subnav .at-subnav-enquiry { border: 0; white-space: nowrap; }
+        .at-editorial-tour button.at-text-link,
+        .at-editorial-tour .at-footer-links button {
+          padding-inline: 0;
+          border: 0;
+          background: transparent;
+          color: inherit;
+        }
+        .at-editorial-tour button.at-text-link { border-bottom: 1px solid var(--gold); }
+        .at-editorial-tour .at-footer-links button { color: #c4c8c0; font-size: 13px; }
+        .at-editorial-tour button[popovertarget]:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+        .at-editorial-tour .at-floating-enquiry {
+          position: fixed;
+          z-index: 50;
+          left: max(16px, env(safe-area-inset-left));
+          bottom: max(16px, env(safe-area-inset-bottom));
+          box-shadow: 0 5px 20px rgba(9, 27, 18, .26);
+        }
+        .at-editorial-tour .at-floating-enquiry.at-button {
+          background: #f59a45;
+          border-color: #f59a45;
+          color: #261a12;
+        }
+        .at-editorial-tour .at-floating-enquiry.at-button:hover {
+          background: #ffad62;
+          border-color: #ffad62;
+          color: #261a12;
+        }
+        .at-editorial-tour .at-enquiry-popover {
+          position: fixed;
+          inset: auto auto max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+          width: min(420px, calc(100% - 32px));
+          max-height: min(680px, calc(100dvh - 32px));
+          margin: 0;
+          padding: 0 12px 12px;
+          overflow-y: auto;
+          border: 0;
+          border-radius: 14px;
+          background: #19392d;
+          box-shadow: 0 12px 46px rgba(9, 27, 18, .32);
+          scroll-padding-block-start: 54px;
+        }
+        .at-editorial-tour .at-enquiry-toolbar {
+          display: flex;
+          justify-content: flex-end;
+          position: sticky;
+          top: 0;
+          z-index: 1;
+          padding: 8px 0;
+          background: #19392d;
+        }
+        .at-editorial-tour .at-enquiry-toolbar button {
+          min-height: 36px;
+          padding: 4px 10px;
+          border: 1px solid #769586;
+          border-radius: 5px;
+          background: transparent;
+          color: #fff;
+        }
+        .at-editorial-tour .at-enquiry-popover .contact-enquiry-form { width: 100%; min-width: 0; padding: 18px 14px; }
+        .at-editorial-tour .at-enquiry-popover .contact-enquiry-form__heading h3 { font-size: 25px; }
+        .at-editorial-tour .at-enquiry-popover .contact-enquiry-form__grid { grid-template-columns: minmax(0, 1fr); }
+        .at-editorial-tour .at-footer { padding-bottom: 72px; }
+        .at-editorial-tour .at-landscape-hero {
+          display: flex;
+          align-items: flex-end;
+          width: 100%;
+          min-height: clamp(465px, 71svh, 790px);
+          margin: 0;
+          border-radius: 0;
+          background: #102e27;
+        }
+        .at-editorial-tour .at-landscape-photo {
+          position: absolute;
+          inset: 0;
+          z-index: -2;
+          margin: 0;
+        }
+        .at-editorial-tour .at-landscape-photo img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: center 52%;
+        }
+        .at-editorial-tour .at-landscape-hero .at-hero-shade {
+          background:
+            linear-gradient(90deg, rgba(8, 20, 15, .85) 0%, rgba(8, 20, 15, .55) 45%, rgba(8, 20, 15, .06) 90%),
+            linear-gradient(0deg, rgba(8, 20, 15, .63), transparent 65%);
+        }
+        .at-editorial-tour .at-landscape-layout {
+          width: min(1340px, calc(100% - 64px));
+          padding-block: clamp(60px, 8vw, 116px) clamp(36px, 6vw, 78px);
+        }
+        .at-editorial-tour .at-landscape-copy { max-width: 740px; }
+        .at-editorial-tour .at-landscape-copy .at-hero-back { margin-bottom: 24px; }
+        .at-editorial-tour .at-landscape-copy h1 {
+          max-width: 18ch;
+          font-size: clamp(40px, 6.2vw, 88px);
+          line-height: 1.04;
+        }
+        .at-editorial-tour .at-landscape-lead {
+          margin: 0 0 12px;
+          color: #f2cb81;
+          font-weight: 700;
+          font-size: clamp(17px, 2vw, 22px);
+          line-height: 1.4;
+        }
+        .at-editorial-tour .at-landscape-copy .at-hero-description { max-width: 48ch; }
+        @media (max-width: 680px) {
+          .at-editorial-tour .at-landscape-hero { min-height: clamp(460px, 78svh, 660px); }
+          .at-editorial-tour .at-landscape-layout { width: calc(100% - 32px); padding-block: 48px 34px; }
+          .at-editorial-tour .at-landscape-copy h1 { font-size: clamp(35px, 9.2vw, 54px); }
+          .at-editorial-tour .at-landscape-hero .at-hero-shade {
+            background: linear-gradient(0deg, rgba(8, 20, 15, .94), rgba(8, 20, 15, .65) 60%, rgba(8, 20, 15, .26));
+          }
+        }
+        /* Explore More cards follow the supplied reference design. */
+        .atlas-tour .at-related-section {
+          background: #f4f5f6;
+        }
+        .atlas-tour .at-related-section > .at-container {
+          width: min(1320px, calc(100% - clamp(40px, 6vw, 128px)));
+        }
+        .atlas-tour .at-related-section .at-section-head {
+          display: block;
+          margin-bottom: 28px;
+        }
+        .atlas-tour .at-related-section .at-section-head > p {
+          max-width: 700px;
+          margin-top: 18px;
+          color: #53616c;
+          font-size: 16px;
+          line-height: 1.65;
+        }
+        .atlas-tour .at-related-section .at-heading {
+          margin: 0;
+          color: #222620;
+          font: 400 clamp(34px, 4.2vw, 58px)/1.08 Georgia, 'Times New Roman', serif;
+          letter-spacing: -.045em;
+        }
+        .atlas-tour .at-related-section .at-heading::after {
+          display: block;
+          width: 60px;
+          height: 3px;
+          margin-top: 17px;
+          background: #d5a13b;
+          content: '';
+        }
+        .atlas-tour .at-related-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 22px;
+        }
+        .atlas-tour .at-related-card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e0e5e6;
+          border-radius: 18px;
+          background: #fff;
+          box-shadow: 0 5px 18px rgba(29, 43, 38, .055);
+        }
+        .atlas-tour .at-related-image {
+          position: relative;
+          display: block;
+          height: auto;
+          aspect-ratio: 2 / 1;
+          overflow: hidden;
+          background: #e0e5e6;
+        }
+        .atlas-tour .at-related-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .45s ease;
+        }
+        .atlas-tour .at-related-card:hover .at-related-image img { transform: scale(1.035); }
+        .atlas-tour .at-related-badge {
+          position: absolute;
+          top: 13px;
+          left: 13px;
+          display: inline-flex;
+          align-items: center;
+          min-height: 30px;
+          padding: 7px 10px;
+          border-radius: 5px;
+          background: #fff;
+          color: #244c3a;
+          font: 800 10px/1.2 Arial, sans-serif;
+          letter-spacing: .06em;
+        }
+        .atlas-tour .at-related-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 20px 20px 18px;
+          font-family: 'DM Sans', Arial, sans-serif;
+        }
+        .atlas-tour .at-related-content h3 {
+          margin: 0 0 10px;
+          color: #292d29;
+          font: 700 clamp(19px, 1.55vw, 24px)/1.25 'DM Sans', Arial, sans-serif;
+          letter-spacing: -.035em;
+        }
+        .atlas-tour .at-related-content h3 a { color: inherit; text-decoration: none; }
+        .atlas-tour .at-related-content h3 a:hover { color: #315c46; text-decoration: none; }
+        .atlas-tour .at-related-content p {
+          margin: 0;
+          color: #586571;
+          font: 400 15px/1.65 'DM Sans', Arial, sans-serif;
+        }
+        .atlas-tour .at-related-actions {
+          display: flex;
+          justify-content: flex-start;
+          margin-top: auto;
+          padding: 15px 0 0;
+          border-top: 1px solid #e0e5e6;
+        }
+        .atlas-tour .at-related-button {
+          display: inline-flex;
+          min-width: 136px;
+          min-height: 50px;
+          align-items: center;
+          justify-content: center;
+          gap: 13px;
+          padding: 11px 16px;
+          border: 0;
+          border-radius: 8px;
+          background: #214b39;
+          color: #fff;
+          font: 700 15px/1.2 'DM Sans', Arial, sans-serif;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+        .atlas-tour .at-related-button:hover {
+          transform: translateY(-2px);
+          background: #183b2c;
+          color: #fff;
+        }
+        @media (max-width: 980px) {
+          .atlas-tour .at-related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (max-width: 680px) {
+          .atlas-tour .at-related-section > .at-container { width: calc(100% - 32px); }
+          .atlas-tour .at-related-grid { grid-template-columns: 1fr; gap: 18px; }
+          .atlas-tour .at-related-image { height: auto; aspect-ratio: 1.8 / 1; }
+          .atlas-tour .at-related-content { padding: 18px 17px 16px; }
+        }
+      `}</style>
+
+      <section className="at-hero at-landscape-hero">
+        <figure className="at-landscape-photo">
+          <img src={images.hero} alt="Gravel cyclists riding through Morocco’s Atlas Mountains" fetchPriority="high" />
+        </figure>
+        <div className="at-hero-shade" aria-hidden="true" />
+        {/* TOUR REFERENCE ROUTE MAP */}
+        <aside className="at-route-card" aria-label="Tour route overview">
+          <strong>THE ROUTE</strong>
+          <div className="at-route-map-art" aria-hidden="true"><svg viewBox="0 0 300 120" role="presentation"><path d="M22 90 C55 72 67 35 104 48 S155 98 187 67 S241 24 278 42" fill="none" stroke="#b65332" strokeWidth="3" strokeDasharray="5 5"/><circle cx="22" cy="90" r="6" fill="#173d31"/><circle cx="278" cy="42" r="6" fill="#173d31"/><path d="M18 25 L75 16 M215 100 L286 91 M116 18 L151 10" stroke="#c6baa1" strokeWidth="2"/></svg></div>
+          <ol>{itinerary.slice(0, 5).map((stage, index) => <li key={String(stage.day ?? index)}>{("location" in stage ? stage.location : undefined) || stage.title}</li>)}</ol>
+        </aside>
+        <div className="at-container at-landscape-layout">
+          <div className="at-landscape-copy">
+            <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
+            <span className="at-eyebrow">PRIVATE GUIDED GRAVEL · HIGH ATLAS · MOROCCO</span>
+            <h1>Atlas Mountains Gravel Ride</h1>
+            <p className="at-landscape-lead">Four days of mountain roads, remote valleys and Amazigh village landscapes.</p>
+            <p className="at-hero-description">
+              Travel from Marrakech into the Atlas Mountains and ride selected
+              mountain roads, compact gravel tracks and valley routes on a private
+              four-day journey with local support.
+            </p>
+            <div className="at-hero-actions">
+              <button className="at-button" type="button" popoverTarget="enquiry">Check availability <span aria-hidden="true">→</span></button>
+              <a className="at-hero-itinerary" href="#itinerary">Tour details</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      {/* TOUR REFERENCE QUICK ANSWER */}
+      <section className="at-quick-answer"><div className="at-container"><strong>QUICK ANSWER</strong><p>{metadata.description}</p></div></section>
+      <section className="at-glance-section"><div className="at-container"><div className="at-section-head"><div><span className="at-eyebrow">TOUR OVERVIEW</span><h2 className="at-heading">At a glance</h2></div></div><dl className="at-glance-grid">{facts.slice(0, 8).map((fact, index) => <div key={String(fact[0] || index)}><dt>{fact[0]}</dt><dd>{fact[1]}</dd></div>)}</dl></div></section>
+
+
+      <div className="at-container at-tour-body">
+        <div className="at-tour-detail">
+
+          <section className="at-section at-summary-section" id="overview">
+            <div className="at-container at-tour-summary">
+              <div className="at-overview-top">
+                <h2 className="at-heading">Tour overview</h2>
+                <div className="at-trip-options">
+                  <div>
+                <h3>Four-day private Atlas gravel journey</h3>
+                    <p>Ride selected Atlas roads and rural tracks with local guidance, route support and a pace matched to your group.</p>
+                  </div>
+                  <div>
+                    <h3>Private guided ride</h3>
+                    <p>Four riding stages with route choices, surface planning, pace and support arrangements confirmed for your group.</p>
+                  </div>
+                </div>
+              </div>
+              <div className="at-summary-copy">
+                <div className="at-overview-content">
+                  <span className="at-eyebrow">ATLAS MOUNTAINS · MARRAKECH · GRAVEL</span>
+                  <h3 className="at-heading">Ride the Atlas by Gravel Bicycle</h3>
+                  <p className="at-copy">
+                    The Atlas Mountains Gravel Ride is a four-day experience connecting Marrakech
+                    with Imlil, Azzaden, Ouirgane, Amizmiz and remote Atlas valleys.
+                  </p>
+                  <p className="at-copy">
+                    Follow selected gravel routes through mountain valleys, cultivated slopes and rural tracks.
+                    Each stage reveals a different landscape, with surface planning, route support and a pace
+                    matched to your experience and preferences.
+                  </p>
+                  <p className="at-copy">
+                    The itinerary includes approximately 270 km of riding and 3,900 m of
+                    elevation gain across four riding stages.
+                  </p>
+                  <a className="at-text-link" href="#itinerary">View the four-day itinerary →</a>
+                </div>
+                <div>
+                  <span className="at-eyebrow">A PRIVATE FOUR-DAY GRAVEL JOURNEY</span>
+                  <h2 className="at-heading">Four Days from Marrakech to the Atlas</h2>
+                  <p className="at-copy">
+                    Begin in Marrakech and spend four riding stages on mountain roads, gravel tracks
+                    and traditional village routes before returning to the city.
+                  </p>
+                  <p className="at-copy">
+                    Share your cycling experience, preferred pace and equipment needs.
+                    Your confirmed plan should set out the daily routes, accommodation,
+                    meals, transfers and support services agreed for your group.
+                  </p>
+                </div>
+              </div>
+              <aside className="at-booking-card">
+                <div className="at-booking-photo">
+                  <img src={images.overview} alt="Cycling landscapes between the High Atlas foothills and Amazigh villages desert" loading="lazy" />
+                </div>
+                <div className="at-booking-body">
+                    <span className="at-eyebrow">PRIVATE ATLAS MOUNTAINS GRAVEL RIDE · 4 DAYS</span>
+                    <h3>Atlas Mountains Gravel Ride</h3>
+                    <p>A four-day private gravel journey through Imlil, Azzaden, Ouirgane, Amizmiz and remote Atlas valleys.</p>
+                  <ul className="at-booking-list">
+                    <li><span>Duration</span><strong>4 days / 3 nights</strong></li>
+                    <li><span>Starting point</span><strong>Marrakech</strong></li>
+                    <li><span>Main areas</span><strong>Imlil, Azzaden, Ouirgane and Amizmiz</strong></li>
+                    <li><span>Total distance</span><strong>≈ 270 km planned</strong></li>
+                    <li><span>Elevation gain</span><strong>≈ 3,900 m planned</strong></li>
+                    <li><span>Tour format</span><strong>Private guided gravel tour</strong></li>
+                  </ul>
+                  <button className="at-button" type="button" popoverTarget="enquiry">Request a tour proposal <span aria-hidden="true">→</span></button>
+                  <p className="at-booking-note">Send your dates and group size to check availability.</p>
+                </div>
+              </aside>
+            </div>
+
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+
+
+            {/* TOUR REFERENCE ITINERARY SUMMARY */}
+      <section className="at-itinerary-overview"><div className="at-container"><span className="at-eyebrow">DAY BY DAY</span><h2 className="at-heading">Itinerary summary</h2><div className="at-itinerary-table-wrap"><table className="at-itinerary-table"><thead><tr><th>Day</th><th>Route</th><th>Ride details</th><th>Elevation</th></tr></thead><tbody>{itinerary.map((day, index) => <tr key={String(day.day ?? index)}><td>{day.day || index + 1}</td><td>{day.title}</td><td>{("distance" in day ? day.distance : undefined) || ("riding" in day ? day.riding : undefined) || ("location" in day ? day.location : undefined) || "See day-by-day itinerary"}</td><td>{("elevation" in day ? day.elevation : undefined) || "—"}</td></tr>)}</tbody></table></div></div></section>
+<section className="at-section at-itinerary-section" id="itinerary">
+        <div className="at-container">
+          <div className="at-section-head">
+            <div>
+              <span className="at-eyebrow">FOUR DAYS IN MOROCCO</span>
+              <h2 className="at-heading">Atlas Mountains Gravel Ride Itinerary</h2>
+            </div>
+            <p>
+              Four days connecting Marrakech,
+              Imlil, Azzaden, Ouirgane,
+              Amizmiz and remote valleys.
+            </p>
+          </div>
+          <p className="at-itinerary-intro">
+            The itinerary below gives the planned route, approximate riding distance and elevation
+            gain for each day. The four gravel stages total approximately 270 km with 3,900 m
+            of elevation gain, with surfaces and pace adapted to the group.
+          </p>
+          <div className="at-programme">
+            <nav className="at-programme-nav" aria-label="Itinerary stages">
+              <ol>
+                {itinerary.map((day) => (
+                  <li key={day.day}><a href={`#itinerary-day-${day.day}`}>Day {day.day}: {day.title}</a></li>
+                ))}
+              </ol>
+            </nav>
+            <div className="at-itinerary-list">
+              {itinerary.map((day) => (
+                <article className="at-day" id={`itinerary-day-${day.day}`} key={day.day}>
+                    <details className="at-stage" open>
+                    <summary>
+                      <span className="at-stage-index">Day {day.day}:</span>
+                      <span className="at-stage-heading">
+                        <span className="at-stage-title">{day.title}</span>
+                        <span className="at-stage-location">{day.location}</span>
+                      </span>
+                      <span className="at-stage-toggle" aria-hidden="true" />
+                      <span className="at-stage-route-note">{day.riding}</span>
+                    </summary>
+                    <div className="at-day-content">
+                      <dl className="at-day-stats">
+                        <div><dt>Ride distance</dt><dd>{day.distance}</dd></div>
+                        <div><dt>Elevation gain</dt><dd>{day.elevation}</dd></div>
+                      </dl>
+                      <p>{day.text}</p>
+                      <div className="at-day-image"><img src={day.image} alt={day.title} loading="lazy" /></div>
+                      <h4 className="at-day-agenda">What to expect</h4>
+                      <ul>{day.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
+                    </div>
+                  </details>
+                </article>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="at-section" id="included">
+        <div className="at-container">
+          <div className="at-section-head">
+            <div>
+              <span className="at-eyebrow">YOUR TRIP ARRANGEMENTS</span>
+              <h2 className="at-heading">What Is Included in Your Atlas Mountains Gravel Ride?</h2>
+            </div>
+            <p>
+              Final inclusions are confirmed in your
+              booking proposal. Review the services
+              listed below and check your personalised
+              itinerary before confirming your trip.
+            </p>
+          </div>
+          <div className="at-inclusions-grid">
+            <div className="at-inclusion-card">
+              <h3>Included</h3>
+              <ul>
+                {inclusions.map((item) => (
+                  <li key={item}><span>+</span>{item}</li>
+                ))}
+              </ul>
+            </div>
+            <div className="at-inclusion-card">
+              <h3>Not Included</h3>
+              <ul>
+                {exclusions.map((item) => (
+                  <li key={item}><span>−</span>{item}</li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+
+
+
+      </section>
+
+
+
+
+
+
+
+      <section className="at-section at-faq-section" id="faqs">
+        <div className="at-container at-faq-layout">
+          <div>
+            <span className="at-eyebrow">GOOD TO KNOW</span>
+            <h2 className="at-heading">Frequently Asked Questions</h2>
+            <p className="at-copy">
+              Find answers to common questions about
+              the Atlas Mountains Gravel Ride. Contact
+              our team if you need more details before
+              planning your journey.
+            </p>
+            <a className="at-text-link" href="/contact">Ask Us a Question →</a>
+          </div>
+          <div className="at-faq-list">
+            {faqs.map((item) => (
+              <details key={item.q}>
+                <summary>{item.q}</summary>
+                <p>{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+
+
+        </div>
+      </div>
+
+
+
+<section className="at-final-cta">
+        <div className="at-final-image">
+          <img src={images.final} alt="Atlas High Atlas village cycling landscape in Morocco" />
+        </div>
+        <div className="at-final-shade" />
+        <div className="at-final-content">
+          <span className="at-eyebrow">YOUR ATLAS MOUNTAINS GRAVEL ADVENTURE STARTS HERE</span>
+          <h2>Ready to Ride the Atlas by Gravel Bicycle?</h2>
+          <p>
+            Tell us your preferred dates, group size,
+            cycling experience and bicycle requirements.
+            We can organise this four-day guided gravel
+            adventure around your group, riding level and
+            preferred equipment.
+          </p>
+          <a className="at-button" href="/contact">Plan Your Atlas Mountains Gravel Ride <span>→</span></a>
+        </div>
+      </section>
+
+      <section className="at-related-section">
+        <div className="at-container">
+          <div className="at-section-head">
+            <div>
+              <h2 className="at-heading">More Cycling Adventures in Morocco</h2>
+            </div>
+          </div>
+          <div className="at-related-grid">
+            {relatedTours.map((tour) => (
+              <article className="at-related-card" key={tour.title}>
+                <a className="at-related-image" href={tour.href}>
+                  <img src={tour.image} alt={tour.title} loading="lazy" />
+                  <span className="at-related-badge">{tour.category}</span>
+                </a>
+                <div className="at-related-content">
+                  <h3><a href={tour.href}>{tour.title}</a></h3>
+                  <p>{tour.text}</p>
+                  <div className="at-related-actions">
+                    <a className="at-related-button" href={tour.href}>View Tour <span aria-hidden="true">→</span></a>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <button className="at-button at-floating-enquiry" type="button" popoverTarget="enquiry">
+        Enquire about this tour <span aria-hidden="true">→</span>
+      </button>
+
+      <div id="enquiry" className="at-enquiry-section at-enquiry-popover" popover="auto" role="dialog" aria-label="Tour enquiry">
+        <div className="at-enquiry-toolbar">
+          <button type="button" popoverTarget="enquiry" popoverTargetAction="hide">Close <span aria-hidden="true">×</span></button>
+        </div>
+        <ContactEnquiryForm
+          tourName="Atlas Mountains Gravel Ride – 4 Days"
+          destination="Atlas Mountains, Morocco"
+          cyclingType="Gravel"
+        />
+      </div>
+
+      <footer className="at-footer">
+        <div className="at-container at-footer-main">
+          <div className="at-footer-brand">
+            <img src="/images/logo-mountain-bike-morocco-footer.png" alt="Mountain Bike Morocco" />
+            <p>
+              Discover Morocco by bike. Explore the Atlas Mountains,
+              remote valleys and unforgettable landscapes with
+              Mountain Bike Morocco.
+            </p>
+          </div>
+          <div>
+            <h3>Explore</h3>
+            <div className="at-footer-links">
+              <a href="/cycling-trips">All Cycling Tours</a>
+              <a href="/cycling-trips/mtb">Mountain Bike Tours</a>
+              <a href="/cycling-trips/e-mtb">Cycling Tours</a>
+              <a href="/cycling-trips/e-mtb">Guided Cycling</a>
+            </div>
+          </div>
+          <div>
+            <h3>Destinations</h3>
+            <div className="at-footer-links">
+              <a href="/destinations">All Destinations</a>
+              <a href="/destinations/atlas-mountains">Atlas Mountains</a>
+              <a href="/destinations/imlil">Imlil</a>
+              <a href="/destinations/marrakech">Marrakech</a>
+            </div>
+          </div>
+          <div>
+            <h3>Get in Touch</h3>
+            <div className="at-footer-links">
+              <a href="/about">About Us</a>
+              <a href="/contact">Contact</a>
+              <a href="/contact">Plan Your Trip</a>
+              <a href="/cycling-trips">Explore Cycling Tours</a>
+            </div>
+          </div>
+        </div>
+        <div className="at-container at-footer-bottom">
+          <span>© {2026} Mountain Bike Morocco. All rights reserved.</span>
+          <span>Ride the Atlas. Feel the Freedom.</span>
+        </div>
+      </footer>
+    </main>
+  );
+}

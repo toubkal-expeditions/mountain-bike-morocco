@@ -1,0 +1,7 @@
+Journal update
+
+- Journal index article/category/destination cards now use the site's warm cream, deep green, framed editorial style with visible borders, rounded corners, and hover lift.
+- The Journal footer markup uses the same site-footer, page-width, footer-grid, and footer-bottom structure as other site pages. Its CSS is left to the site's canonical global footer rules.
+- Shared Journal article styling remains in globals.css and applies to the article pages.
+
+Apply the included src/ files in the project root (the folder containing package.json).

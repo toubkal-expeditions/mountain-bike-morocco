@@ -253,6 +253,26 @@ const emtbTours = [
     image: "/images/atlas_mountain_ebike_tour_3days-6.jpg",
     href: "/cycling-trips/trip/e-bike-tour-atlas-mountains-4-day",
   },
+  {
+    number: "21",
+    duration: "6 days",
+    destination: "High Atlas Mountains",
+    label: "SIX-DAY ATLAS E-BIKE TOUR",
+    title: "6-Day e-Bike Tour in the Atlas Mountains",
+    description: "Ride Atlas tracks and village routes over six days with electric assistance. The plan accounts for climbing, battery range and charging options.",
+    image: "/images/eBike-tour-atlas-mountains-morocco.jpg",
+    href: "/cycling-trips/trip/6-day-ebike-tour-atlas-mountains",
+  },
+  {
+    number: "22",
+    duration: "5 days",
+    destination: "Atlas Mountains near Marrakech",
+    label: "VILLAGES & VALLEY TRACKS",
+    title: "5-Day Atlas Villages by E-Bike",
+    description: "Explore Atlas villages, valley tracks and cultivated terraces on a five-day electric bike journey planned around your group.",
+    image: "/images/atlas-mountains-ebike-tour.jpg",
+    href: "/cycling-trips/trip/5-day-atlas-villages-by-ebike",
+  },
 ];
 
 const destinations = [

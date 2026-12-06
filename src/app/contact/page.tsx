@@ -103,7 +103,7 @@ const faqs = [
 export default function ContactPage() {
   return (
     <>
-      <main className="cycling-listing contact-page" id="top">
+      <main className="cycling-listing contact-page contact-page--current-style" id="top">
         <section className="cl-hero" aria-labelledby="contact-hero-title">
           <img
             className="cl-hero__image"

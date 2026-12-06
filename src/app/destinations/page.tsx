@@ -12,12 +12,12 @@ const destinations = [
   },
   {
     number: "02",
-    title: "Imlil Valley",
-    label: "VILLAGE LIFE · TERRACED VALLEYS",
+    title: "Imlil & Toubkal",
+    label: "HIGH ATLAS · VILLAGE & MOUNTAIN RIDES",
     image: "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
-    href: "/destinations/imlil",
+    href: "/destinations/imlil-toubkal",
     description:
-      "The Imlil area offers a close-up experience of the Atlas, with stone villages, cultivated terraces and steep mountain scenery. Depending on the route, riders can explore local tracks and foothill roads or use the valley as part of a longer mountain journey. Trail surface, gradients and access should be checked in advance and matched to the group's ability.",
+      "Explore the High Atlas around Imlil and the Toubkal foothills, where terraced valleys, mountain villages and rugged slopes shape the ride. Compare suitable MTB, E-MTB, gravel and road options, with route choice matched to the group, season and riding experience.",
   },
   {
     number: "03",
@@ -364,7 +364,7 @@ export default function DestinationsPage() {
           <div>
             <h3>Destinations</h3>
             <Link href="/destinations/atlas-mountains">Atlas Mountains</Link>
-            <Link href="/destinations/imlil">Imlil Valley</Link>
+            <Link href="/destinations/imlil-toubkal">Imlil &amp; Toubkal</Link>
             <Link href="/destinations/toubkal">Mount Toubkal</Link>
             <Link href="/destinations/marrakech">Marrakech</Link>
             <Link href="/destinations">All Destinations</Link>

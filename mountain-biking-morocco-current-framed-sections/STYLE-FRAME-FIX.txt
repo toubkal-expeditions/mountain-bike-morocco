@@ -1,0 +1,1 @@
+This is the current source bundle with clearly visible framed panels applied to all 110 tour pages. It includes src/app/globals.css, src app pages and project configuration. Extract at the project root and allow files to overwrite.
