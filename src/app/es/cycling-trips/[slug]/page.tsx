@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { getSpanishToursForCategory } from "@/data/spanishTourCatalog";
 import "../../spanish-category-styles.css";
 import "../../spanish-pages.css";
 
@@ -71,13 +72,27 @@ export default async function SpanishCyclingCategoryPage({ params }: { params: P
   const { slug } = await params; const category = categories[slug];
   if (!category) return <main><h1>Rutas no encontradas</h1></main>;
   const presentation = categoryPresentation[slug];
+  const catalogTours = getSpanishToursForCategory(slug);
+  const catalogBySlug = new Map(catalogTours.map((tour) => [tour.slug, tour]));
+  const curatedTours = category.tours
+    .filter((tour) => catalogBySlug.has(tour.slug))
+    .map((tour) => ({ ...catalogBySlug.get(tour.slug)!, ...tour }));
+  const curatedSlugs = new Set(curatedTours.map((tour) => tour.slug));
+  const tours = [
+    ...curatedTours,
+    ...catalogTours.filter((tour) => !curatedSlugs.has(tour.slug)).map((tour) => ({
+      ...tour,
+      name: tour.title,
+      days: tour.duration,
+    })),
+  ];
   const card = (part: string) => `${presentation.cardPrefix}__card${part ? `-${part}` : ""}`;
   return <main className={`cycling-listing spanish-localized-page ${presentation.pageClass}`}>
     <section className="cl-hero"><img className="cl-hero__image" src={category.image} alt={category.title} fetchPriority="high"/><div className="cl-hero__shade"/><div className="cl-wrap cl-hero__content"><p className="cl-eyebrow">{category.eyebrow}</p><h1>{category.title}</h1><p className="cl-hero__intro">{category.intro}</p><div className="cl-actions"><Link className="cl-button cl-button--gold" href="/es/contact">Consultar una ruta <span aria-hidden="true">↗</span></Link><Link className="cl-button cl-button--outline" href="#featured-tours">Explorar viajes <span aria-hidden="true">↓</span></Link></div><div className="cl-hero__meta"><span>VIAJES GUIADOS</span><span>OPCIONES PRIVADAS</span><span>ITINERARIOS A MEDIDA</span></div></div></section>
     <section className="cl-intro cl-wrap"><div className="cl-intro__heading"><p className="cl-eyebrow cl-eyebrow--dark">PLANIFICA TU EXPERIENCIA</p><h2>Elige un itinerario que se adapte a tu grupo.</h2></div><div className="cl-intro__copy">{category.body.map((text) => <p key={text}>{text}</p>)}<Link className="cl-text-link" href="/es/destinations">Explorar destinos <span aria-hidden="true">↗</span></Link></div></section>
     <section className="cl-tours" id="featured-tours"><div className="cl-wrap"><div className="cl-section-heading"><div><p className="cl-eyebrow cl-eyebrow--dark">RUTAS DESTACADAS</p><h2>Viajes que puedes explorar</h2></div><p>Consulta cada viaje y habla con el equipo para confirmar fechas, recorrido y servicios.</p></div><div className={card("grid")}>
-      {category.tours.map((tour) => <article className={card("")} key={tour.slug}>
-        <Link href={`/es/cycling-trips/trip/${tour.slug}`} className={card("image")}><img src={category.image} alt={tour.name} loading="lazy"/><span className={card("badge")}>{category.eyebrow}</span><span className={`${presentation.cardPrefix}__card-local`}>{presentation.region}</span></Link>
+      {tours.map((tour) => <article className={card("")} key={tour.slug}>
+        <Link href={`/es/cycling-trips/trip/${tour.slug}`} className={card("image")}><img src={tour.image || category.image} alt={tour.name} loading="lazy"/><span className={card("badge")}>{category.eyebrow}</span><span className={`${presentation.cardPrefix}__card-local`}>{presentation.region}</span></Link>
         <div className={card("content")}><h3><Link href={`/es/cycling-trips/trip/${tour.slug}`}>{tour.name}</Link></h3><p>{tour.description}</p><div className={card("included")}><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 10 3.2 3.2L15 6.8"/></svg><span>Viaje guiado en Marruecos</span></div><div className={card("bottom")}><div className={card("info")}><span className={`${presentation.cardPrefix}__card-info-label`}>DURACIÓN</span><strong>{presentation.region}</strong><span className={`${presentation.cardPrefix}__card-info-duration`}>{tour.days}</span></div><div className={card("actions")}><Link className={card("contact")} href={`/es/contact?tour=${encodeURIComponent(tour.name)}`} aria-label={`Consultar sobre ${tour.name}`}><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z"/><path d="M9 9.2c.5 2 1.8 3.3 3.8 4"/></svg></Link><Link className={`${presentation.cardPrefix}__card-view`} href={`/es/cycling-trips/trip/${tour.slug}`}><span>Ver viaje</span><span className={`${presentation.cardPrefix}__card-arrow`} aria-hidden="true">→</span></Link></div></div></div>
       </article>)}
     </div></div></section>

@@ -41,6 +41,15 @@ const tours = [
   },
   {
     category: "EXPERIENCIA E-MTB",
+    title: "Aventura e-MTB de tres valles",
+    description: "Tres días de rutas por valles del Atlas con etapas acordadas para el grupo.",
+    duration: "3 días",
+    level: "Intermedio",
+    image: "/images/e-mtb-tour-morocco.jpg",
+    href: "/es/cycling-trips/trip/three-valley-e-bike-tour-3-day",
+  },
+  {
+    category: "EXPERIENCIA E-MTB",
     title: "Aventura en e-MTB por el Atlas",
     description:
       "Explora caminos de montaña y valles panorámicos con asistencia eléctrica en las subidas. Planificamos la ruta según la autonomía, el terreno y el nivel del grupo.",
@@ -66,7 +75,7 @@ const tours = [
     duration: "6 días",
     level: "Intermedio",
     image: "/images/singletrack-mtb-atlas-mountains.jpg",
-    href: "/es/cycling-trips/trip/atlas-singletrack-mountain-bike-tour-6-day",
+    href: "/es/cycling-trips/mtb",
   },
   {
     category: "AVENTURA MTB",
@@ -75,7 +84,7 @@ const tours = [
     duration: "5 días",
     level: "Avanzado",
     image: "/images/enduro-morrocco-cycling-tour.jpg",
-    href: "/es/cycling-trips/trip/atlas-enduro-mtb-tour-5-day",
+    href: "/es/cycling-trips/mtb",
   },
   {
     category: "AVENTURA MTB",
@@ -84,7 +93,7 @@ const tours = [
     duration: "8 días",
     level: "Intermedio",
     image: "/images/anti-atlas-cycling-tour.jpg",
-    href: "/es/cycling-trips/trip/anti-atlas-mountain-bike-tour-8-day",
+    href: "/es/cycling-trips/mtb",
   },
   {
     category: "CICLISMO GRAVEL",
@@ -93,15 +102,165 @@ const tours = [
     duration: "5 días",
     level: "Intermedio",
     image: "/images/gravel-adventure-bike-morocco.jpg",
-    href: "/es/cycling-trips/trip/marrakech-to-essaouira-gravel-bike-tour-5-day",
+    href: "/es/cycling-trips/gravel",
+  },
+  {
+    category: "AVENTURA MTB",
+    title: "Ruta MTB de dos días por el Atlas",
+    description: "Una escapada guiada por caminos y senderos de montaña, con etapas acordadas para tu grupo.",
+    duration: "2 días",
+    level: "Intermedio",
+    image: "/images/atlas-mountains-cycling-tour-morocco.jpg",
+    href: "/es/cycling-trips/mtb",
+  },
+  {
+    category: "AVENTURA MTB",
+    title: "Expedición ciclista de tres días por el Atlas",
+    description: "Pedalea entre valles y pueblos del Atlas en un viaje guiado de tres jornadas.",
+    duration: "3 días",
+    level: "Intermedio",
+    image: "/images/group-cycling-atlas-mountains.jpg",
+    href: "/es/cycling-trips/mtb",
+  },
+  {
+    category: "AVENTURA MTB",
+    title: "Ruta de enduro de un día en Imlil",
+    description: "Descubre senderos de montaña alrededor de Imlil con un recorrido adecuado a tu experiencia.",
+    duration: "1 día",
+    level: "Avanzado",
+    image: "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
+    href: "/es/cycling-trips/mtb",
+  },
+  {
+    category: "AVENTURA MTB",
+    title: "Ruta MTB de ocho días por el Atlas",
+    description: "Una expedición de varios días por senderos y valles de montaña con apoyo local.",
+    duration: "8 días",
+    level: "Avanzado",
+    image: "/images/singletrack-mtb-atlas-mountains.jpg",
+    href: "/es/cycling-trips/mtb",
+  },
+  {
+    category: "AVENTURA MTB",
+    title: "Senderismo y mountain bike en Marruecos",
+    description: "Combina etapas sobre la bicicleta y caminatas para conocer el Atlas a otro ritmo.",
+    duration: "7 días",
+    level: "Flexible",
+    image: "/images/group-cycling-atlas-mountains.jpg",
+    href: "/es/cycling-trips/mtb",
+  },
+  {
+    category: "AVENTURA MTB",
+    title: "Descenso del Atlas en enduro",
+    description: "Tres días de terreno natural y descensos técnicos con guías locales.",
+    duration: "3 días",
+    level: "Avanzado",
+    image: "/images/enduro-morrocco-cycling-tour.jpg",
+    href: "/es/cycling-trips/mtb",
+  },
+  {
+    category: "EXPERIENCIA E-MTB",
+    title: "Excursión en e-bike desde Marrakech",
+    description: "Sal de la ciudad para descubrir caminos rurales y paisajes de las estribaciones del Atlas.",
+    duration: "1 día",
+    level: "Flexible",
+    image: "/images/day-ebike-tour-from-marrakech.jpg",
+    href: "/es/cycling-trips/e-mtb",
+  },
+  {
+    category: "EXPERIENCIA E-MTB",
+    title: "Expedición eléctrica por el Alto Atlas",
+    description: "Recorre pueblos y caminos de montaña con asistencia eléctrica y etapas planificadas para tu grupo.",
+    duration: "3–5 días",
+    level: "Flexible",
+    image: "/images/atlas-mountains-ebike-tour.jpg",
+    href: "/es/cycling-trips/e-mtb",
+  },
+  {
+    category: "EXPERIENCIA E-MTB",
+    title: "Seis días en e-bike por las montañas del Atlas",
+    description: "Explora valles y ascensos del Atlas durante seis días con asistencia eléctrica.",
+    duration: "6 días",
+    level: "Intermedio",
+    image: "/images/eBike-tour-atlas-mountains-morocco.jpg",
+    href: "/es/cycling-trips/e-mtb",
+  },
+  {
+    category: "EXPERIENCIA E-MTB",
+    title: "Pueblos del Atlas en e-bike",
+    description: "Una travesía de cinco días por pueblos y caminos de montaña en bicicleta eléctrica.",
+    duration: "5 días",
+    level: "Flexible",
+    image: "/images/atlas-mountains-ebike-tour.jpg",
+    href: "/es/cycling-trips/e-mtb",
+  },
+  {
+    category: "CICLISMO GRAVEL",
+    title: "Gravel del Anti-Atlas: Tafraoute a Legzira",
+    description: "Conecta carreteras remotas, pueblos de montaña y la costa atlántica en cinco etapas.",
+    duration: "5 días",
+    level: "Avanzado",
+    image: "/images/anti-atlas-cycling-tour.jpg",
+    href: "/es/cycling-trips/gravel",
+  },
+  {
+    category: "CICLISMO GRAVEL",
+    title: "De Marrakech a Taroudant en gravel",
+    description: "Cruza estribaciones y valles del sur por carreteras tranquilas y pistas rurales.",
+    duration: "6 días",
+    level: "Intermedio",
+    image: "/images/south-morocco-cycling-trips.jpg",
+    href: "/es/cycling-trips/gravel",
+  },
+  {
+    category: "CICLISMO GRAVEL",
+    title: "Del Atlas al desierto en gravel",
+    description: "Sigue una ruta de varios días desde las montañas hacia los paisajes abiertos del sur.",
+    duration: "8 días",
+    level: "Avanzado",
+    image: "/images/atlas-to-desert-biking-tour.jpg",
+    href: "/es/cycling-trips/gravel",
+  },
+  {
+    category: "CICLISMO GRAVEL",
+    title: "Travesía gravel de once días por Marruecos",
+    description: "Una ruta larga por regiones diversas, con etapas planificadas según el grupo.",
+    duration: "11 días",
+    level: "Avanzado",
+    image: "/images/gravel-cycling-morocco.jpg",
+    href: "/es/cycling-trips/gravel",
   },
 ];
 
 const styles = [
-  { number: "01", id: "mountain-bike-tours", title: "Rutas de mountain bike", text: "Senderos del Atlas, singletrack y descensos guiados.", href: "/es/cycling-trips/mtb", image: "/images/singletrack-mtb-atlas-mountains.jpg" },
-  { number: "02", id: "emtb-adventures", title: "Rutas en e-MTB", text: "Más terreno y subidas con asistencia eléctrica.", href: "/es/cycling-trips/e-mtb", image: "/images/eBike-tour-atlas-mountains-morocco.jpg" },
-  { number: "03", id: "gravel-adventures", title: "Ciclismo gravel", text: "Pistas rurales, carreteras de montaña y largas travesías.", href: "/es/cycling-trips/gravel", image: "/images/gravel-bike-atlas-mountains.JPG" },
-  { number: "04", id: "road-adventures", title: "Ciclismo de carretera", text: "Puertos de montaña y rutas panorámicas por Marruecos.", href: "/es/cycling-trips/road", image: "/images/road-cycling-tour-morocco.jpg" },
+  { number: "01", id: "style-mountain-bike", title: "Rutas de mountain bike", text: "Senderos del Atlas, singletrack y descensos guiados.", href: "/es/cycling-trips/mtb", image: "/images/singletrack-mtb-atlas-mountains.jpg" },
+  { number: "02", id: "style-emtb", title: "Rutas en e-MTB", text: "Más terreno y subidas con asistencia eléctrica.", href: "/es/cycling-trips/e-mtb", image: "/images/eBike-tour-atlas-mountains-morocco.jpg" },
+  { number: "03", id: "style-gravel", title: "Ciclismo gravel", text: "Pistas rurales, carreteras de montaña y largas travesías.", href: "/es/cycling-trips/gravel", image: "/images/gravel-bike-atlas-mountains.JPG" },
+  { number: "04", id: "style-road", title: "Ciclismo de carretera", text: "Puertos de montaña y rutas panorámicas por Marruecos.", href: "/es/cycling-trips/road", image: "/images/road-cycling-tour-morocco.jpg" },
+  { number: "05", id: "luxury-adventures", title: "Ciclismo con más comodidad", text: "Combina jornadas de ciclismo con alojamiento y traslados organizados.", href: "/es/cycling-trips/luxury", image: "/images/group-cycling-tour-morocco.jpg" },
+  { number: "06", id: "private-adventures", title: "Viajes privados en grupo", text: "Planifica fechas, ritmo y rutas según los intereses de tu grupo.", href: "/es/cycling-trips/private-groups", image: "/images/group-cycling-atlas-mountains.jpg" },
+];
+
+const reasons = [
+  ["01", "Conocimiento local", "Nuestros itinerarios se apoyan en el conocimiento de las rutas, pueblos, caminos y condiciones de cada región."],
+  ["02", "Rutas para tu nivel", "Hablamos de tu experiencia y tus objetivos para orientarte hacia un recorrido, ritmo y etapa adecuados."],
+  ["03", "Apoyo bien planificado", "Coordinamos los detalles prácticos y te ayudamos a prepararte para el terreno, el equipo y las jornadas."],
+  ["04", "Marruecos más de cerca", "Descubre paisajes, comida local, pueblos tradicionales y la vida cotidiana a lo largo de la ruta."],
+];
+
+const galleryImages = [
+  { src: "/images/singletrack-mtb-atlas-mountains.jpg", alt: "Ciclista en un sendero del Atlas" },
+  { src: "/images/atlas-mountains-cycling-tour-morocco.jpg", alt: "Ruta ciclista por las montañas del Atlas" },
+  { src: "/images/toubkal-imlil-enduro-mtb-expedition.jpg", alt: "Mountain bike cerca de Imlil y Toubkal" },
+  { src: "/images/e-mtb-tour-morocco.jpg", alt: "Excursión en e-MTB por Marruecos" },
+  { src: "/images/gravel-cycling-morocco.jpg", alt: "Ciclismo gravel en Marruecos" },
+  { src: "/images/group-cycling-atlas-mountains.jpg", alt: "Grupo ciclista en las montañas del Atlas" },
+];
+
+const guides = [
+  { tag: "GUÍA DE DESTINO", title: "Descubre las montañas del Atlas", text: "Explora sus valles, pueblos y posibilidades para pedalear.", image: "/images/Atlas-Mountains-Bike-trip-From-Marrakech.jpg", href: "/es/destinations/atlas-mountains" },
+  { tag: "PLANIFICA TU VIAJE", title: "Empieza tu ruta en Marrakech", text: "Conoce las opciones para comenzar tu viaje ciclista en la ciudad.", image: "/images/day-ebike-tour-from-marrakech.jpg", href: "/es/cycling-trips/from-marrakech" },
+  { tag: "CULTURA LOCAL", title: "Marruecos más allá de los senderos", text: "Descubre los pueblos, paisajes y experiencias locales del camino.", image: "/images/berber-villages-cycling-expeditions.jpg", href: "/es/journal" },
 ];
 
 const faqs = [
@@ -200,9 +359,10 @@ export default function SpanishHomePage() {
             </div>
           </div>
           <div className="cycling-home__intro-features">
-            <article className="cycling-home__intro-feature"><strong>Guías locales</strong><p>Conocimiento del terreno, los pueblos y las condiciones de cada ruta.</p></article>
-            <article className="cycling-home__intro-feature"><strong>Rutas a tu medida</strong><p>Etapas planificadas según tu experiencia, ritmo y fechas.</p></article>
-            <article className="cycling-home__intro-feature"><strong>Apoyo durante el viaje</strong><p>Coordinación y asistencia según el itinerario confirmado.</p></article>
+            <article className="cycling-home__intro-feature"><span className="cycling-home__intro-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M9 4h14v5a7 7 0 0 1-14 0V4Z"/><path d="M9 7H4v3a6 6 0 0 0 6 6M23 7h5v3a6 6 0 0 1-6 6M16 16v6M11 28h10M13 22h6v6h-6z"/></svg></span><div><h3>Guías locales</h3><p>Conocen el terreno, los pueblos y las condiciones de cada ruta.</p></div></article>
+            <article className="cycling-home__intro-feature"><span className="cycling-home__intro-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 27V5M6 6h19l-4 6 4 6H6"/><path d="M11 10h5M11 14h8"/></svg></span><div><h3>Rutas a tu medida</h3><p>Etapas pensadas para tu experiencia, ritmo y fechas.</p></div></article>
+            <article className="cycling-home__intro-feature"><span className="cycling-home__intro-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><circle cx="8" cy="23" r="5"/><circle cx="24" cy="23" r="5"/><path d="m8 23 6-11 5 11H8l5-8h8l3 8M12 8h4M18 8h3"/></svg></span><div><h3>Bicicleta y preparación</h3><p>Conversa sobre tu equipo y los preparativos antes de viajar.</p></div></article>
+            <article className="cycling-home__intro-feature"><span className="cycling-home__intro-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 3 27 7v8c0 7-4.7 11.7-11 14-6.3-2.3-11-7-11-14V7l11-4Z"/><path d="m11 16 3.5 3.5L21 13"/></svg></span><div><h3>Apoyo y seguridad</h3><p>Planificación clara y apoyo acordado para cada itinerario.</p></div></article>
           </div>
         </div>
       </section>
@@ -231,9 +391,33 @@ export default function SpanishHomePage() {
       <section className="cycling-home__section" id="popular-tours">
         <div className="page-width">
           <div className="cycling-home__section-heading"><div><p className="cycling-home__eyebrow cycling-home__eyebrow--dark">VIAJES DESTACADOS</p><h2>Rutas populares en Marruecos</h2></div><p>Explora una selección de viajes MTB, e-MTB y gravel. Confirma con nuestro equipo el itinerario y los detalles para tus fechas.</p></div>
-          <div className="cycling-home__tour-grid">{tours.map((tour) => <TourCard key={tour.title} tour={tour} />)}</div>
+          <div className="cycling-home__tour-grid">{tours.slice(0, 6).map((tour) => <TourCard key={tour.title} tour={tour} />)}</div>
           <div className="cycling-home__center-action"><Link className="cycling-home__button cycling-home__button--dark" href="/es/cycling-trips">Ver todas las rutas</Link></div>
         </div>
+      </section>
+
+      <section className="cycling-home__section" id="mountain-bike-tours">
+        <div className="page-width"><div className="cycling-home__section-heading"><div><p className="cycling-home__eyebrow cycling-home__eyebrow--dark">AVENTURAS MTB Y ENDURO</p><h2>Descubre las rutas MTB de Marruecos</h2></div><p>Explora el Alto Atlas y el Anti-Atlas por senderos de montaña, singletrack y caminos remotos con guías locales.</p></div><div className="cycling-home__tour-grid">{tours.filter((tour) => tour.category === "AVENTURA MTB").map((tour) => <TourCard key={tour.title} tour={tour}/>)}</div><div className="cycling-home__center-action"><Link className="cycling-home__button cycling-home__button--dark" href="/es/cycling-trips/mtb">Ver todas las rutas MTB</Link></div></div>
+      </section>
+
+      <section className="cycling-home__section cycling-home__section--sand" id="emtb-adventures">
+        <div className="page-width"><div className="cycling-home__section-heading"><div><p className="cycling-home__eyebrow cycling-home__eyebrow--dark">BICICLETA DE MONTAÑA ELÉCTRICA</p><h2>Explora más con aventuras e-MTB</h2></div><p>Recorre las montañas de Marruecos con asistencia eléctrica, ascensos panorámicos y etapas adaptadas al grupo.</p></div><div className="cycling-home__tour-grid">{tours.filter((tour) => tour.category === "EXPERIENCIA E-MTB").map((tour) => <TourCard key={tour.title} tour={tour}/>)}</div><div className="cycling-home__center-action"><Link className="cycling-home__button cycling-home__button--dark" href="/es/cycling-trips/e-mtb">Ver todas las rutas e-MTB</Link></div></div>
+      </section>
+
+      <section className="cycling-home__section" id="gravel-adventures">
+        <div className="page-width"><div className="cycling-home__section-heading"><div><p className="cycling-home__eyebrow cycling-home__eyebrow--dark">CICLISMO GRAVEL EN MARRUECOS</p><h2>Descubre las aventuras gravel</h2></div><p>Pedalea por carreteras tranquilas y pistas remotas entre las montañas del Atlas y los paisajes del sur.</p></div><div className="cycling-home__tour-grid">{tours.filter((tour) => tour.category === "CICLISMO GRAVEL").map((tour) => <TourCard key={tour.title} tour={tour}/>)}</div><div className="cycling-home__center-action"><Link className="cycling-home__button cycling-home__button--dark" href="/es/cycling-trips/gravel">Ver todas las rutas gravel</Link></div></div>
+      </section>
+
+      <section className="cycling-home__about">
+        <div className="page-width"><div className="cycling-home__about-heading"><div><p className="cycling-home__eyebrow">SOBRE MOUNTAIN BIKE MOROCCO</p><h2>Conocimiento local. Planificación cuidada. Rutas con más sentido.</h2></div><p>Un viaje ciclista memorable requiere algo más que una ruta bonita: también necesita una preparación realista y conocimiento de los lugares y las personas del camino.</p></div><div className="cycling-home__reason-grid">{reasons.map(([number,title,text])=><article className="cycling-home__reason-card" key={number}><span>{number}</span><h3>{title}</h3><p>{text}</p></article>)}</div><div className="cycling-home__about-bottom"><p>Cuéntanos tu experiencia, el terreno que prefieres y tus planes para encontrar opciones adecuadas.</p><Link className="cycling-home__button cycling-home__button--gold" href="/es/about">Conoce al equipo</Link></div></div>
+      </section>
+
+      <section className="cycling-home__section">
+        <div className="page-width"><div className="cycling-home__section-heading"><div><p className="cycling-home__eyebrow cycling-home__eyebrow--dark">MARRUECOS SOBRE DOS RUEDAS</p><h2>Escenas de nuestras rutas</h2></div><p>Senderos de montaña, carreteras remotas y los paisajes que hacen diferente cada viaje ciclista.</p></div><div className="cycling-home__gallery">{galleryImages.map((photo,index)=><Link href="/es/journal" className={`cycling-home__gallery-item cycling-home__gallery-item--${index+1}`} key={photo.src} aria-label={`Ver historias ciclistas: ${photo.alt}`}><img src={photo.src} alt={photo.alt} loading="lazy"/></Link>)}</div><div className="cycling-home__center-action"><Link className="cycling-home__button cycling-home__button--dark" href="/es/journal">Explorar la revista</Link></div></div>
+      </section>
+
+      <section className="cycling-home__section cycling-home__section--sand">
+        <div className="page-width"><div className="cycling-home__section-heading"><div><p className="cycling-home__eyebrow cycling-home__eyebrow--dark">PLANIFICA TU VIAJE</p><h2>Conoce Marruecos antes de pedalear</h2></div><p>Descubre las regiones y experiencias que te ayudarán a preparar tu viaje con confianza.</p></div><div className="cycling-home__guide-grid">{guides.map((guide)=><article className="cycling-home__guide-card" key={guide.title}><Link href={guide.href} className="cycling-home__guide-image"><img src={guide.image} alt={guide.title} loading="lazy"/></Link><div><span>{guide.tag}</span><h3><Link href={guide.href}>{guide.title}</Link></h3><p>{guide.text}</p><Link className="cycling-home__text-link" href={guide.href}>Leer más <span aria-hidden="true">↗</span></Link></div></article>)}</div></div>
       </section>
 
       <section className="cycling-home__faq">

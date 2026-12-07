@@ -209,6 +209,8 @@ export default function Header() {
   const [mobileGuidesOpen, setMobileGuidesOpen] = useState(false);
   const [mobileDestinationsOpen, setMobileDestinationsOpen] = useState(false);
   const [languageOpen, setLanguageOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [showBackToTop, setShowBackToTop] = useState(false);
   const englishPath = pathname?.replace(/^\/es(?=\/|$)/, "") || "/";
   const spanishPath = pathname?.startsWith("/es") ? pathname : pathname === "/" ? "/es" : `/es${pathname}`;
 
@@ -227,12 +229,21 @@ export default function Header() {
 
   useEffect(() => {
     document.documentElement.lang = isSpanish ? "es" : "en";
+    const updateScrollState = () => {
+      setIsScrolled(window.scrollY > 12);
+      setShowBackToTop(window.scrollY > 450);
+    };
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") closeMenus();
     };
 
+    updateScrollState();
+    window.addEventListener("scroll", updateScrollState, { passive: true });
     window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
+    return () => {
+      window.removeEventListener("scroll", updateScrollState);
+      window.removeEventListener("keydown", handleKeyDown);
+    };
   }, [isSpanish]);
 
   const renderMobileLinks = (links: NavLink[]) =>
@@ -252,7 +263,8 @@ export default function Header() {
     ));
 
   return (
-    <header className="site-header premium-header">
+    <>
+    <header className={`site-header premium-header ${isScrolled ? "is-scrolled" : ""}`}>
       <div className="premium-header-inner header-inner">
         <Link
           href={routeForLocale("/")}
@@ -449,5 +461,19 @@ export default function Header() {
         </Link>
       </nav>
     </header>
+    {showBackToTop && (
+      <button
+        type="button"
+        className="back-to-top"
+        aria-label={isSpanish ? "Volver arriba" : "Back to top"}
+        title={isSpanish ? "Volver arriba" : "Back to top"}
+        onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      >
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" />
+        </svg>
+      </button>
+    )}
+    </>
   );
 }

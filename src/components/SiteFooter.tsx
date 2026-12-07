@@ -101,12 +101,10 @@ export default function SiteFooter() {
         <FooterLinks title={isSpanish ? "Rutas" : "Tours"} links={localizedLinks(tourLinks)} />
         <FooterLinks title={isSpanish ? "Tipos de bicicleta" : "Bike types"} links={localizedLinks(bikeTypeLinks)} />
 
+        <FooterLinks title={isSpanish ? "Descubre" : "Discover"} links={localizedLinks(discoverLinks)} />
+
         <div className="morocco-footer__column morocco-footer__contact">
-          <h2>{isSpanish ? "Descubre" : "Discover"}</h2>
-          {localizedLinks(discoverLinks).map((link) => (
-            <Link href={link.href} key={link.href}>{link.label}</Link>
-          ))}
-          <h2>{isSpanish ? "Contacto" : "Contact"}</h2>
+          <h2>{isSpanish ? "Información de contacto" : "Contact information"}</h2>
           <a href="mailto:info@mountain-bike-morocco.com"><span aria-hidden="true">✉</span> info@mountain-bike-morocco.com</a>
           <a href="tel:+212707222426"><span aria-hidden="true">⌕</span> +212 707 22 24 26</a>
           <a href="https://wa.me/212707222426" target="_blank" rel="noreferrer">{isSpanish ? "Escríbenos por WhatsApp" : "WhatsApp us"} <span aria-hidden="true">↗</span></a>

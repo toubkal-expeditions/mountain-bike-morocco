@@ -1,1 +1,3 @@
-Extract this ZIP into the project root. It makes the entire language selector compact (112x44 desktop, 76x36 small mobile) and includes the existing instant-route fixes for Spanish cycling and destination pages.
+Navbar and back-to-top update
+
+Extract into the project root. The navbar is sticky and gains a subtle shadow after scrolling. An accessible up-arrow button appears after 450px of scroll and smoothly returns the visitor to the top. The compact language selector and Spanish route instant-navigation fixes are included.

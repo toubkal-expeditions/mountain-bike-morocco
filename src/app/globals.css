@@ -1243,7 +1243,9 @@ body .ge-footer {
   position: relative;
   z-index: 1;
   overflow: hidden;
-  background: #0b3029;
+  background:
+    radial-gradient(ellipse at 9% 12%, rgba(37, 93, 76, .2), transparent 38%),
+    linear-gradient(135deg, #0d352e 0%, #0a2c26 58%, #0b3029 100%);
   color: #f3f0e7;
   font-family: "DM Sans", Arial, sans-serif;
 }
@@ -1264,17 +1266,22 @@ body .ge-footer {
 
 .morocco-footer__main {
   display: grid;
-  grid-template-columns: minmax(300px, 1.35fr) repeat(2, minmax(180px, 1fr)) minmax(250px, 1.05fr);
-  gap: clamp(30px, 4vw, 78px);
-  width: min(1880px, calc(100% - 64px));
+  grid-template-columns: minmax(250px, 1.25fr) repeat(3, minmax(145px, .8fr)) minmax(210px, 1.05fr);
+  gap: clamp(22px, 2.7vw, 44px);
+  width: min(1600px, calc(100% - 80px));
   margin-inline: auto;
-  padding: 0 0 42px;
+  padding: 8px 0 48px;
 }
 
 .morocco-footer__brand,
 .morocco-footer__column {
   min-width: 0;
   padding-top: 30px;
+}
+
+.morocco-footer__column {
+  padding-left: clamp(16px, 1.8vw, 28px);
+  border-left: 1px solid rgba(242, 238, 224, .11);
 }
 
 .morocco-footer__wordmark {
@@ -1294,20 +1301,21 @@ body .ge-footer {
 }
 
 .morocco-footer__brand h2 {
-  margin: 4px 0 14px;
+  margin: 4px 0 13px;
   color: #fffdf7;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(25px, 2vw, 34px);
+  font-size: clamp(27px, 2vw, 35px);
   font-weight: 400;
-  line-height: 1.2;
+  line-height: 1.12;
+  letter-spacing: -.025em;
 }
 
 .morocco-footer__brand p {
   max-width: 500px;
-  margin: 0 0 22px;
+  margin: 0 0 25px;
   color: rgba(243, 240, 231, .72);
-  font-size: 16px;
-  line-height: 1.75;
+  font-size: 15px;
+  line-height: 1.85;
 }
 
 .morocco-footer__cta {
@@ -1316,43 +1324,66 @@ body .ge-footer {
   align-items: center;
   gap: 18px;
   padding: 0 24px;
-  border-radius: 7px;
+  border: 1px solid rgba(255, 232, 176, .38);
+  border-radius: 6px;
   background: #e2ad25;
   color: #102f28;
   font-size: 15px;
   font-weight: 700;
   text-decoration: none;
-  transition: background .18s ease, transform .18s ease;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .14);
+  transition: background .2s ease, transform .2s ease, box-shadow .2s ease;
 }
 
 .morocco-footer__cta:hover {
   transform: translateY(-2px);
   background: #f0bd35;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, .2);
 }
 
 .morocco-footer__column h2 {
-  margin: 0 0 22px;
+  margin: 0 0 24px;
   color: #e2b12c;
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: .03em;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .15em;
+  line-height: 1.5;
+  text-transform: uppercase;
 }
 
 .morocco-footer__column a {
+  position: relative;
   display: block;
   width: fit-content;
   max-width: 100%;
-  margin: 0 0 13px;
-  color: rgba(243, 240, 231, .78);
-  font-size: 16px;
-  line-height: 1.55;
+  margin: 0 0 14px;
+  color: rgba(243, 240, 231, .76);
+  font-size: 14px;
+  line-height: 1.65;
   text-decoration: none;
   overflow-wrap: anywhere;
-  transition: color .18s ease;
+  transition: color .2s ease;
+}
+
+.morocco-footer__column a::after {
+  position: absolute;
+  right: 0;
+  bottom: -2px;
+  left: 0;
+  height: 1px;
+  background: #e2b12c;
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .2s ease;
 }
 
 .morocco-footer__column a:hover {
-  color: #f3be35;
+  color: #fffdf7;
+}
+
+.morocco-footer__column a:hover::after {
+  transform: scaleX(1);
 }
 
 .morocco-footer__contact h2:not(:first-child) {
@@ -1368,21 +1399,22 @@ body .ge-footer {
 
 .morocco-footer__bottom {
   display: flex;
-  min-height: 68px;
+  min-height: 76px;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
-  width: min(1880px, calc(100% - 64px));
+  gap: 24px;
+  width: min(1600px, calc(100% - 80px));
   margin-inline: auto;
-  border-top: 1px solid rgba(243, 240, 231, .18);
-  color: rgba(243, 240, 231, .59);
-  font-size: 13px;
+  border-top: 1px solid rgba(243, 240, 231, .14);
+  color: rgba(243, 240, 231, .58);
+  font-size: 12px;
+  letter-spacing: .015em;
 }
 
 .morocco-footer__bottom-links {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 24px;
 }
 
 .morocco-footer__bottom-links a,
@@ -1395,15 +1427,26 @@ body .ge-footer {
   color: #f3be35;
 }
 
+.morocco-footer a:focus-visible {
+  outline: 2px solid #f0bd35;
+  outline-offset: 4px;
+}
+
 @media (max-width: 1050px) {
   .morocco-footer__main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px 44px;
     padding-bottom: 34px;
+    width: min(920px, calc(100% - 64px));
   }
 
   .morocco-footer__brand {
     grid-column: 1 / -1;
+  }
+
+  .morocco-footer__column {
+    padding-left: 0;
+    border-left: 0;
   }
 }
 
@@ -1449,6 +1492,10 @@ body .ge-footer {
   .morocco-footer__column h2 {
     margin-bottom: 15px;
     font-size: 13px;
+  }
+
+  .morocco-footer__column a {
+    margin-bottom: 12px;
   }
 
   .morocco-footer__contact h2:not(:first-child) {
@@ -2213,12 +2260,20 @@ body .ge-footer {
    ========================================================= */
 
 .site-header.premium-header {
-  position: relative;
+  position: sticky;
+  top: 0;
   z-index: 1000;
   width: 100%;
   background: #fffefa;
   color: #20231d;
   border-bottom: 1px solid rgba(32, 35, 29, 0.12);
+  box-shadow: 0 0 0 rgba(18, 31, 24, 0);
+  transition: box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.site-header.premium-header.is-scrolled {
+  border-color: rgba(32, 35, 29, 0.08);
+  box-shadow: 0 8px 24px rgba(18, 31, 24, 0.09);
 }
 
 .premium-header-inner {
@@ -2368,23 +2423,23 @@ body .ge-footer {
 
 .language-switcher__trigger {
   display: inline-flex;
-  width: 112px;
-  min-height: 44px;
+  width: 96px;
+  min-height: 40px;
   align-items: center;
   justify-content: center;
-  gap: 7px;
-  padding: 0 10px;
+  gap: 5px;
+  padding: 0 8px;
   border: 1px solid #d8d8d4;
   border-radius: 999px;
   background: #fff;
   color: #41443f;
-  font: 600 14px/1 "DM Sans", Arial, sans-serif;
+  font: 600 12px/1 "DM Sans", Arial, sans-serif;
   cursor: pointer;
 }
 
 .language-switcher__trigger > svg:first-child {
-  width: 18px;
-  height: 18px;
+  width: 15px;
+  height: 15px;
   stroke: currentColor;
   stroke-width: 1.8;
   stroke-linecap: round;
@@ -2392,8 +2447,8 @@ body .ge-footer {
 }
 
 .language-switcher__chevron {
-  width: 10px;
-  height: 10px;
+  width: 9px;
+  height: 9px;
   stroke: currentColor;
   stroke-width: 1.7;
   stroke-linecap: round;
@@ -2568,6 +2623,44 @@ body .ge-footer {
   cursor: default;
 }
 
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 88px;
+  z-index: 1001;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid rgba(221, 177, 66, .68);
+  border-radius: 50%;
+  background: #123e33;
+  color: #fffefa;
+  box-shadow: 0 7px 22px rgba(15, 38, 31, .2);
+  cursor: pointer;
+  transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+}
+
+.back-to-top:hover {
+  transform: translateY(-3px);
+  background: #185442;
+  box-shadow: 0 11px 26px rgba(15, 38, 31, .27);
+}
+
+.back-to-top:focus-visible {
+  outline: 3px solid #e4b332;
+  outline-offset: 4px;
+}
+
+.back-to-top svg {
+  width: 21px;
+  height: 21px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 /* MOBILE MENU BUTTON — HIDDEN ON DESKTOP */
 
 .premium-mobile-toggle {
@@ -2647,11 +2740,16 @@ body .ge-footer {
   }
 
   .language-switcher__trigger {
-    width: 82px;
-    min-height: 38px;
-    gap: 5px;
-    padding-inline: 7px;
-    font-size: 12px;
+    width: 72px;
+    min-height: 34px;
+    gap: 4px;
+    padding-inline: 6px;
+    font-size: 11px;
+  }
+
+  .language-switcher__trigger > svg:first-child {
+    width: 13px;
+    height: 13px;
   }
 
   .premium-mobile-toggle {
@@ -2840,10 +2938,16 @@ body .ge-footer {
   }
 
   .language-switcher__trigger {
-    width: 76px;
-    min-height: 36px;
-    gap: 4px;
-    padding-inline: 6px;
+    width: 66px;
+    min-height: 32px;
+    gap: 3px;
+    padding-inline: 5px;
+    font-size: 10px;
+  }
+
+  .language-switcher__trigger > svg:first-child {
+    width: 12px;
+    height: 12px;
   }
 }
 
@@ -6483,6 +6587,18 @@ html body main.atlas-tour a.at-floating-enquiry { display: none !important; }
 }
 
 @media (max-width: 600px) {
+  .back-to-top {
+    right: 14px;
+    bottom: 76px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .back-to-top svg {
+    width: 19px;
+    height: 19px;
+  }
+
   .whatsapp-float {
     right: 14px;
     bottom: max(14px, env(safe-area-inset-bottom));
