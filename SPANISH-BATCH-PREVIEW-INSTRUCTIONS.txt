@@ -1,0 +1,18 @@
+SPANISH TRANSLATION PREVIEW - STYLE-CORRECTED BATCH
+
+Replace the earlier Spanish preview files with this batch. It is a partial preview, not the completed translation of all 222 pages.
+
+INSTALL ON MAC
+1. Download this ZIP into Downloads.
+2. In Terminal, run:
+   cd /Users/usr/mountainbike-morocco/mountain-biking-morocco
+   unzip -o ~/Downloads/mountain-biking-morocco-spanish-style-corrected-preview.zip -d .
+3. If the development server is already running, stop it with Control+C, then run:
+   npm run dev
+4. Open:
+   http://localhost:3000/es
+
+This batch includes Spanish home, contact, about, cycling categories, destination pages, events, Journal pages and one detailed tour page:
+/es/cycling-trips/trip/three-valley-e-bike-tour-3-day
+
+The Spanish tour-detail translations are still in progress. This ZIP is for checking the corrected shared styling and first translated tour route.

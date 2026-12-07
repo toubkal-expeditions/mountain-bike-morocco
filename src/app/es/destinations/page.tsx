@@ -1,0 +1,27 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import SpanishIndexParitySections from "@/components/SpanishIndexParitySections";
+import "../spanish-index-styles.css";
+import "../spanish-pages.css";
+
+export const metadata: Metadata = {
+  title: "Destinos ciclistas de Marruecos | Mountain Bike Morocco",
+  description: "Explora el Alto Atlas, Imlil, Marrakech, Agafay, el Sahara, el Anti-Atlas y la costa atlántica en bicicleta con guías locales.",
+  alternates: { canonical: "/es/destinations", languages: { en: "/destinations", es: "/es/destinations" } },
+};
+
+const destinations = [
+  ["atlas-mountains", "Montañas del Atlas", "Puertos, valles, senderos y pueblos amazigh del Alto Atlas.", "/images/atlas-mountains-cycling-tour-morocco.jpg"],
+  ["imlil-toubkal", "Imlil y Toubkal", "Rutas de altura entre aldeas y valles de montaña.", "/images/toubkal-imlil-enduro-mtb-expedition.jpg"],
+  ["marrakech", "Marrakech y el campo", "Una base para combinar la ciudad con rutas rurales y de montaña.", "/images/cycling-tour-from-marrakech.jpg"],
+  ["agafay-desert", "Desierto de Agafay", "Pistas rocosas y horizontes abiertos cerca de Marrakech.", "/images/Desert-Agafay-Morocco.jpg"],
+  ["sahara-desert", "Sahara y sur de Marruecos", "Oasis, paisajes áridos y travesías ciclistas de varios días.", "/images/sahara-morocco-cycling-holiday.jpg"],
+  ["anti-atlas", "Anti-Atlas", "Montañas áridas, palmerales y carreteras secundarias tranquilas.", "/images/south-morocco-cycling-tour.jpg"],
+  ["atlantic-coast", "Costa atlántica", "Carreteras y caminos costeros junto al océano.", "/images/essaouira-cycling-holiday.jpg"],
+  ["toubkal", "Región del Toubkal", "Ascensos de montaña, pueblos y paisajes del Alto Atlas.", "/images/mountain-biking-atlas-mountains-morocco.jpg"],
+  ["imlil", "Imlil", "Una puerta de entrada a las rutas y comunidades de montaña.", "/images/mountain-biking-atlas-mountains-morocco.jpg"],
+];
+
+export default function SpanishDestinationsPage() {
+  return <main className="cycling-listing destinations-page"><section className="cl-hero"><img className="cl-hero__image" src="/images/mountain-bike-morocco-hero.jpg" alt="Ciclistas en el paisaje montañoso de Marruecos" fetchPriority="high"/><div className="cl-hero__shade"/><div className="cl-wrap cl-hero__content"><p className="cl-eyebrow">DESCUBRE MARRUECOS · MONTAÑA · DESIERTO · COSTA</p><h1>Explora Marruecos en bicicleta</h1><p className="cl-hero__intro">Desde los valles del Atlas hasta los paisajes rocosos de Agafay, el sur y la costa atlántica, cada región ofrece una forma distinta de recorrer el país sobre dos ruedas.</p><div className="cl-actions"><Link className="cl-button cl-button--gold" href="#destination-list">Explorar destinos</Link><Link className="cl-button cl-button--outline" href="/es/cycling-trips">Ver viajes ciclistas</Link></div></div></section><section className="cl-intro cl-wrap"><div className="cl-intro__heading"><p className="cl-eyebrow cl-eyebrow--dark">UN PAÍS · MUCHOS PAISAJES</p><h2>Elige el escenario de tu próxima aventura.</h2></div><div className="cl-intro__copy"><p>Las regiones de Marruecos tienen paisajes y condiciones distintas. El Alto Atlas ofrece pasos y caminos de montaña; Marrakech permite acceder al campo cercano; el sur combina valles secos y rutas junto al desierto, mientras que la costa atlántica ofrece carreteras junto al océano.</p><p>La región es solo una parte de la decisión. El tipo de bicicleta, la experiencia, las fechas y la distancia diaria que prefieres también influyen. Consulta las condiciones y los traslados antes de confirmar el itinerario.</p></div></section><section className="cl-tours" id="destination-list"><div className="cl-wrap"><div className="cl-section-heading"><div><p className="cl-eyebrow cl-eyebrow--dark">ELIGE TU PAISAJE</p><h2>Destinos para recorrer Marruecos</h2></div><p>Explora cada región y descubre qué tipo de viaje puede adaptarse a tu grupo.</p></div><div className="cycling-home__tour-grid spanish-destination-grid">{destinations.map(([slug,title,description,image],index)=><article className="cycling-home__tour-card" key={slug}><Link href={`/es/destinations/${slug}`} className="cycling-home__tour-image"><img src={image} alt={title} loading="lazy"/><span className="cycling-home__tour-badge">DESTINO {String(index+1).padStart(2,"0")}</span><span className="cycling-home__tour-local">Marruecos</span></Link><div className="cycling-home__tour-content"><h3><Link href={`/es/destinations/${slug}`}>{title}</Link></h3><p>{description}</p><div className="cycling-home__tour-bottom"><div className="cycling-home__tour-info"><span className="cycling-home__tour-info-label">REGIÓN</span><strong>Marruecos</strong></div><div className="cycling-home__tour-actions"><Link className="cycling-home__tour-view" href={`/es/destinations/${slug}`}><span>Explorar</span><span className="cycling-home__tour-arrow" aria-hidden="true">↗</span></Link></div></div></div></article>)}</div></div></section><section className="cl-dark-band"><div className="cl-wrap cl-dark-band__inner"><div><p className="cl-eyebrow">TU RUTA · TU RITMO</p><h2>Conecta paisajes y disfruta el recorrido.</h2></div><div><p>Una travesía por varias regiones puede combinar montaña, campo, desierto y costa. Planifica con tiempo para pedalear, descansar y trasladarte entre destinos.</p><Link className="cl-button cl-button--gold" href="/es/contact">Planificar un viaje privado</Link></div></div></section><SpanishIndexParitySections kind="destinations"/></main>;
+}

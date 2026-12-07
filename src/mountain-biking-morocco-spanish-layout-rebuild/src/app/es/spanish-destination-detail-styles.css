@@ -1,0 +1,5183 @@
+/* Source page: src/app/destinations/imlil/page.tsx */
+.imlil-page {
+          --imlil-ink: #202a23;
+          --imlil-muted: #525d54;
+          --imlil-paper: #fbfaf6;
+          --imlil-sand: #f2eee5;
+          --imlil-green: #19392d;
+          --imlil-gold: #e6bd79;
+          --imlil-line: #e8e3d9;
+          --imlil-display: var(--serif, Georgia, serif);
+          background: var(--imlil-paper);
+          color: var(--imlil-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .imlil-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .imlil-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .imlil-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .imlil-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .imlil-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--imlil-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .imlil-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .imlil-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .imlil-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--imlil-gold);
+        }
+
+        .imlil-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .imlil-page .cl-button--gold {
+          background: var(--imlil-gold);
+          border-color: var(--imlil-gold);
+          color: var(--imlil-ink);
+        }
+
+        .imlil-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--imlil-ink);
+        }
+
+        .imlil-page .cl-button--dark {
+          background: var(--imlil-green);
+          color: #fff;
+        }
+
+        .imlil-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--imlil-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .imlil-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .imlil-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .imlil-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--imlil-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .imlil-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--imlil-line);
+        }
+
+        .imlil-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--imlil-sand);
+        }
+
+        .imlil-page .cl-dark-band {
+          background: var(--imlil-green);
+        }
+
+        .imlil-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .imlil-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .imlil-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .imlil-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .imlil-page .imlil-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .imlil-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .imlil-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .imlil-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .imlil-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .imlil-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .imlil-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .imlil-page #imlil-tours {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .imlil-page .imlil-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .imlil-page .imlil-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .imlil-page .imlil-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .imlil-page .imlil-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .imlil-page .imlil-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .imlil-page .imlil-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .imlil-page .imlil-page__card:hover .imlil-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .imlil-page .imlil-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .imlil-page .imlil-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .imlil-page .imlil-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .imlil-page .imlil-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .imlil-page .imlil-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .imlil-page .imlil-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .imlil-page .imlil-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .imlil-page .imlil-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .imlil-page .imlil-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .imlil-page .imlil-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .imlil-page .imlil-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .imlil-page .imlil-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .imlil-page .imlil-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .imlil-page .imlil-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .imlil-page .imlil-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .imlil-page .imlil-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .imlil-page .imlil-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .imlil-page .imlil-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--imlil-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .imlil-page .imlil-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .imlil-page .imlil-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .imlil-page .imlil-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .imlil-page .imlil-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .imlil-page .imlil-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .imlil-page .imlil-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .imlil-page .imlil-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .imlil-page .imlil-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--imlil-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .imlil-page .imlil-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .imlil-page .imlil-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--imlil-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .imlil-page .imlil-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .imlil-page :is(.imlil-page__region-link, .imlil-page__region-content h3 a):hover {
+          color: var(--imlil-green);
+          text-decoration: underline;
+        }
+
+        .imlil-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .imlil-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .imlil-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .imlil-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .imlil-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .imlil-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .imlil-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .imlil-page :is(.imlil-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .imlil-page :is(.imlil-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .imlil-page .imlil-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .imlil-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .imlil-page .cl-button,
+          .imlil-page .imlil-page__card:hover,
+          .imlil-page .imlil-page__card:hover .imlil-page__card-image img,
+          .imlil-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/destinations/toubkal/page.tsx */
+.toubkal-page {
+          --toubkal-ink: #202a23;
+          --toubkal-muted: #525d54;
+          --toubkal-paper: #fbfaf6;
+          --toubkal-sand: #f2eee5;
+          --toubkal-green: #19392d;
+          --toubkal-gold: #e6bd79;
+          --toubkal-line: #e8e3d9;
+          --toubkal-display: var(--serif, Georgia, serif);
+          background: var(--toubkal-paper);
+          color: var(--toubkal-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .toubkal-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .toubkal-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .toubkal-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .toubkal-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .toubkal-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--toubkal-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .toubkal-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .toubkal-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .toubkal-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--toubkal-gold);
+        }
+
+        .toubkal-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .toubkal-page .cl-button--gold {
+          background: var(--toubkal-gold);
+          border-color: var(--toubkal-gold);
+          color: var(--toubkal-ink);
+        }
+
+        .toubkal-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--toubkal-ink);
+        }
+
+        .toubkal-page .cl-button--dark {
+          background: var(--toubkal-green);
+          color: #fff;
+        }
+
+        .toubkal-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--toubkal-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .toubkal-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .toubkal-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .toubkal-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--toubkal-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .toubkal-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--toubkal-line);
+        }
+
+        .toubkal-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--toubkal-sand);
+        }
+
+        .toubkal-page .cl-dark-band {
+          background: var(--toubkal-green);
+        }
+
+        .toubkal-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .toubkal-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .toubkal-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .toubkal-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .toubkal-page .toubkal-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .toubkal-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .toubkal-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .toubkal-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .toubkal-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .toubkal-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .toubkal-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .toubkal-page #toubkal-tours {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .toubkal-page .toubkal-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .toubkal-page .toubkal-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .toubkal-page .toubkal-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .toubkal-page .toubkal-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .toubkal-page .toubkal-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .toubkal-page .toubkal-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .toubkal-page .toubkal-page__card:hover .toubkal-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .toubkal-page .toubkal-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .toubkal-page .toubkal-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .toubkal-page .toubkal-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .toubkal-page .toubkal-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .toubkal-page .toubkal-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .toubkal-page .toubkal-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .toubkal-page .toubkal-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .toubkal-page .toubkal-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .toubkal-page .toubkal-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .toubkal-page .toubkal-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .toubkal-page .toubkal-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .toubkal-page .toubkal-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .toubkal-page .toubkal-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .toubkal-page .toubkal-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .toubkal-page .toubkal-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .toubkal-page .toubkal-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .toubkal-page .toubkal-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .toubkal-page .toubkal-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--toubkal-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .toubkal-page .toubkal-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .toubkal-page .toubkal-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .toubkal-page .toubkal-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .toubkal-page .toubkal-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .toubkal-page .toubkal-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .toubkal-page .toubkal-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .toubkal-page .toubkal-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .toubkal-page .toubkal-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--toubkal-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .toubkal-page .toubkal-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .toubkal-page .toubkal-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--toubkal-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .toubkal-page .toubkal-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .toubkal-page :is(.toubkal-page__region-link, .toubkal-page__region-content h3 a):hover {
+          color: var(--toubkal-green);
+          text-decoration: underline;
+        }
+
+        .toubkal-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .toubkal-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .toubkal-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .toubkal-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .toubkal-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .toubkal-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .toubkal-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .toubkal-page :is(.toubkal-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .toubkal-page :is(.toubkal-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .toubkal-page .toubkal-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .toubkal-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .toubkal-page .cl-button,
+          .toubkal-page .toubkal-page__card:hover,
+          .toubkal-page .toubkal-page__card:hover .toubkal-page__card-image img,
+          .toubkal-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/destinations/atlantic-coast/page.tsx */
+.atlantic-coast-destination-page {
+          --atlantic-coast-ink: #202a23;
+          --atlantic-coast-muted: #525d54;
+          --atlantic-coast-paper: #fbfaf6;
+          --atlantic-coast-sand: #f2eee5;
+          --atlantic-coast-green: #19392d;
+          --atlantic-coast-gold: #e6bd79;
+          --atlantic-coast-line: #e8e3d9;
+          --atlantic-coast-display: var(--serif, Georgia, serif);
+          background: var(--atlantic-coast-paper);
+          color: var(--atlantic-coast-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .atlantic-coast-destination-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .atlantic-coast-destination-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .atlantic-coast-destination-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .atlantic-coast-destination-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .atlantic-coast-destination-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--atlantic-coast-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .atlantic-coast-destination-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .atlantic-coast-destination-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .atlantic-coast-destination-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--atlantic-coast-gold);
+        }
+
+        .atlantic-coast-destination-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .atlantic-coast-destination-page .cl-button--gold {
+          background: var(--atlantic-coast-gold);
+          border-color: var(--atlantic-coast-gold);
+          color: var(--atlantic-coast-ink);
+        }
+
+        .atlantic-coast-destination-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--atlantic-coast-ink);
+        }
+
+        .atlantic-coast-destination-page .cl-button--dark {
+          background: var(--atlantic-coast-green);
+          color: #fff;
+        }
+
+        .atlantic-coast-destination-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--atlantic-coast-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .atlantic-coast-destination-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .atlantic-coast-destination-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .atlantic-coast-destination-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--atlantic-coast-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .atlantic-coast-destination-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--atlantic-coast-line);
+        }
+
+        .atlantic-coast-destination-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--atlantic-coast-sand);
+        }
+
+        .atlantic-coast-destination-page .cl-dark-band {
+          background: var(--atlantic-coast-green);
+        }
+
+        .atlantic-coast-destination-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .atlantic-coast-destination-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .atlantic-coast-destination-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .atlantic-coast-destination-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .atlantic-coast-destination-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .atlantic-coast-destination-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .atlantic-coast-destination-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .atlantic-coast-destination-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .atlantic-coast-destination-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .atlantic-coast-destination-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .atlantic-coast-destination-page #atlantic-coast-tours {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card:hover .atlantic-coast-destination-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--atlantic-coast-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--atlantic-coast-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--atlantic-coast-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .atlantic-coast-destination-page .atlantic-coast-destination-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .atlantic-coast-destination-page :is(.atlantic-coast-destination-page__region-link, .atlantic-coast-destination-page__region-content h3 a):hover {
+          color: var(--atlantic-coast-green);
+          text-decoration: underline;
+        }
+
+        .atlantic-coast-destination-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .atlantic-coast-destination-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .atlantic-coast-destination-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .atlantic-coast-destination-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .atlantic-coast-destination-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .atlantic-coast-destination-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .atlantic-coast-destination-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .atlantic-coast-destination-page :is(.atlantic-coast-destination-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .atlantic-coast-destination-page :is(.atlantic-coast-destination-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .atlantic-coast-destination-page .atlantic-coast-destination-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .atlantic-coast-destination-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .atlantic-coast-destination-page .cl-button,
+          .atlantic-coast-destination-page .atlantic-coast-destination-page__card:hover,
+          .atlantic-coast-destination-page .atlantic-coast-destination-page__card:hover .atlantic-coast-destination-page__card-image img,
+          .atlantic-coast-destination-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/destinations/anti-atlas/page.tsx */
+.anti-atlas-page {
+          --anti-atlas-ink: #202a23;
+          --anti-atlas-muted: #525d54;
+          --anti-atlas-paper: #fbfaf6;
+          --anti-atlas-sand: #f2eee5;
+          --anti-atlas-green: #19392d;
+          --anti-atlas-gold: #e6bd79;
+          --anti-atlas-line: #e8e3d9;
+          --anti-atlas-display: var(--serif, Georgia, serif);
+          background: var(--anti-atlas-paper);
+          color: var(--anti-atlas-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .anti-atlas-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .anti-atlas-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .anti-atlas-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .anti-atlas-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .anti-atlas-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--anti-atlas-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .anti-atlas-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .anti-atlas-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .anti-atlas-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--anti-atlas-gold);
+        }
+
+        .anti-atlas-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .anti-atlas-page .cl-button--gold {
+          background: var(--anti-atlas-gold);
+          border-color: var(--anti-atlas-gold);
+          color: var(--anti-atlas-ink);
+        }
+
+        .anti-atlas-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--anti-atlas-ink);
+        }
+
+        .anti-atlas-page .cl-button--dark {
+          background: var(--anti-atlas-green);
+          color: #fff;
+        }
+
+        .anti-atlas-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--anti-atlas-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .anti-atlas-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .anti-atlas-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .anti-atlas-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--anti-atlas-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .anti-atlas-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--anti-atlas-line);
+        }
+
+        .anti-atlas-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--anti-atlas-sand);
+        }
+
+        .anti-atlas-page .cl-dark-band {
+          background: var(--anti-atlas-green);
+        }
+
+        .anti-atlas-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .anti-atlas-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .anti-atlas-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .anti-atlas-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .anti-atlas-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .anti-atlas-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .anti-atlas-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .anti-atlas-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .anti-atlas-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .anti-atlas-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .anti-atlas-page #anti-atlas-tours {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .anti-atlas-page .anti-atlas-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card:hover .anti-atlas-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--anti-atlas-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .anti-atlas-page .anti-atlas-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .anti-atlas-page .anti-atlas-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .anti-atlas-page .anti-atlas-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .anti-atlas-page .anti-atlas-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--anti-atlas-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .anti-atlas-page .anti-atlas-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .anti-atlas-page .anti-atlas-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--anti-atlas-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .anti-atlas-page .anti-atlas-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .anti-atlas-page :is(.anti-atlas-page__region-link, .anti-atlas-page__region-content h3 a):hover {
+          color: var(--anti-atlas-green);
+          text-decoration: underline;
+        }
+
+        .anti-atlas-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .anti-atlas-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .anti-atlas-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .anti-atlas-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .anti-atlas-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .anti-atlas-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .anti-atlas-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .anti-atlas-page :is(.anti-atlas-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .anti-atlas-page :is(.anti-atlas-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .anti-atlas-page .anti-atlas-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .anti-atlas-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .anti-atlas-page .cl-button,
+          .anti-atlas-page .anti-atlas-page__card:hover,
+          .anti-atlas-page .anti-atlas-page__card:hover .anti-atlas-page__card-image img,
+          .anti-atlas-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/destinations/marrakech/page.tsx */
+.marrakech-destination-page {
+          --marrakech-destination-ink: #202a23;
+          --marrakech-destination-muted: #525d54;
+          --marrakech-destination-paper: #fbfaf6;
+          --marrakech-destination-sand: #f2eee5;
+          --marrakech-destination-green: #19392d;
+          --marrakech-destination-gold: #e6bd79;
+          --marrakech-destination-line: #e8e3d9;
+          --marrakech-destination-display: var(--serif, Georgia, serif);
+          background: var(--marrakech-destination-paper);
+          color: var(--marrakech-destination-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .marrakech-destination-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .marrakech-destination-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .marrakech-destination-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .marrakech-destination-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .marrakech-destination-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--marrakech-destination-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .marrakech-destination-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .marrakech-destination-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .marrakech-destination-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--marrakech-destination-gold);
+        }
+
+        .marrakech-destination-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .marrakech-destination-page .cl-button--gold {
+          background: var(--marrakech-destination-gold);
+          border-color: var(--marrakech-destination-gold);
+          color: var(--marrakech-destination-ink);
+        }
+
+        .marrakech-destination-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--marrakech-destination-ink);
+        }
+
+        .marrakech-destination-page .cl-button--dark {
+          background: var(--marrakech-destination-green);
+          color: #fff;
+        }
+
+        .marrakech-destination-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--marrakech-destination-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .marrakech-destination-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .marrakech-destination-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .marrakech-destination-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--marrakech-destination-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .marrakech-destination-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--marrakech-destination-line);
+        }
+
+        .marrakech-destination-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--marrakech-destination-sand);
+        }
+
+        .marrakech-destination-page .cl-dark-band {
+          background: var(--marrakech-destination-green);
+        }
+
+        .marrakech-destination-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .marrakech-destination-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .marrakech-destination-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .marrakech-destination-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .marrakech-destination-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .marrakech-destination-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .marrakech-destination-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .marrakech-destination-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .marrakech-destination-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .marrakech-destination-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .marrakech-destination-page #marrakech-tours {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .marrakech-destination-page .marrakech-destination-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card:hover .marrakech-destination-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--marrakech-destination-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--marrakech-destination-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--marrakech-destination-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .marrakech-destination-page .marrakech-destination-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .marrakech-destination-page :is(.marrakech-destination-page__region-link, .marrakech-destination-page__region-content h3 a):hover {
+          color: var(--marrakech-destination-green);
+          text-decoration: underline;
+        }
+
+        .marrakech-destination-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .marrakech-destination-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .marrakech-destination-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .marrakech-destination-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .marrakech-destination-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .marrakech-destination-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .marrakech-destination-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .marrakech-destination-page :is(.marrakech-destination-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .marrakech-destination-page :is(.marrakech-destination-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .marrakech-destination-page .marrakech-destination-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .marrakech-destination-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .marrakech-destination-page .cl-button,
+          .marrakech-destination-page .marrakech-destination-page__card:hover,
+          .marrakech-destination-page .marrakech-destination-page__card:hover .marrakech-destination-page__card-image img,
+          .marrakech-destination-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/destinations/imlil-toubkal/page.tsx */
+.imlil-page {
+          --imlil-ink: #202a23;
+          --imlil-muted: #525d54;
+          --imlil-paper: #fbfaf6;
+          --imlil-sand: #f2eee5;
+          --imlil-green: #19392d;
+          --imlil-gold: #e6bd79;
+          --imlil-line: #e8e3d9;
+          --imlil-display: var(--serif, Georgia, serif);
+          background: var(--imlil-paper);
+          color: var(--imlil-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .imlil-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .imlil-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .imlil-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .imlil-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .imlil-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--imlil-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .imlil-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .imlil-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .imlil-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--imlil-gold);
+        }
+
+        .imlil-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .imlil-page .cl-button--gold {
+          background: var(--imlil-gold);
+          border-color: var(--imlil-gold);
+          color: var(--imlil-ink);
+        }
+
+        .imlil-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--imlil-ink);
+        }
+
+        .imlil-page .cl-button--dark {
+          background: var(--imlil-green);
+          color: #fff;
+        }
+
+        .imlil-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--imlil-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .imlil-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .imlil-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .imlil-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--imlil-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .imlil-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--imlil-line);
+        }
+
+        .imlil-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--imlil-sand);
+        }
+
+        .imlil-page .cl-dark-band {
+          background: var(--imlil-green);
+        }
+
+        .imlil-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .imlil-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .imlil-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .imlil-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .imlil-page .imlil-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .imlil-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .imlil-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .imlil-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .imlil-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .imlil-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .imlil-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .imlil-page #imlil-tours {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .imlil-page .imlil-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .imlil-page .imlil-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .imlil-page .imlil-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .imlil-page .imlil-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .imlil-page .imlil-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .imlil-page .imlil-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .imlil-page .imlil-page__card:hover .imlil-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .imlil-page .imlil-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .imlil-page .imlil-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .imlil-page .imlil-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .imlil-page .imlil-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .imlil-page .imlil-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .imlil-page .imlil-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .imlil-page .imlil-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .imlil-page .imlil-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .imlil-page .imlil-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .imlil-page .imlil-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .imlil-page .imlil-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .imlil-page .imlil-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .imlil-page .imlil-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .imlil-page .imlil-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .imlil-page .imlil-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .imlil-page .imlil-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .imlil-page .imlil-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .imlil-page .imlil-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--imlil-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .imlil-page .imlil-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .imlil-page .imlil-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .imlil-page .imlil-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .imlil-page .imlil-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .imlil-page .imlil-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .imlil-page .imlil-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .imlil-page .imlil-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .imlil-page .imlil-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--imlil-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .imlil-page .imlil-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .imlil-page .imlil-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--imlil-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .imlil-page .imlil-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .imlil-page :is(.imlil-page__region-link, .imlil-page__region-content h3 a):hover {
+          color: var(--imlil-green);
+          text-decoration: underline;
+        }
+
+        .imlil-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .imlil-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .imlil-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .imlil-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .imlil-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .imlil-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .imlil-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .imlil-page :is(.imlil-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .imlil-page :is(.imlil-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .imlil-page .imlil-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .imlil-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .imlil-page .cl-button,
+          .imlil-page .imlil-page__card:hover,
+          .imlil-page .imlil-page__card:hover .imlil-page__card-image img,
+          .imlil-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/destinations/atlas-mountains/page.tsx */
+.atlas-mountains-page {
+          --atlas-mountains-ink: #202a23;
+          --atlas-mountains-muted: #525d54;
+          --atlas-mountains-paper: #fbfaf6;
+          --atlas-mountains-sand: #f2eee5;
+          --atlas-mountains-green: #19392d;
+          --atlas-mountains-gold: #e6bd79;
+          --atlas-mountains-line: #e8e3d9;
+          --atlas-mountains-display: var(--serif, Georgia, serif);
+          background: var(--atlas-mountains-paper);
+          color: var(--atlas-mountains-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .atlas-mountains-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .atlas-mountains-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .atlas-mountains-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .atlas-mountains-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .atlas-mountains-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--atlas-mountains-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .atlas-mountains-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .atlas-mountains-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .atlas-mountains-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--atlas-mountains-gold);
+        }
+
+        .atlas-mountains-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .atlas-mountains-page .cl-button--gold {
+          background: var(--atlas-mountains-gold);
+          border-color: var(--atlas-mountains-gold);
+          color: var(--atlas-mountains-ink);
+        }
+
+        .atlas-mountains-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--atlas-mountains-ink);
+        }
+
+        .atlas-mountains-page .cl-button--dark {
+          background: var(--atlas-mountains-green);
+          color: #fff;
+        }
+
+        .atlas-mountains-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--atlas-mountains-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .atlas-mountains-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .atlas-mountains-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .atlas-mountains-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--atlas-mountains-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .atlas-mountains-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--atlas-mountains-line);
+        }
+
+        .atlas-mountains-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--atlas-mountains-sand);
+        }
+
+        .atlas-mountains-page .cl-dark-band {
+          background: var(--atlas-mountains-green);
+        }
+
+        .atlas-mountains-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .atlas-mountains-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .atlas-mountains-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .atlas-mountains-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .atlas-mountains-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .atlas-mountains-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .atlas-mountains-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .atlas-mountains-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .atlas-mountains-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .atlas-mountains-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .atlas-mountains-page #atlas-tours {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .atlas-mountains-page .atlas-mountains-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card:hover .atlas-mountains-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--atlas-mountains-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--atlas-mountains-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--atlas-mountains-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .atlas-mountains-page .atlas-mountains-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .atlas-mountains-page :is(.atlas-mountains-page__region-link, .atlas-mountains-page__region-content h3 a):hover {
+          color: var(--atlas-mountains-green);
+          text-decoration: underline;
+        }
+
+        .atlas-mountains-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .atlas-mountains-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .atlas-mountains-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .atlas-mountains-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .atlas-mountains-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .atlas-mountains-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .atlas-mountains-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .atlas-mountains-page :is(.atlas-mountains-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .atlas-mountains-page :is(.atlas-mountains-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .atlas-mountains-page .atlas-mountains-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .atlas-mountains-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .atlas-mountains-page .cl-button,
+          .atlas-mountains-page .atlas-mountains-page__card:hover,
+          .atlas-mountains-page .atlas-mountains-page__card:hover .atlas-mountains-page__card-image img,
+          .atlas-mountains-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/destinations/agafay-desert/page.tsx */
+.agafay-destination-page {
+          --agafay-ink: #202a23;
+          --agafay-muted: #525d54;
+          --agafay-paper: #fbfaf6;
+          --agafay-sand: #f2eee5;
+          --agafay-green: #19392d;
+          --agafay-gold: #e6bd79;
+          --agafay-line: #e8e3d9;
+          --agafay-display: var(--serif, Georgia, serif);
+          background: var(--agafay-paper);
+          color: var(--agafay-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .agafay-destination-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .agafay-destination-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .agafay-destination-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .agafay-destination-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .agafay-destination-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--agafay-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .agafay-destination-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .agafay-destination-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .agafay-destination-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--agafay-gold);
+        }
+
+        .agafay-destination-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .agafay-destination-page .cl-button--gold {
+          background: var(--agafay-gold);
+          border-color: var(--agafay-gold);
+          color: var(--agafay-ink);
+        }
+
+        .agafay-destination-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--agafay-ink);
+        }
+
+        .agafay-destination-page .cl-button--dark {
+          background: var(--agafay-green);
+          color: #fff;
+        }
+
+        .agafay-destination-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--agafay-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .agafay-destination-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .agafay-destination-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .agafay-destination-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--agafay-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .agafay-destination-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--agafay-line);
+        }
+
+        .agafay-destination-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--agafay-sand);
+        }
+
+        .agafay-destination-page .cl-dark-band {
+          background: var(--agafay-green);
+        }
+
+        .agafay-destination-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .agafay-destination-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .agafay-destination-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .agafay-destination-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .agafay-destination-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .agafay-destination-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .agafay-destination-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .agafay-destination-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .agafay-destination-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .agafay-destination-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .agafay-destination-page #agafay-tours {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .agafay-destination-page .agafay-destination-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card:hover .agafay-destination-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--agafay-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .agafay-destination-page .agafay-destination-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .agafay-destination-page .agafay-destination-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .agafay-destination-page .agafay-destination-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .agafay-destination-page .agafay-destination-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--agafay-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .agafay-destination-page .agafay-destination-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .agafay-destination-page .agafay-destination-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--agafay-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .agafay-destination-page .agafay-destination-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .agafay-destination-page :is(.agafay-destination-page__region-link, .agafay-destination-page__region-content h3 a):hover {
+          color: var(--agafay-green);
+          text-decoration: underline;
+        }
+
+        .agafay-destination-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .agafay-destination-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .agafay-destination-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .agafay-destination-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .agafay-destination-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .agafay-destination-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .agafay-destination-page .cl-steps {
+          gap: 25px;
+        }
+
+        .agafay-destination-page .cl-steps article {
+          padding: 23px 24px 25px;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+        }
+
+        .agafay-destination-page .cl-steps article h3 {
+          color: var(--agafay-ink);
+          font-size: 17px;
+        }
+
+        .agafay-destination-page .cl-steps article p,
+        .agafay-destination-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .agafay-destination-page :is(.agafay-destination-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .agafay-destination-page :is(.agafay-destination-page__card-grid, .cl-why-grid, .cl-steps) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .agafay-destination-page .agafay-destination-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .agafay-destination-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .agafay-destination-page .cl-button,
+          .agafay-destination-page .agafay-destination-page__card:hover,
+          .agafay-destination-page .agafay-destination-page__card:hover .agafay-destination-page__card-image img,
+          .agafay-destination-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/destinations/sahara-desert/page.tsx */
+.sahara-desert-destination-page {
+          --sahara-desert-destination-ink: #202a23;
+          --sahara-desert-destination-muted: #525d54;
+          --sahara-desert-destination-paper: #fbfaf6;
+          --sahara-desert-destination-sand: #f2eee5;
+          --sahara-desert-destination-green: #19392d;
+          --sahara-desert-destination-gold: #e6bd79;
+          --sahara-desert-destination-line: #e8e3d9;
+          --sahara-desert-destination-display: var(--serif, Georgia, serif);
+          background: var(--sahara-desert-destination-paper);
+          color: var(--sahara-desert-destination-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .sahara-desert-destination-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .sahara-desert-destination-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .sahara-desert-destination-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .sahara-desert-destination-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .sahara-desert-destination-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--sahara-desert-destination-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .sahara-desert-destination-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .sahara-desert-destination-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .sahara-desert-destination-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--sahara-desert-destination-gold);
+        }
+
+        .sahara-desert-destination-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .sahara-desert-destination-page .cl-button--gold {
+          background: var(--sahara-desert-destination-gold);
+          border-color: var(--sahara-desert-destination-gold);
+          color: var(--sahara-desert-destination-ink);
+        }
+
+        .sahara-desert-destination-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--sahara-desert-destination-ink);
+        }
+
+        .sahara-desert-destination-page .cl-button--dark {
+          background: var(--sahara-desert-destination-green);
+          color: #fff;
+        }
+
+        .sahara-desert-destination-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--sahara-desert-destination-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .sahara-desert-destination-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .sahara-desert-destination-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .sahara-desert-destination-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--sahara-desert-destination-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .sahara-desert-destination-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--sahara-desert-destination-line);
+        }
+
+        .sahara-desert-destination-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--sahara-desert-destination-sand);
+        }
+
+        .sahara-desert-destination-page .cl-dark-band {
+          background: var(--sahara-desert-destination-green);
+        }
+
+        .sahara-desert-destination-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .sahara-desert-destination-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .sahara-desert-destination-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .sahara-desert-destination-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .sahara-desert-destination-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .sahara-desert-destination-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .sahara-desert-destination-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .sahara-desert-destination-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .sahara-desert-destination-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .sahara-desert-destination-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .sahara-desert-destination-page #sahara-tours {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card:hover .sahara-desert-destination-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--sahara-desert-destination-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--sahara-desert-destination-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--sahara-desert-destination-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .sahara-desert-destination-page :is(.sahara-desert-destination-page__region-link, .sahara-desert-destination-page__region-content h3 a):hover {
+          color: var(--sahara-desert-destination-green);
+          text-decoration: underline;
+        }
+
+        .sahara-desert-destination-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .sahara-desert-destination-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .sahara-desert-destination-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .sahara-desert-destination-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .sahara-desert-destination-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .sahara-desert-destination-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .sahara-desert-destination-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .sahara-desert-destination-page :is(.sahara-desert-destination-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .sahara-desert-destination-page :is(.sahara-desert-destination-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .sahara-desert-destination-page .sahara-desert-destination-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .sahara-desert-destination-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .sahara-desert-destination-page .cl-button,
+          .sahara-desert-destination-page .sahara-desert-destination-page__card:hover,
+          .sahara-desert-destination-page .sahara-desert-destination-page__card:hover .sahara-desert-destination-page__card-image img,
+          .sahara-desert-destination-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }

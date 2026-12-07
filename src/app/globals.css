@@ -36,6 +36,21 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+/* Discourages casual text selection; editable fields and marked exceptions remain selectable. */
+.anti-copy-protected {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.anti-copy-protected input,
+.anti-copy-protected textarea,
+.anti-copy-protected select,
+.anti-copy-protected [contenteditable="true"],
+.anti-copy-protected [data-allow-copy] {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
 body,
 button,
 input,
@@ -1216,6 +1231,244 @@ section {
   padding-bottom: 58px;
 }
 
+/* One site-wide footer replaces the older page-specific footer variants. */
+body .site-footer,
+body .at-footer,
+body .article-site-footer,
+body .ge-footer {
+  display: none !important;
+}
+
+.morocco-footer {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  background: #0b3029;
+  color: #f3f0e7;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+.morocco-footer__pattern {
+  height: 32px;
+  overflow: hidden;
+  border-bottom: 3px solid #dcae28;
+  background: #17455a;
+}
+
+.morocco-footer__pattern svg {
+  display: block;
+  width: 100%;
+  min-width: 1200px;
+  height: 32px;
+}
+
+.morocco-footer__main {
+  display: grid;
+  grid-template-columns: minmax(300px, 1.35fr) repeat(2, minmax(180px, 1fr)) minmax(250px, 1.05fr);
+  gap: clamp(30px, 4vw, 78px);
+  width: min(1880px, calc(100% - 64px));
+  margin-inline: auto;
+  padding: 0 0 42px;
+}
+
+.morocco-footer__brand,
+.morocco-footer__column {
+  min-width: 0;
+  padding-top: 30px;
+}
+
+.morocco-footer__wordmark {
+  display: inline-flex;
+  align-items: center;
+  margin: -30px 0 20px;
+  color: #fbf7ec;
+  text-decoration: none;
+}
+
+.morocco-footer__logo {
+  display: block;
+  width: min(210px, 100%);
+  height: 76px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.morocco-footer__brand h2 {
+  margin: 4px 0 14px;
+  color: #fffdf7;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(25px, 2vw, 34px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.morocco-footer__brand p {
+  max-width: 500px;
+  margin: 0 0 22px;
+  color: rgba(243, 240, 231, .72);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.morocco-footer__cta {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  gap: 18px;
+  padding: 0 24px;
+  border-radius: 7px;
+  background: #e2ad25;
+  color: #102f28;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .18s ease, transform .18s ease;
+}
+
+.morocco-footer__cta:hover {
+  transform: translateY(-2px);
+  background: #f0bd35;
+}
+
+.morocco-footer__column h2 {
+  margin: 0 0 22px;
+  color: #e2b12c;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: .03em;
+}
+
+.morocco-footer__column a {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 13px;
+  color: rgba(243, 240, 231, .78);
+  font-size: 16px;
+  line-height: 1.55;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color .18s ease;
+}
+
+.morocco-footer__column a:hover {
+  color: #f3be35;
+}
+
+.morocco-footer__contact h2:not(:first-child) {
+  margin-top: 30px;
+  margin-bottom: 14px;
+}
+
+.morocco-footer__contact a span {
+  display: inline-block;
+  min-width: 23px;
+  color: #e2b12c;
+}
+
+.morocco-footer__bottom {
+  display: flex;
+  min-height: 68px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: min(1880px, calc(100% - 64px));
+  margin-inline: auto;
+  border-top: 1px solid rgba(243, 240, 231, .18);
+  color: rgba(243, 240, 231, .59);
+  font-size: 13px;
+}
+
+.morocco-footer__bottom-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.morocco-footer__bottom-links a,
+.morocco-footer__bottom-links span {
+  color: inherit;
+  text-decoration: none;
+}
+
+.morocco-footer__bottom-links a:hover {
+  color: #f3be35;
+}
+
+@media (max-width: 1050px) {
+  .morocco-footer__main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 44px;
+    padding-bottom: 34px;
+  }
+
+  .morocco-footer__brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .morocco-footer__pattern,
+  .morocco-footer__pattern svg {
+    height: 25px;
+  }
+
+  .morocco-footer__main,
+  .morocco-footer__bottom {
+    width: calc(100% - 36px);
+  }
+
+  .morocco-footer__main {
+    gap: 12px 20px;
+    padding-bottom: 25px;
+  }
+
+  .morocco-footer__brand,
+  .morocco-footer__column {
+    padding-top: 25px;
+  }
+
+  .morocco-footer__wordmark {
+    margin-top: -25px;
+  }
+
+  .morocco-footer__logo {
+    width: min(190px, 100%);
+    height: 64px;
+  }
+
+  .morocco-footer__brand h2 {
+    font-size: 27px;
+  }
+
+  .morocco-footer__brand p,
+  .morocco-footer__column a {
+    font-size: 14px;
+  }
+
+  .morocco-footer__column h2 {
+    margin-bottom: 15px;
+    font-size: 13px;
+  }
+
+  .morocco-footer__contact h2:not(:first-child) {
+    margin-top: 22px;
+  }
+
+  .morocco-footer__bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 9px;
+    padding: 16px 0;
+    font-size: 11px;
+  }
+
+  .morocco-footer__bottom-links {
+    gap: 16px;
+  }
+}
+
 .footer-grid > div {
   min-width: 0;
 }
@@ -2107,6 +2360,86 @@ section {
   color: white;
 }
 
+/* Language selector shown in the main navigation, matching the supplied pill. */
+.language-switcher {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.language-switcher__trigger {
+  display: inline-flex;
+  width: 112px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 10px;
+  border: 1px solid #d8d8d4;
+  border-radius: 999px;
+  background: #fff;
+  color: #41443f;
+  font: 600 14px/1 "DM Sans", Arial, sans-serif;
+  cursor: pointer;
+}
+
+.language-switcher__trigger > svg:first-child {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.language-switcher__chevron {
+  width: 10px;
+  height: 10px;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 160ms ease;
+}
+
+.language-switcher.is-open .language-switcher__chevron {
+  transform: rotate(180deg);
+}
+
+.language-switcher__menu {
+  position: absolute;
+  z-index: 1010;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 160px;
+  padding: 6px;
+  border: 1px solid #e4e2dc;
+  border-radius: 12px;
+  background: #fffefa;
+  box-shadow: 0 12px 30px rgba(30, 34, 29, .14);
+}
+
+.language-switcher__menu a {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 9px 12px;
+  border-radius: 7px;
+  color: #292c25;
+  font: 500 14px/1.3 "DM Sans", Arial, sans-serif;
+  text-decoration: none;
+}
+
+.language-switcher__menu a:hover {
+  background: #f2eee5;
+}
+
+.language-switcher__menu a span {
+  color: #19392d;
+  font-weight: 700;
+}
+
 /* DESKTOP DROPDOWN */
 
 .premium-mega-menu {
@@ -2309,6 +2642,18 @@ section {
     display: none;
   }
 
+  .language-switcher {
+    margin-left: auto;
+  }
+
+  .language-switcher__trigger {
+    width: 82px;
+    min-height: 38px;
+    gap: 5px;
+    padding-inline: 7px;
+    font-size: 12px;
+  }
+
   .premium-mobile-toggle {
     display: inline-flex;
     flex: 0 0 auto;
@@ -2482,6 +2827,23 @@ section {
 
   .mega-menu-backdrop {
     display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .premium-header-inner {
+    gap: 8px;
+  }
+
+  .premium-logo img {
+    width: 128px;
+  }
+
+  .language-switcher__trigger {
+    width: 76px;
+    min-height: 36px;
+    gap: 4px;
+    padding-inline: 6px;
   }
 }
 
@@ -6043,11 +6405,12 @@ html body main.atlas-tour .at-faq-list details > p { margin: 0 !important; paddi
 /* The tour end-card title is white over its photographic background. */
 html body main.atlas-tour .at-final-cta .at-final-content h2 { color: #fff !important; }
 /* Screenshot-style WhatsApp availability pill, replacing the enquiry popover button. */
-html body main.atlas-tour a.at-floating-enquiry { position: fixed !important; right: 22px !important; bottom: 22px !important; z-index: 1001 !important; display: inline-flex !important; width: fit-content !important; min-height: 48px !important; align-items: center !important; justify-content: center !important; gap: 9px !important; padding: 10px 16px !important; border: 0 !important; border-radius: 999px !important; background: #cf351d !important; box-shadow: 0 4px 13px rgba(65,25,15,.2) !important; color: #fff !important; font-family: Arial, Helvetica, sans-serif !important; font-size: 14px !important; font-weight: 700 !important; line-height: 1.2 !important; text-decoration: none !important; }
+html body main.atlas-tour a.at-floating-enquiry { position: fixed !important; right: 22px !important; bottom: 22px !important; z-index: 1001 !important; display: inline-flex !important; width: fit-content !important; min-height: 48px !important; align-items: center !important; justify-content: center !important; gap: 9px !important; padding: 10px 17px !important; border: 1px solid rgba(226,177,44,.78) !important; border-radius: 999px !important; background: #0b3029 !important; box-shadow: 0 8px 24px rgba(8,35,29,.24), inset 0 1px rgba(255,255,255,.12) !important; color: #fff !important; font-family: Arial, Helvetica, sans-serif !important; font-size: 14px !important; font-weight: 700 !important; line-height: 1.2 !important; text-decoration: none !important; transition: transform .18s ease, background-color .18s ease, box-shadow .18s ease !important; }
 html body main.atlas-tour a.at-floating-enquiry::before { display: none !important; content: none !important; }
 html body main.atlas-tour a.at-floating-enquiry svg { width: 20px; height: 20px; flex: 0 0 auto; }
-html body main.atlas-tour a.at-floating-enquiry:hover { background: #b92e19 !important; transform: translateY(-1px); }
-html body:has(main.atlas-tour a.at-floating-enquiry) a[title="Chat with us on WhatsApp"] { display: none !important; }
+html body main.atlas-tour a.at-floating-enquiry:hover { background: #17473d !important; box-shadow: 0 11px 28px rgba(8,35,29,.3) !important; transform: translateY(-2px); }
+/* Use the shared, brand-styled WhatsApp button on tour pages too. */
+html body main.atlas-tour a.at-floating-enquiry { display: none !important; }
 @media (max-width: 600px) {
   html body main.atlas-tour a.at-floating-enquiry { right: 12px !important; bottom: 12px !important; left: auto !important; width: fit-content !important; max-width: calc(100vw - 24px) !important; min-height: 44px !important; padding: 9px 13px !important; gap: 8px !important; font-size: 13px !important; }
   html body main.atlas-tour a.at-floating-enquiry svg { width: 18px; height: 18px; }
@@ -6055,6 +6418,98 @@ html body:has(main.atlas-tour a.at-floating-enquiry) a[title="Chat with us on Wh
   html body main.atlas-tour .at-faq-list details > p { padding: 0 16px 16px 47px !important; }
 }
 /* END: Screenshot-style tour summary bar */
+
+/* Compact, branded floating WhatsApp contact button. */
+.whatsapp-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 1000;
+  display: inline-flex;
+  min-height: 54px;
+  align-items: center;
+  gap: 11px;
+  padding: 7px 16px 7px 8px;
+  border: 1px solid rgba(221, 177, 66, .76);
+  border-radius: 999px;
+  background: linear-gradient(135deg, #123e33, #0a3028);
+  color: #fffefa;
+  box-shadow: 0 8px 26px rgba(15, 38, 31, .22), inset 0 1px rgba(255, 255, 255, .13);
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #185442, #104236);
+  box-shadow: 0 12px 30px rgba(15, 38, 31, .29), inset 0 1px rgba(255, 255, 255, .16);
+}
+
+.whatsapp-float:focus-visible {
+  outline: 3px solid #e4b332;
+  outline-offset: 4px;
+}
+
+.whatsapp-float__icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  border-radius: 50%;
+  background: #20bd68;
+  color: #fff;
+}
+
+.whatsapp-float__icon svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.whatsapp-float__label {
+  white-space: nowrap;
+}
+
+.whatsapp-float__arrow {
+  margin-left: 1px;
+  color: #e6bd52;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .whatsapp-float {
+    right: 14px;
+    bottom: max(14px, env(safe-area-inset-bottom));
+    min-height: 49px;
+    gap: 9px;
+    padding: 6px 13px 6px 6px;
+    font-size: 13px;
+  }
+
+  .whatsapp-float__icon {
+    width: 35px;
+    height: 35px;
+    flex-basis: 35px;
+  }
+
+  .whatsapp-float__icon svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-float,
+  html body main.atlas-tour a.at-floating-enquiry {
+    transition: none !important;
+  }
+}
 /* BEGIN: Unified tour hero based on Atlas Mountains Cycling Tour */
 html body main.atlas-tour.at-editorial-tour > .at-landscape-hero { position: relative !important; display: flex !important; align-items: flex-end !important; width: 100% !important; min-height: clamp(465px, 71svh, 790px) !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important; border: 0 !important; border-radius: 0 !important; background: #102e27 !important; color: #fff !important; isolation: isolate !important; }
 html body main.atlas-tour.at-editorial-tour .at-landscape-photo { position: absolute !important; inset: 0 !important; z-index: -2 !important; margin: 0 !important; }

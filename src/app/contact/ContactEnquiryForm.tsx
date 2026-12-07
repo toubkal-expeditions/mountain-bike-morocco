@@ -8,6 +8,7 @@ type ContactEnquiryFormProps = {
   destination?: string;
   cyclingType?: string;
   fullWidth?: boolean;
+  locale?: "en" | "es";
 };
 
 export default function ContactEnquiryForm({
@@ -16,7 +17,9 @@ export default function ContactEnquiryForm({
   destination = "",
   cyclingType = "",
   fullWidth = false,
+  locale = "en",
 }: ContactEnquiryFormProps) {
+  const isSpanish = locale === "es";
   const [formMessage, setFormMessage] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
@@ -61,26 +64,34 @@ export default function ContactEnquiryForm({
         result = responseText ? JSON.parse(responseText) : {};
       } catch {
         throw new Error(
-          "The server returned an invalid response. Please check the API route and server terminal."
+          isSpanish
+            ? "El servidor devolvió una respuesta no válida. Inténtalo de nuevo más tarde."
+            : "The server returned an invalid response. Please check the API route and server terminal."
         );
       }
 
       if (!response.ok) {
         throw new Error(
           result.error ||
-            `Server error (${response.status}). Please try again.`
+            isSpanish
+              ? `Error del servidor (${response.status}). Inténtalo de nuevo.`
+              : `Server error (${response.status}). Please try again.`
         );
       }
 
       if (!result.success) {
         throw new Error(
-          "The server did not confirm that your enquiry was sent."
+          isSpanish
+            ? "El servidor no confirmó el envío de tu consulta."
+            : "The server did not confirm that your enquiry was sent."
         );
       }
 
       setIsSuccess(true);
       setFormMessage(
-        "Thank you! Your enquiry has been sent successfully. Our team will get back to you soon."
+        isSpanish
+          ? "¡Gracias! Tu consulta se ha enviado correctamente. Nuestro equipo se pondrá en contacto contigo pronto."
+          : "Thank you! Your enquiry has been sent successfully. Our team will get back to you soon."
       );
 
       form.reset();
@@ -89,7 +100,7 @@ export default function ContactEnquiryForm({
       setFormMessage(
         error instanceof Error
           ? error.message
-          : "Something went wrong. Please try again."
+          : isSpanish ? "Se ha producido un error. Inténtalo de nuevo." : "Something went wrong. Please try again."
       );
     } finally {
       setIsSubmitting(false);
@@ -126,33 +137,34 @@ export default function ContactEnquiryForm({
     >
       <div className="contact-enquiry-form__heading">
         <p className="cl-eyebrow cl-eyebrow--dark">
-          PLAN YOUR MOROCCO ADVENTURE
+          {isSpanish ? "PLANIFICA TU AVENTURA EN MARRUECOS" : "PLAN YOUR MOROCCO ADVENTURE"}
         </p>
 
-        <h3>Let’s create a ride worth remembering.</h3>
+        <h3>{isSpanish ? "Diseñemos una ruta para recordar." : "Let’s create a ride worth remembering."}</h3>
 
         <p>
-          Please complete the required fields below so we can start
-          planning your experience.
+          {isSpanish
+            ? "Completa los campos obligatorios para que podamos empezar a planificar tu experiencia."
+            : "Please complete the required fields below so we can start planning your experience."}
         </p>
       </div>
 
       <div className="contact-enquiry-form__grid">
         <label style={labelStyle}>
-          Full name *
+          {isSpanish ? "Nombre completo *" : "Full name *"}
           <input
             style={fieldStyle}
             type="text"
             name="name"
             autoComplete="name"
-            placeholder="Your full name"
+            placeholder={isSpanish ? "Tu nombre completo" : "Your full name"}
             maxLength={120}
             required
           />
         </label>
 
         <label style={labelStyle}>
-          Email address *
+          {isSpanish ? "Correo electrónico *" : "Email address *"}
           <input
             style={fieldStyle}
             type="email"
@@ -165,7 +177,7 @@ export default function ContactEnquiryForm({
         </label>
 
         <label style={labelStyle}>
-          Departure date
+          {isSpanish ? "Fecha de salida" : "Departure date"}
           <input
             style={fieldStyle}
             type="date"
@@ -174,7 +186,7 @@ export default function ContactEnquiryForm({
         </label>
 
         <label style={labelStyle}>
-          Cycling style *
+          {isSpanish ? "Modalidad ciclista *" : "Cycling style *"}
           <select
             style={fieldStyle}
             name="cyclingType"
@@ -182,40 +194,40 @@ export default function ContactEnquiryForm({
             required
           >
             <option value="" disabled>
-              Select a cycling style
+              {isSpanish ? "Selecciona una modalidad" : "Select a cycling style"}
             </option>
-            <option>Mountain Bike</option>
-            <option>E-MTB Tour</option>
-            <option>Gravel Cycling</option>
-            <option>Road Cycling</option>
-            <option>Mixed Cycling Tour</option>
-            <option>Not sure yet</option>
+            <option value="Mountain Bike">{isSpanish ? "Mountain bike" : "Mountain Bike"}</option>
+            <option value="E-MTB Tour">{isSpanish ? "Ruta e-MTB" : "E-MTB Tour"}</option>
+            <option value="Gravel Cycling">{isSpanish ? "Ciclismo gravel" : "Gravel Cycling"}</option>
+            <option value="Road Cycling">{isSpanish ? "Ciclismo de carretera" : "Road Cycling"}</option>
+            <option value="Mixed Cycling Tour">{isSpanish ? "Ruta ciclista mixta" : "Mixed Cycling Tour"}</option>
+            <option value="Not sure yet">{isSpanish ? "Aún no lo sé" : "Not sure yet"}</option>
           </select>
         </label>
 
         <label style={labelStyle}>
-          Group size
+          {isSpanish ? "Tamaño del grupo" : "Group size"}
           <select
             style={fieldStyle}
             name="groupSize"
             defaultValue=""
           >
-            <option value="">Select group size</option>
-            <option>1 rider</option>
-            <option>2 riders</option>
-            <option>3–4 riders</option>
-            <option>5–8 riders</option>
-            <option>9+ riders</option>
+            <option value="">{isSpanish ? "Selecciona el tamaño" : "Select group size"}</option>
+            <option value="1 rider">{isSpanish ? "1 ciclista" : "1 rider"}</option>
+            <option value="2 riders">{isSpanish ? "2 ciclistas" : "2 riders"}</option>
+            <option value="3–4 riders">{isSpanish ? "3–4 ciclistas" : "3–4 riders"}</option>
+            <option value="5–8 riders">{isSpanish ? "5–8 ciclistas" : "5–8 riders"}</option>
+            <option value="9+ riders">{isSpanish ? "9 o más ciclistas" : "9+ riders"}</option>
           </select>
         </label>
 
         <label style={labelStyle}>
-          Preferred destination
+          {isSpanish ? "Destino preferido" : "Preferred destination"}
           <input
             style={fieldStyle}
             type="text"
             name="destination"
-            placeholder="e.g. Atlas Mountains, Agafay, Sahara"
+            placeholder={isSpanish ? "Por ejemplo: Atlas, Agafay o Sáhara" : "e.g. Atlas Mountains, Agafay, Sahara"}
             maxLength={150}
             defaultValue={destination}
           />
@@ -225,12 +237,12 @@ export default function ContactEnquiryForm({
           className="contact-enquiry-form__full"
           style={labelStyle}
         >
-          Tour or event name (if known)
+          {isSpanish ? "Nombre de la ruta o evento (si lo sabes)" : "Tour or event name (if known)"}
           <input
             style={fieldStyle}
             type="text"
             name="tour"
-            placeholder="Your selected tour or event"
+            placeholder={isSpanish ? "La ruta o el evento que has elegido" : "Your selected tour or event"}
             maxLength={200}
             defaultValue={tourName || eventName}
           />
@@ -240,7 +252,7 @@ export default function ContactEnquiryForm({
           className="contact-enquiry-form__full"
           style={labelStyle}
         >
-          Your message *
+          {isSpanish ? "Tu mensaje *" : "Your message *"}
           <textarea
             style={{
               ...fieldStyle,
@@ -251,7 +263,7 @@ export default function ContactEnquiryForm({
             rows={5}
             maxLength={5000}
             required
-            placeholder="Tell us about your riding experience, preferred dates, trip length, budget range or any questions."
+            placeholder={isSpanish ? "Cuéntanos tu experiencia, fechas preferidas, duración del viaje y cualquier pregunta." : "Tell us about your riding experience, preferred dates, trip length, budget range or any questions."}
           />
         </label>
       </div>
@@ -262,8 +274,8 @@ export default function ContactEnquiryForm({
         disabled={isSubmitting}
       >
         {isSubmitting
-          ? "Sending your enquiry..."
-          : "Send booking enquiry"}
+          ? isSpanish ? "Enviando tu consulta..." : "Sending your enquiry..."
+          : isSpanish ? "Enviar consulta" : "Send booking enquiry"}
         <span aria-hidden="true"> ↗</span>
       </button>
 
@@ -281,8 +293,9 @@ export default function ContactEnquiryForm({
       ) : null}
 
       <p className="contact-enquiry-form__privacy">
-        Your enquiry will be sent securely to our team. We will use
-        your contact details only to respond to your trip enquiry.
+        {isSpanish
+          ? "Tu consulta se enviará de forma segura a nuestro equipo. Usaremos tus datos de contacto únicamente para responderte."
+          : "Your enquiry will be sent securely to our team. We will use your contact details only to respond to your trip enquiry."}
       </p>
 
       <style>{`

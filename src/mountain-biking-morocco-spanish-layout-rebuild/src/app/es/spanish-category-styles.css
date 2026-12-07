@@ -1,0 +1,4720 @@
+/* Source page: src/app/cycling-trips/from-marrakech/page.tsx */
+.marrakech-cycling-page {
+          --marrakech-ink: #202a23;
+          --marrakech-muted: #525d54;
+          --marrakech-paper: #fbfaf6;
+          --marrakech-sand: #f2eee5;
+          --marrakech-green: #19392d;
+          --marrakech-gold: #e6bd79;
+          --marrakech-line: #e8e3d9;
+          --marrakech-display: var(--serif, Georgia, serif);
+          background: var(--marrakech-paper);
+          color: var(--marrakech-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .marrakech-cycling-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .marrakech-cycling-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .marrakech-cycling-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .marrakech-cycling-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .marrakech-cycling-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--marrakech-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .marrakech-cycling-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .marrakech-cycling-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .marrakech-cycling-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--marrakech-gold);
+        }
+
+        .marrakech-cycling-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .marrakech-cycling-page .cl-button--gold {
+          background: var(--marrakech-gold);
+          border-color: var(--marrakech-gold);
+          color: var(--marrakech-ink);
+        }
+
+        .marrakech-cycling-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--marrakech-ink);
+        }
+
+        .marrakech-cycling-page .cl-button--dark {
+          background: var(--marrakech-green);
+          color: #fff;
+        }
+
+        .marrakech-cycling-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--marrakech-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .marrakech-cycling-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .marrakech-cycling-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .marrakech-cycling-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--marrakech-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .marrakech-cycling-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--marrakech-line);
+        }
+
+        .marrakech-cycling-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--marrakech-sand);
+        }
+
+        .marrakech-cycling-page .cl-dark-band {
+          background: var(--marrakech-green);
+        }
+
+        .marrakech-cycling-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .marrakech-cycling-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .marrakech-cycling-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .marrakech-cycling-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .marrakech-cycling-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .marrakech-cycling-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .marrakech-cycling-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .marrakech-cycling-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .marrakech-cycling-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .marrakech-cycling-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .marrakech-cycling-page #marrakech-tours {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card:hover .marrakech-cycling-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--marrakech-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--marrakech-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--marrakech-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .marrakech-cycling-page .marrakech-cycling-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .marrakech-cycling-page :is(.marrakech-cycling-page__region-link, .marrakech-cycling-page__region-content h3 a):hover {
+          color: var(--marrakech-green);
+          text-decoration: underline;
+        }
+
+        .marrakech-cycling-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .marrakech-cycling-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .marrakech-cycling-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .marrakech-cycling-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .marrakech-cycling-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .marrakech-cycling-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .marrakech-cycling-page .cl-steps {
+          gap: 25px;
+        }
+
+        .marrakech-cycling-page .cl-steps article {
+          padding: 23px 24px 25px;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+        }
+
+        .marrakech-cycling-page .cl-steps article h3 {
+          color: var(--marrakech-ink);
+          font-size: 17px;
+        }
+
+        .marrakech-cycling-page .cl-steps article p,
+        .marrakech-cycling-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .marrakech-cycling-page :is(.marrakech-cycling-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .marrakech-cycling-page :is(.marrakech-cycling-page__card-grid, .cl-why-grid, .cl-steps) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .marrakech-cycling-page .marrakech-cycling-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .marrakech-cycling-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .marrakech-cycling-page .cl-button,
+          .marrakech-cycling-page .marrakech-cycling-page__card:hover,
+          .marrakech-cycling-page .marrakech-cycling-page__card:hover .marrakech-cycling-page__card-image img,
+          .marrakech-cycling-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/cycling-trips/mtb/page.tsx */
+.mtb-page {
+          --mtb-ink: #202a23;
+          --mtb-muted: #525d54;
+          --mtb-paper: #fbfaf6;
+          --mtb-sand: #f2eee5;
+          --mtb-green: #19392d;
+          --mtb-gold: #e6bd79;
+          --mtb-line: #e8e3d9;
+          --mtb-display: var(--serif, Georgia, serif);
+          background: var(--mtb-paper);
+          color: var(--mtb-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .mtb-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .mtb-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .mtb-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .mtb-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .mtb-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--mtb-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .mtb-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .mtb-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .mtb-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--mtb-gold);
+        }
+
+        .mtb-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .mtb-page .cl-button--gold {
+          background: var(--mtb-gold);
+          border-color: var(--mtb-gold);
+          color: var(--mtb-ink);
+        }
+
+        .mtb-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--mtb-ink);
+        }
+
+        .mtb-page .cl-button--dark {
+          background: var(--mtb-green);
+          color: #fff;
+        }
+
+        .mtb-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--mtb-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .mtb-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .mtb-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .mtb-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--mtb-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .mtb-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--mtb-line);
+        }
+
+        .mtb-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--mtb-sand);
+        }
+
+        .mtb-page .cl-dark-band {
+          background: var(--mtb-green);
+        }
+
+        .mtb-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .mtb-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .mtb-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .mtb-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .mtb-page .mtb-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .mtb-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .mtb-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .mtb-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .mtb-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .mtb-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .mtb-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .mtb-page #mtb-options {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .mtb-page .mtb-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .mtb-page .mtb-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .mtb-page .mtb-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .mtb-page .mtb-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .mtb-page .mtb-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .mtb-page .mtb-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .mtb-page .mtb-page__card:hover .mtb-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .mtb-page .mtb-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 125px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .mtb-page .mtb-page__card-local {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          right: 14px;
+          padding: 8px 11px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 4px;
+          background: rgba(36, 59, 44, .94);
+          color: #fff;
+          font-size: 9px;
+          font-weight: 800;
+          letter-spacing: .07em;
+          text-transform: uppercase;
+        }
+
+        .mtb-page .mtb-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .mtb-page .mtb-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .mtb-page .mtb-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .mtb-page .mtb-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .mtb-page .mtb-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .mtb-page .mtb-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .mtb-page .mtb-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .mtb-page .mtb-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .mtb-page .mtb-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .mtb-page .mtb-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .mtb-page .mtb-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .mtb-page .mtb-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .mtb-page .mtb-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .mtb-page .mtb-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .mtb-page .mtb-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .mtb-page .mtb-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .mtb-page .mtb-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--mtb-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .mtb-page .mtb-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .mtb-page .mtb-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .mtb-page .mtb-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .mtb-page .mtb-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .mtb-page .mtb-page__card-local {
+          max-width: 100px;
+          overflow-wrap: anywhere;
+        }
+
+        .mtb-page .mtb-page__card-local {
+          line-height: 1.35;
+        }
+
+        .mtb-page .mtb-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .mtb-page .mtb-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .mtb-page .mtb-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .mtb-page .mtb-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--mtb-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .mtb-page .mtb-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .mtb-page .mtb-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--mtb-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .mtb-page .mtb-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .mtb-page :is(.mtb-page__region-link, .mtb-page__region-content h3 a):hover {
+          color: var(--mtb-green);
+          text-decoration: underline;
+        }
+
+        .mtb-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .mtb-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .mtb-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .mtb-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .mtb-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .mtb-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .mtb-page .cl-steps {
+          gap: 25px;
+        }
+
+        .mtb-page .cl-steps article {
+          padding: 23px 24px 25px;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+        }
+
+        .mtb-page .cl-steps article h3 {
+          color: var(--mtb-ink);
+          font-size: 17px;
+        }
+
+        .mtb-page .cl-steps article p,
+        .mtb-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .mtb-page :is(.mtb-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .mtb-page :is(.mtb-page__card-grid, .cl-why-grid, .cl-steps) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .mtb-page .mtb-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .mtb-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .mtb-page .cl-button,
+          .mtb-page .mtb-page__card:hover,
+          .mtb-page .mtb-page__card:hover .mtb-page__card-image img,
+          .mtb-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/cycling-trips/e-mtb/page.tsx */
+.emtb-page {
+          --emtb-ink: #202a23;
+          --emtb-muted: #525d54;
+          --emtb-paper: #fbfaf6;
+          --emtb-sand: #f2eee5;
+          --emtb-green: #19392d;
+          --emtb-gold: #e6bd79;
+          --emtb-line: #e8e3d9;
+          --emtb-display: var(--serif, Georgia, serif);
+          background: var(--emtb-paper);
+          color: var(--emtb-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .emtb-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .emtb-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .emtb-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .emtb-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .emtb-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--emtb-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .emtb-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .emtb-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .emtb-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--emtb-gold);
+        }
+
+        .emtb-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .emtb-page .cl-button--gold {
+          background: var(--emtb-gold);
+          border-color: var(--emtb-gold);
+          color: var(--emtb-ink);
+        }
+
+        .emtb-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--emtb-ink);
+        }
+
+        .emtb-page .cl-button--dark {
+          background: var(--emtb-green);
+          color: #fff;
+        }
+
+        .emtb-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--emtb-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .emtb-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .emtb-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .emtb-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--emtb-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .emtb-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--emtb-line);
+        }
+
+        .emtb-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--emtb-sand);
+        }
+
+        .emtb-page .cl-dark-band {
+          background: var(--emtb-green);
+        }
+
+        .emtb-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .emtb-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .emtb-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .emtb-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .emtb-page .emtb-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .emtb-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .emtb-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .emtb-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .emtb-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .emtb-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .emtb-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .emtb-page #emtb-options {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .emtb-page .emtb-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .emtb-page .emtb-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .emtb-page .emtb-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .emtb-page .emtb-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .emtb-page .emtb-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .emtb-page .emtb-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .emtb-page .emtb-page__card:hover .emtb-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .emtb-page .emtb-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 125px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .emtb-page .emtb-page__card-local {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          right: 14px;
+          padding: 8px 11px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 4px;
+          background: rgba(36, 59, 44, .94);
+          color: #fff;
+          font-size: 9px;
+          font-weight: 800;
+          letter-spacing: .07em;
+          text-transform: uppercase;
+        }
+
+        .emtb-page .emtb-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .emtb-page .emtb-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .emtb-page .emtb-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .emtb-page .emtb-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .emtb-page .emtb-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .emtb-page .emtb-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .emtb-page .emtb-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .emtb-page .emtb-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .emtb-page .emtb-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .emtb-page .emtb-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .emtb-page .emtb-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .emtb-page .emtb-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .emtb-page .emtb-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .emtb-page .emtb-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .emtb-page .emtb-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .emtb-page .emtb-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .emtb-page .emtb-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--emtb-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .emtb-page .emtb-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .emtb-page .emtb-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .emtb-page .emtb-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .emtb-page .emtb-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .emtb-page .emtb-page__card-local {
+          max-width: 100px;
+          overflow-wrap: anywhere;
+        }
+
+        .emtb-page .emtb-page__card-local {
+          line-height: 1.35;
+        }
+
+        .emtb-page .emtb-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .emtb-page .emtb-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .emtb-page .emtb-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .emtb-page .emtb-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--emtb-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .emtb-page .emtb-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .emtb-page .emtb-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--emtb-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .emtb-page .emtb-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .emtb-page :is(.emtb-page__region-link, .emtb-page__region-content h3 a):hover {
+          color: var(--emtb-green);
+          text-decoration: underline;
+        }
+
+        .emtb-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .emtb-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .emtb-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .emtb-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .emtb-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .emtb-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .emtb-page .cl-steps {
+          gap: 25px;
+        }
+
+        .emtb-page .cl-steps article {
+          padding: 23px 24px 25px;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+        }
+
+        .emtb-page .cl-steps article h3 {
+          color: var(--emtb-ink);
+          font-size: 17px;
+        }
+
+        .emtb-page .cl-steps article p,
+        .emtb-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        .emtb-page .emtb-page__region-actions {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 10px 18px;
+          margin-top: auto;
+        }
+
+        @media (max-width: 1000px) {
+          .emtb-page :is(.emtb-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .emtb-page :is(.emtb-page__card-grid, .cl-why-grid, .cl-steps) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .emtb-page .emtb-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .emtb-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .emtb-page .cl-button,
+          .emtb-page .emtb-page__card:hover,
+          .emtb-page .emtb-page__card:hover .emtb-page__card-image img,
+          .emtb-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/cycling-trips/luxury/page.tsx */
+.luxury-page {
+          --luxury-ink: #202a23;
+          --luxury-muted: #525d54;
+          --luxury-paper: #fbfaf6;
+          --luxury-sand: #f2eee5;
+          --luxury-green: #19392d;
+          --luxury-gold: #e6bd79;
+          --luxury-line: #e8e3d9;
+          --luxury-display: var(--serif, Georgia, serif);
+          background: var(--luxury-paper);
+          color: var(--luxury-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .luxury-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .luxury-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .luxury-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .luxury-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .luxury-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--luxury-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .luxury-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .luxury-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .luxury-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--luxury-gold);
+        }
+
+        .luxury-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .luxury-page .cl-button--gold {
+          background: var(--luxury-gold);
+          border-color: var(--luxury-gold);
+          color: var(--luxury-ink);
+        }
+
+        .luxury-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--luxury-ink);
+        }
+
+        .luxury-page .cl-button--dark {
+          background: var(--luxury-green);
+          color: #fff;
+        }
+
+        .luxury-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--luxury-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .luxury-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .luxury-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .luxury-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--luxury-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .luxury-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--luxury-line);
+        }
+
+        .luxury-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--luxury-sand);
+        }
+
+        .luxury-page .cl-dark-band {
+          background: var(--luxury-green);
+        }
+
+        .luxury-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .luxury-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .luxury-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .luxury-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .luxury-page .luxury-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .luxury-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .luxury-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .luxury-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .luxury-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .luxury-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .luxury-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .luxury-page #luxury-options {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .luxury-page .luxury-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .luxury-page .luxury-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .luxury-page .luxury-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .luxury-page .luxury-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .luxury-page .luxury-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .luxury-page .luxury-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .luxury-page .luxury-page__card:hover .luxury-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .luxury-page .luxury-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .luxury-page .luxury-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .luxury-page .luxury-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .luxury-page .luxury-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .luxury-page .luxury-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .luxury-page .luxury-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .luxury-page .luxury-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .luxury-page .luxury-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .luxury-page .luxury-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .luxury-page .luxury-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .luxury-page .luxury-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .luxury-page .luxury-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .luxury-page .luxury-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .luxury-page .luxury-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .luxury-page .luxury-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .luxury-page .luxury-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .luxury-page .luxury-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .luxury-page .luxury-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--luxury-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .luxury-page .luxury-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .luxury-page .luxury-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .luxury-page .luxury-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .luxury-page .luxury-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .luxury-page .luxury-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .luxury-page .luxury-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .luxury-page .luxury-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .luxury-page .luxury-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--luxury-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .luxury-page .luxury-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .luxury-page .luxury-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--luxury-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .luxury-page .luxury-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .luxury-page :is(.luxury-page__region-link, .luxury-page__region-content h3 a):hover {
+          color: var(--luxury-green);
+          text-decoration: underline;
+        }
+
+        .luxury-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .luxury-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .luxury-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .luxury-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .luxury-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .luxury-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .luxury-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .luxury-page :is(.luxury-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .luxury-page :is(.luxury-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .luxury-page .luxury-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .luxury-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .luxury-page .cl-button,
+          .luxury-page .luxury-page__card:hover,
+          .luxury-page .luxury-page__card:hover .luxury-page__card-image img,
+          .luxury-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/cycling-trips/family-mtb/page.tsx */
+.family-mtb-page {
+          --family-mtb-ink: #202a23;
+          --family-mtb-muted: #525d54;
+          --family-mtb-paper: #fbfaf6;
+          --family-mtb-sand: #f2eee5;
+          --family-mtb-green: #19392d;
+          --family-mtb-gold: #e6bd79;
+          --family-mtb-line: #e8e3d9;
+          --family-mtb-display: var(--serif, Georgia, serif);
+          background: var(--family-mtb-paper);
+          color: var(--family-mtb-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .family-mtb-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .family-mtb-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .family-mtb-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .family-mtb-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .family-mtb-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--family-mtb-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .family-mtb-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .family-mtb-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .family-mtb-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--family-mtb-gold);
+        }
+
+        .family-mtb-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .family-mtb-page .cl-button--gold {
+          background: var(--family-mtb-gold);
+          border-color: var(--family-mtb-gold);
+          color: var(--family-mtb-ink);
+        }
+
+        .family-mtb-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--family-mtb-ink);
+        }
+
+        .family-mtb-page .cl-button--dark {
+          background: var(--family-mtb-green);
+          color: #fff;
+        }
+
+        .family-mtb-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--family-mtb-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .family-mtb-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .family-mtb-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .family-mtb-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--family-mtb-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .family-mtb-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--family-mtb-line);
+        }
+
+        .family-mtb-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--family-mtb-sand);
+        }
+
+        .family-mtb-page .cl-dark-band {
+          background: var(--family-mtb-green);
+        }
+
+        .family-mtb-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .family-mtb-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .family-mtb-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .family-mtb-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .family-mtb-page .family-mtb-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .family-mtb-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .family-mtb-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .family-mtb-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .family-mtb-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .family-mtb-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .family-mtb-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .family-mtb-page #family-tours {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .family-mtb-page .family-mtb-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .family-mtb-page .family-mtb-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .family-mtb-page .family-mtb-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .family-mtb-page .family-mtb-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .family-mtb-page .family-mtb-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .family-mtb-page .family-mtb-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .family-mtb-page .family-mtb-page__card:hover .family-mtb-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .family-mtb-page .family-mtb-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .family-mtb-page .family-mtb-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .family-mtb-page .family-mtb-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .family-mtb-page .family-mtb-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .family-mtb-page .family-mtb-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .family-mtb-page .family-mtb-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .family-mtb-page .family-mtb-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .family-mtb-page .family-mtb-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .family-mtb-page .family-mtb-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .family-mtb-page .family-mtb-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .family-mtb-page .family-mtb-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .family-mtb-page .family-mtb-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .family-mtb-page .family-mtb-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .family-mtb-page .family-mtb-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .family-mtb-page .family-mtb-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .family-mtb-page .family-mtb-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .family-mtb-page .family-mtb-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .family-mtb-page .family-mtb-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--family-mtb-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .family-mtb-page .family-mtb-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .family-mtb-page .family-mtb-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .family-mtb-page .family-mtb-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .family-mtb-page .family-mtb-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .family-mtb-page .family-mtb-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .family-mtb-page .family-mtb-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .family-mtb-page .family-mtb-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .family-mtb-page .family-mtb-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--family-mtb-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .family-mtb-page .family-mtb-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .family-mtb-page .family-mtb-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--family-mtb-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .family-mtb-page .family-mtb-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .family-mtb-page :is(.family-mtb-page__region-link, .family-mtb-page__region-content h3 a):hover {
+          color: var(--family-mtb-green);
+          text-decoration: underline;
+        }
+
+        .family-mtb-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .family-mtb-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .family-mtb-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .family-mtb-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .family-mtb-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .family-mtb-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .family-mtb-page .cl-steps {
+          gap: 25px;
+        }
+
+        .family-mtb-page .cl-steps article {
+          padding: 23px 24px 25px;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+        }
+
+        .family-mtb-page .cl-steps article h3 {
+          color: var(--family-mtb-ink);
+          font-size: 17px;
+        }
+
+        .family-mtb-page .cl-steps article p,
+        .family-mtb-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .family-mtb-page :is(.family-mtb-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .family-mtb-page :is(.family-mtb-page__card-grid, .cl-why-grid, .cl-steps) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .family-mtb-page .family-mtb-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .family-mtb-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .family-mtb-page .cl-button,
+          .family-mtb-page .family-mtb-page__card:hover,
+          .family-mtb-page .family-mtb-page__card:hover .family-mtb-page__card-image img,
+          .family-mtb-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/cycling-trips/road/page.tsx */
+.road-page {
+          --road-ink: #202a23;
+          --road-muted: #525d54;
+          --road-paper: #fbfaf6;
+          --road-sand: #f2eee5;
+          --road-green: #19392d;
+          --road-gold: #e6bd79;
+          --road-line: #e8e3d9;
+          --road-display: var(--serif, Georgia, serif);
+          background: var(--road-paper);
+          color: var(--road-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .road-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .road-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .road-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .road-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .road-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--road-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .road-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .road-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .road-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--road-gold);
+        }
+
+        .road-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .road-page .cl-button--gold {
+          background: var(--road-gold);
+          border-color: var(--road-gold);
+          color: var(--road-ink);
+        }
+
+        .road-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--road-ink);
+        }
+
+        .road-page .cl-button--dark {
+          background: var(--road-green);
+          color: #fff;
+        }
+
+        .road-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--road-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .road-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .road-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .road-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--road-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .road-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--road-line);
+        }
+
+        .road-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--road-sand);
+        }
+
+        .road-page .cl-dark-band {
+          background: var(--road-green);
+        }
+
+        .road-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .road-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .road-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .road-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .road-page .road-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .road-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .road-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .road-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .road-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .road-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .road-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .road-page #road-options {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .road-page .road-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .road-page .road-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .road-page .road-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .road-page .road-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .road-page .road-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .road-page .road-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .road-page .road-page__card:hover .road-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .road-page .road-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .road-page .road-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .road-page .road-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .road-page .road-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .road-page .road-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .road-page .road-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .road-page .road-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .road-page .road-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .road-page .road-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .road-page .road-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .road-page .road-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .road-page .road-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .road-page .road-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .road-page .road-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .road-page .road-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .road-page .road-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .road-page .road-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .road-page .road-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--road-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .road-page .road-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .road-page .road-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .road-page .road-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .road-page .road-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .road-page .road-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .road-page .road-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .road-page .road-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .road-page .road-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--road-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .road-page .road-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .road-page .road-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--road-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .road-page .road-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .road-page :is(.road-page__region-link, .road-page__region-content h3 a):hover {
+          color: var(--road-green);
+          text-decoration: underline;
+        }
+
+        .road-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .road-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .road-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .road-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .road-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .road-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .road-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .road-page :is(.road-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .road-page :is(.road-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .road-page .road-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .road-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .road-page .cl-button,
+          .road-page .road-page__card:hover,
+          .road-page .road-page__card:hover .road-page__card-image img,
+          .road-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/cycling-trips/private-groups/page.tsx */
+.private-groups-page {
+          --groups-ink: #202a23;
+          --groups-muted: #525d54;
+          --groups-paper: #fbfaf6;
+          --groups-sand: #f2eee5;
+          --groups-green: #19392d;
+          --groups-gold: #e6bd79;
+          --groups-line: #e8e3d9;
+          --groups-display: var(--serif, Georgia, serif);
+          background: var(--groups-paper);
+          color: var(--groups-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .private-groups-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .private-groups-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .private-groups-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .private-groups-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .private-groups-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--groups-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .private-groups-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .private-groups-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .private-groups-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--groups-gold);
+        }
+
+        .private-groups-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .private-groups-page .cl-button--gold {
+          background: var(--groups-gold);
+          border-color: var(--groups-gold);
+          color: var(--groups-ink);
+        }
+
+        .private-groups-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--groups-ink);
+        }
+
+        .private-groups-page .cl-button--dark {
+          background: var(--groups-green);
+          color: #fff;
+        }
+
+        .private-groups-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--groups-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .private-groups-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .private-groups-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .private-groups-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--groups-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .private-groups-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--groups-line);
+        }
+
+        .private-groups-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--groups-sand);
+        }
+
+        .private-groups-page .cl-dark-band {
+          background: var(--groups-green);
+        }
+
+        .private-groups-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .private-groups-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .private-groups-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .private-groups-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .private-groups-page .private-groups-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .private-groups-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .private-groups-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .private-groups-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .private-groups-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .private-groups-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .private-groups-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .private-groups-page #group-options {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .private-groups-page .private-groups-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .private-groups-page .private-groups-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .private-groups-page .private-groups-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .private-groups-page .private-groups-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .private-groups-page .private-groups-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .private-groups-page .private-groups-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .private-groups-page .private-groups-page__card:hover .private-groups-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .private-groups-page .private-groups-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .private-groups-page .private-groups-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .private-groups-page .private-groups-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .private-groups-page .private-groups-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .private-groups-page .private-groups-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .private-groups-page .private-groups-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .private-groups-page .private-groups-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .private-groups-page .private-groups-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .private-groups-page .private-groups-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .private-groups-page .private-groups-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .private-groups-page .private-groups-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .private-groups-page .private-groups-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .private-groups-page .private-groups-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .private-groups-page .private-groups-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .private-groups-page .private-groups-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .private-groups-page .private-groups-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .private-groups-page .private-groups-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .private-groups-page .private-groups-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--groups-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .private-groups-page .private-groups-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .private-groups-page .private-groups-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .private-groups-page .private-groups-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .private-groups-page .private-groups-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .private-groups-page .private-groups-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .private-groups-page .private-groups-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .private-groups-page .private-groups-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .private-groups-page .private-groups-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--groups-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .private-groups-page .private-groups-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .private-groups-page .private-groups-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--groups-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .private-groups-page .private-groups-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .private-groups-page :is(.private-groups-page__region-link, .private-groups-page__region-content h3 a):hover {
+          color: var(--groups-green);
+          text-decoration: underline;
+        }
+
+        .private-groups-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .private-groups-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .private-groups-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .private-groups-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .private-groups-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .private-groups-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .private-groups-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .private-groups-page :is(.private-groups-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .private-groups-page :is(.private-groups-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .private-groups-page .private-groups-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .private-groups-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .private-groups-page .cl-button,
+          .private-groups-page .private-groups-page__card:hover,
+          .private-groups-page .private-groups-page__card:hover .private-groups-page__card-image img,
+          .private-groups-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }
+
+/* Source page: src/app/cycling-trips/gravel/page.tsx */
+.gravel-page {
+          --gravel-ink: #202a23;
+          --gravel-muted: #525d54;
+          --gravel-paper: #fbfaf6;
+          --gravel-sand: #f2eee5;
+          --gravel-green: #19392d;
+          --gravel-gold: #e6bd79;
+          --gravel-line: #e8e3d9;
+          --gravel-display: var(--serif, Georgia, serif);
+          background: var(--gravel-paper);
+          color: var(--gravel-ink);
+          font-family: var(--sans, Arial, sans-serif);
+        }
+
+        .gravel-page .cl-hero {
+          min-height: clamp(620px, 81svh, 840px);
+          align-items: end;
+        }
+
+        .gravel-page .cl-hero__image {
+          object-position: center 48%;
+        }
+
+        .gravel-page .cl-hero__shade {
+          background:
+            linear-gradient(90deg, rgba(12, 25, 19, .9), rgba(12, 25, 19, .5) 54%, transparent 91%),
+            linear-gradient(0deg, rgba(12, 25, 19, .74), transparent 70%);
+        }
+
+        .gravel-page .cl-hero__content {
+          padding-block: clamp(104px, 12vw, 150px) clamp(44px, 7vw, 85px);
+        }
+
+        .gravel-page .cl-hero h1 {
+          max-width: 19ch;
+          color: #fff;
+          font-family: var(--gravel-display);
+          font-size: clamp(50px, 7vw, 102px);
+          font-weight: 600;
+          letter-spacing: -.05em;
+          line-height: .99;
+          text-wrap: balance;
+        }
+
+        .gravel-page .cl-hero__intro {
+          max-width: 59ch;
+          color: #fff;
+          font-size: clamp(1rem, 1.45vw, 1.125rem);
+          line-height: 1.7;
+        }
+
+        .gravel-page .cl-hero__meta {
+          max-width: 72ch;
+          gap: 10px 24px;
+          margin-top: 34px;
+          font-size: .75rem;
+          letter-spacing: .09em;
+        }
+
+        .gravel-page :is(.cl-hero, .cl-dark-band, .cl-final-cta) .cl-eyebrow {
+          color: var(--gravel-gold);
+        }
+
+        .gravel-page .cl-button {
+          min-height: 48px;
+          border-radius: 7px;
+          font-size: .9375rem;
+          letter-spacing: normal;
+          text-transform: none;
+        }
+
+        .gravel-page .cl-button--gold {
+          background: var(--gravel-gold);
+          border-color: var(--gravel-gold);
+          color: var(--gravel-ink);
+        }
+
+        .gravel-page .cl-button--gold:hover {
+          background: #f2cf95;
+          border-color: #f2cf95;
+          color: var(--gravel-ink);
+        }
+
+        .gravel-page .cl-button--dark {
+          background: var(--gravel-green);
+          color: #fff;
+        }
+
+        .gravel-page :is(.cl-intro__heading, .cl-editorial__content, .cl-section-heading,
+          .cl-dark-band__inner, .cl-faq__intro, .cl-final-cta__content) h2 {
+          font-family: var(--gravel-display);
+          font-size: clamp(34px, 4.4vw, 62px);
+          font-weight: 600;
+          letter-spacing: -.04em;
+          line-height: 1.08;
+          text-wrap: balance;
+        }
+
+        .gravel-page .cl-intro {
+          padding-block: clamp(62px, 8vw, 120px);
+        }
+
+        .gravel-page .cl-intro__heading {
+          padding-top: 20px;
+          border-top: 2px solid #ad8242;
+        }
+
+        .gravel-page :is(.cl-intro__copy, .cl-section-heading) > p {
+          color: var(--gravel-muted);
+          font-size: 1rem;
+          line-height: 1.8;
+        }
+
+        .gravel-page .cl-section-heading {
+          padding-bottom: 24px;
+          border-bottom: 1px solid var(--gravel-line);
+        }
+
+        .gravel-page :is(.cl-tours, .cl-editorial, .cl-faq) {
+          background: var(--gravel-sand);
+        }
+
+        .gravel-page .cl-dark-band {
+          background: var(--gravel-green);
+        }
+
+        .gravel-page .cl-final-cta__overlay {
+          background: linear-gradient(90deg, rgba(12, 25, 19, .91), rgba(12, 25, 19, .73) 57%, rgba(12, 25, 19, .32));
+        }
+
+        .gravel-page .cl-final-cta__content > p:not(.cl-eyebrow) {
+          color: #fff;
+          font-size: 1rem;
+          line-height: 1.75;
+        }
+
+        .gravel-page .cl-faq-item[open] summary span {
+          transform: rotate(45deg);
+        }
+
+        .gravel-page :is(a, summary):focus-visible {
+          outline: 2px solid currentColor;
+          outline-offset: 3px;
+        }
+
+        .gravel-page .gravel-page__card-image:focus-visible {
+          outline-color: #fff;
+          outline-offset: -4px;
+        }
+
+        @media (max-width: 680px) {
+          .gravel-page .cl-hero {
+            min-height: 580px;
+          }
+
+          .gravel-page .cl-hero__image {
+            object-position: 56% center;
+          }
+
+          .gravel-page .cl-hero__shade {
+            background: linear-gradient(0deg, rgba(12, 25, 19, .96), rgba(12, 25, 19, .8) 55%, rgba(12, 25, 19, .35));
+          }
+
+          .gravel-page .cl-hero h1 {
+            font-size: clamp(40px, 10vw, 62px);
+          }
+
+          .gravel-page .cl-hero__meta {
+            margin-top: 26px;
+          }
+
+          .gravel-page .cl-final-cta__overlay {
+            background: rgba(12, 25, 19, .79);
+          }
+        }
+
+        .gravel-page #gravel-options {
+          scroll-margin-top: 96px;
+        }
+
+        /* TOUR CARDS */
+
+        .gravel-page .gravel-page__card-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 25px;
+          align-items: stretch;
+        }
+
+        .gravel-page .gravel-page__card {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          overflow: hidden;
+          border: 1px solid #e9e4da;
+          border-radius: 16px;
+          background: #fff;
+          box-shadow: 0 3px 12px rgba(34, 39, 31, .045);
+          transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .gravel-page .gravel-page__card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 14px 32px rgba(34, 39, 31, .11);
+        }
+
+        .gravel-page .gravel-page__card-image {
+          position: relative;
+          display: block;
+          height: 235px;
+          min-height: 235px;
+          overflow: hidden;
+          background: #e5e0d5;
+          text-decoration: none;
+        }
+
+        .gravel-page .gravel-page__card-image::after {
+          position: absolute;
+          inset: 45% 0 0;
+          background: linear-gradient(180deg, transparent, rgba(16, 28, 20, .36));
+          content: "";
+          pointer-events: none;
+        }
+
+        .gravel-page .gravel-page__card-image img {
+          display: block;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: transform .55s ease;
+        }
+
+        .gravel-page .gravel-page__card:hover .gravel-page__card-image img {
+          transform: scale(1.055);
+        }
+
+        .gravel-page .gravel-page__card-badge {
+          position: absolute;
+          z-index: 2;
+          top: 14px;
+          left: 14px;
+          max-width: calc(100% - 28px);
+          padding: 8px 12px;
+          overflow: hidden;
+          border: 1px solid rgba(255,255,255,.65);
+          border-radius: 4px;
+          background: #fff;
+          color: #29382d;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .06em;
+          line-height: 1.3;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .gravel-page .gravel-page__card-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          padding: 21px 21px 0;
+        }
+
+        .gravel-page .gravel-page__card-content h3 {
+          min-height: 0;
+          margin: 0 0 10px;
+          color: #202a23;
+          font-size: 17px;
+          font-weight: 750;
+          letter-spacing: -.035em;
+          line-height: 1.3;
+        }
+
+        .gravel-page .gravel-page__card-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .gravel-page .gravel-page__card-content h3 a:hover {
+          color: #a66f1d;
+        }
+
+        .gravel-page .gravel-page__card-content > p {
+          min-height: 0;
+          margin: 0 0 17px;
+          color: #687168;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .gravel-page .gravel-page__card-included {
+          display: flex;
+          min-height: 36px;
+          align-items: center;
+          gap: 9px;
+          margin: 0 0 17px;
+          padding: 8px 11px;
+          border: 1px solid #dce9df;
+          border-radius: 5px;
+          background: #f3f8f2;
+          color: #315c3e;
+          font-size: 12px;
+          font-weight: 700;
+          line-height: 1.4;
+        }
+
+        .gravel-page .gravel-page__card-included svg {
+          flex-shrink: 0;
+          width: 16px;
+          height: 16px;
+          stroke: #3c7950;
+          stroke-width: 2;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .gravel-page .gravel-page__card-bottom {
+          display: flex;
+          min-height: 108px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          margin-top: auto;
+          padding: 16px 0;
+          border-top: 1px solid #eeeae2;
+        }
+
+        .gravel-page .gravel-page__card-info {
+          display: flex;
+          min-width: 0;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 4px;
+        }
+
+        .gravel-page .gravel-page__card-info-label {
+          color: #9a8a72;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+        }
+
+        .gravel-page .gravel-page__card-info strong {
+          color: #294432;
+          font-size: 14px;
+          font-weight: 750;
+          line-height: 1.25;
+        }
+
+        .gravel-page .gravel-page__card-info-duration {
+          color: #8a806f;
+          font-size: 12px;
+          line-height: 1.4;
+        }
+
+        .gravel-page .gravel-page__card-actions {
+          display: flex;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: flex-end;
+          gap: 8px;
+        }
+
+        .gravel-page .gravel-page__card-contact {
+          display: flex;
+          width: 42px;
+          height: 44px;
+          flex-shrink: 0;
+          align-items: center;
+          justify-content: center;
+          border: 1px solid #dce9df;
+          border-radius: 7px;
+          background: #f3f8f2;
+          color: #39744d;
+          text-decoration: none;
+          transition: background .2s ease;
+        }
+
+        .gravel-page .gravel-page__card-contact:hover {
+          background: #e1eee2;
+        }
+
+        .gravel-page .gravel-page__card-contact svg {
+          width: 20px;
+          height: 20px;
+          stroke: currentColor;
+          stroke-width: 1.7;
+          stroke-linecap: round;
+          stroke-linejoin: round;
+        }
+
+        .gravel-page .gravel-page__card-view {
+          display: flex;
+          min-width: 112px;
+          min-height: 46px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 10px;
+          padding: 11px 14px;
+          border-radius: 6px;
+          background: var(--gravel-green);
+          color: #fff;
+          font-size: 12px;
+          font-weight: 750;
+          text-decoration: none;
+          transition: background .2s ease, transform .2s ease;
+        }
+
+        .gravel-page .gravel-page__card-view:hover {
+          transform: translateY(-1px);
+          background: #3b5943;
+        }
+
+        .gravel-page .gravel-page__card-arrow {
+          font-size: 17px;
+          font-weight: 400;
+        }
+
+        .gravel-page .gravel-page__card-bottom {
+          flex-wrap: wrap;
+        }
+
+        .gravel-page .gravel-page__card-badge {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+
+        .gravel-page .gravel-page__card-actions {
+          flex-wrap: wrap;
+        }
+
+        .gravel-page .gravel-page__region-badge {
+          position: absolute;
+          z-index: 2;
+          bottom: 15px;
+          left: 15px;
+          padding: 8px 12px;
+          border: 1px solid rgba(255, 255, 255, .25);
+          border-radius: 4px;
+          background: rgba(35, 57, 43, .92);
+          color: #fff;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .1em;
+          text-transform: uppercase;
+        }
+
+        .gravel-page .gravel-page__region-content {
+          display: flex;
+          flex: 1;
+          flex-direction: column;
+          align-items: flex-start;
+          padding: 21px 21px 23px;
+        }
+
+        .gravel-page .gravel-page__region-content h3 {
+          margin: 0 0 10px;
+          color: var(--gravel-ink);
+          font-size: 17px;
+          font-weight: 750;
+          line-height: 1.3;
+        }
+
+        .gravel-page .gravel-page__region-content h3 a {
+          color: inherit;
+          text-decoration: none;
+        }
+
+        .gravel-page .gravel-page__region-content p {
+          margin: 0 0 17px;
+          color: var(--gravel-muted);
+          font-size: 14px;
+          line-height: 1.7;
+        }
+
+        .gravel-page .gravel-page__region-link {
+          display: inline-flex;
+          gap: 9px;
+          margin-top: auto;
+          color: #79511f;
+          font-size: 13px;
+          font-weight: 800;
+          text-decoration: none;
+        }
+
+        .gravel-page :is(.gravel-page__region-link, .gravel-page__region-content h3 a):hover {
+          color: var(--gravel-green);
+          text-decoration: underline;
+        }
+
+        .gravel-page .cl-why-grid {
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 40px;
+        }
+
+        .gravel-page .cl-why-grid article {
+          min-width: 0;
+          min-height: 235px;
+          padding: 25px 23px;
+          border: 1px solid rgba(255,255,255,.2);
+          border-radius: 12px;
+          background: rgba(255,255,255,.075);
+          box-shadow: 0 5px 18px rgba(0,0,0,.08);
+          transition: transform .25s ease, background .25s ease;
+        }
+
+        .gravel-page .cl-why-grid article:hover {
+          transform: translateY(-4px);
+          background: rgba(255,255,255,.12);
+        }
+
+        .gravel-page .cl-why-grid article > span {
+          display: block;
+          margin-bottom: 25px;
+          color: #e6bd79;
+          font-size: 12px;
+          font-weight: 800;
+          letter-spacing: .16em;
+        }
+
+        .gravel-page .cl-why-grid article h3 {
+          margin: 0 0 12px;
+          color: #fff;
+          font-size: 17px;
+          font-weight: 700;
+          line-height: 1.3;
+        }
+
+        .gravel-page .cl-why-grid article p {
+          margin: 0;
+          color: rgba(255,255,255,.78);
+          font-size: 13px;
+          line-height: 1.8;
+        }
+
+        .gravel-page .cl-why-grid article p {
+          font-size: 14px;
+        }
+
+        @media (max-width: 1000px) {
+          .gravel-page :is(.gravel-page__card-grid, .cl-why-grid) {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+        }
+
+        @media (max-width: 680px) {
+          .gravel-page :is(.gravel-page__card-grid, .cl-why-grid) {
+            grid-template-columns: minmax(0, 1fr);
+          }
+
+          .gravel-page .gravel-page__card-image {
+            height: 245px;
+            min-height: 245px;
+          }
+
+          .gravel-page .cl-why-grid article {
+            min-height: 0;
+          }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          .gravel-page .cl-button,
+          .gravel-page .gravel-page__card:hover,
+          .gravel-page .gravel-page__card:hover .gravel-page__card-image img,
+          .gravel-page .cl-why-grid article:hover {
+            transition: none;
+            transform: none;
+          }
+        }

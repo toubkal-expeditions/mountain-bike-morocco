@@ -5,7 +5,10 @@ export const metadata: Metadata = {
   title: "Morocco Cycling Tours | MTB, E-MTB, Gravel & Road",
   description:
     "Discover guided Morocco cycling tours, from Atlas Mountains MTB and E-MTB adventures to gravel, road bike and private rides from Marrakech.",
-  alternates: { canonical: "/" },
+  alternates: {
+    canonical: "/",
+    languages: { en: "/", es: "/es" },
+  },
   openGraph: {
     type: "website",
     locale: "en_GB",
