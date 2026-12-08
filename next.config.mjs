@@ -80,6 +80,58 @@ const nextConfig = {
         destination: "/cycling-trips/trip/todra-and-dades-luxury-road-journey-6-day",
         permanent: true,
       },
+      // Consolidate older duplicate URLs with the canonical pages declared
+      // in their metadata so search engines and visitors use one URL per guide.
+      {
+        source: "/journal/mountain-biking-morocco",
+        destination: "/journal/high-atlas-mtb-guide",
+        permanent: true,
+      },
+      {
+        source: "/journal/family-holiday-morocco",
+        destination: "/journal/family-cycling-holidays-morocco",
+        permanent: true,
+      },
+      {
+        source: "/cycling-trips/trip/atlas-to-desert-gravel-adventure-5-day",
+        destination: "/cycling-trips/trip/atlas-to-desert-gravel-adventure-ride-5-day",
+        permanent: true,
+      },
+      {
+        source: "/cycling-trips/trip/private-morocco-gravel-holiday",
+        destination: "/cycling-trips/trip/private-morocco-gravel-holiday-5-day",
+        permanent: true,
+      },
+      {
+        source: "/cycling-trips/trip/three-valleys-gravel-tour",
+        destination: "/cycling-trips/trip/three-valleys-gravel-tour-4-day",
+        permanent: true,
+      },
+      {
+        source: "/cycling-trips/trip/anti-atlas-gravel-discovery",
+        destination: "/cycling-trips/trip/anti-atlas-gravel-discovery-4-day",
+        permanent: true,
+      },
+      {
+        source: "/cycling-trips/trip/south-morocco-gravel-expedition",
+        destination: "/cycling-trips/trip/south-morocco-gravel-expedition-5-day",
+        permanent: true,
+      },
+      {
+        source: "/cycling-trips/trip/agafay-gravel-escape",
+        destination: "/cycling-trips/trip/agafay-gravel-escape-1-day",
+        permanent: true,
+      },
+      {
+        source: "/cycling-trips/trip/gravel-cycling-from-marrakech",
+        destination: "/cycling-trips/trip/gravel-cycling-from-marrakech-1-day",
+        permanent: true,
+      },
+      {
+        source: "/cycling-trips/mtb/atlas-singletrack-mountain-bike-tour-6-day",
+        destination: "/cycling-trips/trip/atlas-singletrack-mountain-bike-tour-6-day",
+        permanent: true,
+      },
     ];
   },
 };

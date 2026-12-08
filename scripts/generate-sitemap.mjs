@@ -26,8 +26,12 @@ const EXCLUDED_ROUTES = new Set([
   "/cycling-trips/trip/atlas-to-desert-gravel-adventure-5-day",
   "/cycling-trips/trip/gravel-cycling-from-marrakech",
   "/cycling-trips/trip/high-atlas-and-ouirgane-gravel-tour",
-   "/journal/family-holiday-morocco",
+  "/journal/family-holiday-morocco",
   "/journal/mountain-biking-morocco",
+  "/cycling-trips/mtb/atlas-singletrack-mountain-bike-tour-6-day",
+  // This route currently duplicates the three-day Berber villages page; keep
+  // it out of the sitemap until its advertised four-day itinerary is corrected.
+  "/cycling-trips/trip/atlas-bike-adventure-4-day",
 ]);
 async function collectRoutes(directory, segments = []) {
   const entries = await readdir(directory, { withFileTypes: true });
