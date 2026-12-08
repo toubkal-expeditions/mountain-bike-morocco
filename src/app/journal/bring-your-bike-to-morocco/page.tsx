@@ -1,0 +1,44 @@
+import type { Metadata } from "next";
+import JournalGuideArticle from "@/components/journal/JournalGuideArticle";
+
+export const metadata: Metadata = {
+  title: "Taking Your Bike to Morocco: Flights, Packing & Transfers | Mountain Bike Morocco",
+  description: "Plan how to fly with your bicycle to Morocco, pack it safely, arrange transfers and prepare tools and spares for a cycling holiday.",
+  alternates: { canonical: "/journal/bring-your-bike-to-morocco" },
+  openGraph: { title: "Taking Your Bike to Morocco: Flights, Packing and Transfers", description: "A practical checklist for travelling to Morocco with your own bicycle.", type: "article", images: ["/images/atlas-mountains-cycling-tour-morocco.jpg"] },
+};
+
+export default function BringYourBikeToMoroccoPage() {
+  return <JournalGuideArticle
+    slug="bring-your-bike-to-morocco"
+    title="Taking Your Bike to Morocco: Flights, Packing and Transfers"
+    category="BIKE TRAVEL GUIDE"
+    readTime="6 min read"
+    deck="Travelling with your own bike can give you a familiar fit and setup, but it takes planning. Check your airline’s current bicycle rules, protect the bike for transit and confirm that your ground transport can carry the packed case."
+    image="/images/atlas-mountains-cycling-tour-morocco.jpg"
+    imageAlt="A mountain-bike journey through Morocco's Atlas region"
+    imageCaption="Arrange bike handling and ground transfers before you travel."
+    lead="The details for flying with a bicycle vary by airline, ticket, aircraft and route. Treat the carrier’s current policy as the source of truth, then coordinate the case, airport transfer and assembly plan with your tour organiser well before departure."
+    ctaTitle="Need help planning bike transport in Morocco?"
+    ctaText="Tell us whether you are bringing a bike or need a rental, along with your flight and itinerary plans. We can discuss transfer space, luggage handling and the practical arrangements to confirm."
+    sections={[
+      { id: "airline-rules", title: "Check airline rules before buying or packing", paragraphs: ["Airlines can differ on advance notice, sports-equipment fees, weight limits, dimensions, packaging and how a bicycle must be presented at check-in. The rules can also vary between operating carriers on a connecting itinerary. Review the current policy for every flight segment and keep a copy of the requirements with your booking details.", "Ask the airline whether pedals must be removed, handlebars turned, tyres deflated or the bike placed in a hard case or padded bag. Do not rely on an old forum post or another traveller’s experience: policies and enforcement can change, and the final decision rests with the carrier handling your flight."], tip: { title: "Before you travel", text: "Confirm bicycle acceptance and any fee directly with the airline, ideally in writing, and check the case dimensions and total weight against its current rules." } },
+      { id: "choose-case", title: "Choose and prepare a bike case", paragraphs: ["A rigid case offers substantial protection but is heavier and takes more room; a padded bike bag can be easier to store but relies on careful packing and handling. Choose a container that suits your bike, the airline’s requirements and the onward transport. Practice packing at home so you know which tools and steps are needed.", "Clean the bike before packing and photograph its condition and setup. Remove accessories that can catch or break, protect the frame and fork, secure loose parts, and keep small components together in labelled bags. Follow the frame and component manufacturers’ guidance when removing parts such as a derailleur, rotor or cockpit; avoid forcing parts or overtightening bolts."] , bullets: ["Check case fit, weight and dimensions", "Protect frame contact points and secure the fork and rear triangle", "Remove or secure pedals and loose accessories as required", "Protect rotors and small parts from impact", "Photograph the bike before packing and keep tools accessible"] },
+      { id: "flight-checklist", title: "A practical flight-day checklist", paragraphs: ["Arrive with enough time for the airline’s oversized-baggage process and keep your confirmation, identification and any bicycle fee receipt accessible. Make sure the case is clearly labelled with your contact details, and remove old destination tags that could confuse handling. Keep essential riding clothing, medication and valuables in your cabin bag where permitted.", "If your itinerary includes a connection, allow time for the bike to be transferred and check whether you must collect and re-check it. Ask the airline how oversized baggage is handled at each airport. Plan for a delayed or damaged case by keeping the tour organiser’s contact information and a list of essential parts with you."] },
+      { id: "morocco-transfers", title: "Confirm airport and tour transfers", paragraphs: ["A packed bicycle case can be much larger than a normal suitcase. Tell the organiser the case dimensions, the number of bikes and the rest of your group’s luggage before confirming a vehicle. Do not assume a standard airport transfer has room for several bike cases, riders and bags at once.", "For a multi-day tour, ask whether the case can be stored safely while you ride, whether it travels in the support vehicle or is moved separately, and how it will reach your departure point. Confirm the plan for arrival and departure days, especially if flights are at different times or the tour starts outside Marrakech."] },
+      { id: "build-and-check", title: "Reassemble and inspect the bike", paragraphs: ["After unpacking, follow your own packing notes and the manufacturer’s torque recommendations. Check that wheels are seated correctly, brakes function, steering turns freely, tyres hold air and the drivetrain shifts through its gears. If you removed hydraulic brake components, follow the appropriate manufacturer instructions and have the system inspected if lever feel or braking performance is abnormal.", "Before the first ride, do a short test in a safe area. Listen for unusual noises, confirm saddle and cockpit positions, and check that tools and spares match the route. For a guided tour, ask where and when there will be time for a proper bike check before the first full stage."] },
+      { id: "spares-and-rental", title: "Bring key spares or consider a rental", paragraphs: ["For your own bike, bring the small parts that are specific to its setup: a compatible derailleur hanger, tubeless plugs or tubes, brake pads if the route is long, and any proprietary tools or charging leads. Agree with your guide which common spares and mechanical support are available locally rather than packing an entire workshop.", "A rental may reduce airport handling and case-storage logistics, though it is important to check the actual model, size range, pedals, saddle options and setup process. Decide which option best fits your trip length, preferred bike and tolerance for travel preparation."] },
+    ]}
+    faqs={[
+      { question: "Can I take my bicycle on a flight to Morocco?", answer: "Often bicycles can be carried as checked sports equipment, but acceptance, fees, dimensions and packing rules depend on the airline and route. Confirm current requirements directly with every carrier on your itinerary before travel." },
+      { question: "Should I use a hard case or a bike bag?", answer: "Either can work when it meets the carrier’s requirements and is packed properly. Compare protection, weight, storage and the transfer vehicle’s capacity before choosing." },
+      { question: "Will my tour transfer fit my bike case?", answer: "Do not assume so. Send the case dimensions, number of cases and passenger luggage count to the organiser and get the transfer plan confirmed before booking." },
+      { question: "Is renting a bike in Morocco easier?", answer: "It can simplify flights and storage, but suitability depends on availability, size, model, pedals and setup. Ask for those details and compare them with your own bike and itinerary needs." },
+    ]}
+    related={[
+      { category: "PACKING", title: "What to Pack for Cycling in Morocco", text: "Plan clothing, protection, hydration and riding essentials for varied terrain.", image: "/images/cycling-holiday-morocco.jpg", href: "/journal/what-to-pack-cycling-morocco" },
+      { category: "BIKE SETUP", title: "Gravel Cycling in Morocco", text: "Review the setup and support questions that matter on mixed-surface routes.", image: "/images/gravel-cycling-morocco.jpg", href: "/journal/morocco-gravel-cycling-guide" },
+      { category: "TRIP PLANNING", title: "Browse Morocco Cycling Tours", text: "Compare guided MTB, E-MTB, gravel and road cycling experiences.", image: "/images/enduro-cycling-expeditions-morocco.jpg", href: "/cycling-trips" },
+    ]}
+  />;
+}

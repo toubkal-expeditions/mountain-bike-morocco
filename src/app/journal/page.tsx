@@ -11,6 +11,70 @@ export const metadata: Metadata = {
 
 const articles = [
   {
+    "slug": "morocco-cycling-tour-cost",
+    "category": "CYCLING TOUR PLANNING",
+    "readTime": "6 min read",
+    "title": "Morocco Cycling Tour Cost: What Affects the Price?",
+    "excerpt": "Understand the main cost factors, compare inclusions fairly and know what details to request before booking a guided cycling holiday.",
+    "image": "/images/cycling-holiday-morocco.jpg",
+    "imageAlt": "Cyclists preparing for a guided cycling journey in Morocco",
+    "body": [
+      "Cycling tour prices depend on trip length, group size, bike choice, accommodation, transport, meals, guiding and route support. There is no single standard price that applies to every itinerary.",
+      "A clear proposal lists the daily plan, inclusions, exclusions, optional services and payment terms. Compare the details alongside the total so you can see what each quote provides.",
+      "Share your dates, group size, preferred cycling style and comfort expectations when requesting a quote. A proposal based on your actual trip is easier to evaluate than a generic headline price."
+    ],
+    "relatedLabel": "Explore cycling tours",
+    "relatedHref": "/cycling-trips"
+  },
+  {
+    "slug": "bring-your-bike-to-morocco",
+    "category": "BIKE TRAVEL GUIDE",
+    "readTime": "6 min read",
+    "title": "Taking Your Bike to Morocco: Flights, Packing and Transfers",
+    "excerpt": "Plan airline checks, protective packing, airport transfers and bike setup before travelling with your own bicycle.",
+    "image": "/images/atlas-mountains-cycling-tour-morocco.jpg",
+    "imageAlt": "A mountain-bike journey through Morocco's Atlas region",
+    "body": [
+      "Airline rules for bicycles vary by carrier, ticket and route. Check the current policy for each flight segment, including advance notice, fees, packaging, weight and case dimensions.",
+      "Prepare the bike case at home, protect loose parts and take photographs of the setup. Tell your tour organiser the case dimensions and luggage count before confirming airport and tour transfers.",
+      "After arrival, inspect the bike and test it safely before the first ride. Compare the time and logistics of bringing your own bike with the availability and fit details of a local rental."
+    ],
+    "relatedLabel": "Read the Morocco bike travel guide",
+    "relatedHref": "/journal/bring-your-bike-to-morocco"
+  },
+  {
+    "slug": "training-for-atlas-cycling",
+    "category": "RIDER PREPARATION",
+    "readTime": "6 min read",
+    "title": "Training for Cycling in Morocco’s Atlas Mountains",
+    "excerpt": "Prepare for climbs and consecutive riding days with a progressive plan shaped around your actual route and bike style.",
+    "image": "/images/atlas-valley-cycling-morocco.jpg",
+    "imageAlt": "Cycling route through a valley in Morocco's Atlas Mountains",
+    "body": [
+      "Start preparation with the day-by-day itinerary: distance, climbing, surfaces, technical sections, altitude and number of riding days. These specifics matter more than a generic fitness label.",
+      "Build consistent endurance gradually, practise climbing and bike handling on similar terrain where safe, and include comfortable back-to-back rides if the trip lasts several days.",
+      "Training cannot guarantee how someone will respond to altitude. Understand the route elevation, allow for acclimatisation when possible and discuss health questions with a qualified clinician before travel."
+    ],
+    "relatedLabel": "Prepare for Atlas cycling",
+    "relatedHref": "/journal/training-for-atlas-cycling"
+  },
+  {
+    "slug": "cycling-difficulty-morocco",
+    "category": "CHOOSING YOUR RIDE",
+    "readTime": "6 min read",
+    "title": "How Difficult Is Cycling in Morocco?",
+    "excerpt": "Learn how daily distance, climbing, terrain, altitude, bike type and support combine to shape a tour’s difficulty.",
+    "image": "/images/singletrack-mtb-atlas-mountains.jpg",
+    "imageAlt": "Mountain-bike trail crossing varied terrain in Morocco",
+    "body": [
+      "Distance alone does not explain how difficult a ride will feel. Climbing, surface, technical features, heat, altitude, stops and consecutive days all affect the effort.",
+      "Ask for the daily distance, ascent, expected riding time, route surfaces, highest points and support plan. Describe the terrain and climbs you currently ride comfortably.",
+      "A bike or support vehicle can alter the demands of a day, but it does not remove every challenge. Compare stage details rather than relying on labels such as moderate or challenging."
+    ],
+    "relatedLabel": "Choose a route that fits",
+    "relatedHref": "/journal/cycling-difficulty-morocco"
+  },
+  {
     slug: "high-atlas-mtb-guide",
     category: "MOUNTAIN BIKE GUIDES",
     readTime: "6 min read",
