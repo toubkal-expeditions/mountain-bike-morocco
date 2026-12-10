@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "High Atlas Family Adventure – 5 Days | Mountain Bike Morocco",
+  title: "High Atlas Family Adventure – 5 Days",
   description:
-    "Discover the High Atlas on a 5-day family cycling adventure in Morocco. Explore mountain scenery, valley tracks and traditional villages on a guided itinerary planned around your family's ages and riding experience.",
+    "Discover the High Atlas on a 5-day family cycling adventure in Morocco.",
   alternates: {
     canonical: "/cycling-trips/trip/high-atlas-family-adventure-5-day",
   },
@@ -671,7 +671,7 @@ export default function HighAtlasFamilyAdventurePage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

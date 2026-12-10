@@ -23,9 +23,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Toubkal Cycling Adventure Morocco – 5 Days | Mountain Bike Morocco",
+    "Toubkal Cycling Tour – 5 Days",
   description:
-    "Discover the Toubkal region on a five-day cycling adventure in Morocco. Explore mountain landscapes, traditional Amazigh villages, scenic valleys and spectacular routes around the High Atlas.",
+    "Discover the Toubkal region on a five-day cycling adventure in Morocco.",
   alternates: {
     canonical: "/cycling-trips/trip/toubkal-cycling-adventure-5-day",
   },
@@ -668,7 +668,7 @@ export default function ToubkalCyclingAdventure5DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

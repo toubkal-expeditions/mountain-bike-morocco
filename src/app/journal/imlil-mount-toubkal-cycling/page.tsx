@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Imlil and Mount Toubkal Cycling Guide | Mountain Bike Morocco",
+  title: "Imlil and Mount Toubkal Cycling Guide",
   description:
-    "Explore cycling around Imlil and the Mount Toubkal region with practical guidance on terrain, altitude, route choice, seasons, village etiquette, equipment and trip planning.",
+    "Explore cycling around Imlil and the Mount Toubkal region with practical guidance on terrain, altitude, route choice, seasons, village etiquette, equipment…",
   alternates: { canonical: "/journal/imlil-mount-toubkal-cycling" },
   openGraph: {
     title: "Imlil and Mount Toubkal Cycling Guide",

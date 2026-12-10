@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Atlas Mountains E-Bike Tours | Mountain Bike Morocco",
+  title: "E-Bike Routes in the High Atlas",
   description:
-    "Explore Atlas Mountains E-bike tours in Morocco. Learn about pedal assistance, battery range, charging, terrain, route planning and choosing an E-MTB trip that matches your experience.",
+    "Explore Atlas Mountains E-bike tours in Morocco.",
   alternates: { canonical: "/journal/atlas-mountains-e-bike-tours" },
   openGraph: {
     title: "Atlas Mountains E-Bike Tours",

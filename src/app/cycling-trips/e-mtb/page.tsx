@@ -2,9 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Electric Bike Tours in Morocco | Atlas & Desert E-MTB Adventures",
+  title: "E-MTB Tours in Morocco",
   description:
-    "Guided E-Bike tours in Morocco. Ride a premium E-Mountain Bike through the Atlas Mountains, explore Berber villages and discover the desert landscapes.",
+    "Guided E-Bike tours in Morocco.",
   alternates: {
     canonical: "/cycling-trips/e-mtb",
   },

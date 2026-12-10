@@ -109,6 +109,35 @@ const spanishNavLabels: Record<string, string> = {
   "Atlantic Coast": "Costa Atlántica",
 };
 
+const italianNavLabels: Record<string, string> = {
+  "All Cycling Tours": "Tutti i tour in bici",
+  "Mountain Bike Tours": "Tour in mountain bike",
+  "E-MTB Tours": "Tour in e-MTB",
+  "Gravel Cycling": "Ciclismo gravel",
+  "Road Cycling": "Ciclismo su strada",
+  "Luxury Cycling": "Tour ciclistici di lusso",
+  "Family MTB Tours": "Tour MTB per famiglie",
+  "Private Group Tours": "Tour privati per gruppi",
+  "From Marrakech": "Da Marrakech",
+  "Mountain Bike Tours from Marrakech": "Tour MTB da Marrakech",
+  "Atlas Mountains MTB Tours": "Tour MTB nell'Atlante",
+  "Private Mountain Bike Tours in Morocco": "Tour MTB privati in Marocco",
+  "Beginner Mountain Biking in Morocco": "Mountain bike per principianti in Marocco",
+  "One-Day MTB Trips from Marrakech": "Escursioni MTB di un giorno da Marrakech",
+  "E-Bike Tours Morocco": "Tour in e-bike in Marocco",
+  "Gravel Bike Tours Morocco": "Tour gravel in Marocco",
+  "Road Cycling Tours Morocco": "Tour su strada in Marocco",
+  "All Destinations": "Tutte le destinazioni",
+  "Atlas Mountains": "Montagne dell'Atlante",
+  "Imlil Valley": "Valle di Imlil",
+  "Mount Toubkal": "Monte Toubkal",
+  "Anti-Atlas": "Anti-Atlante",
+  Marrakech: "Marrakech",
+  "Agafay Desert": "Deserto di Agafay",
+  "Sahara Desert": "Deserto del Sahara",
+  "Atlantic Coast": "Costa Atlantica",
+};
+
 function MegaMenu({
   label,
   links,
@@ -116,6 +145,7 @@ function MegaMenu({
   onToggle,
   onNavigate,
   isSpanish,
+  isItalian,
 }: {
   label: string;
   links: NavLink[];
@@ -123,6 +153,7 @@ function MegaMenu({
   onToggle: () => void;
   onNavigate: () => void;
   isSpanish: boolean;
+  isItalian: boolean;
 }) {
   return (
     <div className={`premium-nav-item nav-dropdown ${open ? "is-open" : ""}`}>
@@ -153,11 +184,12 @@ function MegaMenu({
 
       <div className="premium-mega-menu nav-dropdown-menu" hidden={!open}>
         <div className="mega-menu-heading">
-          <span className="mega-eyebrow">{isSpanish ? "LA COLECCIÓN DE MARRUECOS" : "THE MOROCCO COLLECTION"}</span>
+          <span className="mega-eyebrow">{isSpanish ? "LA COLECCIÓN DE MARRUECOS" : isItalian ? "LA COLLEZIONE DEL MAROCCO" : "THE MOROCCO COLLECTION"}</span>
           <span className="mega-menu-title">{label}</span>
           <span className="mega-menu-description">
             {isSpanish
               ? "Experiencias ciclistas excepcionales, acompañadas por guías locales."
+              : isItalian ? "Esperienze in bicicletta con guide locali e conoscenza del territorio."
               : "Exceptional cycling experiences, guided by local knowledge."}
           </span>
         </div>
@@ -190,9 +222,12 @@ function MegaMenu({
 export default function Header() {
   const pathname = usePathname();
   const isSpanish = pathname === "/es" || Boolean(pathname?.startsWith("/es/"));
+  const isItalian = pathname === "/it" || Boolean(pathname?.startsWith("/it/"));
+  const localePrefix = isSpanish ? "/es" : isItalian ? "/it" : "";
   const routeForLocale = (href: string) => {
-    if (!isSpanish || href.startsWith("/es")) return href;
-    return href === "/" ? "/es" : `/es${href}`;
+    const englishHref = href.replace(/^\/(?:es|it)(?=\/|$)/, "") || "/";
+    if (!localePrefix) return englishHref;
+    return englishHref === "/" ? localePrefix : `${localePrefix}${englishHref}`;
   };
   const localizeLinks = (links: NavLink[]) =>
     isSpanish
@@ -202,7 +237,9 @@ export default function Header() {
           href: routeForLocale(item.href),
           detail: undefined,
         }))
-      : links;
+      : isItalian
+        ? links.map((item) => ({ ...item, label: italianNavLabels[item.label] ?? item.label, href: routeForLocale(item.href), detail: undefined }))
+        : links;
   const [activeMenu, setActiveMenu] = useState<MenuName | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileCyclingOpen, setMobileCyclingOpen] = useState(false);
@@ -211,8 +248,9 @@ export default function Header() {
   const [languageOpen, setLanguageOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [showBackToTop, setShowBackToTop] = useState(false);
-  const englishPath = pathname?.replace(/^\/es(?=\/|$)/, "") || "/";
-  const spanishPath = pathname?.startsWith("/es") ? pathname : pathname === "/" ? "/es" : `/es${pathname}`;
+  const englishPath = pathname?.replace(/^\/(?:es|it)(?=\/|$)/, "") || "/";
+  const spanishPath = `/es${englishPath === "/" ? "" : englishPath}`;
+  const italianPath = `/it${englishPath === "/" ? "" : englishPath}`;
 
   const closeMenus = () => {
     setActiveMenu(null);
@@ -228,7 +266,7 @@ export default function Header() {
   };
 
   useEffect(() => {
-    document.documentElement.lang = isSpanish ? "es" : "en";
+    document.documentElement.lang = isSpanish ? "es" : isItalian ? "it" : "en";
     const updateScrollState = () => {
       setIsScrolled(window.scrollY > 12);
       setShowBackToTop(window.scrollY > 450);
@@ -244,7 +282,7 @@ export default function Header() {
       window.removeEventListener("scroll", updateScrollState);
       window.removeEventListener("keydown", handleKeyDown);
     };
-  }, [isSpanish]);
+  }, [isSpanish, isItalian]);
 
   const renderMobileLinks = (links: NavLink[]) =>
     links.map((item) => (
@@ -281,48 +319,51 @@ export default function Header() {
           />
         </Link>
 
-        <nav className="desktop-nav premium-desktop-nav" aria-label={isSpanish ? "Navegación principal" : "Main navigation"}>
+        <nav className="desktop-nav premium-desktop-nav" aria-label={isSpanish ? "Navegación principal" : isItalian ? "Navigazione principale" : "Main navigation"}>
           <Link href={routeForLocale("/")} className="premium-nav-link nav-link" onClick={closeMenus}>
-            {isSpanish ? "Inicio" : "Home"}
+            {isSpanish ? "Inicio" : isItalian ? "Home" : "Home"}
           </Link>
 
           <MegaMenu
-            label={isSpanish ? "Rutas en bicicleta" : "Cycling Trips"}
+            label={isSpanish ? "Rutas en bicicleta" : isItalian ? "Tour in bici" : "Cycling Trips"}
             links={localizeLinks(cyclingLinks)}
             open={activeMenu === "cycling"}
             onToggle={() => toggleDesktopMenu("cycling")}
             onNavigate={closeMenus}
             isSpanish={isSpanish}
+            isItalian={isItalian}
           />
 
           <MegaMenu
-            label={isSpanish ? "Guías MTB" : "MTB Guides"}
+            label={isSpanish ? "Guías MTB" : isItalian ? "Guide MTB" : "MTB Guides"}
             links={localizeLinks(guideLinks)}
             open={activeMenu === "guides"}
             onToggle={() => toggleDesktopMenu("guides")}
             onNavigate={closeMenus}
             isSpanish={isSpanish}
+            isItalian={isItalian}
           />
 
           <MegaMenu
-            label={isSpanish ? "Destinos" : "Destinations"}
+            label={isSpanish ? "Destinos" : isItalian ? "Destinazioni" : "Destinations"}
             links={localizeLinks(destinationLinks)}
             open={activeMenu === "destinations"}
             onToggle={() => toggleDesktopMenu("destinations")}
             onNavigate={closeMenus}
             isSpanish={isSpanish}
+            isItalian={isItalian}
           />
 
           <Link href={routeForLocale("/events")} className="premium-nav-link nav-link" onClick={closeMenus}>
-            {isSpanish ? "Eventos" : "Events"}
+            {isSpanish ? "Eventos" : isItalian ? "Eventi" : "Events"}
           </Link>
 
           <Link href={routeForLocale("/about")} className="premium-nav-link nav-link" onClick={closeMenus}>
-            {isSpanish ? "Nosotros" : "About"}
+            {isSpanish ? "Nosotros" : isItalian ? "Chi siamo" : "About"}
           </Link>
 
           <Link href={routeForLocale("/journal")} className="premium-nav-link nav-link" onClick={closeMenus}>
-            {isSpanish ? "Revista" : "Journal"}
+            {isSpanish ? "Revista" : isItalian ? "Articoli" : "Journal"}
           </Link>
         </nav>
 
@@ -330,7 +371,7 @@ export default function Header() {
           <button
             type="button"
             className="language-switcher__trigger"
-            aria-label={isSpanish ? "Cambiar idioma" : "Change language"}
+            aria-label={isSpanish ? "Cambiar idioma" : isItalian ? "Cambia lingua" : "Change language"}
             aria-expanded={languageOpen}
             onClick={() => setLanguageOpen((open) => !open)}
           >
@@ -338,26 +379,27 @@ export default function Header() {
               <circle cx="12" cy="12" r="9" />
               <path d="M3 12h18M12 3c2.2 2.4 3.3 5.4 3.3 9S14.2 18.6 12 21M12 3c-2.2 2.4-3.3 5.4-3.3 9S9.8 18.6 12 21" />
             </svg>
-            <span>{isSpanish ? "ES" : "EN"}</span>
+            <span>{isSpanish ? "ES" : isItalian ? "IT" : "EN"}</span>
             <svg className="language-switcher__chevron" viewBox="0 0 12 12" aria-hidden="true" fill="none"><path d="m2 4 4 4 4-4" /></svg>
           </button>
           {languageOpen && (
             <div className="language-switcher__menu" role="menu">
-              <Link role="menuitem" href={englishPath} lang="en" onClick={closeMenus}>English <span>{!isSpanish ? "✓" : ""}</span></Link>
+              <Link role="menuitem" href={englishPath} lang="en" onClick={closeMenus}>English <span>{!isSpanish && !isItalian ? "✓" : ""}</span></Link>
               <Link role="menuitem" href={spanishPath} lang="es" onClick={closeMenus}>Español <span>{isSpanish ? "✓" : ""}</span></Link>
+              <Link role="menuitem" href={italianPath} lang="it" onClick={closeMenus}>Italiano <span>{isItalian ? "✓" : ""}</span></Link>
             </div>
           )}
         </div>
 
         <Link href={routeForLocale("/contact")} className="nav-cta premium-header-cta" onClick={closeMenus}>
-          <span>{isSpanish ? "Planifica tu viaje" : "Plan Your Trip"}</span>
+          <span>{isSpanish ? "Planifica tu viaje" : isItalian ? "Organizza il tuo viaggio" : "Plan Your Trip"}</span>
           <span aria-hidden="true">↗</span>
         </Link>
 
         <button
           type="button"
           className="mobile-menu premium-mobile-toggle"
-          aria-label={mobileOpen ? (isSpanish ? "Cerrar navegación" : "Close navigation") : (isSpanish ? "Abrir navegación" : "Open navigation")}
+          aria-label={mobileOpen ? (isSpanish ? "Cerrar navegación" : isItalian ? "Chiudi navigazione" : "Close navigation") : (isSpanish ? "Abrir navegación" : isItalian ? "Apri navigazione" : "Open navigation")}
           aria-expanded={mobileOpen}
           aria-controls="premium-mobile-navigation"
           onClick={() => {
@@ -365,7 +407,7 @@ export default function Header() {
             setActiveMenu(null);
           }}
         >
-          <span>{mobileOpen ? (isSpanish ? "CERRAR" : "CLOSE") : (isSpanish ? "MENÚ" : "MENU")}</span>
+          <span>{mobileOpen ? (isSpanish ? "CERRAR" : isItalian ? "CHIUDI" : "CLOSE") : (isSpanish ? "MENÚ" : isItalian ? "MENU" : "MENU")}</span>
           <span className="premium-toggle-lines" aria-hidden="true">
             <span />
             <span />
@@ -377,7 +419,7 @@ export default function Header() {
         <button
           type="button"
           className="mega-menu-backdrop"
-          aria-label={isSpanish ? "Cerrar el menú de navegación" : "Close navigation menu"}
+          aria-label={isSpanish ? "Cerrar el menú de navegación" : isItalian ? "Chiudi il menu" : "Close navigation menu"}
           onClick={() => setActiveMenu(null)}
         />
       )}
@@ -386,10 +428,10 @@ export default function Header() {
         id="premium-mobile-navigation"
         className="premium-mobile-nav mobile-nav"
         hidden={!mobileOpen}
-        aria-label={isSpanish ? "Navegación móvil" : "Mobile navigation"}
+        aria-label={isSpanish ? "Navegación móvil" : isItalian ? "Navigazione mobile" : "Mobile navigation"}
       >
         <Link href={routeForLocale("/")} className="mobile-primary-link" onClick={closeMenus}>
-          {isSpanish ? "Inicio" : "Home"}
+          {isSpanish ? "Inicio" : isItalian ? "Home" : "Home"}
         </Link>
 
         <div className="mobile-menu-group">
@@ -399,7 +441,7 @@ export default function Header() {
             aria-expanded={mobileCyclingOpen}
             onClick={() => setMobileCyclingOpen((current) => !current)}
           >
-            {isSpanish ? "Rutas en bicicleta" : "Cycling Trips"}
+            {isSpanish ? "Rutas en bicicleta" : isItalian ? "Tour in bici" : "Cycling Trips"}
             <span aria-hidden="true">{mobileCyclingOpen ? "−" : "+"}</span>
           </button>
 
@@ -417,7 +459,7 @@ export default function Header() {
             aria-expanded={mobileGuidesOpen}
             onClick={() => setMobileGuidesOpen((current) => !current)}
           >
-            {isSpanish ? "Guías MTB" : "MTB Guides"}
+            {isSpanish ? "Guías MTB" : isItalian ? "Guide MTB" : "MTB Guides"}
             <span aria-hidden="true">{mobileGuidesOpen ? "−" : "+"}</span>
           </button>
 
@@ -435,7 +477,7 @@ export default function Header() {
             aria-expanded={mobileDestinationsOpen}
             onClick={() => setMobileDestinationsOpen((current) => !current)}
           >
-            {isSpanish ? "Destinos" : "Destinations"}
+            {isSpanish ? "Destinos" : isItalian ? "Destinazioni" : "Destinations"}
             <span aria-hidden="true">{mobileDestinationsOpen ? "−" : "+"}</span>
           </button>
 
@@ -447,17 +489,17 @@ export default function Header() {
         </div>
 
         <Link href={routeForLocale("/events")} className="mobile-primary-link" onClick={closeMenus}>
-          {isSpanish ? "Eventos" : "Events"}
+          {isSpanish ? "Eventos" : isItalian ? "Eventi" : "Events"}
         </Link>
         <Link href={routeForLocale("/about")} className="mobile-primary-link" onClick={closeMenus}>
-          {isSpanish ? "Nosotros" : "About"}
+          {isSpanish ? "Nosotros" : isItalian ? "Chi siamo" : "About"}
         </Link>
         <Link href={routeForLocale("/journal")} className="mobile-primary-link" onClick={closeMenus}>
-          {isSpanish ? "Revista" : "Journal"}
+          {isSpanish ? "Revista" : isItalian ? "Articoli" : "Journal"}
         </Link>
 
         <Link href={routeForLocale("/contact")} className="mobile-nav-cta" onClick={closeMenus}>
-          {isSpanish ? "Planifica tu viaje" : "Plan Your Trip"} <span aria-hidden="true">↗</span>
+          {isSpanish ? "Planifica tu viaje" : isItalian ? "Organizza il tuo viaggio" : "Plan Your Trip"} <span aria-hidden="true">↗</span>
         </Link>
       </nav>
     </header>
@@ -465,8 +507,8 @@ export default function Header() {
       <button
         type="button"
         className="back-to-top"
-        aria-label={isSpanish ? "Volver arriba" : "Back to top"}
-        title={isSpanish ? "Volver arriba" : "Back to top"}
+        aria-label={isSpanish ? "Volver arriba" : isItalian ? "Torna all'inizio" : "Back to top"}
+        title={isSpanish ? "Volver arriba" : isItalian ? "Torna all'inizio" : "Back to top"}
         onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
       >
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">

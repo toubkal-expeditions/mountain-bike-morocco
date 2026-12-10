@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Planning a Cycling Tour from Marrakech | Mountain Bike Morocco",
+  title: "Cycling Tours from Marrakech: Guide",
   description:
     "Plan a cycling tour from Marrakech with practical guidance on choosing a region and bike, transfers, daily distance, route conditions, equipment and support.",
   alternates: { canonical: "/journal/cycling-tour-from-marrakech" },

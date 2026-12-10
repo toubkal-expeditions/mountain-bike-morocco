@@ -2,9 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Mountain Bike Tours in Morocco | Atlas MTB Adventures",
+  title: "Mountain Bike Tours in Morocco",
   description:
-    "Book guided mountain bike tours in Morocco's High Atlas. Discover singletrack, enduro descents, private MTB holidays and day rides from Marrakech with local guides.",
+    "Book guided mountain bike tours in Morocco's High Atlas.",
 
   alternates: {
     canonical: "/cycling-trips/mtb",
@@ -370,6 +370,16 @@ const mtbTours: MtbTour[] = [
   },
   {
     number: "33",
+    label: "TOUBKAL SUMMIT & AGAFAY DESERT",
+    title: "Hike & Bike: Toubkal & Agafay",
+    duration: "8 days",
+    region: "Imlil, Mount Toubkal & Agafay",
+    description: "Climb Mount Toubkal with a local trekking team, then ride two Atlas and Agafay gravel-bike stages on an eight-day guided mixed-activity tour.",
+    image: "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
+    href: "/cycling-trips/trip/hike-bike-toubkal-agafay-8-day",
+  },
+  {
+    number: "34",
     label: "THREE-DAY ENDURO",
     title: "Enduro: 3-Day Atlas Descent",
     duration: "3 days",

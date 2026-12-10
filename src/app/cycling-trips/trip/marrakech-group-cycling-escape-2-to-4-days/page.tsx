@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Marrakech Group Cycling Escape – 2 to 4 Days | Mountain Bike Morocco",
+  title: "Marrakech Group Bike Tour – 2–4 Days",
   description:
-    "Enjoy a 2 to 4day group cycling escape from Marrakech. Discover the city surroundings, countryside and Atlas foothills on guided rides planned around your group.",
+    "Enjoy a 2 to 4day group cycling escape from Marrakech.",
   alternates: {
     canonical: "/cycling-trips/trip/marrakech-group-cycling-escape-2-to-4-days",
   },
@@ -629,7 +629,7 @@ export default function MarrakechGroupCyclingEscapePage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

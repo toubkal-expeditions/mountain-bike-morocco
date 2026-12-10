@@ -2,9 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Family Mountain Bike Tours in Morocco | Atlas Cycling Holidays",
+  title: "Family MTB Tours in Morocco",
   description:
-    "Discover family-friendly mountain bike tours in Morocco. Explore the Atlas Mountains, Marrakech countryside and Ouirgane Valley on cycling adventures planned around your family's ages, abilities and pace.",
+    "Discover family-friendly mountain bike tours in Morocco.",
   alternates: {
     canonical: "/cycling-trips/family-mtb",
   },

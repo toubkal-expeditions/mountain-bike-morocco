@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Berber Valley E-Bike Tour – 2 Days",
+  title: "Atlas Berber Valley E-Bike – 2 Days",
   description:
-    "Ride through the Atlas foothills on a two-day guided e-bike adventure. Discover traditional Berber villages, cultivated terraces and valley tracks on a private route planned around your riding experience.",
+    "Ride through the Atlas foothills on a two-day guided e-bike adventure.",
   alternates: {
     canonical: "/cycling-trips/trip/atlas-berber-valley-e-bike-tour-2-day",
   },
@@ -542,7 +542,7 @@ export default function AtlasBerberValleyEbikeTourPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

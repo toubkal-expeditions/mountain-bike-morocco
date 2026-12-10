@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Marrakech E-Bike Tour – 7 Days | Mountain Bike Morocco",
+  title: "Atlas Marrakech E-Bike Tour – 7 Days",
   description:
-    "Discover Marrakech and the Atlas Mountains on a seven-day private E-MTB adventure in Morocco. Explore mountain trails, traditional villages, valleys and spectacular landscapes with local guides.",
+    "Discover Marrakech and the Atlas Mountains on a seven-day private E-MTB adventure in Morocco.",
   alternates: { canonical: "/cycling-trips/trip/atlas-marrakech-e-bike-tour-7-day" },
 }
 
@@ -496,7 +496,7 @@ export default function AtlasMarrakechEBikeTour7DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

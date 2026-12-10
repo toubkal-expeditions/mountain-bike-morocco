@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas to Desert Cycling Journey – 5 Days | Mountain Bike Morocco",
+  title: "Atlas to Desert Bike Tour – 5 Days",
   description:
-    "Ride from Marrakech across the High Atlas and into Morocco’s southern valleys on a detailed five-day cycling journey through Ait Benhaddou, Skoura, the Roses Valley, Dades Gorge and N’Kob.",
+    "Ride from Marrakech across the High Atlas and into Morocco’s southern valleys on a detailed five-day cycling journey through Ait Benhaddou, Skoura, the…",
   alternates: { canonical: "/cycling-trips/trip/atlas-to-desert-cycling-journey-5-day" },
 }
 
@@ -493,7 +493,7 @@ export default function AtlasToDesertCyclingJourneyPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

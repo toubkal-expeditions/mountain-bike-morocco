@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Jbel Saghro Cycling Guide | Mountain Bike Morocco",
+  title: "Jbel Saghro Cycling Guide",
   description:
-    "Plan a cycling adventure in Jbel Saghro, southern Morocco. Explore rugged terrain, remote tracks, bike choice, route planning, water, support and responsible riding with this practical guide.",
+    "Plan a cycling adventure in Jbel Saghro, southern Morocco.",
   alternates: { canonical: "/journal/jbel-saghro-cycling" },
   openGraph: {
     title: "Jbel Saghro Cycling Guide",

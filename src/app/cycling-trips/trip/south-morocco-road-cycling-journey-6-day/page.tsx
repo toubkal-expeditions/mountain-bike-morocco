@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "South Morocco Road Cycling Journey – 6 Days | Mountain Bike Morocco",
+  title: "South Road Cycling Journey – 6 Days",
   description:
-    "Discover southern Morocco by road bike on a six-day cycling journey through the Anti-Atlas, Souss Valley and changing landscapes of the south. A private road cycling experience in Morocco.",
+    "Discover southern Morocco by road bike on a six-day cycling journey through the Anti-Atlas, Souss Valley and changing landscapes of the south.",
   alternates: {
     canonical:
       "/cycling-trips/trip/south-morocco-road-cycling-journey-6-day",
@@ -755,7 +755,7 @@ export default function SouthMoroccoRoadCyclingJourney6DaysPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

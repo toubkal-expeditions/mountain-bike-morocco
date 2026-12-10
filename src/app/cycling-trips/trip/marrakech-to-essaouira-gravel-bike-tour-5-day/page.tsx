@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { additionalCyclingTours } from "@/data/additionalCyclingTours";
 
 export const metadata: Metadata = {
-  title: "Marrakech to Essaouira Gravel Bike Tour – 5 Days | Mountain Bike Morocco",
+  title: "Marrakech to Essaouira Gravel – 5 Days",
   description: "Ride gravel tracks and quiet roads from Marrakech to the Atlantic coast on a five-day cycling journey to Essaouira.",
   alternates: { canonical: "/cycling-trips/trip/marrakech-to-essaouira-gravel-bike-tour-5-day" },
 };
@@ -258,7 +258,7 @@ function TourDetailPage({ tour }: { tour: TourDetail }) {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
             {relatedTours.map((related) => (
-              <article className="cycling-home__tour-card" key={related.href}>
+              <article className="cycling-home__tour-card english-tour-card" key={related.href}>
                 <a className="cycling-home__tour-image" href={related.href} aria-label={related.title}>
                   <img src={related.image} alt={related.title} loading="lazy" />
                   <span className="cycling-home__tour-badge">{related.category}</span>

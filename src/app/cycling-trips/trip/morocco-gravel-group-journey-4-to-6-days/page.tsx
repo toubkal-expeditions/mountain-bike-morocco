@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Morocco Gravel Group Journey – 4 to 6 Days | Mountain Bike Morocco",
+  title: "Gravel Group Journey – 4 to 6 Days",
   description:
-    "Explore Morocco by gravel bike on a flexible 4 to 6 day group journey. Link Atlas foothills, remote valleys and changing southern landscapes on a guided adventure shaped around your group's riding level, preferred terrain and travel dates.",
+    "Explore Morocco by gravel bike on a flexible 4 to 6 day group journey.",
   alternates: {
     canonical: "/cycling-trips/trip/morocco-gravel-group-journey-4-to-6-days",
   },
@@ -667,7 +667,7 @@ export default function MoroccoGravelGroupJourneyPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

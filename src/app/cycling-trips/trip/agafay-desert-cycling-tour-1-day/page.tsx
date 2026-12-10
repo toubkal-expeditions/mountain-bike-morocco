@@ -27,7 +27,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Agafay Desert Cycling Tour – 1 Day",
   description:
-    "Ride the rocky landscapes of the Agafay Desert on a guided one-day cycling adventure from Marrakech, with a route selected around your experience, preferred bike and local conditions.",
+    "Ride the rocky landscapes of the Agafay Desert on a guided one-day cycling adventure from Marrakech, with a route selected around your experience, preferred…",
   alternates: {
     canonical:
       "/cycling-trips/trip/agafay-desert-cycling-tour-1-day",
@@ -557,7 +557,7 @@ export default function AgafayDesertCyclingTourPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

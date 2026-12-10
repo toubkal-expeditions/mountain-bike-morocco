@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import JournalGuideArticle from "@/components/journal/JournalGuideArticle";
 
 export const metadata: Metadata = {
-  title: "Taking Your Bike to Morocco: Flights, Packing & Transfers | Mountain Bike Morocco",
+  title: "Bring Your Bike to Morocco: Travel Guide",
   description: "Plan how to fly with your bicycle to Morocco, pack it safely, arrange transfers and prepare tools and spares for a cycling holiday.",
   alternates: { canonical: "/journal/bring-your-bike-to-morocco" },
   openGraph: { title: "Taking Your Bike to Morocco: Flights, Packing and Transfers", description: "A practical checklist for travelling to Morocco with your own bicycle.", type: "article", images: ["/images/atlas-mountains-cycling-tour-morocco.jpg"] },

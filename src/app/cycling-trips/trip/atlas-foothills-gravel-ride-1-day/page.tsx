@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Foothills Gravel Ride – 1 Day | Mountain Bike Morocco",
+  title: "Atlas Foothills Gravel Ride – 1 Day",
   description:
-    "Ride the scenic foothills of Morocco's High Atlas on a guided one-day gravel adventure from Marrakech, following rural lanes and mountain tracks selected around your experience and local conditions.",
+    "Ride the scenic foothills of Morocco's High Atlas on a guided one-day gravel adventure from Marrakech, following rural lanes and mountain tracks selected…",
   alternates: { canonical: "/cycling-trips/trip/atlas-foothills-gravel-ride-1-day" },
 };
 
@@ -496,7 +496,7 @@ export default function AtlasFoothillsGravelRidePage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

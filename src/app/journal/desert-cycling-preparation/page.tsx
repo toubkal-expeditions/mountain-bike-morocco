@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Preparing for a Desert Cycling Expedition | Mountain Bike Morocco",
+  title: "Preparing for a Desert Cycling Expedition",
   description:
     "Prepare for a desert cycling expedition in Morocco with practical guidance on heat, water, navigation, bike maintenance, remote-route logistics and support.",
   alternates: { canonical: "/journal/desert-cycling-preparation" },

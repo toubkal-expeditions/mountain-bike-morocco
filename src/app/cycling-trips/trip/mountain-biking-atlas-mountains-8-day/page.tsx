@@ -23,9 +23,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Mountain Biking Atlas Mountains – 8 Days | Mountain Bike Morocco",
+    "MTB Atlas Mountains – 8 Days",
   description:
-    "Discover an 8-day mountain biking adventure in Morocco's Atlas Mountains. Ride selected mountain trails, explore Amazigh villages and valleys, and experience Morocco on a private guided MTB journey.",
+    "Discover an 8-day mountain biking adventure in Morocco's Atlas Mountains.",
   alternates: {
     canonical:
       "/cycling-trips/trip/mountain-biking-atlas-mountains-8-day",
@@ -738,7 +738,7 @@ export default function MountainBikingAtlasMountains8DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

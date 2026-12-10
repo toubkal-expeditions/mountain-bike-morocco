@@ -23,9 +23,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Toubkal & M'Goun MTB Expedition Morocco – 10 Days | Mountain Bike Morocco",
+    "Toubkal and M’Goun MTB – 10 Days",
   description:
-    "Explore Morocco's High Atlas on a 10-day mountain biking expedition from the Toubkal region towards the M'Goun area. Discover remote valleys, mountain trails and traditional Amazigh villages.",
+    "Explore Morocco's High Atlas on a 10-day mountain biking expedition from the Toubkal region towards the M'Goun area.",
   alternates: {
     canonical: "/cycling-trips/trip/toubkal-and-mgoun-mtb-expedition-10-day",
   },
@@ -741,7 +741,7 @@ export default function ToubkalAndMgounMtbExpedition10DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

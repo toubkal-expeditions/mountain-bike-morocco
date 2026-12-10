@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import JournalGuideArticle from "@/components/journal/JournalGuideArticle";
 
 export const metadata: Metadata = {
-  title: "Morocco Cycling Tour Cost: What Affects the Price? | Mountain Bike Morocco",
+  title: "Morocco Cycling Tour Costs",
   description: "Understand what shapes the cost of a guided cycling tour in Morocco, which services to compare, and what to clarify before requesting a quote.",
   alternates: { canonical: "/journal/morocco-cycling-tour-cost" },
   openGraph: { title: "Morocco Cycling Tour Cost: What Affects the Price?", description: "A clear guide to comparing cycling tour quotes, inclusions, support and itinerary choices in Morocco.", type: "article", images: ["/images/cycling-holiday-morocco.jpg"] },

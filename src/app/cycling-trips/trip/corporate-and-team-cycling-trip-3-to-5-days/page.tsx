@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Corporate and Team Cycling Trip – 3 to 5 Days | Mountain Bike Morocco",
+  title: "Corporate Cycling Tour – 3–5 Days",
   description:
-    "Bring colleagues together in Morocco for a three-to-five-day corporate cycling trip in the Atlas region. Build shared experiences through guided rides, scenic breaks and a programme planned around your team’s experience and objectives.",
+    "Bring colleagues together in Morocco for a three-to-five-day corporate cycling trip in the Atlas region.",
   alternates: { canonical: "/cycling-trips/trip/corporate-and-team-cycling-trip-3-to-5-days" },
 }
 
@@ -490,7 +490,7 @@ export default function CorporateAndTeamCyclingTripPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Imlil & Toubkal Cycling Tours in Morocco | MTB, E-MTB, Gravel & Road",
+  title: "Imlil & Toubkal Bike Tours",
   description:
-    "Explore Imlil and the Mount Toubkal region by MTB, E-MTB, gravel or road bike. Discover High Atlas trails, village routes and cycling holidays planned around your riding style.",
+    "Explore Imlil and the Mount Toubkal region by MTB, E-MTB, gravel or road bike.",
   alternates: { canonical: "/destinations/imlil-toubkal" },
 };
 

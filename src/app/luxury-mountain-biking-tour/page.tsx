@@ -2,9 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Luxury Mountain Biking Tours Morocco | Private MTB Adventures",
+  title: "Luxury MTB Tours | Private MTB Adventures",
   description:
-    "Discover luxury mountain biking tours in Morocco. Enjoy private guided MTB adventures, spectacular Atlas Mountain trails, carefully selected accommodation and authentic Moroccan hospitality.",
+    "Discover luxury mountain biking tours in Morocco.",
   alternates: {
     canonical: "/luxury-mountain-biking-tour",
   },

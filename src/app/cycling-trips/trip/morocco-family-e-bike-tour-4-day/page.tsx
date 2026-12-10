@@ -23,9 +23,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Morocco Family E-Bike Tour – 4 Days | Mountain Bike Morocco",
+    "Family E-Bike Tour – 4 Days",
   description:
-    "Enjoy a 4-day family electric bike adventure in Morocco from Marrakech. Explore suitable mountain routes, rural landscapes and traditional villages with a private E-bike experience adapted to your family.",
+    "Enjoy a 4-day family electric bike adventure in Morocco from Marrakech.",
   alternates: {
     canonical: "/cycling-trips/trip/morocco-family-e-bike-tour-4-day",
   },
@@ -667,7 +667,7 @@ export default function MoroccoFamilyEBikeTour4DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

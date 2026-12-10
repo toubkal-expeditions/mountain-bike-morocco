@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Agafay Desert Cycling Tours | MTB, E-MTB, Gravel & Road",
+  title: "Agafay Desert Bike Tours",
   description:
-    "Discover cycling tours in Morocco’s Agafay Desert. Explore MTB, E-MTB, gravel and road cycling on selected rocky tracks and paved routes near Marrakech and Lake Takerkoust.",
+    "Discover cycling tours in Morocco’s Agafay Desert.",
+
+  alternates: { canonical: "/destinations/agafay-desert" },
 };
 
 const tours = [

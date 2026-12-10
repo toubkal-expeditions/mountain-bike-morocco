@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Enduro Riding in Morocco | Trails, Setup & Trip Planning",
+  title: "Morocco Enduro Riding Guide",
   description:
-    "Plan an enduro mountain-bike trip in Morocco with practical guidance on trail difficulty, bike setup, descending skills, shuttles, mechanical support and choosing a suitable route.",
+    "Plan an enduro mountain-bike trip in Morocco with practical guidance on trail difficulty, bike setup, descending skills, shuttles, mechanical support and…",
   alternates: { canonical: "/journal/enduro-riding-morocco" },
   openGraph: {
     title: "Enduro Riding in Morocco | Mountain Bike Morocco",

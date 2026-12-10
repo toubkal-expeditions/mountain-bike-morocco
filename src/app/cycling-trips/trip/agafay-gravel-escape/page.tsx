@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Agafay Gravel Escape – 1 Day | Mountain Bike Morocco",
+  title: "Agafay Gravel Escape – 1 Day",
   description:
-    "Escape Marrakech on a one-day gravel cycling adventure in the Agafay region. Discover rocky desert landscapes, rural tracks and spectacular views towards the Atlas Mountains.",
+    "Escape Marrakech on a one-day gravel cycling adventure in the Agafay region.",
   alternates: {
     canonical: "/cycling-trips/trip/agafay-gravel-escape-1-day",
   },
@@ -619,7 +619,7 @@ export default function AgafayGravelEscape1DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

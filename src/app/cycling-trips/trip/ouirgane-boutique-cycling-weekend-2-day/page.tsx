@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Ouirgane Boutique Cycling Weekend – 2 Days | Mountain Bike Morocco",
+  title: "Ouirgane Boutique Bike Tour – 2 Days",
   description:
-    "Enjoy a 2-day boutique cycling weekend in Ouirgane, Morocco. Discover the High Atlas foothills, scenic roads, traditional villages and a personalised cycling escape.",
+    "Enjoy a 2-day boutique cycling weekend in Ouirgane, Morocco.",
   alternates: {
     canonical: "/cycling-trips/trip/ouirgane-boutique-cycling-weekend-2-day",
   },
@@ -680,7 +680,7 @@ export default function OuirganeBoutiqueCyclingWeekend2DaysPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

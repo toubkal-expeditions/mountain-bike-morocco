@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Time to Visit Morocco for Cycling | Mountain Bike Morocco",
+  title: "Best Time to Visit for Cycling",
   description:
-    "Discover the best time to cycle in Morocco by season and region. Compare the High Atlas, Marrakech and Agafay, the Sahara and Atlantic Coast for MTB, E-MTB, gravel and road cycling.",
+    "Discover the best time to cycle in Morocco by season and region.",
   alternates: { canonical: "/journal/best-time-visit-morocco-cycling" },
   openGraph: {
     title: "Best Time to Visit Morocco for Cycling",

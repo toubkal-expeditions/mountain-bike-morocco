@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Private Group Cycling Tours",
+  description: "Plan a private Morocco cycling trip for your club, friends or team, with MTB, E-MTB, gravel and road options for your group.",
+  alternates: { canonical: "/cycling-trips/private-groups" },
+};
+
 
 const groupTours = [
   {

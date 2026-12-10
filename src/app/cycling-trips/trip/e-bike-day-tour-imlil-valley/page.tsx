@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "E-Bike Day Tour Imlil Valley – 1 Day | Mountain Bike Morocco",
+  title: "E-Bike Day Tour Imlil Valley – 1 Day",
   description:
     "Discover the Imlil Valley and High Atlas Mountains on a private one-day e-bike tour through mountain villages, scenic valleys and spectacular Atlas landscapes.",
   alternates: { canonical: "/cycling-trips/trip/e-bike-day-tour-imlil-valley" },
@@ -482,7 +482,7 @@ export default function EBikeDayTourImlilValleyPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

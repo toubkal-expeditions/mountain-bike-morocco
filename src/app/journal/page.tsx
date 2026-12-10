@@ -4,9 +4,11 @@ import { Suspense } from "react";
 import { connection } from "next/server";
 
 export const metadata: Metadata = {
-  title: "Morocco Cycling Journal | MTB, Gravel, E-MTB & Road Guides | Mountain Bike Morocco",
+  title: "Morocco Cycling Journal: MTB & Gravel",
   description:
-    "Read the Mountain Bike Morocco journal for practical cycling guides, Atlas Mountains trail inspiration, gravel and E-MTB advice, route-planning tips, and ideas for cycling holidays across Morocco.",
+    "Read the Mountain Bike Morocco journal for practical cycling guides, Atlas Mountains trail inspiration, gravel and E-MTB advice, route-planning tips, and…",
+
+  alternates: { canonical: "/journal" },
 };
 
 const articles = [

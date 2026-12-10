@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "What to Pack for a Cycling Holiday in Morocco | Mountain Bike Morocco",
+  title: "What to Pack for a Cycling Trip",
   description:
-    "Use this practical packing guide for cycling in Morocco. Prepare bike equipment, clothing layers, sun protection, hydration, repairs and travel essentials around your route, season and cycling style.",
+    "Use this practical packing guide for cycling in Morocco.",
   alternates: { canonical: "/journal/what-to-pack-cycling-morocco" },
   openGraph: {
     title: "What to Pack for a Cycling Holiday in Morocco",

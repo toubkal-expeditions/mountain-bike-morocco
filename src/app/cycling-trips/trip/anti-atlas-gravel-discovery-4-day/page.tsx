@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Anti-Atlas Gravel Discovery – 4 Days",
   description:
-    "Discover the Anti-Atlas on a four-day gravel cycling adventure from Tafraoute through the Ameln Valley, Aït Mansour Gorge and the Painted Rocks of southern Morocco.",
+    "Discover the Anti-Atlas on a four-day gravel cycling adventure from Tafraoute through the Ameln Valley, Aït Mansour Gorge and the Painted Rocks of southern…",
   alternates: {
     canonical: "/cycling-trips/trip/anti-atlas-gravel-discovery-4-day",
   },
@@ -701,7 +701,7 @@ export default function AntiAtlasGravelDiscovery4DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

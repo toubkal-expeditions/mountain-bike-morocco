@@ -50,19 +50,21 @@ function FooterLinks({
 export default function SiteFooter() {
   const pathname = usePathname() || "/";
   const isSpanish = pathname === "/es" || pathname.startsWith("/es/");
+  const isItalian = pathname === "/it" || pathname.startsWith("/it/");
+  const localePrefix = isSpanish ? "/es" : isItalian ? "/it" : "";
   const routeForLocale = (href: string) => {
-    if (!isSpanish || href.startsWith("/es")) return href;
-    return href === "/" ? "/es" : `/es${href}`;
+    const englishHref = href.replace(/^\/(?:es|it)(?=\/|$)/, "") || "/";
+    return !localePrefix ? englishHref : englishHref === "/" ? localePrefix : `${localePrefix}${englishHref}`;
   };
   const localizedLinks = (links: { label: string; href: string }[]) =>
     links.map((link) => ({
       ...link,
-      label: isSpanish ? (spanishFooterLabels[link.label] ?? link.label) : link.label,
+      label: isSpanish ? (spanishFooterLabels[link.label] ?? link.label) : isItalian ? (italianFooterLabels[link.label] ?? link.label) : link.label,
       href: routeForLocale(link.href),
     }));
-  const languageTarget = isSpanish
-    ? pathname.replace(/^\/es(?=\/|$)/, "") || "/"
-    : pathname === "/" ? "/es" : `/es${pathname}`;
+  const englishPath = pathname.replace(/^\/(?:es|it)(?=\/|$)/, "") || "/";
+  const spanishPath = `/es${englishPath === "/" ? "" : englishPath}`;
+  const italianPath = `/it${englishPath === "/" ? "" : englishPath}`;
 
   return (
     <footer className="morocco-footer">
@@ -94,29 +96,31 @@ export default function SiteFooter() {
             />
           </Link>
           <h2>Mountain Bike Morocco</h2>
-          <p>{isSpanish ? "Aventuras guiadas en bicicleta desde Marrakech hasta el Alto Atlas. Recorre Marruecos con guías locales y un equipo que conoce sus caminos." : "Guided bike adventures from Marrakech to the High Atlas. Ride with local guides, supported routes and a team that knows Morocco."}</p>
-          <Link className="morocco-footer__cta" href={routeForLocale("/contact")}>{isSpanish ? "Planifica una ruta privada" : "Plan a private trip"} <span aria-hidden="true">→</span></Link>
+          <p>{isSpanish ? "Aventuras guiadas en bicicleta desde Marrakech hasta el Alto Atlas. Recorre Marruecos con guías locales y un equipo que conoce sus caminos." : isItalian ? "Avventure guidate in bici da Marrakech all'Alto Atlante. Scopri il Marocco con guide locali che conoscono il territorio." : "Guided bike adventures from Marrakech to the High Atlas. Ride with local guides, supported routes and a team that knows Morocco."}</p>
+          <Link className="morocco-footer__cta" href={routeForLocale("/contact")}>{isSpanish ? "Planifica una ruta privada" : isItalian ? "Pianifica un tour privato" : "Plan a private trip"} <span aria-hidden="true">→</span></Link>
         </div>
 
-        <FooterLinks title={isSpanish ? "Rutas" : "Tours"} links={localizedLinks(tourLinks)} />
-        <FooterLinks title={isSpanish ? "Tipos de bicicleta" : "Bike types"} links={localizedLinks(bikeTypeLinks)} />
+        <FooterLinks title={isSpanish ? "Rutas" : isItalian ? "Tour" : "Tours"} links={localizedLinks(tourLinks)} />
+        <FooterLinks title={isSpanish ? "Tipos de bicicleta" : isItalian ? "Tipi di bici" : "Bike types"} links={localizedLinks(bikeTypeLinks)} />
 
-        <FooterLinks title={isSpanish ? "Descubre" : "Discover"} links={localizedLinks(discoverLinks)} />
+        <FooterLinks title={isSpanish ? "Descubre" : isItalian ? "Scopri" : "Discover"} links={localizedLinks(discoverLinks)} />
 
         <div className="morocco-footer__column morocco-footer__contact">
-          <h2>{isSpanish ? "Información de contacto" : "Contact information"}</h2>
+          <h2>{isSpanish ? "Información de contacto" : isItalian ? "Contatti" : "Contact information"}</h2>
           <a href="mailto:info@mountain-bike-morocco.com"><span aria-hidden="true">✉</span> info@mountain-bike-morocco.com</a>
           <a href="tel:+212707222426"><span aria-hidden="true">⌕</span> +212 707 22 24 26</a>
-          <a href="https://wa.me/212707222426" target="_blank" rel="noreferrer">{isSpanish ? "Escríbenos por WhatsApp" : "WhatsApp us"} <span aria-hidden="true">↗</span></a>
+          <a href="https://wa.me/212707222426" target="_blank" rel="noreferrer">{isSpanish ? "Escríbenos por WhatsApp" : isItalian ? "Scrivici su WhatsApp" : "WhatsApp us"} <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
       <div className="morocco-footer__bottom">
-        <span>© 2026 Mountain Bike Morocco · {isSpanish ? "Aventuras ciclistas guiadas en Marruecos." : "Guided cycling adventures in Morocco."}</span>
+        <span>© 2026 Mountain Bike Morocco · {isSpanish ? "Aventuras ciclistas guiadas en Marruecos." : isItalian ? "Avventure guidate in bicicletta in Marocco." : "Guided cycling adventures in Morocco."}</span>
         <div className="morocco-footer__bottom-links">
-          <Link href={routeForLocale("/contact")}>{isSpanish ? "Contacto" : "Contact"}</Link>
-          <Link href={routeForLocale("/privacy-policy")}>{isSpanish ? "Privacidad" : "Privacy"}</Link>
-          <Link href={languageTarget}>{isSpanish ? "English" : "Español"}</Link>
+          <Link href={routeForLocale("/contact")}>{isSpanish ? "Contacto" : isItalian ? "Contatti" : "Contact"}</Link>
+          <Link href={routeForLocale("/privacy-policy")}>{isSpanish ? "Privacidad" : isItalian ? "Privacy" : "Privacy"}</Link>
+          <Link href={englishPath}>English</Link>
+          <Link href={spanishPath}>Español</Link>
+          <Link href={italianPath}>Italiano</Link>
         </div>
       </div>
     </footer>
@@ -139,4 +143,10 @@ const spanishFooterLabels: Record<string, string> = {
   Journal: "Revista",
   Destinations: "Destinos",
   "All cycling tours": "Todas las rutas en bicicleta",
+};
+
+const italianFooterLabels: Record<string, string> = {
+  "Day rides": "Uscite di un giorno", "Multi-day Atlas bike tours": "Tour di più giorni nell'Atlante", "Atlas to Sahara bike tours": "Tour dall'Atlante al Sahara", "Desert & culture tours": "Deserto e cultura",
+  "Mountain bike tours": "Tour mountain bike", "Gravel bike tours": "Tour gravel", "Enduro tours": "Tour enduro", "E-bike tours": "Tour e-bike", "Road cycling tours": "Tour su strada", "Private group tours": "Tour privati per gruppi",
+  "About us": "Chi siamo", Events: "Eventi", Journal: "Articoli", Destinations: "Destinazioni", "All cycling tours": "Tutti i tour in bici",
 };

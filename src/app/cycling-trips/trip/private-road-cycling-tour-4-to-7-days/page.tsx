@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Private Road Cycling Tour in Morocco – 4 to 7 Days | Mountain Bike Morocco",
+  title: "Private Road Cycling Tour – 4 to 7 Days",
   description:
-    "Discover Morocco on a private 4 to 7-day road cycling tour. Ride scenic Atlas mountain roads, quiet countryside routes and rewarding climbs on a flexible itinerary planned around your fitness, experience and travel dates.",
+    "Discover Morocco on a private 4 to 7-day road cycling tour.",
   alternates: {
     canonical: "/cycling-trips/trip/private-road-cycling-tour-4-to-7-days",
   },
@@ -684,7 +684,7 @@ export default function PrivateRoadCyclingTourPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

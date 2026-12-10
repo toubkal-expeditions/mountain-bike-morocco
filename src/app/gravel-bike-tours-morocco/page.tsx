@@ -2,9 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Gravel Bike Tours Morocco | Atlas & Desert Gravel Adventures",
+  title: "Morocco Gravel Bike Adventures",
   description:
-    "Discover guided gravel bike tours in Morocco. Ride the High Atlas, explore rural valleys and discover Agafay and southern landscapes on private day rides and multi-day gravel cycling holidays.",
+    "Discover guided gravel bike tours in Morocco.",
   alternates: {
     canonical: "/gravel-bike-tours-morocco",
   },

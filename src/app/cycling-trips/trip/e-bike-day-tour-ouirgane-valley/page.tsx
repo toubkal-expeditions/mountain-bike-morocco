@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "E-Bike Day Tour Ouirgane Valley – 1 Day | Mountain Bike Morocco",
+  title: "Ouirgane Valley E-Bike Tour – 1 Day",
   description:
-    "Discover the Ouirgane Valley and High Atlas Mountains on a private one-day e-bike tour through mountain villages, scenic valleys and spectacular Atlas landscapes.",
+    "Discover the Ouirgane Valley and High Atlas Mountains on a private one-day e-bike tour through mountain villages, scenic valleys and spectacular Atlas…",
   alternates: { canonical: "/cycling-trips/trip/e-bike-day-tour-ouirgane-valley" },
 }
 
@@ -482,7 +482,7 @@ export default function EBikeDayTourOuirganeValleyPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

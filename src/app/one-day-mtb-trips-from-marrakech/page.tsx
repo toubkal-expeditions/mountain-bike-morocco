@@ -5,9 +5,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "One-Day Mountain Bike Trips from Marrakech | Guided MTB Morocco",
+    "One-Day MTB Tours from Marrakech",
   description:
-    "Book a guided one-day mountain bike trip from Marrakech and explore the Atlas Mountains, Imlil or nearby countryside. Find an MTB day ride shaped around your experience, preferred terrain and schedule.",
+    "Book a guided one-day mountain bike trip from Marrakech and explore the Atlas Mountains, Imlil or nearby countryside.",
   alternates: {
     canonical: "/one-day-mtb-trips-from-marrakech",
   },

@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Enduro Trail Adventure – 8 Days | Mountain Bike Morocco",
+  title: "Atlas Enduro Trail Adventure – 8 Days",
   description:
-    "Ride the Atlas Mountains on an eight-day enduro mountain biking adventure in Morocco. Discover technical trails, mountain singletrack, remote valleys and traditional Amazigh villages with a private local cycling team.",
+    "Ride the Atlas Mountains on an eight-day enduro mountain biking adventure in Morocco.",
   alternates: { canonical: "/cycling-trips/trip/atlas-enduro-trail-adventure-8-day" },
 };
 
@@ -498,7 +498,7 @@ export default function AtlasEnduroTrailAdventurePage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

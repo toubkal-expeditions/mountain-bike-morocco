@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Private Atlas Mountain Bike Weekend – 2 to 3 Days | Mountain Bike Morocco",
+  title: "Private Atlas MTB Weekend – 2–3 Days",
   description:
-    "Ride the Atlas on a private 2 or 3-day mountain-bike weekend in Morocco. Explore selected trails, mountain tracks and valley landscapes with a local guide and a route plan tailored to your group's riding experience.",
+    "Ride the Atlas on a private 2 or 3-day mountain-bike weekend in Morocco.",
   alternates: {
     canonical: "/cycling-trips/trip/private-atlas-mountain-bike-weekend-2-to-3-days",
   },
@@ -638,7 +638,7 @@ export default function PrivateAtlasMountainBikeWeekendPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

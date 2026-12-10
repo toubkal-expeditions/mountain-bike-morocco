@@ -23,9 +23,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Saghro Cycling Adventure Morocco – 7 Days | Mountain Bike Morocco",
+    "Saghro Cycling Adventure – 7 Days",
   description:
-    "Explore Morocco's dramatic Jebel Saghro on a 7-day guided cycling adventure. Ride remote mountain tracks, rocky landscapes, desert valleys and traditional Amazigh villages on a private journey tailored to your experience.",
+    "Explore Morocco's dramatic Jebel Saghro on a 7-day guided cycling adventure.",
   alternates: {
     canonical: "/cycling-trips/trip/saghro-cycling-adventure-7-day",
   },
@@ -706,7 +706,7 @@ export default function SaghroCyclingAdventure7DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

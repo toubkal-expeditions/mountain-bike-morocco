@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas to Atlantic Coast E-Bike Tour – 6 Days | Mountain Bike Morocco",
+  title: "Atlas to Atlantic E-Bike Tour – 6 Days",
   description:
-    "Ride from the Atlas Mountains towards Morocco’s Atlantic coast on a six-day guided e-bike journey. Explore mountain valleys, rural tracks and coastal landscapes on a private route planned around your riding experience.",
+    "Ride from the Atlas Mountains towards Morocco’s Atlantic coast on a six-day guided e-bike journey.",
   alternates: { canonical: "/cycling-trips/trip/atlas-to-atlantic-coast-e-bike-tour-6-day" },
 }
 
@@ -494,7 +494,7 @@ export default function AtlasToAtlanticCoastEbikeTour6DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

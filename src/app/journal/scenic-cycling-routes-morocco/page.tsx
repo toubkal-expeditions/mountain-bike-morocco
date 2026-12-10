@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Scenic Cycling Routes: The Best Views in Morocco | Mountain Bike Morocco",
+  title: "Scenic Cycling Routes: The Best Views",
   description:
-    "Discover scenic cycling routes across Morocco, from High Atlas panoramas and village valleys to Agafay's rocky plateaus, southern desert landscapes and Atlantic coastal roads.",
+    "Discover scenic cycling routes across Morocco, from High Atlas panoramas and village valleys to Agafay's rocky plateaus, southern desert landscapes and…",
   alternates: { canonical: "/journal/scenic-cycling-routes-morocco" },
   openGraph: {
     title: "Scenic Cycling Routes: The Best Views in Morocco",

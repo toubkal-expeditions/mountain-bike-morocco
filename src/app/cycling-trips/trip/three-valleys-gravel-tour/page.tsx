@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Three Valleys Gravel Tour – 4 Days | Mountain Bike Morocco",
+  title: "Three Valleys Gravel Tour – 4 Days",
   description:
-    "Discover Morocco's High Atlas on a four-day Three Valleys gravel cycling adventure. Explore mountain roads, rural villages and spectacular valley landscapes.",
+    "Discover Morocco's High Atlas on a four-day Three Valleys gravel cycling adventure.",
   alternates: {
     canonical: "/cycling-trips/trip/three-valleys-gravel-tour-4-day",
   },
@@ -680,7 +680,7 @@ export default function ThreeValleysGravelTour4DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

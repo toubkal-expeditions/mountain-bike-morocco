@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Family Cycling Day from Marrakech – 1 Day | Mountain Bike Morocco",
+  title: "Marrakech Family Cycling – 1 Day",
   description:
     "Enjoy a family-friendly cycling day from Marrakech through quiet countryside roads and scenic foothills at a relaxed pace with a local guide.",
   alternates: { canonical: "/cycling-trips/trip/family-cycling-day-from-marrakech-1-day" },
@@ -481,7 +481,7 @@ export default function FamilyCyclingDayFromMarrakechPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

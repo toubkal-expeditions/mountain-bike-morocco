@@ -4,9 +4,9 @@ import ContactEnquiryForm from "./ContactEnquiryForm";
 import "./contact-page.css";
 
 export const metadata: Metadata = {
-  title: "Contact Mountain Bike Morocco | Plan Your Cycling Tour",
+  title: "Contact Our Cycling Team",
   description:
-    "Contact Mountain Bike Morocco to discuss MTB, E-MTB, gravel and road cycling tours. Share your dates, group size, riding experience and preferred destinations to start planning a Morocco cycling holiday.",
+    "Contact Mountain Bike Morocco to discuss MTB, E-MTB, gravel and road cycling tours.",
   alternates: {
     canonical: "/contact",
     languages: { en: "/contact", es: "/es/contact" },

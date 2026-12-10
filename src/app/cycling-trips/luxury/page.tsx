@@ -4,7 +4,9 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Luxury Cycling Tours in Morocco",
   description:
-    "Discover luxury cycling holidays in Morocco, combining guided rides through the Atlas Mountains, boutique stays, private itineraries, southern landscapes and carefully planned local experiences.",
+    "Discover luxury cycling holidays in Morocco, combining guided rides through the Atlas Mountains, boutique stays, private itineraries, southern landscapes…",
+
+  alternates: { canonical: "/cycling-trips/luxury" },
 };
 
 type Tour = {

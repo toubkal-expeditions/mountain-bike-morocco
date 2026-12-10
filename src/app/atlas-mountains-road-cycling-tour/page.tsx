@@ -3,9 +3,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Atlas Mountains Road Cycling Tour Morocco | Mountain Bike Morocco",
+  title: "Atlas Mountains Road Bike Tours",
   description:
-    "Discover road cycling in Morocco's Atlas Mountains. Ride spectacular mountain roads, legendary passes, traditional villages and scenic valleys on guided road cycling tours.",
+    "Discover road cycling in Morocco's Atlas Mountains.",
   alternates: {
     canonical: "/atlas-mountains-road-cycling-tour",
   },
@@ -322,7 +322,7 @@ export default function AtlasMountainsRoadCyclingTourPage() {
 
             <div className="cl-tour-grid">
               {tours.map((tour) => (
-                <article className="home-tour-card" key={tour.number}>
+                <article className="home-tour-card english-tour-card" key={tour.number}>
                   <Link
                     className="home-tour-card__image"
                     href={tour.href}
@@ -503,7 +503,7 @@ export default function AtlasMountainsRoadCyclingTourPage() {
 
           <div className="cl-region-grid">
             {destinations.map((destination) => (
-              <article className="home-tour-card" key={destination.title}>
+              <article className="home-tour-card english-tour-card" key={destination.title}>
                 <Link
                   className="home-tour-card__image"
                   href={destination.href}

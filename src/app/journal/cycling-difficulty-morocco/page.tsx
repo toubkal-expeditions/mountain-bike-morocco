@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import JournalGuideArticle from "@/components/journal/JournalGuideArticle";
 
 export const metadata: Metadata = {
-  title: "How Difficult Is Cycling in Morocco? Distance & Elevation Guide",
+  title: "Morocco Cycling Difficulty Guide",
   description: "Learn how distance, elevation gain, terrain, altitude and support affect cycling difficulty in Morocco, and what to ask before booking.",
   alternates: { canonical: "/journal/cycling-difficulty-morocco" },
   openGraph: { title: "How Difficult Is Cycling in Morocco?", description: "A practical guide to understanding cycling tour grades, daily distance, climbing and terrain in Morocco.", type: "article", images: ["/images/singletrack-mtb-atlas-mountains.jpg"] },

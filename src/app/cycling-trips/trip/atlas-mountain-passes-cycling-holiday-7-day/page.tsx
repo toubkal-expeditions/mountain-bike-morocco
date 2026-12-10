@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Mountain Passes Cycling Holiday – 7 Days | Mountain Bike Morocco",
+  title: "Atlas Mountain Passes Tour – 7 Days",
   description:
-    "Discover Morocco on 7-day road cycling holiday through the Atlas Mountains. Ride spectacular mountain roads, explore traditional villages and experience the legendary mountain passes of Morocco.",
+    "Discover Morocco on 7-day road cycling holiday through the Atlas Mountains.",
   alternates: {
     canonical: "/cycling-trips/trip/atlas-mountain-passes-cycling-holiday-7-day",
   },
@@ -630,7 +630,7 @@ export default function AtlasMountainPassesCyclingHoliday7DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

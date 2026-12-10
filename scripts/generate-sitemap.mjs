@@ -79,6 +79,24 @@ function escapeXml(value) {
 
 const routes = await collectRoutes(APP_DIR);
 
+// Next.js dynamic segments are excluded from filesystem discovery above.
+// Add the Italian pages whose route parameters come from the site's content.
+const italianCategories = ["e-mtb", "family-mtb", "from-marrakech", "gravel", "high-atlas", "luxury", "mtb", "private-groups", "road"];
+const italianDestinations = ["agafay-desert", "anti-atlas", "atlantic-coast", "atlas-mountains", "imlil", "imlil-toubkal", "marrakech", "sahara-desert", "toubkal"];
+const italianEvents = ["agafay-desert-cycling-challenge", "atlantic-coast-cycling-weekend", "atlas-mountains-mtb-gathering", "marrakech-to-sahara-e-mtb-caravan", "morocco-desert-cycling-expedition", "morocco-gravel-bike-caravan", "private-group-team-cycling-event", "school-cycling-sahara-expedition", "women-cycling-tour"];
+const italianGuides = ["atlas-mountains-mtb-tours", "atlas-mountains-road-cycling-tour", "beginner-mountain-biking-morocco", "cycling-holiday-morocco", "e-bike-tour-atlas-mountains", "e-bike-touring-atlas-of-marrakech", "e-bike-tours-morocco", "e-mtb-morocco", "enduro-mtb-biking-tour-morocco", "gravel-bike-tour-in-the-high-atlas-mountains", "gravel-bike-tours-morocco", "luxury-mountain-biking-tour", "mountain-bike-tours-from-marrakech", "mountain-biking-atlas-mountains", "one-day-mtb-trips-from-marrakech", "private-mountain-bike-tours-morocco", "road-cycling-tours-morocco"];
+const italianTripEntries = await readdir(path.join(APP_DIR, "cycling-trips", "trip"), { withFileTypes: true });
+const italianJournalEntries = await readdir(path.join(APP_DIR, "journal"), { withFileTypes: true });
+const italianRoutes = [
+  ...italianCategories.map((slug) => ["it", "cycling-trips", slug]),
+  ...italianDestinations.map((slug) => ["it", "destinations", slug]),
+  ...italianEvents.map((slug) => ["it", "events", slug]),
+  ...italianGuides.map((slug) => ["it", slug]),
+  ...italianTripEntries.filter((entry) => entry.isDirectory()).map((entry) => ["it", "cycling-trips", "trip", entry.name]),
+  ...italianJournalEntries.filter((entry) => entry.isDirectory()).map((entry) => ["it", "journal", entry.name]),
+];
+routes.push(...italianRoutes);
+
 const urls = [...new Set(
   routes
     .filter((segments) => {

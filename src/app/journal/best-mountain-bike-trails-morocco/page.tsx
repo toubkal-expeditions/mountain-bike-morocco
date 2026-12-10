@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Mountain Bike Trails in Morocco | Mountain Bike Morocco",
+  title: "Best Mountain Bike Trails in Morocco",
   description:
-    "Compare Morocco’s mountain-bike regions, from High Atlas singletrack and Imlil valley routes to Agafay’s rocky terrain and southern trails. Learn how to choose routes by skill, season and support needs.",
+    "Compare Morocco’s mountain-bike regions, from High Atlas singletrack and Imlil valley routes to Agafay’s rocky terrain and southern trails.",
   alternates: { canonical: "/journal/best-mountain-bike-trails-morocco" },
   openGraph: {
     title: "Best Mountain Bike Trails in Morocco",

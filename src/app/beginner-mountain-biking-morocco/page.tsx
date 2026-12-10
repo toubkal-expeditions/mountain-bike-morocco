@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Beginner Mountain Biking Morocco | Guided MTB Tours",
+    "Beginner MTB | Guided MTB Tours",
   description:
-    "Try beginner-friendly mountain biking in Morocco with guided MTB experiences around Marrakech and the Atlas Mountains. Find routes suited to your cycling experience, fitness and confidence.",
+    "Try beginner-friendly mountain biking in Morocco with guided MTB experiences around Marrakech and the Atlas Mountains.",
   alternates: {
     canonical: "/beginner-mountain-biking-morocco",
   },

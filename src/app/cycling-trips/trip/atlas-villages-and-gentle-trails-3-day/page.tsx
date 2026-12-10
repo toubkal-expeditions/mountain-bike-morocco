@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Villages and Gentle Trails – 3 Days | Mountain Bike Morocco",
+  title: "Atlas Villages and Trails – 3 Days",
   description:
-    "Enjoy three days of gentle mountain biking through traditional Atlas villages and scenic valleys in Morocco. Discover rural tracks, mountain landscapes and local culture on a guided cycling journey.",
+    "Enjoy three days of gentle mountain biking through traditional Atlas villages and scenic valleys in Morocco.",
   alternates: { canonical: "/cycling-trips/trip/atlas-villages-and-gentle-trails-3-day" },
 }
 
@@ -491,7 +491,7 @@ export default function AtlasVillagesAndGentleTrailsPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

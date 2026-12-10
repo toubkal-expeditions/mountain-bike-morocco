@@ -1,0 +1,51 @@
+.italian-localized-page { color-scheme: light; }
+.italian-localized-page .cl-hero__content { max-width: 900px; }
+.italian-localized-page .cl-hero h1 { max-width: 850px; }
+.italian-localized-page .cl-hero__intro { max-width: 720px; }
+.italian-localized-sections { padding: 54px 0; background: #f0eee8; }
+.italian-localized-sections__grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; margin-top: 28px; }
+.italian-localized-sections__card { padding: 25px; border: 1px solid #dedbd3; border-radius: 9px; background: #fff; box-shadow: 0 3px 12px rgba(39,38,31,.05); }
+.italian-localized-sections__card > span { color: #bd5a36; font-size: 12px; font-weight: 800; letter-spacing: .15em; }
+.italian-localized-sections__card h3 { margin: 15px 0 10px; color: #20372b; font: 500 24px/1.2 Georgia,serif; }
+.italian-localized-sections__card p { color: #555850; font-size: 15px; line-height: 1.75; }
+.italian-tour-page .at-landscape-copy { max-width: 760px; }
+.italian-tour-page .at-landscape-lead { max-width: 700px; }
+.italian-tour-page .at-copy { line-height: 1.8; }
+.italian-tour-page .at-italian-itinerary-note { padding: 26px; background: #fff; border: 1px solid #e7e1d5; border-radius: 12px; }
+.italian-tour-page .at-italian-itinerary-note p { margin: 0 0 14px; }
+.italian-tour-page .at-italian-itinerary-note p:last-child { margin-bottom: 0; }
+@media (max-width: 760px) { .italian-localized-sections__grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 720px) { .italian-localized-page .cl-hero { min-height: 520px; } }
+@media (max-width: 520px) { .italian-localized-sections__grid { grid-template-columns: 1fr; } }
+
+.at-italian-elevation .at-italian-elevation-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 22px; }
+.at-italian-elevation .at-italian-elevation-grid article { display: grid; gap: 8px; min-height: 92px; align-content: center; padding: 18px 20px; border: 1px solid #e8e4dd; border-radius: 12px; background: #fff; }
+.at-italian-elevation .at-italian-elevation-grid span { color: #68736b; font-size: 14px; }
+.at-italian-elevation .at-italian-elevation-grid strong { color: #193a32; font-size: 21px; }
+.italian-tour-page .at-italian-facts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 22px; margin: 18px 0 0; }
+.italian-tour-page .at-italian-facts-grid > div { padding: 12px 0; border-bottom: 1px solid #e8e4dd; }
+.italian-tour-page .at-italian-facts-grid dt { color: #68736b; font-size: 14px; }
+.italian-tour-page .at-italian-facts-grid dd { margin: 4px 0 0; color: #20372b; font-weight: 650; line-height: 1.5; }
+.italian-tour-page .at-stage-description { margin-top: 20px; line-height: 1.8; white-space: pre-line; }
+.italian-tour-page .at-stage-details { display: grid; gap: 8px; margin: 16px 0 0; padding-left: 22px; line-height: 1.65; }
+.italian-tour-page .at-italian-preparation .at-inclusion-card p { color: #555850; line-height: 1.75; }
+@media (max-width: 640px) { .italian-tour-page .at-italian-facts-grid { grid-template-columns: 1fr; } }
+.italian-localized-page .italian-route-facts dl { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 24px; margin:0; }
+.italian-localized-page .italian-route-facts dl div { padding:14px 0; border-bottom:1px solid #e4e0d7; }
+.italian-localized-page .italian-route-facts dt { color:#72756f; font-size:14px; }
+.italian-localized-page .italian-route-facts dd { margin:5px 0 0; color:#20372b; font-weight:650; line-height:1.55; }
+.italian-localized-page .italian-route-stage-list { display:grid; gap:14px; }
+.italian-localized-page .italian-route-stage-list article { padding:24px; border:1px solid #e2ded5; border-radius:12px; background:#fff; box-shadow:0 3px 12px rgba(39,38,31,.04); }
+.italian-localized-page .italian-route-stage-list header { display:flex; align-items:baseline; gap:18px; border-bottom:1px solid #e9e6df; padding-bottom:12px; }
+.italian-localized-page .italian-route-stage-list header span { color:#bd5a36; font-weight:750; white-space:nowrap; }
+.italian-localized-page .italian-route-stage-list h3 { margin:0; color:#20372b; font:500 24px/1.25 Georgia,serif; }
+.italian-localized-page .italian-route-stage-list p,.italian-localized-page .italian-route-stage-list li { color:#555850; font-size:15px; line-height:1.75; }
+.italian-localized-page .italian-route-stage-stats { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0; }
+.italian-localized-page .italian-route-stage-stats span { display:grid; gap:3px; min-width:140px; padding:10px 13px; border-radius:8px; background:#f5f3ed; color:#20372b; }
+.italian-localized-page .italian-route-stage-stats b { color:#72756f; font-size:11px; letter-spacing:.08em; text-transform:uppercase; }
+.italian-localized-page .italian-route-faq-list { display:grid; gap:10px; }
+.italian-localized-page .italian-route-faq-list details { padding:18px 20px; border:1px solid #e2ded5; border-radius:10px; background:#fff; }
+.italian-localized-page .italian-route-faq-list summary { color:#20372b; font-weight:700; cursor:pointer; }
+.italian-localized-page .italian-route-faq-list p { margin:12px 0 0; color:#555850; line-height:1.75; }
+@media (max-width:640px) { .italian-localized-page .italian-route-facts dl { grid-template-columns:1fr; } .italian-localized-page .italian-route-stage-list header { align-items:flex-start; flex-direction:column; gap:5px; } }
+@media (max-width: 640px) { .at-italian-elevation .at-italian-elevation-grid { grid-template-columns: 1fr; } }

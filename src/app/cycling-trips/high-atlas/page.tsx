@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "High Atlas Singletrack Expedition | Mountain Bike Morocco",
+  title: "High Atlas Singletrack Expedition",
   description:
     "Explore Morocco's High Atlas on a mountain bike adventure featuring rugged singletrack, technical descents, remote valleys and traditional Amazigh villages.",
   alternates: {
@@ -280,7 +280,7 @@ export default function HighAtlasSingletrackPage() {
 
             <div className="cl-tour-grid">
               {tripOptions.map((tour) => (
-                <article className="cl-tour-card" key={tour.number}>
+                <article className="cl-tour-card english-tour-card" key={tour.number}>
                   <Link
                     className="cl-tour-card__image-link"
                     href={tour.href}

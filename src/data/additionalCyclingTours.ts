@@ -6,6 +6,7 @@ export type TourStage = {
   ascentM: number;
   description: string;
   dailyPlan: string[];
+  activity?: string;
 };
 
 export type TourDetail = {
@@ -23,7 +24,7 @@ export type TourDetail = {
   stages: TourStage[];
 };
 
-type StageRow = [string, string, number, number, string];
+type StageRow = [string, string, number, number, string, string?, string[]?];
 
 const tourSlugs: Record<string, string> = {
   "2-Day Atlas Mountains MTB Tour": "2-day-atlas-mountains-mtb-tour",
@@ -38,6 +39,8 @@ const tourSlugs: Record<string, string> = {
   "8-Day Gravel Cycling Tour: Atlas to Desert": "8-day-gravel-cycling-tour-atlas-to-desert",
   "11-Day Morocco Gravel Cycling Tour": "11-day-morocco-gravel-cycling-tour",
   "7-Day Hike & Bike Morocco": "7-day-hike-and-bike-morocco",
+  "Hike & Bike: Toubkal & Agafay": "hike-bike-toubkal-agafay-8-day",
+  "Caravan Road Gravel Bike Tour": "caravan-road-gravel-bike-tour-8-day",
   "Enduro: 3-Day Atlas Descent": "enduro-3-day-atlas-descent",
   "5-Day Atlas Villages by E-Bike": "5-day-atlas-villages-by-ebike",
 };
@@ -55,7 +58,7 @@ function tour(
   highlights: string[],
   rows: StageRow[],
 ): TourDetail {
-  const stages: TourStage[] = rows.map(([title, route, distanceKm, ascentM, originalDescription], index) => {
+  const stages: TourStage[] = rows.map(([title, route, distanceKm, ascentM, originalDescription, activity, customDailyPlan], index) => {
     const routePoints = route.split(" · ");
     const start = routePoints[0] || destination;
     const finish = routePoints[routePoints.length - 1] || destination;
@@ -66,7 +69,7 @@ function tour(
         : cyclingType.toLowerCase().includes("hiking")
           ? "Confirm the balance of walking and riding, footwear and transfer arrangements with the guide."
           : "Review the trail conditions, bike setup and technical sections with the guide before setting out.";
-    const dailyPlan = distanceKm === 0
+    const generatedDailyPlan = distanceKm === 0
       ? [
           `Meet or travel from ${start}; use the day for arrival, bike preparation or the transfer shown in the route.`,
           "No riding distance or climbing is included in this day’s estimate.",
@@ -78,9 +81,12 @@ function tour(
           ridingNotes,
           "Water, meal and rest stops depend on the final route and are agreed with the guide before departure.",
         ];
-    const detailParagraph = distanceKm === 0
-      ? `Use this day to prepare for the next stage: confirm the route briefing, bike condition and support plan. The final timing, meals, transfer and overnight arrangements are set out in the confirmed proposal.`
+    const detailParagraph = distanceKm === 0 && ascentM > 0
+      ? `This is a walking-focused stage rather than a cycling day. The listed ${ascentM} m ascent is an indicative walking figure; confirm the route, timing and support arrangements with the guide.`
+      : distanceKm === 0
+        ? `Use this day for arrival, a transfer or departure as described in the itinerary. No cycling distance or ascent is included in the estimate; confirm timing, meals and accommodation in the final proposal.`
       : `Start from ${start} and follow the stage toward ${finish}, with the guide setting a steady pace and regrouping points along the way. Allow time for water and meal stops as arranged for the final route. The estimated ${distanceKm} km and ${ascentM} m of ascent are planning figures; the exact track and stage length should be confirmed before travel.`;
+    const dailyPlan = customDailyPlan?.length ? customDailyPlan : generatedDailyPlan;
     return {
       day: index + 1,
       title,
@@ -89,6 +95,7 @@ function tour(
       ascentM,
       description: `${originalDescription} ${detailParagraph}`,
       dailyPlan,
+      ...(activity ? { activity } : {}),
     };
   });
   const totalDistance = stages.reduce((sum, stage) => sum + stage.distanceKm, 0);
@@ -276,6 +283,38 @@ export const additionalCyclingTours = {
       ["Walk in the Ouirgane area", "Ouirgane · valley paths", 0, 350, "Explore the foothills on foot, following village paths and countryside trails at a comfortable pace."],
       ["Combined ride and local visit", "Ouirgane · Amizmiz area", 26, 500, "Choose a shorter bike ride or walking option, with time to visit the local area and enjoy a relaxed lunch."],
       ["Return to Marrakech", "Atlas foothills · Marrakech", 18, 250, "Complete an optional morning ride or walk before returning to Marrakech. Activity and transfer timing depend on onward travel."],
+    ],
+  ),
+  toubkalAgafayHikeBike8Day: tour(
+    "Hike & Bike: Toubkal & Agafay", "8 days", "Marrakech, Imlil, Mount Toubkal and Agafay Desert", "Trekking and mountain biking", "Moderate to hard; summit day is demanding", "MTB ADVENTURE", "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
+    "Climb Toubkal and Ride the Agafay Desert.",
+    ["Combine a guided ascent of Mount Toubkal with two mountain-bike stages through Atlas valleys and the rocky Agafay Desert. The journey links Marrakech, Imlil, the Toubkal refuge, the Imnan Valley, Ouirgane and Lake Lalla Takerkoust.", "The trek reaches 4,167 m at the summit. Walking time, altitude gain, descent, overnight camps and the cycling stages make this a demanding mixed-activity trip; allow time to acclimatise and discuss your fitness and experience with the team before booking.", "Indicative cycling distance is 95 km across Days 5 and 6. Trekking-day walking distances have not been provided, so the profile reports the supplied elevation figures and the final walking routes should be confirmed with the guide."],
+    ["Trek over Tizi Mzik and camp in the Tamsoult Valley", "Climb to the Toubkal Refuge via the Aguelzim Pass", "Summit Mount Toubkal at 4,167 m", "Ride 50 km through the Imnan Valley to Ouirgane", "Cycle from Ouirgane to the Agafay Desert via Lake Lalla Takerkoust", "Finish with a guided Marrakech city visit"],
+    [
+      ["Arrival in Marrakech", "Marrakech Menara Airport · Marrakech", 0, 0, "Meet at Marrakech Menara Airport and transfer to the hotel, about 15 minutes away. Later, meet the guide for a trip briefing. If time allows, explore the old town, Bahia Palace and Jemaa el-Fna.", "Transfer and city time", ["Drive: about 15 minutes from the airport.", "Accommodation: hotel.", "Level: easy."]],
+      ["Marrakech to the Tamsoult Valley", "Marrakech · Imlil · Tizi Mzik Pass · Tamsoult Valley", 0, 790, "After breakfast, drive about two hours to Imlil. Meet the muleteers and begin a five-hour walk over Tizi Mzik Pass (2,489 m), then descend to camp in the Tamsoult Valley.", "Trekking · about 5 hours", ["Walking: about 5 hours.", "Elevation: +790 m / −300 m.", "Drive: about 2 hours to Imlil.", "Accommodation: camp.", "Meals: breakfast, lunch and dinner.", "Level: moderate."]],
+      ["Tamsoult to the Toubkal Refuge", "Tamsoult Valley · Aguelzim Pass · Toubkal Refuge", 0, 1100, "Follow an old mule path on a steady climb to the Aguelzim Pass (3,550 m), with a wide view of the Toubkal massif. After a picnic lunch, descend to the refuge at 3,207 m and camp for the night.", "Trekking · about 6.5 hours", ["Walking: about 6.5 hours.", "Elevation: +1,100 m / −300 m.", "Accommodation: wild camp near the refuge.", "Meals: breakfast, lunch and dinner.", "Level: moderate."]],
+      ["Toubkal Summit and Aremd", "Toubkal Refuge · Mount Toubkal (4,167 m) · Aremd", 0, 960, "Start early for the summit climb, reaching the top of Mount Toubkal (4,167 m) in about three and a half hours. After time at the summit, descend to the refuge for lunch and continue to Aremd for the night.", "Summit trek · about 9 hours", ["Walking: about 9 hours.", "Elevation: +960 m / −2,267 m.", "Accommodation: guesthouse, Dar Aremd or similar.", "Meals: breakfast, lunch and dinner.", "Level: moderate to hard; a demanding summit day."]],
+      ["Aremd to Ouirgane via the Imnan Valley", "Aremd · Imlil · Tizi n’Tamatert · Imnan Valley · Asni · Ouirgane", 50, 800, "Bring out the bikes and roll down to Imlil. Climb to Tizi n’Tamatert (2,380 m) through the Berber villages of Ikiss and Tinghrin, then stop for lunch among the terraced fields of the Imnan Valley. Enjoy a long descent to Asni before a short transfer to the Ouirgane guesthouse. An optional 18 km ride to the guesthouse can be discussed.", "Mountain biking · 50 km", ["Cycling: about 50 km.", "Elevation: +800 m / −1,400 m.", "Optional extension: about 18 km to the guesthouse.", "Accommodation: guesthouse or auberge.", "Meals: breakfast, lunch and dinner.", "Level: moderate."]],
+      ["Ouirgane and the Agafay Desert", "Ouirgane · Tizi Ouadou · Lake Lalla Takerkoust · Agafay Desert", 45, 750, "Warm up with a short climb to Tizi Ouadou (1,276 m), pause for the view and mint tea, then descend through the valley to Lake Lalla Takerkoust for lunch by the water. Ride the final section into Agafay and stay at a comfortable desert camp.", "Mountain biking · 45 km", ["Cycling: about 45 km.", "Elevation: +750 m / −680 m.", "Accommodation: luxury desert camp.", "Meals: breakfast, lunch and dinner.", "Level: moderate."]],
+      ["Agafay to Marrakech", "Agafay Desert · Marrakech Medina", 0, 0, "After breakfast, transfer to Marrakech for a guided city visit. See Bahia Palace and the Koutoubia Mosque, then walk through the old medina to Jemaa el-Fna.", "Transfer and city walk", ["Accommodation: hotel.", "Meals: breakfast.", "Level: easy."]],
+      ["Departure from Marrakech", "Marrakech · Menara Airport", 0, 0, "Transfer to Menara Airport for your flight. Hotel check-out is at 11:30; the team will coordinate the departure transfer with your flight time.", "Airport transfer", ["Drive: about 15 minutes to the airport.", "Meals: breakfast."]],
+    ],
+  ),
+  caravanRoadGravel8Day: tour(
+    "Caravan Road Gravel Bike Tour", "8 days", "Marrakech, Skoura Oasis, Dades Gorges, Jebel Saghro and the Draa Valley", "Gravel cycling", "Moderate", "GRAVEL CYCLING", "/images/gravel-desert-cycling-morocco.JPG",
+    "Follow Morocco’s old caravan routes by gravel bike, from the High Atlas to the Draa Valley.",
+    ["Ride a supported eight-day gravel journey from Marrakech into Morocco’s southern oasis country. The route crosses the High Atlas, begins riding near Ghassat, follows the Skoura palm grove and Dades Gorges, then reaches the remote Jebel Saghro and Draa Valley before returning via Ait Ben Haddou.", "The programme combines five cycling stages with scenic drives and a short guided walk. Stage distances and elevation are indicative; Day 3 climbing is an estimate and should be confirmed against the final route file. Accommodation, meals, transfers and support are confirmed in the written proposal."],
+    ["Start cycling near Ghassat after crossing the High Atlas", "Ride red-earth tracks beside the river to Skoura Oasis", "Explore the Dades Gorges and remote Jebel Saghro", "Follow an old caravan route down to the Draa Valley", "Visit the Ait Ben Haddou kasbah on the return to Marrakech"],
+    [
+      ["Welcome to Marrakech", "Marrakech Menara Airport · Marrakech", 0, 0, "Meet at Marrakech Menara Airport and transfer to the hotel. Later, meet the guide for a short briefing. If time allows, explore the old town, Bahia Palace and Jemaa el-Fna.", "Arrival and transfer", ["Drive: about 20 minutes from the airport.", "Accommodation: hotel.", "Level: easy."]],
+      ["Marrakech to Skoura Oasis", "Marrakech · High Atlas crossing · Ghassat · Skoura", 35, 480, "Drive south across the High Atlas to Ghassat, where the ride begins. Follow red-earth tracks beside the river toward Skoura Oasis. This introductory stage offers time to settle into the bike and terrain before the longer days. Spend the night in a kasbah hotel.", "Gravel cycling · 35 km", ["Cycling: about 35 km.", "Elevation: +480 m / −490 m.", "Drive: about 5 hours to the start near Ghassat.", "Accommodation: kasbah hotel.", "Meals: breakfast, lunch and dinner.", "Level: moderate."]],
+      ["Skoura Oasis to the Dades Gorges", "Skoura Oasis · Kelaat M’Gouna · Dades Valley · Dades Gorges", 68, 600, "Leave the Skoura palm grove and follow rural roads and gravel tracks east through oasis villages and the Valley of Roses toward the Dades Gorges. Pause for water and a supported lunch, then continue to the overnight stop in the gorge area. The 600 m climbing figure is an estimate because the supplied itinerary gives distance but no elevation; confirm it against the final route file.", "Gravel cycling · 68 km", ["Cycling: about 68 km.", "Estimated elevation: about +600 m; confirm against the final route.", "Accommodation: guesthouse or hotel as confirmed.", "Meals: breakfast, lunch and dinner.", "Level: moderate."]],
+      ["Dades Gorges and Jebel Saghro", "Dades Gorges · Boumalne Dades · Jebel Saghro", 68, 1200, "Ride from the guesthouse toward remote Berber villages in Jebel Saghro. A short climb to Boumalne Dades leads to about 15 km of flatter riding. Stop for tea with a local family, then cross the rocky Saghro massif to the guesthouse.", "Gravel cycling · 68 km", ["Cycling: about 68 km.", "Elevation: +1,200 m / −1,000 m.", "Accommodation: guesthouse.", "Meals: breakfast, lunch and dinner.", "Level: moderate."]],
+      ["Jebel Saghro to the Draa Valley", "Jebel Saghro plateau · caravan route · Draa Valley", 64, 850, "Begin with a 5 km climb to the high Saghro plateau and views back toward the High Atlas. Continue over rolling terrain before descending the old caravan route into the Draa Valley. Stay overnight in a kasbah hotel.", "Gravel cycling · 64 km", ["Cycling: about 64 km.", "Elevation: +850 m / −650 m.", "Drive: about 30 minutes as required by the route plan.", "Accommodation: kasbah hotel.", "Meals: breakfast, lunch and dinner.", "Level: moderate."]],
+      ["Draa Valley and Tizgui Waterfall", "Draa Valley · palm groves · Tizgui Waterfall · Ouarzazate", 46, 400, "Ride an easier, mostly flat or downhill stage through the oasis and past old mud-brick villages. Stop for a picnic in the palm groves and continue to the Tizgui Waterfall, then transfer to Ouarzazate for the night.", "Gravel cycling · 46 km", ["Cycling: about 46 km.", "Elevation: +400 m / −290 m.", "Drive: about 1 hour to Ouarzazate.", "Accommodation: hotel.", "Meals: breakfast, lunch and dinner.", "Level: moderate."]],
+      ["Ouarzazate to Marrakech via Ait Ben Haddou", "Ouarzazate · Ait Ben Haddou · Marrakech", 0, 0, "Follow the caravan road through a green oasis to Ait Ben Haddou, known for its historic ksar and film locations. After lunch, take a walk through the old village before driving back to Marrakech.", "Drive and short walk", ["Walking: about 1 hour at Ait Ben Haddou.", "Drive: about 5 hours to Marrakech.", "Accommodation: hotel.", "Meals: breakfast and lunch.", "Level: easy."]],
+      ["Departure from Marrakech", "Marrakech · Menara Airport", 0, 0, "Transfer to Menara Airport for your flight. Hotel check-out is at 11:30; confirm the transfer timing with the team when you share your flight details.", "Airport transfer", ["Drive: about 20 minutes to the airport.", "Meals: breakfast."]],
     ],
   ),
   atlasDescentEnduro3Day: tour(

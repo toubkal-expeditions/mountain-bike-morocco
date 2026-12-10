@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Gravel Cycling Tours in Morocco | Atlas & Desert Gravel Adventures",
+  title: "Gravel Cycling Tours in Morocco",
   description:
-    "Discover guided gravel cycling tours in Morocco, from Atlas Mountain roads and rural tracks to Agafay and the southern desert. Explore private gravel holidays and multi-day cycling adventures.",
+    "Discover guided gravel cycling tours in Morocco, from Atlas Mountain roads and rural tracks to Agafay and the southern desert.",
   alternates: {
     canonical: "/cycling-trips/gravel",
   },
@@ -193,6 +193,16 @@ const gravelTours: Tour[] = [
     duration: "11 days",
     description: "Take a longer supported gravel journey across Morocco, with mountain passes, valleys and southern landscapes connected by practical daily stages.",
     image: "/images/gravel-cycling-morocco.jpg",
+  },
+  {
+    number: "15",
+    label: "MOROCCO’S OLD CARAVAN ROUTES",
+    title: "Caravan Road Gravel Bike Tour",
+    destination: "SKOURA, DADES, JEBEL SAGHRO & DRAA VALLEY",
+    slug: "caravan-road-gravel-bike-tour-8-day",
+    duration: "8 days",
+    description: "Ride from Marrakech across the High Atlas and along southern caravan routes through Skoura Oasis, the Dades Gorges, Jebel Saghro and the Draa Valley.",
+    image: "/images/gravel-desert-cycling-morocco.JPG",
   },
 ];
 

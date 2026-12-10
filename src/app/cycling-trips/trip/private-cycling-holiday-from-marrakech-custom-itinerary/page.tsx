@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Private Cycling Holiday from Marrakech – Custom Itinerary | Mountain Bike Morocco",
+  title: "Private Bike Tour from Marrakech",
   description:
-    "Design a private cycling holiday from Marrakech around your preferred dates, riding style and pace. Explore the High Atlas, Berber valleys, desert landscapes or combine regions in a tailor-made Moroccan cycling journey.",
+    "Design a private cycling holiday from Marrakech around your preferred dates, riding style and pace.",
   alternates: {
     canonical: "/cycling-trips/trip/private-cycling-holiday-from-marrakech-custom-itinerary",
   },
@@ -548,7 +548,7 @@ export default function PrivateCyclingHolidayFromMarrakechPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

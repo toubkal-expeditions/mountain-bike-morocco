@@ -3,9 +3,9 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title:
-    "Road Cycling Tours Morocco | Atlas Mountain Passes & Cycling Holidays",
+    "Road Bike Tours: Atlas Passes",
   description:
-    "Discover road cycling tours in Morocco, from High Atlas mountain passes to Marrakech, southern landscapes and Atlantic coastal roads. Explore private road cycling holidays and multi-day adventures.",
+    "Discover road cycling tours in Morocco, from High Atlas mountain passes to Marrakech, southern landscapes and Atlantic coastal roads.",
   alternates: {
     canonical: "/road-cycling-tours-morocco",
   },

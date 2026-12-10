@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Agafay Desert Day Trips: Cycling Guide | Mountain Bike Morocco",
+  title: "Agafay Desert Day Trips: Cycling Guide",
   description:
-    "Plan a cycling day trip in Morocco’s Agafay Desert near Marrakech. Compare MTB, E-MTB and gravel options, route difficulty, timing, water, heat, equipment and responsible riding tips.",
+    "Plan a cycling day trip in Morocco’s Agafay Desert near Marrakech.",
   alternates: { canonical: "/journal/agafay-desert-day-trips-cycling-guide" },
   openGraph: {
     title: "Agafay Desert Day Trips: Cycling Guide",

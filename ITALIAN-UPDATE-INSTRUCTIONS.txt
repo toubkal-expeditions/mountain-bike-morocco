@@ -1,0 +1,17 @@
+Mountain Bike Morocco — Italian tour information fix
+
+The Italian tour catalog now reads the full details for all 126 tours. This includes the 16 newer tours whose itineraries are stored in src/data/additionalCyclingTours.ts instead of their individual route files. Their full day-by-day itinerary, riding distance, ascent, route, stage descriptions, daily plans, overview, highlights and FAQs now appear on the Italian tour pages.
+
+Extract the ZIP at the root of the existing project:
+
+cd /Users/usr/mountainbike-morocco/mountain-biking-morocco
+unzip -o ~/Downloads/mountain-bike-morocco-italian-tour-content-fix-20261209.zip -d .
+
+Then verify:
+
+npx tsc --noEmit
+npm run build
+
+To view the changes, stop any existing Next.js dev server with Control-C, then run npm run dev and open the Local URL it prints. Example Italian tours:
+/it/cycling-trips/trip/2-day-atlas-mountains-mtb-tour
+/it/cycling-trips/trip/11-day-morocco-gravel-cycling-tour

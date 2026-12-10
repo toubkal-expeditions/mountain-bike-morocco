@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Marrakech & Atlas MTB Tour – 4 Days | Mountain Bike Morocco",
+  title: "Marrakech & Atlas MTB Tour – 4 Days",
   description:
-    "Cycling from Marrakech into Morocco’s High Atlas on a 4-day guided mountain-bike journey through mountain valleys, Amazigh villages and rugged trails. The route, daily riding and services are tailored and confirmed for your group.",
+    "Cycling from Marrakech into Morocco’s High Atlas on a 4-day guided mountain-bike journey through mountain valleys, Amazigh villages and rugged trails.",
   alternates: {
     canonical: "/cycling-trips/trip/marrakech-and-high-atlas-mtb-tour-4-day",
   },
@@ -688,7 +688,7 @@ export default function MarrakechHighAtlasMtbTourPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

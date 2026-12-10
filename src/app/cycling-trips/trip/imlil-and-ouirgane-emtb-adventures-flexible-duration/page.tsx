@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Imlil and Ouirgane e-MTB Adventures – Flexible Duration | Mountain Bike Morocco",
+  title: "Imlil & Ouirgane E-MTB Tours",
   description:
-    "Discover Imlil and Ouirgane by electric mountain bike on a private guided adventure. Choose a day ride or multi-day escape through High Atlas valleys, village trails and scenic mountain tracks, with a flexible itinerary.",
+    "Discover Imlil and Ouirgane by electric mountain bike on a private guided adventure.",
   alternates: {
     canonical: "/cycling-trips/trip/imlil-and-ouirgane-emtb-adventures-flexible-duration",
   },
@@ -529,7 +529,7 @@ export default function ImlilAndOuirganeEmtbAdventuresPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

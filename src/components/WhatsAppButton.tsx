@@ -23,13 +23,18 @@ function getTourName(pathname: string): string | null {
 export default function WhatsAppButton() {
   const pathname = usePathname();
   const isSpanish = pathname === "/es" || Boolean(pathname?.startsWith("/es/"));
+  const isItalian = pathname === "/it" || Boolean(pathname?.startsWith("/it/"));
   const tourName = getTourName(pathname || "/");
 
   const message = isSpanish
     ? tourName
       ? `Hola, Mountain Bike Morocco. Me interesa la ruta ${tourName}. ¿Podrían enviarme más información?`
       : "Hola, Mountain Bike Morocco. Quisiera más información sobre sus rutas en bicicleta."
-    : tourName
+    : isItalian
+      ? tourName
+        ? `Ciao Mountain Bike Morocco! Sono interessato/a al tour ${tourName}. Potete inviarmi maggiori informazioni?`
+        : "Ciao Mountain Bike Morocco! Vorrei ricevere informazioni sui vostri tour in bicicletta."
+      : tourName
       ? `Hello Mountain Bike Morocco! I'm interested in the ${tourName}. Could you please send me more information?`
       : "Hello Mountain Bike Morocco! I'd like more information about your cycling tours.";
 
@@ -42,10 +47,10 @@ export default function WhatsAppButton() {
       rel="noopener noreferrer"
       aria-label={
         tourName
-          ? isSpanish ? `Consultar sobre ${tourName} por WhatsApp` : `Ask about ${tourName} on WhatsApp`
-          : isSpanish ? "Contactar con Mountain Bike Morocco por WhatsApp" : "Contact Mountain Bike Morocco on WhatsApp"
+          ? isSpanish ? `Consultar sobre ${tourName} por WhatsApp` : isItalian ? `Chiedi informazioni su ${tourName} su WhatsApp` : `Ask about ${tourName} on WhatsApp`
+          : isSpanish ? "Contactar con Mountain Bike Morocco por WhatsApp" : isItalian ? "Contatta Mountain Bike Morocco su WhatsApp" : "Contact Mountain Bike Morocco on WhatsApp"
       }
-      title="Chat with us on WhatsApp"
+      title={isItalian ? "Chatta con noi su WhatsApp" : isSpanish ? "Escríbenos por WhatsApp" : "Chat with us on WhatsApp"}
       className="whatsapp-float"
     >
       <span className="whatsapp-float__icon" aria-hidden="true">
@@ -54,7 +59,7 @@ export default function WhatsAppButton() {
         </svg>
       </span>
       <span className="whatsapp-float__label">
-        {isSpanish ? (tourName ? "Consultar disponibilidad" : "Escríbenos") : (tourName ? "Check availability" : "Chat with us")}
+        {isSpanish ? (tourName ? "Consultar disponibilidad" : "Escríbenos") : isItalian ? (tourName ? "Verifica disponibilità" : "Scrivici") : (tourName ? "Check availability" : "Chat with us")}
       </span>
       <span className="whatsapp-float__arrow" aria-hidden="true">↗</span>
     </a>

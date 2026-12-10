@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Todra and Dades Luxury Road Journey – 6 Days | Mountain Bike Morocco",
+  title: "Todra and Dades Road Tour – 6 Days",
   description:
-    "Discover the spectacular Todra Gorge and Dades Valley on a six-day luxury road cycling journey through southern Morocco. Experience dramatic mountain roads, traditional villages and a personalised cycling escape.",
+    "Discover the spectacular Todra Gorge and Dades Valley on a six-day luxury road cycling journey through southern Morocco.",
   alternates: {
     canonical: "/cycling-trips/trip/todra-and-dades-luxury-road-journey-6-day",
   },
@@ -756,7 +756,7 @@ export default function TodraDadesLuxuryRoadJourney6DaysPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

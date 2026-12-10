@@ -23,9 +23,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Atlas and Desert Cycling Tour Morocco – 9 Days",
+    "Atlas and Desert Cycling Tour – 9 Days",
   description:
-    "Explore Morocco on a nine-day Atlas and desert cycling adventure. Discover High Atlas mountain landscapes, traditional villages, dry valleys and the Agafay desert region.",
+    "Explore Morocco on a nine-day Atlas and desert cycling adventure.",
   alternates: {
     canonical: "/cycling-trips/trip/atlas-and-desert-cycling-tour-9-day",
   },
@@ -746,7 +746,7 @@ export default function AtlasAndDesertCyclingTour9DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

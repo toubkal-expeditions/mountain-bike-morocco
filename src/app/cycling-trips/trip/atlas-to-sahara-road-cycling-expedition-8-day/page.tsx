@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas to Sahara Road Cycling Expedition – 8 Days | Mountain Bike Morocco",
+  title: "Atlas to Sahara Road Tour – 8 Days",
   description:
-    "Ride from the Atlas Mountains towards the Sahara on an eight-day road cycling expedition in Morocco. Discover mountain roads, remote valleys, desert landscapes and the gateway to the Sahara.",
+    "Ride from the Atlas Mountains towards the Sahara on an eight-day road cycling expedition in Morocco.",
   alternates: { canonical: "/cycling-trips/trip/atlas-to-sahara-road-cycling-expedition-8-day" },
 }
 
@@ -496,7 +496,7 @@ export default function AtlasToSaharaRoadCyclingExpeditionPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

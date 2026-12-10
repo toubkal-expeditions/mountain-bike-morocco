@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Berber Villages of the High Atlas: Cycling & Cultural Guide | Mountain Bike Morocco",
+  title: "High Atlas Berber Villages: Cycling Guide",
   description:
-    "Discover how to cycle respectfully through Amazigh villages in Morocco's High Atlas. Learn about local customs, photography, village etiquette, responsible tourism and planning a thoughtful cultural cycling journey.",
+    "Discover how to cycle respectfully through Amazigh villages in Morocco's High Atlas.",
   alternates: { canonical: "/journal/berber-villages-high-atlas-cycling-culture" },
   openGraph: {
     title: "Berber Villages of the High Atlas: Cycling & Cultural Guide",

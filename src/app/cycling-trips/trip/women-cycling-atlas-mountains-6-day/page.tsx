@@ -23,9 +23,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Women's Cycling Atlas Mountains Morocco – 6 Days | Mountain Bike Morocco",
+    "Women’s Atlas Cycling Tour – 6 Days",
   description:
-    "Discover a six-day women's cycling adventure in Morocco's High Atlas. Explore beautiful mountain valleys, traditional Amazigh villages and spectacular landscapes around Imlil and the Atlas Mountains.",
+    "Discover a six-day women's cycling adventure in Morocco's High Atlas.",
   alternates: {
     canonical:
       "/cycling-trips/trip/women-cycling-atlas-mountains-6-day",
@@ -671,7 +671,7 @@ export default function WomenCyclingAtlasMountains6DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

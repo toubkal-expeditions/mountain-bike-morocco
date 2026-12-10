@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Private Luxury Cycling Holiday Morocco – 7 Days | Mountain Bike Morocco",
+  title: "Private Luxury Cycling Trip – 7 Days",
   description:
-    "Experience a private 7-day luxury cycling holiday in Morocco. Discover spectacular Atlas Mountain roads, traditional villages, beautiful valleys and carefully planned cycling stages on a personalised journey.",
+    "Experience a private 7-day luxury cycling holiday in Morocco.",
   alternates: {
     canonical: "/cycling-trips/trip/private-luxury-cycling-holiday-morocco-7-day",
   },
@@ -781,7 +781,7 @@ export default function PrivateLuxuryCyclingHolidayMorocco7DaysPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

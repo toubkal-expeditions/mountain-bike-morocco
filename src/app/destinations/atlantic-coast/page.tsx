@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Atlantic Coast Cycling Tours in Morocco | MTB, E-MTB, Gravel & Road",
+  title: "Atlantic Coast Bike Tours",
   description:
-    "Discover cycling tours around Essaouira and Morocco’s Atlantic coast. Explore MTB trails, E-MTB rides, gravel roads and road cycling around Sidi Kaouki, argan countryside and the Atlantic shoreline.",
+    "Discover cycling tours around Essaouira and Morocco’s Atlantic coast.",
+
+  alternates: { canonical: "/destinations/atlantic-coast" },
 };
 
 const tours = [

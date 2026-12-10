@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Anti-Atlas Cycling Tours in Morocco | MTB, E-MTB, Gravel & Road",
+  title: "Anti-Atlas Bike Tours",
   description:
-    "Explore the Anti-Atlas and Tafraoute by mountain bike, E-MTB, gravel or road bike. Discover granite landscapes, rural routes and southern Morocco cycling adventures.",
+    "Explore the Anti-Atlas and Tafraoute by mountain bike, E-MTB, gravel or road bike.",
+
+  alternates: { canonical: "/destinations/anti-atlas" },
 };
 
 const tours = [

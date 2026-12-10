@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import JournalGuideArticle from "@/components/journal/JournalGuideArticle";
 
 export const metadata: Metadata = {
-  title: "Training for Cycling in Morocco’s Atlas Mountains | Mountain Bike Morocco",
+  title: "Training for Atlas Mountain Cycling",
   description: "Prepare for Atlas cycling with a practical plan for endurance, climbing, technical skills, recovery and communicating your riding level.",
   alternates: { canonical: "/journal/training-for-atlas-cycling" },
   openGraph: { title: "Training for Cycling in Morocco’s Atlas Mountains", description: "A practical fitness and skills guide for riders preparing for an Atlas cycling trip.", type: "article", images: ["/images/atlas-valley-cycling-morocco.jpg"] },

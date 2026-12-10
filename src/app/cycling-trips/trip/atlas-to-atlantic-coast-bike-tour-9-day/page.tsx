@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas to Atlantic Coast Bike Tour Morocco – 9 Days | Mountain Bike Morocco",
+  title: "Atlas to Atlantic Coast Ride – 9 Days",
   description:
-    "Ride from Morocco’s Atlas Mountains to the Atlantic coast on a private nine-day cycling adventure. Discover mountain landscapes, traditional villages, changing terrain and coastal scenery.",
+    "Ride from Morocco’s Atlas Mountains to the Atlantic coast on a private nine-day cycling adventure.",
   alternates: { canonical: "/cycling-trips/trip/atlas-to-atlantic-coast-bike-tour-9-day" },
 }
 
@@ -497,7 +497,7 @@ export default function AtlasToAtlanticCoastBikeTour9DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

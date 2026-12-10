@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "South Morocco Gravel Expedition – 5 Days | Mountain Bike Morocco",
+  title: "South Gravel Expedition – 5 Days",
   description:
-    "Discover southern Morocco on a five-day gravel cycling expedition through changing landscapes, remote countryside, mountain roads and traditional villages. A private gravel adventure with Mountain Bike Morocco.",
+    "Discover southern Morocco on a five-day gravel cycling expedition through changing landscapes, remote countryside, mountain roads and traditional villages.",
   alternates: {
     canonical: "/cycling-trips/trip/south-morocco-gravel-expedition-5-day",
   },
@@ -688,7 +688,7 @@ export default function SouthMoroccoGravelExpedition5DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

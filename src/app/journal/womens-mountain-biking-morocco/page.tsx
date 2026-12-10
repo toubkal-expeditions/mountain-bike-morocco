@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Women’s Mountain Biking in Morocco | Plan Your MTB Holiday",
+  title: "Women’s MTB in Morocco: Trail Guide",
   description:
-    "Plan a women-focused mountain biking holiday in Morocco with practical advice on route choice, riding confidence, equipment fit, group needs, guide support and respectful local travel.",
+    "Plan a women-focused mountain biking holiday in Morocco with practical advice on route choice, riding confidence, equipment fit, group needs, guide support…",
   alternates: { canonical: "/journal/womens-mountain-biking-morocco" },
   openGraph: {
     title: "Women’s Mountain Biking in Morocco | Mountain Bike Morocco",

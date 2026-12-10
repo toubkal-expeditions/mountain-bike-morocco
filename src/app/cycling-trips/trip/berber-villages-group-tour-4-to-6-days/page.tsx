@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Berber Villages Group Tour – 4 to 6 Days | Mountain Bike Morocco",
+  title: "Berber Villages Group Tour – 4–6 Days",
   description:
-    "Explore traditional Berber villages and High Atlas valleys on a guided four-to-six-day group cycling journey. Ride selected rural tracks, enjoy mountain scenery and discover the character of Morocco’s mountain communities.",
+    "Explore traditional Berber villages and High Atlas valleys on a guided four-to-six-day group cycling journey.",
   alternates: { canonical: "/cycling-trips/trip/berber-villages-group-tour-4-to-6-days" },
 }
 
@@ -494,7 +494,7 @@ export default function BerberVillagesGroupTourPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

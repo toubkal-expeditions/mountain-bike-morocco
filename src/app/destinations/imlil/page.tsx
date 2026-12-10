@@ -3,9 +3,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Imlil Valley Cycling Tours in Morocco | MTB, E-MTB, Gravel & Road",
+  title: "Imlil Valley Bike Tours",
   description:
-    "Explore Imlil and the Toubkal region by MTB, E-MTB, gravel or road bike. Discover village routes, Atlas Mountain scenery and mixed cycling holidays planned around your riding style.",
+    "Explore Imlil and the Toubkal region by MTB, E-MTB, gravel or road bike.",
+
+  alternates: { canonical: "/destinations/imlil" },
 };
 
 const tours = [

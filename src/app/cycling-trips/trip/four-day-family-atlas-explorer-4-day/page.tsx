@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "4-Day Family Cycling Atlas Explorer | Mountain Bike Morocco",
+  title: "4-Day Family Cycling Atlas Explorer",
   description:
     "Explore Morocco’s High Atlas together on a four-day family cycling adventure through Ourika, Imlil and scenic valley routes planned around your family.",
   alternates: { canonical: "/cycling-trips/trip/four-day-family-atlas-explorer-4-day" },
@@ -484,7 +484,7 @@ export default function FamilyFriendlyAtlasMtbWeekend2DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

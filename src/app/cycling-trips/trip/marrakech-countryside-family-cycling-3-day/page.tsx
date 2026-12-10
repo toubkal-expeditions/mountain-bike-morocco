@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Marrakech Countryside Family Cycling – 3 Days | Mountain Bike Morocco",
+  title: "Marrakech Family Cycling – 3 Days",
   description:
-    "Enjoy a 3-day family cycling adventure in the countryside around Marrakech. Discover quiet rural tracks, traditional villages and open landscapes on a private guided journey planned around your family's ages and riding experience.",
+    "Enjoy a 3-day family cycling adventure in the countryside around Marrakech.",
   alternates: {
     canonical: "/cycling-trips/trip/marrakech-countryside-family-cycling-3-day",
   },
@@ -707,7 +707,7 @@ export default function MarrakechCountrysideFamilyCyclingPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

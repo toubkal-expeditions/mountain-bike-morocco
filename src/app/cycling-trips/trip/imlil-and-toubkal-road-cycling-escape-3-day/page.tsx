@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Imlil and Toubkal Road Cycling Escape – 3 Days | Mountain Bike Morocco",
+  title: "Imlil & Toubkal Road Ride – 3 Days",
   description:
-    "Discover the Imlil and Toubkal region on a 3-day road cycling escape in Morocco's High Atlas. Ride scenic mountain roads, explore valleys and traditional Amazigh villages, and experience the landscapes around Mount Toubkal.",
+    "Discover the Imlil and Toubkal region on a 3-day road cycling escape in Morocco's High Atlas.",
   alternates: {
     canonical:
       "/cycling-trips/trip/imlil-and-toubkal-road-cycling-escape-3-day",
@@ -691,7 +691,7 @@ export default function ImlilAndToubkalRoadCyclingEscape3DaysPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

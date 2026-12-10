@@ -6,6 +6,16 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: "/cycling-trips/trip/atlas-bike-adventure-4-day",
+        destination: "/cycling-trips/trip/atlas-berber-villages-cycling-tour-3-day",
+        permanent: true,
+      },
+      {
+        source: "/cycling-trips/trip/high-atlas-and-ouirgane-gravel-tour",
+        destination: "/cycling-trips/trip/high-atlas-and-ouirgane-gravel-tour-4-day",
+        permanent: true,
+      },
+      {
         source: "/cycling-trips/trip/atlas-mountains-enduro-biking-tour-3-day",
         destination: "/cycling-trips/trip/atlas-mountains-enduro-tour-3-day",
         permanent: true,

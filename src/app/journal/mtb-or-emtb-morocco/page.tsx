@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "MTB or E-MTB in Morocco: Which Ride Suits You? | Mountain Bike Morocco",
+  title: "MTB or E-MTB: Which Ride Suits You?",
   description:
-    "Compare conventional mountain bikes and electric mountain bikes for Morocco cycling tours. Understand terrain, battery range, climbing, skills, equipment and route planning before choosing your ride.",
+    "Compare conventional mountain bikes and electric mountain bikes for Morocco cycling tours.",
   alternates: { canonical: "/journal/mtb-or-emtb-morocco" },
   openGraph: {
     title: "MTB or E-MTB in Morocco: Which Ride Suits You?",

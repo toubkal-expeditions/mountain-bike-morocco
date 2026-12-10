@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Family Friendly Atlas MTB Weekend – 2 Days | Mountain Bike Morocco",
+  title: "Family Atlas MTB Weekend – 2 Days",
   description:
     "Enjoy a two-day family-friendly MTB weekend through Ouirgane Valley, the High Atlas and Agafay, with scenic tracks and routes adapted to your family.",
   alternates: { canonical: "/cycling-trips/trip/family-friendly-atlas-mtb-weekend-2-day" },
@@ -482,7 +482,7 @@ export default function FamilyFriendlyAtlasMtbWeekend2DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Best Cycling Routes From Marrakech | Mountain Bike Morocco",
+  title: "Best Cycling Routes From Marrakech",
   description:
-    "Compare the best cycling route styles from Marrakech, from nearby countryside and Agafay's rocky terrain to High Atlas climbs, gravel tracks and road rides. Learn how to choose the route, bike and daily effort for your trip.",
+    "Compare the best cycling route styles from Marrakech, from nearby countryside and Agafay's rocky terrain to High Atlas climbs, gravel tracks and road rides.",
   alternates: { canonical: "/journal/best-cycling-routes-from-marrakech" },
   openGraph: {
     title: "Best Cycling Routes From Marrakech",

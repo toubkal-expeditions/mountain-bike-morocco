@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Singletrack Mountain Bike Tour Morocco – 6 Days | Mountain Bike Morocco",
+  title: "Atlas Singletrack MTB Tour – 6 Days",
   description:
-    "Discover six days of mountain biking in Morocco’s High Atlas. Explore singletrack trails, mountain tracks, traditional Amazigh villages and spectacular descents around Imlil and the Atlas valleys.",
+    "Discover six days of mountain biking in Morocco’s High Atlas.",
   alternates: { canonical: "/cycling-trips/trip/atlas-singletrack-mountain-bike-tour-6-day" },
 }
 
@@ -494,7 +494,7 @@ export default function AtlasSingletrackMountainBikeTour6DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

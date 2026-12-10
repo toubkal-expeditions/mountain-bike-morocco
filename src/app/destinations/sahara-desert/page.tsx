@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Sahara Desert Cycling Tours | MTB, E-MTB, Gravel & Road",
+  title: "Sahara Desert Bike Tours",
   description:
-    "Explore cycling tours in southern Morocco and the Sahara gateway region. Discover MTB, E-MTB, gravel and road cycling routes around Merzouga, Erg Chebbi, the Draa Valley and routes between the Atlas foothills and desert landscapes.",
+    "Explore cycling tours in southern Morocco and the Sahara gateway region.",
+
+  alternates: { canonical: "/destinations/sahara-desert" },
 };
 
 const tours = [

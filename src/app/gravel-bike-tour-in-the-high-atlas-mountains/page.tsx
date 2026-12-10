@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Gravel Bike Tour High Atlas Mountains Morocco | Gravel Cycling Adventures",
+    "High Atlas Gravel Bike Tours",
   description:
-    "Discover the High Atlas Mountains by gravel bike. Explore scenic mountain roads, remote Berber villages, quiet valleys and unforgettable gravel cycling routes in Morocco.",
+    "Discover the High Atlas Mountains by gravel bike.",
   alternates: {
     canonical: "/gravel-bike-tour-in-the-high-atlas-mountains",
   },

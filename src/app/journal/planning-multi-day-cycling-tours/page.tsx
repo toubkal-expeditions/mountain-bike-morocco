@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Multi-Day Cycling Tours Planning | Mountain Bike Morocco",
+  title: "Multi-Day Bike Tours Planning",
   description:
-    "Plan a multi-day cycling tour in Morocco with practical guidance on stages, daily distance, climbing, recovery, accommodation, luggage, bike support and choosing an itinerary that fits your group.",
+    "Plan a multi-day cycling tour in Morocco with practical guidance on stages, daily distance, climbing, recovery, accommodation, luggage, bike support and…",
   alternates: { canonical: "/journal/planning-multi-day-cycling-tours" },
   openGraph: {
     title: "Multi-Day Cycling Tours Planning",

@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Private Morocco Gravel Holiday – 5 Days | Mountain Bike Morocco",
+  title: "Private Gravel Holiday – 5 Days",
   description:
-    "Experience a five-day private gravel cycling holiday in Morocco. Explore mountain landscapes, rural roads, traditional villages and varied gravel terrain on a journey planned around your riding level.",
+    "Experience a five-day private gravel cycling holiday in Morocco.",
   alternates: {
     canonical: "/cycling-trips/trip/private-morocco-gravel-holiday-5-day",
   },
@@ -699,7 +699,7 @@ export default function PrivateMoroccoGravelHoliday5DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

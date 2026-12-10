@@ -6491,6 +6491,41 @@ html body main.atlas-tour .at-rider-reviews-note { margin: 16px 0 0 !important; 
   html body main.atlas-tour .at-rider-review-grid { grid-template-columns: minmax(0,1fr); }
   html body main.atlas-tour .at-rider-review-card { min-height: 0; }
 }
+
+/* Standard typography for English tour cards only. */
+.english-tour-card :is(h3, .home-tour-card__title) {
+  display: -webkit-box !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  font-size: 20px !important;
+  line-height: 1.3 !important;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.english-tour-card :is(
+  .cycling-home__tour-content > p,
+  .tour-card__body > p,
+  .cl-tour-card__body > p:not(.cl-card-label),
+  .premium-tour-card-body > p:not(.premium-tour-eyebrow),
+  .home-tour-card__description
+) {
+  display: -webkit-box !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  font-size: 15px !important;
+  line-height: 1.6 !important;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+@media (max-width: 640px) {
+  :is(
+    .english-tour-card :is(h3, .home-tour-card__title)
+  ) {
+    font-size: 18px !important;
+  }
+}
 /* Match the supplied accordion screenshot: full-width white rows and orange chevrons. */
 html body main.atlas-tour .at-faq-section { padding-block: clamp(30px, 4vw, 54px) !important; background: #f8f7f5 !important; }
 html body main.atlas-tour .at-faq-layout { display: grid !important; grid-template-columns: minmax(0,1fr) !important; gap: 18px !important; }

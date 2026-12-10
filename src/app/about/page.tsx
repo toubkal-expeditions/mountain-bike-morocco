@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "About Mountain Bike Morocco | Local Cycling Guides & Adventures",
+  title: "Meet Our Local Cycling Team",
   description:
-    "Get to know Mountain Bike Morocco, a locally based Moroccan cycling company creating guided MTB, E-MTB, gravel, road and private cycling adventures across the Atlas Mountains and beyond.",
+    "Get to know Mountain Bike Morocco, a locally based Moroccan cycling company creating guided MTB, E-MTB, gravel, road and private cycling adventures across…",
+
+  alternates: { canonical: "/about" },
 };
 
 const cyclingStyles = [

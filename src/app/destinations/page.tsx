@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Morocco Cycling Destinations",
+  description: "Explore Morocco by bike, from Atlas Mountain trails and Imlil villages to Agafay, the Sahara and Atlantic coast.",
+  alternates: { canonical: "/destinations" },
+};
+
 
 const destinations = [
   {

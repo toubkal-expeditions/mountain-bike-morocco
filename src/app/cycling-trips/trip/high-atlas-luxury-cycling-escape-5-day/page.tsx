@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "High Atlas Luxury Cycling Escape – 5 Days | Mountain Bike Morocco",
+  title: "High Atlas Luxury Bike Tour – 5 Days",
   description:
-    "Discover the High Atlas on a 5-day luxury cycling escape in Morocco. Enjoy scenic mountain roads, traditional villages and a private cycling experience planned around your preferences.",
+    "Discover the High Atlas on a 5-day luxury cycling escape in Morocco.",
   alternates: {
     canonical: "/cycling-trips/trip/high-atlas-luxury-cycling-escape-5-day",
   },
@@ -739,7 +739,7 @@ export default function HighAtlasLuxuryCyclingEscape5DaysPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

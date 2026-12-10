@@ -3,7 +3,7 @@ import Link from "next/link";
 import HomeHeroCarousel from "@/components/HomeHeroCarousel";
 
 export const metadata: Metadata = {
-  title: "Morocco Cycling Tours | MTB, E-MTB, Gravel & Road",
+  title: "Bike Tours | MTB, E-MTB, Gravel & Road",
   description:
     "Discover guided Morocco cycling tours, from Atlas Mountains MTB and E-MTB adventures to gravel, road bike and private rides from Marrakech.",
   alternates: {
@@ -236,6 +236,16 @@ const tours = [
     href: "/cycling-trips/trip/11-day-morocco-gravel-cycling-tour",
   },
   {
+    category: "GRAVEL CYCLING",
+    title: "Caravan Road Gravel Bike Tour",
+    description:
+      "Follow old caravan routes from the High Atlas through Skoura, the Dades Gorges, Jebel Saghro and the Draa Valley.",
+    duration: "8 days",
+    level: "Moderate",
+    image: "/images/gravel-desert-cycling-morocco.JPG",
+    href: "/cycling-trips/trip/caravan-road-gravel-bike-tour-8-day",
+  },
+  {
     category: "MTB ADVENTURE",
     title: "7-Day Hike & Bike Morocco",
     description:
@@ -244,6 +254,16 @@ const tours = [
     level: "Flexible",
     image: "/images/group-cycling-atlas-mountains.jpg",
     href: "/cycling-trips/trip/7-day-hike-and-bike-morocco",
+  },
+  {
+    category: "MTB ADVENTURE",
+    title: "Hike & Bike: Toubkal & Agafay",
+    description:
+      "Climb Mount Toubkal, then ride Atlas trails and the rocky Agafay Desert on an eight-day mixed adventure.",
+    duration: "8 days",
+    level: "Moderate to hard",
+    image: "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
+    href: "/cycling-trips/trip/hike-bike-toubkal-agafay-8-day",
   },
   {
     category: "MTB ADVENTURE",
@@ -470,9 +490,17 @@ type TourCardProps = {
   tour: (typeof tours)[number];
 };
 
+function getTourCardDescription(tour: TourCardProps["tour"]) {
+  const source = tour.description;
+  const words = source.trim().split(/\s+/).filter(Boolean);
+
+  if (words.length <= 20) return source;
+  return `${words.slice(0, 19).join(" ").replace(/[,:;–—-]+$/, "")}…`;
+}
+
 function TourCard({ tour }: TourCardProps) {
   return (
-    <article className="cycling-home__tour-card">
+    <article className="cycling-home__tour-card english-tour-card">
       <Link href={tour.href} className="cycling-home__tour-image">
         <img src={tour.image} alt={tour.title} loading="lazy" />
 
@@ -490,7 +518,7 @@ function TourCard({ tour }: TourCardProps) {
           <Link href={tour.href}>{tour.title}</Link>
         </h3>
 
-        <p>{tour.description}</p>
+        <p>{getTourCardDescription(tour)}</p>
 
         <div className="cycling-home__tour-included">
           <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">

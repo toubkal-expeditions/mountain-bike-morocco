@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Cycling Morocco in November | Mountain Bike Morocco",
+  title: "Cycling in Morocco in November",
   description:
-    "Plan a November cycling holiday in Morocco with practical guidance for the High Atlas, Marrakech and Agafay, southern desert routes and the Atlantic Coast. Compare MTB, E-MTB, gravel and road cycling conditions, clothing and route planning.",
+    "Plan a November cycling holiday in Morocco with practical guidance for the High Atlas, Marrakech and Agafay, southern desert routes and the Atlantic Coast.",
   alternates: { canonical: "/journal/cycling-morocco-november" },
   openGraph: {
     title: "Cycling Morocco in November",

@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "High Atlas Group MTB Adventure – 5 Days | Mountain Bike Morocco",
+  title: "High Atlas Group MTB Tour – 5 Days",
   description:
-    "Join a 5-day guided mountain bike adventure in Morocco's High Atlas. Ride mountain trails, singletrack and scenic valley routes with a local team, with the itinerary adapted to your group's experience and riding preferences.",
+    "Join a 5-day guided mountain bike adventure in Morocco's High Atlas.",
   alternates: {
     canonical: "/cycling-trips/trip/high-atlas-group-mtb-adventure-5-day",
   },
@@ -652,7 +652,7 @@ export default function HighAtlasGroupMtbAdventurePage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

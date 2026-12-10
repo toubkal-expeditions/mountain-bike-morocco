@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlantic Coast Road Cycling Tour – 4 Days",
+  title: "Atlantic Coast Road Cycling – 4 Days",
   description:
-    "Discover Morocco by road bike on a four-day cycling journey through the Atlas Mountains towards the Atlantic Coast. Experience mountain roads, rural valleys and changing landscapes on a private cycling adventure.",
+    "Discover Morocco by road bike on a four-day cycling journey through the Atlas Mountains towards the Atlantic Coast.",
   alternates: {
     canonical:
       "/cycling-trips/trip/atlantic-coast-road-cycling-tour-4-day",
@@ -714,7 +714,7 @@ export default function AtlanticCoastRoadCyclingTour4DaysPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

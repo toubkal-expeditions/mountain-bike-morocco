@@ -1,4 +1,12 @@
+import type { Metadata } from "next";
 import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Cycling Holidays in Morocco",
+  description: "Compare guided mountain bike, E-MTB, gravel and road cycling holidays in Morocco, with local guides and routes planned around your group.",
+  alternates: { canonical: "/cycling-holiday-morocco" },
+};
+
 
 const tourTypes = [
   {
@@ -214,7 +222,7 @@ export default function CyclingHolidayMoroccoPage() {
           </div>
           <div className="cl-tour-grid">
             {tourTypes.map((tour) => (
-              <article className="cl-tour-card" key={tour.number}>
+              <article className="cl-tour-card english-tour-card" key={tour.number}>
                 <Link className="cl-tour-card__image-link" href={tour.href} aria-label={tour.title}>
                   <img className="cl-tour-card__image" src={tour.image} alt={tour.title} loading="lazy" />
                   <span className="cl-tour-card__number">{tour.number}</span>

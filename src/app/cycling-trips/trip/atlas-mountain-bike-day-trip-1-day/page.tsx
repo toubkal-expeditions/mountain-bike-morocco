@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Mountain Bike Day Trip – 1 Day | Mountain Bike Morocco",
+  title: "Atlas MTB Day Trip – 1 Day",
   description:
-    "Spend a 1-day mountain biking in Morocco's High Atlas. Ride selected trails and mountain tracks with a local guide on a private day trip planned around your experience, preferred terrain and conditions.",
+    "Spend a 1-day mountain biking in Morocco's High Atlas.",
   alternates: {
     canonical: "/cycling-trips/trip/atlas-mountain-bike-day-trip-1-day",
   },
@@ -612,7 +612,7 @@ export default function AtlasMountainBikeDayTripPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

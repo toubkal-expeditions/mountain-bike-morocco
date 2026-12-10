@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Morocco Family Cycling Week – 7 Days | Mountain Bike Morocco",
+  title: "Family Cycling Week – 7 Days",
   description:
-    "Enjoy a 7-day family cycling holiday in Morocco, combining Atlas mountain scenery, valley tracks, countryside routes and traditional villages. The guided programme is planned around your family's ages and riding experience.",
+    "Enjoy a 7-day family cycling holiday in Morocco, combining Atlas mountain scenery, valley tracks, countryside routes and traditional villages.",
   alternates: {
     canonical: "/cycling-trips/trip/morocco-family-cycling-week-7-day",
   },
@@ -705,7 +705,7 @@ export default function MoroccoFamilyCyclingWeekPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

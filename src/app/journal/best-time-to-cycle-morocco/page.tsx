@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "When Is the Best Time to Go Cycling in Morocco? | Mountain Bike Morocco",
+  title: "When Is the Best Time to Go Cycling?",
   description:
-    "Plan a cycling holiday in Morocco around the season, altitude, route surface and riding style. Compare conditions across the High Atlas, Marrakech, the desert and the Atlantic Coast.",
+    "Plan a cycling holiday in Morocco around the season, altitude, route surface and riding style.",
   alternates: { canonical: "/journal/best-time-to-cycle-morocco" },
   openGraph: {
     title: "When Is the Best Time to Go Cycling in Morocco?",

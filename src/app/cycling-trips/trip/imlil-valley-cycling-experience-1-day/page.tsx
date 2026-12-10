@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Imlil Valley Cycling Experience – 1 Day | Mountain Bike Morocco",
+  title: "Imlil Valley Cycling Tour – 1 Day",
   description:
-    "Discover the Imlil Valley on a guided 1-day cycling experience in Morocco’s High Atlas, passing traditional Amazigh villages, terraced fields and dramatic mountain scenery on a route suited to your experience and local conditions.",
+    "Discover the Imlil Valley on a guided 1-day cycling experience in Morocco’s High Atlas, passing traditional Amazigh villages, terraced fields and dramatic…",
   alternates: {
     canonical:
       "/cycling-trips/trip/imlil-valley-cycling-experience-1-day",
@@ -641,7 +641,7 @@ export default function ImlilValleyCyclingExperiencePage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

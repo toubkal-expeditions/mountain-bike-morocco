@@ -23,7 +23,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Sahara Cycling Expedition Morocco – 7 Days | Mountain Bike Morocco",
+    "Sahara Cycling Expedition – 7 Days",
   description:
     "Discover southern Morocco on a seven-day cycling expedition through the High Atlas Mountains, traditional Amazigh villages, Ouarzazate and the Draa Valley.",
   alternates: {
@@ -686,7 +686,7 @@ export default function SaharaCyclingExpedition7DayPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>

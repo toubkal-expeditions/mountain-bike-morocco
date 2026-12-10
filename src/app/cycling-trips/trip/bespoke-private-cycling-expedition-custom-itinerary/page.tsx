@@ -22,9 +22,9 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Bespoke Private Cycling Expedition – Custom Itinerary | Mountain Bike Morocco",
+  title: "Private Morocco Cycling Tour",
   description:
-    "Design a private cycling expedition in Morocco around your preferred dates, riding style, experience and destinations. Build a custom itinerary with selected routes, local landscapes and support arranged to match your plans.",
+    "Design a private cycling expedition in Morocco around your preferred dates, riding style, experience and destinations.",
   alternates: { canonical: "/cycling-trips/trip/bespoke-private-cycling-expedition-custom-itinerary" },
 }
 
@@ -491,7 +491,7 @@ export default function BespokePrivateCyclingExpeditionPage() {
           </div>
           <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
         {relatedTours.map((tour) => (
-          <article className="cycling-home__tour-card" key={tour.title}>
+          <article className="cycling-home__tour-card english-tour-card" key={tour.title}>
             <a className="cycling-home__tour-image" href={tour.href} aria-label={tour.title}>
               <img src={tour.image} alt={tour.title} loading="lazy" />
               <span className="cycling-home__tour-badge">{tour.category}</span>
