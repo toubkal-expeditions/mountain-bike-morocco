@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Gravel Cycling",
+  title: "Morocco Gravel Bike Guide for Visiting Riders",
   description:
     "Discover gravel cycling in Morocco with a practical guide to Atlas foothills, rural tracks, bike setup, route surfaces, water, equipment and multi-day trip…",
   alternates: { canonical: "/journal/gravel-cycling-morocco" },

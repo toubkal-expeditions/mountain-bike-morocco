@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import { connection } from "next/server";
 
 export const metadata: Metadata = {
-  title: "Morocco Cycling Journal: MTB & Gravel",
+  title: "Morocco Cycling Guides | MTB, Gravel & E-Bike",
   description:
     "Read the Mountain Bike Morocco journal for practical cycling guides, Atlas Mountains trail inspiration, gravel and E-MTB advice, route-planning tips, and…",
 

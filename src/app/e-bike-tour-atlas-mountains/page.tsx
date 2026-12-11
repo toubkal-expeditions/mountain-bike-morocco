@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Atlas E-Bike Tours",
+  title: "Atlas Mountains E-Bike Tours in Morocco",
   description:
     "Discover the Atlas Mountains by electric mountain bike.",
   alternates: {
@@ -170,7 +170,7 @@ function AtlasEbikeTourCard({ tour }: { tour: (typeof tours)[number] }) {
     query: { tour: tour.title, request: "booking" },
   };
   return (
-    <article className="atlas-ebike-page__card">
+    <article className="atlas-ebike-page__card english-tour-card">
       <Link href={href} className="atlas-ebike-page__card-image">
         <img src={tour.image} alt={tour.title} loading="lazy" />
 

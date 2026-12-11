@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Three Valleys E-Bike Tour – 3 Days",
+  title: "Guided Three Valleys E-Bike Tour – 3 Days",
   description:
     "Discover Morocco's Atlas Mountains on a three-day private E-bike adventure through scenic valleys, traditional Berber villages and mountain landscapes from…",
   alternates: {

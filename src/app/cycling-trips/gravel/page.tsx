@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Gravel Cycling Tours in Morocco",
+  title: "Morocco Gravel Bike Tours | Guided Trips",
   description:
     "Discover guided gravel cycling tours in Morocco, from Atlas Mountain roads and rural tracks to Agafay and the southern desert.",
   alternates: {
@@ -204,6 +204,47 @@ const gravelTours: Tour[] = [
     description: "Ride from Marrakech across the High Atlas and along southern caravan routes through Skoura Oasis, the Dades Gorges, Jebel Saghro and the Draa Valley.",
     image: "/images/gravel-desert-cycling-morocco.JPG",
   },
+
+  {
+    number: "16",
+    label: "THREE ATLAS VALLEYS",
+    title: "Atlas Mountains Gravel Experience",
+    destination: "ASNI, TAHA & OURIKA VALLEYS",
+    slug: "atlas-mountains-gravel-experience-3-day",
+    duration: "3 days",
+    description: "Ride through three contrasting Atlas valleys on a guided gravel escape from Marrakech.",
+    image: "/images/gravel-biking-atlas-morocco.jpg",
+  },
+  {
+    number: "17",
+    label: "A TWO-DAY ATLAS ESCAPE",
+    title: "Atlas Gravel Cycling Escape",
+    destination: "AGAFAY, AMIZMIZ & KIK PLATEAU",
+    slug: "atlas-gravel-cycling-escape-2-day",
+    duration: "2 days",
+    description: "Link Agafay, Lake Lalla Takerkoust and the Kik Plateau on a two-day gravel ride.",
+    image: "/images/gravel-bike-atlas-mountains.JPG",
+  },
+  {
+    number: "18",
+    label: "ATLAS TO ANTI-ATLAS",
+    title: "Morocco Gravel Bike Tour: Atlas to Anti-Atlas",
+    destination: "MARRAKECH TO AGADIR",
+    slug: "morocco-gravel-bike-tour-atlas-to-anti-atlas-7-day",
+    duration: "7 days",
+    description: "A week-long gravel journey from Marrakech across the Atlas and south to the Atlantic.",
+    image: "/images/atlas-to-desert-biking-tour.jpg",
+  },
+  {
+    number: "19",
+    label: "THE HIGH ATLAS · 7 RIDE DAYS",
+    title: "Morocco’s Atlas Mountain Gravel Bike Tour",
+    destination: "DADES, IMILCHIL & HAPPY VALLEY",
+    slug: "moroccos-atlas-mountain-gravel-bike-tour-9-day",
+    duration: "9 days · 7 ride days",
+    description: "Ride 523 km through the High Atlas, Dades Gorge, Imilchil and Happy Valley.",
+    image: "/images/gravel-bike-atlas-mountains.JPG",
+  },
 ];
 
 const destinations = [
@@ -283,7 +324,7 @@ function GravelTourCard({ tour }: { tour: Tour }) {
   const href = `/cycling-trips/trip/${tour.slug}`;
   const enquiryHref = contactHref(tour.title, "booking");
   return (
-    <article className="gravel-page__card">
+    <article className="gravel-page__card english-tour-card">
       <Link href={href} className="gravel-page__card-image">
         <img src={tour.image} alt={tour.title} loading="lazy" />
 

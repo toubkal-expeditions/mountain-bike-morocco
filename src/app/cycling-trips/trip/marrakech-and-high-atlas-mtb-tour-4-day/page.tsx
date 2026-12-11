@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Marrakech & Atlas MTB Tour – 4 Days",
+  title: "Guided Marrakech & Atlas MTB Tour – 4 Days",
   description:
     "Cycling from Marrakech into Morocco’s High Atlas on a 4-day guided mountain-bike journey through mountain valleys, Amazigh villages and rugged trails.",
   alternates: {

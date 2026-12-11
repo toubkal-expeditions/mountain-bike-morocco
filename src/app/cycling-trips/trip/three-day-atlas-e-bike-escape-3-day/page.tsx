@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Three-Day Atlas E-Bike Escape – 3 Days",
+  title: "Guided Three-Day Atlas E-Bike Escape – 3 Days",
   description:
     "Ride the High Atlas on a three-day guided e-bike escape from Marrakech.",
   alternates: {

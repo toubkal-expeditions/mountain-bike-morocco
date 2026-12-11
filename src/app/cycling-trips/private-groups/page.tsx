@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Private Group Cycling Tours",
+  title: "Private Group Cycling Tours in Morocco",
   description: "Plan a private Morocco cycling trip for your club, friends or team, with MTB, E-MTB, gravel and road options for your group.",
   alternates: { canonical: "/cycling-trips/private-groups" },
 };
@@ -219,7 +219,7 @@ function GroupTourCard({ tour }: { tour: (typeof groupTours)[number] }) {
     query: { tour: tour.title, request: "booking" },
   };
   return (
-    <article className="private-groups-page__card">
+    <article className="private-groups-page__card english-tour-card">
       <Link href={href} className="private-groups-page__card-image">
         <img src={tour.image} alt={tour.title} loading="lazy" />
 

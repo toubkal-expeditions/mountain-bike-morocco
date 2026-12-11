@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Luxury MTB Tours | Private MTB Adventures",
+  title: "Luxury Mountain Bike Tours in Morocco",
   description:
     "Discover luxury mountain biking tours in Morocco.",
   alternates: {
@@ -170,7 +170,7 @@ function LuxuryMtbTourCard({ tour }: { tour: (typeof tours)[number] }) {
     query: { tour: tour.title, request: "booking" },
   };
   return (
-    <article className="luxury-mtb-guide-page__card">
+    <article className="luxury-mtb-guide-page__card english-tour-card">
       <Link href={href} className="luxury-mtb-guide-page__card-image">
         <img src={tour.image} alt={tour.title} loading="lazy" />
 

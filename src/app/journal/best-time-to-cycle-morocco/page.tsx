@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "When Is the Best Time to Go Cycling?",
+  title: "Best Time for a Cycling Tour in Morocco",
   description:
     "Plan a cycling holiday in Morocco around the season, altitude, route surface and riding style.",
   alternates: { canonical: "/journal/best-time-to-cycle-morocco" },

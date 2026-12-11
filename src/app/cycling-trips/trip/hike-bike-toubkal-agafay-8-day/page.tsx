@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { additionalCyclingTours } from "@/data/additionalCyclingTours";
 
 export const metadata: Metadata = {
-  title: "Toubkal and Agafay Hike & Bike – 8 Days",
+  title: "Guided Toubkal and Agafay Hike & Bike – 8 Days",
   description: "Climb Mount Toubkal and ride the Agafay Desert on an eight-day guided hiking and mountain-bike journey from Marrakech.",
   alternates: { canonical: "/cycling-trips/trip/hike-bike-toubkal-agafay-8-day" },
 };

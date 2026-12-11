@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import EventDetailPage from "@/components/events/EventDetailPage";
 
 export const metadata: Metadata = {
-  title: "Private Group or Team Cycling Event",
+  title: "Private Cycling Events & Team Trips in Morocco",
   description:
     "Plan a private group or team cycling event in Morocco with road, gravel, mountain-bike or e-bike options.",
   alternates: { canonical: "/events/private-group-team-cycling-event" },

@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas to Desert Gravel Tour – 5 Days",
+  title: "Guided Atlas to Desert Gravel Tour – 5 Days",
   description:
     "Discover Morocco on a five-day Atlas to Desert gravel cycling adventure through Tinghir, Todra Gorge, Tamtatouchte, the Dades Valley and Kalaat M’Gouna.",
   alternates: { canonical: "/cycling-trips/trip/atlas-to-desert-gravel-adventure-ride-5-day" },

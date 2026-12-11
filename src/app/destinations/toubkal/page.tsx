@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Mount Toubkal Bike Tours",
+  title: "Toubkal Cycling Tours | High Atlas, Morocco",
   description:
     "Explore the Mount Toubkal region by MTB, E-MTB, gravel or road bike.",
 

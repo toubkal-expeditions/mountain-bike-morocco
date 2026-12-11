@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Enduro Trail Adventure – 8 Days",
+  title: "Guided Atlas Enduro Trail Adventure – 8 Days",
   description:
     "Ride the Atlas Mountains on an eight-day enduro mountain biking adventure in Morocco.",
   alternates: { canonical: "/cycling-trips/trip/atlas-enduro-trail-adventure-8-day" },

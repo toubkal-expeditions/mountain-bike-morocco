@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "South Road Cycling Journey – 6 Days",
+  title: "Guided South Road Cycling Journey – 6 Days",
   description:
     "Discover southern Morocco by road bike on a six-day cycling journey through the Anti-Atlas, Souss Valley and changing landscapes of the south.",
   alternates: {

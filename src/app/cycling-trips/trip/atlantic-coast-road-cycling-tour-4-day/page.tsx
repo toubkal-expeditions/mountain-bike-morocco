@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlantic Coast Road Cycling – 4 Days",
+  title: "Guided Atlantic Coast Road Cycling – 4 Days",
   description:
     "Discover Morocco by road bike on a four-day cycling journey through the Atlas Mountains towards the Atlantic Coast.",
   alternates: {

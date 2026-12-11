@@ -23,7 +23,7 @@ export default function EventCard({
   action: string;
 }) {
   return (
-    <article className="cycling-home__tour-card">
+    <article className="cycling-home__tour-card english-tour-card">
       <Link href={href} className="cycling-home__tour-image">
         <img src={card.image} alt={card.title} loading="lazy" />
         <span className="cycling-home__tour-badge">{card.discipline}</span>

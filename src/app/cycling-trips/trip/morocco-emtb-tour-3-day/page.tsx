@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Morocco E-MTB Tour – 3 Days",
+  title: "Guided Morocco E-MTB Tour – 3 Days",
   description:
     "Discover the Atlas Mountains on a 3-day guided E-MTB tour from Marrakech.",
   alternates: {

@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "High Atlas and Ouirgane Gravel – 4 Days",
+  title: "Guided High Atlas and Ouirgane Gravel – 4 Days",
   description:
     "Explore the High Atlas and Ouirgane Valley on a 4-day private gravel cycling adventure through mountain roads, rural tracks and traditional villages in Morocco.",
   alternates: {

@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas to Sahara Road Tour – 8 Days",
+  title: "Guided Atlas to Sahara Road Tour – 8 Days",
   description:
     "Ride from the Atlas Mountains towards the Sahara on an eight-day road cycling expedition in Morocco.",
   alternates: { canonical: "/cycling-trips/trip/atlas-to-sahara-road-cycling-expedition-8-day" },

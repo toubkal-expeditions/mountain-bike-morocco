@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Mountain Passes Tour – 7 Days",
+  title: "Guided Atlas Mountain Passes Tour – 7 Days",
   description:
     "Discover Morocco on 7-day road cycling holiday through the Atlas Mountains.",
   alternates: {

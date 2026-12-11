@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas to Atlantic E-Bike Tour – 6 Days",
+  title: "Guided Atlas to Atlantic E-Bike Tour – 6 Days",
   description:
     "Ride from the Atlas Mountains towards Morocco’s Atlantic coast on a six-day guided e-bike journey.",
   alternates: { canonical: "/cycling-trips/trip/atlas-to-atlantic-coast-e-bike-tour-6-day" },

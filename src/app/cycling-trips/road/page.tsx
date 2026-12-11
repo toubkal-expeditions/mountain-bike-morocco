@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Road Cycling Tours in Morocco",
+  title: "Morocco Road Cycling Tours | Atlas Routes",
   description:
     "Discover guided road cycling tours in Morocco, from challenging High Atlas mountain passes to Marrakech, southern landscapes and Atlantic coastal roads.",
   alternates: {
@@ -46,13 +46,53 @@ type Tour = {
 const roadTours: Tour[] = [
   {
     number: "01",
+    label: "HIGH ATLAS · MOUNTAIN PASSES",
+    title: "Atlas Mountains Road Cycling Tour",
+    destination: "High Atlas Mountains",
+    slug: "atlas-mountains-road-cycling-tour-4-day",
+    duration: "4 days",
+    description: "Four days of paved Atlas climbs, sweeping descents and mountain-village scenery.",
+    image: "/images/atlas-mountains-road-cycling-tour.jpg",
+  },
+  {
+    number: "02",
+    label: "MARRAKECH · ATLAS · 7 DAYS",
+    title: "Magic of Morocco Road Cycling Adventure",
+    destination: "Marrakech · High Atlas",
+    slug: "magic-of-morocco-road-cycling-adventure-7-day",
+    duration: "7 days",
+    description: "A seven-day Atlas escape with guided rides, an Oukaïmeden climb and time in Marrakech.",
+    image: "/images/7-days-cycling-road-from-marrakech.jpg",
+  },
+  {
+    number: "03",
+    label: "MARRAKECH · HIGH ATLAS · 3 DAYS",
+    title: "Marrakech Atlas Road Cycling",
+    destination: "Marrakech · Asni · Ourika",
+    slug: "marrakech-atlas-road-cycling-3-day",
+    duration: "3 days",
+    description: "Three challenging days from Marrakech through Asni and Ourika to the Oukaïmeden plateau.",
+    image: "/images/road-cycling-tour-morocco.jpg",
+  },
+  {
+    number: "04",
+    label: "MOROCCO · TIZI N’TICHKA · TIZI N’TEST",
+    title: "Toubkal Road Circuit: Tichka & Tizi n’Test",
+    destination: "High Atlas · Ounila · Anti-Atlas",
+    slug: "toubkal-road-circuit-tichka-tizi-ntest-6-day",
+    duration: "6 days",
+    description: "A supported six-day road circuit over Tizi n’Tichka and Tizi n’Test via kasbah and saffron country.",
+    image: "/images/atlas-mountains-road-cycling-tour.jpg",
+  },
+  {
+    number: "01",
     label: "MOUNTAIN PASSES & PANORAMIC CLIMBS",
     title: "High Atlas Road Cycling Tour",
     destination: "HIGH ATLAS MOUNTAINS",
     slug: "high-atlas-road-cycling-tour-6-day",
     duration: "6 days",
     description:
-      "Discover the High Atlas on a road cycling journey shaped around long climbs, mountain scenery and quiet stretches of road. The route can link valleys and high viewpoints while leaving time to recover and enjoy the places along the way. Daily distance, elevation gain and transfer requirements should be considered alongside your experience, the season and the group's preferred pace before an itinerary is confirmed.",
+      "Ride paved Atlas roads on a guided multi-day journey through mountain passes, valleys and traditional villages.",
     image: "/images/road-cycling-tour-morocco.jpg",
   },
   {
@@ -63,7 +103,7 @@ const roadTours: Tour[] = [
     slug: "tizi-n-test-mountain-pass-ride-1-day",
     duration: "1 day",
     description:
-      "For road cyclists who enjoy sustained climbing and changing mountain scenery, the Tizi n'Test area can be a memorable focus for a ride. Road gradients, descent conditions, weather and traffic need to be considered carefully when planning this kind of route. Choose a realistic distance for the group and allow enough time for breaks, mechanical checks and safe progress across the pass.",
+      "Take on a classic High Atlas climb with winding roads, big views and a supported descent.",
     image: "/images/road-cycling-holiday-tour-morocco.jpg",
   },
   {
@@ -74,7 +114,7 @@ const roadTours: Tour[] = [
     slug: "road-cycling-from-marrakech-1-day",
     duration: "1 day",
     description:
-      "Use Marrakech as a starting point for a road cycling outing into the surrounding countryside and foothills. Depending on the route, a ride can combine rolling roads, rural scenery and views towards the Atlas Mountains. Start times, transfer arrangements, traffic and climbing vary between options, so discuss your preferred distance, fitness and available time before selecting a ride.",
+      "Start in Marrakech and ride quiet countryside roads towards the Atlas foothills.",
     image: "/images/road-cycling-morocco.jpg",
   },
   {
@@ -85,7 +125,7 @@ const roadTours: Tour[] = [
     slug: "atlas-mountain-passes-cycling-holiday-7-day",
     duration: "7 days",
     description:
-      "Build a road cycling holiday around the Atlas passes and the valleys that connect them. This style of trip can suit experienced riders who want challenging days, varied elevation and rewarding landscapes, with stages designed around realistic riding time. A practical plan must account for road surfaces, weather at altitude, support vehicles where arranged, accommodation and recovery between demanding rides.",
+      "Link scenic Atlas climbs and descents on a week-long road cycling holiday.",
     image: "/images/road-bike-tour-morocco.jpg",
   },
   {
@@ -96,7 +136,7 @@ const roadTours: Tour[] = [
     slug: "imlil-and-toubkal-road-cycling-escape-3-day",
     duration: "3 days",
     description:
-      "Explore roads and valley approaches around the Imlil and Toubkal region, where mountain views and traditional settlements create a distinctive backdrop for cycling. The route should be planned around the group's climbing ability, road conditions, elevation and available daylight. This can form a shorter escape or one part of a longer Atlas itinerary, depending on your dates and preferred daily mileage.",
+      "Explore the mountain roads and valleys around Imlil and the Toubkal region.",
     image: "/images/Atlas-Mountains-Bike-trip-From-Marrakech.jpg",
   },
   {
@@ -107,7 +147,7 @@ const roadTours: Tour[] = [
     slug: "atlas-to-sahara-road-cycling-expedition-8-day",
     duration: "8 days",
     description:
-      "Connect the mountain landscapes of the Atlas with the drier regions of southern Morocco on a road cycling journey planned around changing scenery and manageable stages. Longer-distance trips require attention to transfer time, elevation, temperature, food, water and accommodation between towns. The final route should reflect the season, riding level and time available, with suitable flexibility for weather or road conditions.",
+      "Ride south from the Atlas towards Morocco’s wide desert landscapes.",
     image: "/images/8-Day-Morocco-Cycling-Tour-Atlas-Mountains.jpg",
   },
   {
@@ -118,7 +158,7 @@ const roadTours: Tour[] = [
     slug: "atlantic-coast-road-cycling-tour-4-day",
     duration: "4 days",
     description:
-      "Experience a different side of Morocco on coastal roads around the Atlantic, where ocean views, fishing communities and quieter stretches can offer a contrast to mountain climbing. Wind, road surface, traffic and the length of exposed sections all influence the riding experience. A well-paced itinerary makes room for breaks and local stops rather than focusing only on distance, and should be adapted to the group's experience and travel dates.",
+      "Follow coastal roads, ocean views and fishing villages on a four-day cycling trip.",
     image: "/images/essaouira-cycling-holiday.jpg",
   },
   {
@@ -129,7 +169,7 @@ const roadTours: Tour[] = [
     slug: "south-morocco-road-cycling-journey-6-day",
     duration: "6 days",
     description:
-      "Ride through the wide landscapes of southern Morocco on a road cycling journey that can combine open stretches, dry valleys and traditional settlements. Temperature, water access, distances between services and the amount of climbing need to be considered carefully, particularly on longer stages. Discuss your expected daily mileage and support requirements so the itinerary can be shaped around realistic riding days.",
+      "Discover southern Morocco on open roads through dry valleys and traditional towns.",
     image: "/images/south-morocco-cycling-expedition.jpg",
   },
   {
@@ -140,7 +180,7 @@ const roadTours: Tour[] = [
     slug: "private-morocco-road-cycling-holiday-7-day",
     duration: "7 days",
     description:
-      "Plan a private road cycling holiday around your preferred dates, group size, climbing goals and daily distances. Your journey might focus on a single region or connect several landscapes if the travel time allows. Share your riding experience, bike setup, accommodation preferences and support expectations so the route, stages and practical arrangements can be discussed before final decisions are made.",
+      "Plan a private road cycling trip around your dates, pace and preferred climbs.",
     image: "/images/road-cycling-holiday-morocco.jpg",
   },
 ];
@@ -226,7 +266,7 @@ function RoadTourCard({ tour }: { tour: Tour }) {
   const href = tourDetailHref(tour.slug);
   const enquiryHref = contactHref(tour.title, "booking");
   return (
-    <article className="road-page__card">
+    <article className="road-page__card english-tour-card">
       <Link href={href} className="road-page__card-image">
         <img src={tour.image} alt={tour.title} loading="lazy" />
 
@@ -372,7 +412,7 @@ export default function RoadCyclingToursPage() {
             </div>
             <div className="road-page__card-grid">
               {roadTours.map((tour) => (
-                <RoadTourCard key={tour.number} tour={tour} />
+                <RoadTourCard key={tour.slug} tour={tour} />
               ))}
             </div>
           </div>

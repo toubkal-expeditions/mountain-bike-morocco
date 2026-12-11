@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { additionalCyclingTours } from "@/data/additionalCyclingTours";
 
 export const metadata: Metadata = {
-  title: "7-Day Hike & Bike",
+  title: "Guided 7-Day Hike & Bike",
   description: "Combine guided Atlas mountain biking, village walks and local experiences on a seven-day hike-and-bike holiday in Morocco.",
   alternates: { canonical: "/cycling-trips/trip/7-day-hike-and-bike-morocco" },
 };

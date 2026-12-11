@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Mountains Enduro Tour – 3 Days",
+  title: "Guided Atlas Mountains Enduro Tour – 3 Days",
   description:
     "Experience a three-day private enduro mountain biking adventure in Morocco’s Atlas Mountains.",
   alternates: { canonical: "/cycling-trips/trip/atlas-mountains-enduro-tour-3-day" },

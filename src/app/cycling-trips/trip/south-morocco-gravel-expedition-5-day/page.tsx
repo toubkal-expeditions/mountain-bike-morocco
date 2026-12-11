@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "South Gravel Expedition – 5 Days",
+  title: "Guided South Gravel Expedition – 5 Days",
   description:
     "Discover southern Morocco on a five-day gravel cycling expedition through changing landscapes, remote countryside, mountain roads and traditional villages.",
   alternates: {

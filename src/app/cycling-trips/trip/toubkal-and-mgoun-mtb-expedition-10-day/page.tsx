@@ -23,7 +23,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Toubkal and M’Goun MTB – 10 Days",
+    "Guided Toubkal and M’Goun MTB – 10 Days",
   description:
     "Explore Morocco's High Atlas on a 10-day mountain biking expedition from the Toubkal region towards the M'Goun area.",
   alternates: {

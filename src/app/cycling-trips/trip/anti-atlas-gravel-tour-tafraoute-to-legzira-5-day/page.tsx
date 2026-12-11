@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { additionalCyclingTours } from "@/data/additionalCyclingTours";
 
 export const metadata: Metadata = {
-  title: "Anti-Atlas Gravel Tour – 5 Days",
+  title: "Guided Anti-Atlas Gravel Tour – 5 Days",
   description: "Cross the Anti-Atlas from Tafraoute toward Legzira on a five-day guided gravel cycling route through southern Morocco.",
   alternates: { canonical: "/cycling-trips/trip/anti-atlas-gravel-tour-tafraoute-to-legzira-5-day" },
 };

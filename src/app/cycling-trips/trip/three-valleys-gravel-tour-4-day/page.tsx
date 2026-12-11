@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Three Valleys Gravel Tour – 4 Days",
+  title: "Guided Three Valleys Gravel Tour – 4 Days",
   description:
     "Discover Morocco's High Atlas on a four-day Three Valleys gravel cycling adventure.",
   alternates: {

@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Imlil Valley Cycling Tour – 1 Day",
+  title: "Guided Imlil Valley Cycling Tour – 1 Day",
   description:
     "Discover the Imlil Valley on a guided 1-day cycling experience in Morocco’s High Atlas, passing traditional Amazigh villages, terraced fields and dramatic…",
   alternates: {

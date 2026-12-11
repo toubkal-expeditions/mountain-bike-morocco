@@ -23,7 +23,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Toubkal Cycling Tour – 5 Days",
+    "Guided Toubkal Cycling Tour – 5 Days",
   description:
     "Discover the Toubkal region on a five-day cycling adventure in Morocco.",
   alternates: {

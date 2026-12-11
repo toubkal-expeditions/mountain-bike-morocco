@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Cycling Club Tour – 4 Days",
+  title: "Guided Atlas Cycling Club Tour – 4 Days",
   description:
     "Bring your cycling club to Morocco's High Atlas for a four-day guided group cycling tour.",
   alternates: {

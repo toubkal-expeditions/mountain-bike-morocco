@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Luxury Cycling Tours in Morocco",
+  title: "Luxury Cycling Holidays in Morocco",
   description:
     "Discover luxury cycling holidays in Morocco, combining guided rides through the Atlas Mountains, boutique stays, private itineraries, southern landscapes…",
 
@@ -225,7 +225,7 @@ function LuxuryTourCard({ tour }: { tour: Tour }) {
   const href = tourDetailHref(tour.slug);
   const enquiryHref = contactHref(tour.title, "booking");
   return (
-    <article className="luxury-page__card">
+    <article className="luxury-page__card english-tour-card">
       <Link href={href} className="luxury-page__card-image">
         <img src={tour.image} alt={tour.title} loading="lazy" />
 

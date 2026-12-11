@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas to Desert Bike Tour – 5 Days",
+  title: "Guided Atlas to Desert Bike Tour – 5 Days",
   description:
     "Ride from Marrakech across the High Atlas and into Morocco’s southern valleys on a detailed five-day cycling journey through Ait Benhaddou, Skoura, the…",
   alternates: { canonical: "/cycling-trips/trip/atlas-to-desert-cycling-journey-5-day" },

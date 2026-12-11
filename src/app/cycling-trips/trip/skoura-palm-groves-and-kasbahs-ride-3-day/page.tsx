@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Skoura Palm Groves Cycling – 3 Days",
+  title: "Guided Skoura Palm Groves Cycling – 3 Days",
   description:
     "Discover Skoura on a three-day private cycling journey through Morocco's palm groves, traditional villages and historic kasbahs.",
   alternates: {

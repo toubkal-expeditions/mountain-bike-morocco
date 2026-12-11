@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Bike Adventure – 4 Days",
+  title: "Guided Atlas Bike Adventure – 4 Days",
   description:
     "Explore traditional Amazigh villages and High Atlas valleys on a guided three-day cycling tour from Marrakech, with two overnight stays and riding stages…",
   alternates: {

@@ -23,7 +23,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Saghro Cycling Adventure – 7 Days",
+    "Guided Saghro Cycling Adventure – 7 Days",
   description:
     "Explore Morocco's dramatic Jebel Saghro on a 7-day guided cycling adventure.",
   alternates: {

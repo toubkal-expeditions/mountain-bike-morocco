@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "High Atlas Singletrack Expedition",
+  title: "High Atlas MTB Tours | Guided Morocco Trips",
   description:
     "Explore Morocco's High Atlas on a mountain bike adventure featuring rugged singletrack, technical descents, remote valleys and traditional Amazigh villages.",
   alternates: {

@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Agafay Gravel Escape – 1 Day",
+  title: "Guided Agafay Gravel Escape – 1 Day",
   description:
     "Escape Marrakech on a one-day gravel cycling adventure in the Agafay region.",
   alternates: {

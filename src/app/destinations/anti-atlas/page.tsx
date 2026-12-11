@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Anti-Atlas Bike Tours",
+  title: "Anti-Atlas Cycling Tours in Morocco",
   description:
     "Explore the Anti-Atlas and Tafraoute by mountain bike, E-MTB, gravel or road bike.",
 
@@ -296,7 +296,7 @@ export default function AntiAtlasDestinationPage() {
                 );
 
                 return (
-                  <article className="anti-atlas-page__card" key={tour.number}>
+                  <article className="anti-atlas-page__card english-tour-card" key={tour.number}>
                     {tour.href ? (
                       <Link className="anti-atlas-page__card-image" href={tour.href}>
                         {photo}

@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Singletrack MTB Tour – 6 Days",
+  title: "Guided Atlas Singletrack MTB Tour – 6 Days",
   description:
     "Discover six days of mountain biking in Morocco’s High Atlas.",
   alternates: { canonical: "/cycling-trips/trip/atlas-singletrack-mountain-bike-tour-6-day" },

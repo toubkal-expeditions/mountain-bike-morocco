@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "One-Day MTB Tours from Marrakech",
+    "One-Day MTB Tours from Marrakech, Morocco",
   description:
     "Book a guided one-day mountain bike trip from Marrakech and explore the Atlas Mountains, Imlil or nearby countryside.",
   alternates: {
@@ -145,7 +145,7 @@ function OneDayMtbTourCard({ tour }: { tour: (typeof tours)[number] }) {
     query: { tour: tour.title, request: "booking" },
   };
   return (
-    <article className="one-day-mtb-page__card">
+    <article className="one-day-mtb-page__card english-tour-card">
       <Link href={href} className="one-day-mtb-page__card-image">
         <img src={tour.image} alt={tour.title} loading="lazy" />
 

@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Imlil & Toubkal Road Ride – 3 Days",
+  title: "Guided Imlil & Toubkal Road Ride – 3 Days",
   description:
     "Discover the Imlil and Toubkal region on a 3-day road cycling escape in Morocco's High Atlas.",
   alternates: {

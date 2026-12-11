@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "E-Bike Day Tour Imlil Valley – 1 Day",
+  title: "Guided E-Bike Day Tour Imlil Valley – 1 Day",
   description:
     "Discover the Imlil Valley and High Atlas Mountains on a private one-day e-bike tour through mountain villages, scenic valleys and spectacular Atlas landscapes.",
   alternates: { canonical: "/cycling-trips/trip/e-bike-day-tour-imlil-valley" },

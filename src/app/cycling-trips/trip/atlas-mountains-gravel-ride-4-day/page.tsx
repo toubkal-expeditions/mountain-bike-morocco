@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Mountains Gravel Ride – 4 Days",
+  title: "Guided Atlas Mountains Gravel Ride – 4 Days",
   description:
     "Ride through the Atlas Mountains on a four-day private gravel cycling adventure in Morocco.",
   alternates: { canonical: "/cycling-trips/trip/atlas-mountains-gravel-ride-4-day" },

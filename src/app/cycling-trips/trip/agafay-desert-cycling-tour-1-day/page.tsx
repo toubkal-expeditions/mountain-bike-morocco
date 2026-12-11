@@ -25,7 +25,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 
 export const metadata: Metadata = {
-  title: "Agafay Desert Cycling Tour – 1 Day",
+  title: "Guided Agafay Desert Cycling Tour – 1 Day",
   description:
     "Ride the rocky landscapes of the Agafay Desert on a guided one-day cycling adventure from Marrakech, with a route selected around your experience, preferred…",
   alternates: {

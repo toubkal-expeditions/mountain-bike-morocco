@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Atlas Mountains Bike Tours",
+  title: "Atlas Mountains Cycling Tours in Morocco",
   description:
     "Explore the Atlas Mountains by mountain bike, E-MTB, gravel or road bike.",
 
@@ -317,7 +317,7 @@ export default function AtlasMountainsDestinationPage() {
                 );
 
                 return (
-                  <article className="atlas-mountains-page__card" key={tour.number}>
+                  <article className="atlas-mountains-page__card english-tour-card" key={tour.number}>
                     {tour.href ? (
                       <Link className="atlas-mountains-page__card-image" href={tour.href}>
                         {photo}

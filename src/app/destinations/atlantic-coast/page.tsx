@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Atlantic Coast Bike Tours",
+  title: "Atlantic Coast Cycling Tours in Morocco",
   description:
     "Discover cycling tours around Essaouira and Morocco’s Atlantic coast.",
 
@@ -295,7 +295,7 @@ export default function AtlanticCoastDestinationPage() {
                 );
 
                 return (
-                  <article className="atlantic-coast-destination-page__card" key={tour.number}>
+                  <article className="atlantic-coast-destination-page__card english-tour-card" key={tour.number}>
                     {tour.href ? (
                       <Link className="atlantic-coast-destination-page__card-image" href={tour.href}>
                         {photo}

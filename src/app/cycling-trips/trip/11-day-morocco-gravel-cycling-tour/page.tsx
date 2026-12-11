@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { additionalCyclingTours } from "@/data/additionalCyclingTours";
 
 export const metadata: Metadata = {
-  title: "Morocco Gravel Tour – 11 Days",
+  title: "Guided Morocco Gravel Tour – 11 Days",
   description: "Explore mountain passes, valleys and southern Morocco on an extended eleven-day guided gravel cycling tour.",
   alternates: { canonical: "/cycling-trips/trip/11-day-morocco-gravel-cycling-tour" },
 };

@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Anti-Atlas Gravel Discovery – 4 Days",
+  title: "Guided Anti-Atlas Gravel Discovery – 4 Days",
   description:
     "Discover the Anti-Atlas on a four-day gravel cycling adventure from Tafraoute through the Ameln Valley, Aït Mansour Gorge and the Painted Rocks of southern…",
   alternates: {

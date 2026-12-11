@@ -2393,6 +2393,7 @@ body .ge-footer {
   gap: 13px;
   padding: 13px 17px;
   border: 1px solid #c8794e;
+  border-radius: 999px;
   background: #c8794e;
   color: #fffefa;
   font-family: "DM Sans", sans-serif;
@@ -2490,9 +2491,22 @@ body .ge-footer {
   background: #f2eee5;
 }
 
-.language-switcher__menu a span {
+.language-switcher__menu a > span:last-child {
   color: #19392d;
   font-weight: 700;
+}
+
+.language-switcher__menu .language-switcher__option {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #292c25;
+  font-weight: 500;
+}
+
+.language-switcher__menu .language-switcher__flag {
+  font-size: 17px;
+  line-height: 1;
 }
 
 /* DESKTOP DROPDOWN */
@@ -2909,6 +2923,7 @@ body .ge-footer {
     gap: 14px;
     margin-top: 18px;
     padding: 14px 17px;
+    border-radius: 999px;
     background: #c8794e;
     color: #fffefa;
     font-size: 11px;
@@ -6493,7 +6508,11 @@ html body main.atlas-tour .at-rider-reviews-note { margin: 16px 0 0 !important; 
 }
 
 /* Standard typography for English tour cards only. */
-.english-tour-card :is(h3, .home-tour-card__title) {
+.english-tour-card {
+  --home-green: #263d30;
+}
+
+.english-tour-card :is(h2, h3, .home-tour-card__title, [class*="card-title"]) {
   display: -webkit-box !important;
   min-height: 0 !important;
   overflow: hidden !important;
@@ -6503,13 +6522,8 @@ html body main.atlas-tour .at-rider-reviews-note { margin: 16px 0 0 !important; 
   -webkit-line-clamp: 2;
 }
 
-.english-tour-card :is(
-  .cycling-home__tour-content > p,
-  .tour-card__body > p,
-  .cl-tour-card__body > p:not(.cl-card-label),
-  .premium-tour-card-body > p:not(.premium-tour-eyebrow),
-  .home-tour-card__description
-) {
+/* Tour excerpts stay brief in every English listing, regardless of page-specific card classes. */
+.english-tour-card p:not(.cl-card-label):not([class*="eyebrow"]):not([class*="label"]) {
   display: -webkit-box !important;
   min-height: 0 !important;
   overflow: hidden !important;
@@ -6521,7 +6535,7 @@ html body main.atlas-tour .at-rider-reviews-note { margin: 16px 0 0 !important; 
 
 @media (max-width: 640px) {
   :is(
-    .english-tour-card :is(h3, .home-tour-card__title)
+    .english-tour-card :is(h2, h3, .home-tour-card__title, [class*="card-title"])
   ) {
     font-size: 18px !important;
   }
@@ -6571,7 +6585,7 @@ html body main.atlas-tour a.at-floating-enquiry { display: none !important; }
   padding: 7px 16px 7px 8px;
   border: 1px solid rgba(221, 177, 66, .76);
   border-radius: 999px;
-  background: linear-gradient(135deg, #123e33, #0a3028);
+  background: linear-gradient(135deg, #d76524, #b94a1e);
   color: #fffefa;
   box-shadow: 0 8px 26px rgba(15, 38, 31, .22), inset 0 1px rgba(255, 255, 255, .13);
   font-family: "DM Sans", Arial, sans-serif;
@@ -6584,8 +6598,8 @@ html body main.atlas-tour a.at-floating-enquiry { display: none !important; }
 
 .whatsapp-float:hover {
   transform: translateY(-2px);
-  background: linear-gradient(135deg, #185442, #104236);
-  box-shadow: 0 12px 30px rgba(15, 38, 31, .29), inset 0 1px rgba(255, 255, 255, .16);
+  background: linear-gradient(135deg, #e87531, #c6531f);
+  box-shadow: 0 12px 30px rgba(151, 62, 21, .3), inset 0 1px rgba(255, 255, 255, .16);
 }
 
 .whatsapp-float:focus-visible {
@@ -6600,7 +6614,7 @@ html body main.atlas-tour a.at-floating-enquiry { display: none !important; }
   flex: 0 0 38px;
   place-items: center;
   border-radius: 50%;
-  background: #20bd68;
+  background: rgba(255, 255, 255, .17);
   color: #fff;
 }
 
@@ -6616,7 +6630,7 @@ html body main.atlas-tour a.at-floating-enquiry { display: none !important; }
 
 .whatsapp-float__arrow {
   margin-left: 1px;
-  color: #e6bd52;
+  color: #fff;
   font-size: 16px;
   font-weight: 500;
 }

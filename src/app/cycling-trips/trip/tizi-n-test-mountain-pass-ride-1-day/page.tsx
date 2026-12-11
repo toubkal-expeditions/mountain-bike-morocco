@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Tizi n'Test Mountain Pass Ride – 1 Day",
+  title: "Guided Tizi n'Test Mountain Pass Ride – 1 Day",
   description:
     "Ride the legendary Tizi n'Test mountain pass in Morocco on a one-day road cycling adventure through the High Atlas, with spectacular mountain scenery…",
   alternates: {

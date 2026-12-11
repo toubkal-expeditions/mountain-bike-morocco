@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas E-Bike Tour – 4 Days",
+  title: "Guided Atlas E-Bike Tour – 4 Days",
   description:
     "Explore the Atlas Mountains on a four-day private electric mountain bike adventure from Marrakech.",
   alternates: { canonical: "/cycling-trips/trip/atlas-mountains-e-bike-tour-4-day" },

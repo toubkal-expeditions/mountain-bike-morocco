@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Mountains E-MTB Tours",
+  title: "Guided Atlas Mountains E-MTB Tours",
   description:
     "Explore the Atlas Mountains on a private guided e-MTB tour with flexible duration.",
   alternates: { canonical: "/cycling-trips/trip/atlas-mountains-emtb-tours-flexible-duration" },

@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "South Morocco E-Bike Tour – 8 Days",
+  title: "Guided South Morocco E-Bike Tour – 8 Days",
   description:
     "Discover southern Morocco on an eight-day private E-bike adventure through mountain landscapes, traditional villages, valleys and desert scenery.",
   alternates: {

@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas Berber Valley E-Bike – 2 Days",
+  title: "Guided Atlas Berber Valley E-Bike – 2 Days",
   description:
     "Ride through the Atlas foothills on a two-day guided e-bike adventure.",
   alternates: {

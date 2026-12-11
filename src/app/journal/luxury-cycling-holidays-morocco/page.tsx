@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Luxury Cycling Holidays",
+  title: "Planning a Luxury Cycling Holiday in Morocco",
   description:
     "Plan a luxury cycling holiday in Morocco with practical guidance on route pacing, private guiding, accommodation, luggage transfers, local experiences and…",
   alternates: { canonical: "/journal/luxury-cycling-holidays-morocco" },

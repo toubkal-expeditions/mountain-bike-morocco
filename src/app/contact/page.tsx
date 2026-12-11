@@ -4,7 +4,7 @@ import ContactEnquiryForm from "./ContactEnquiryForm";
 import "./contact-page.css";
 
 export const metadata: Metadata = {
-  title: "Contact Our Cycling Team",
+  title: "Plan Your Morocco Cycling Tour",
   description:
     "Contact Mountain Bike Morocco to discuss MTB, E-MTB, gravel and road cycling tours.",
   alternates: {

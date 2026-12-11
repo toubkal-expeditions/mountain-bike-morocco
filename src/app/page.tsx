@@ -3,7 +3,7 @@ import Link from "next/link";
 import HomeHeroCarousel from "@/components/HomeHeroCarousel";
 
 export const metadata: Metadata = {
-  title: "Bike Tours | MTB, E-MTB, Gravel & Road",
+  title: "Morocco Bike Tours: MTB, E-MTB, Gravel & Road",
   description:
     "Discover guided Morocco cycling tours, from Atlas Mountains MTB and E-MTB adventures to gravel, road bike and private rides from Marrakech.",
   alternates: {
@@ -425,27 +425,27 @@ const faqs = [
 const galleryImages = [
   {
     src: "/images/singletrack-mtb-atlas-mountains.jpg",
-    alt: "Mountain biker riding singletrack in Morocco's Atlas Mountains",
+    alt: "Mountain bikers riding a rocky Atlas Mountains trail",
   },
   {
-    src: "/images/atlas-mountains-cycling-tour-morocco.jpg",
-    alt: "Cycling through the Atlas Mountains",
+    src: "/images/mountain-bike-morocco-team.JPG",
+    alt: "A guided mountain bike ride across Morocco's high desert landscape",
   },
   {
-    src: "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
-    alt: "Mountain biking near Imlil and Mount Toubkal",
+    src: "/images/road-cycling-tour-morocco.jpg",
+    alt: "Road cyclists taking in a wide view across the Atlas Mountains",
   },
   {
     src: "/images/e-mtb-tour-morocco.jpg",
-    alt: "Electric mountain bike tour in Morocco",
+    alt: "Cyclists taking a break beside their bikes at a roadside shop in Morocco",
   },
   {
-    src: "/images/gravel-cycling-morocco.jpg",
-    alt: "Gravel cycling through Morocco",
+    src: "/images/gravel-adventure-bike-morocco.jpg",
+    alt: "A gravel cyclist riding through Morocco at sunset",
   },
   {
-    src: "/images/group-cycling-atlas-mountains.jpg",
-    alt: "Cycling group in the Atlas Mountains",
+    src: "/images/atlas-to-desert-biking-tour.jpg",
+    alt: "Mountain bikers crossing a red-earth route from the Atlas towards the desert",
   },
 ];
 
@@ -1090,7 +1090,7 @@ export default function Home() {
             {faqs.map((faq, index) => (
               <details key={faq.question} open={index === 0}>
                 <summary>
-                  {faq.question}
+                  <span className="cycling-home__faq-question">{faq.question}</span>
                   <span aria-hidden="true">+</span>
                 </summary>
                 <p>{faq.answer}</p>
@@ -2196,8 +2196,10 @@ export default function Home() {
         .cycling-home__gallery-item {
           display: block;
           overflow: hidden;
-          border-radius: 8px;
+          border: 1px solid rgba(36, 53, 43, .08);
+          border-radius: 12px;
           background: #ddd8cc;
+          box-shadow: 0 8px 24px rgba(33, 39, 31, .08);
         }
 
         .cycling-home__gallery-item img {
@@ -2220,46 +2222,52 @@ export default function Home() {
         /* FAQ */
 
         .cycling-home__faq {
-          padding: 80px 0;
-          background: #f2eee5;
+          padding: clamp(70px, 8vw, 112px) 0;
+          background: #f4f1e9;
         }
 
         .cycling-home__faq-grid {
           display: grid;
           grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr);
-          gap: clamp(35px, 8vw, 110px);
+          gap: clamp(36px, 7vw, 96px);
           align-items: start;
         }
 
         .cycling-home__faq-grid > div:first-child > p:not(.cycling-home__eyebrow) {
-          max-width: 400px;
+          max-width: 420px;
+          margin: 20px 0 0;
           color: var(--home-muted);
-          font-size: 15px;
-          line-height: 1.8;
+          font-size: 16px;
+          line-height: 1.75;
         }
 
         .cycling-home__faq-grid .cycling-home__text-link {
-          margin-top: 10px;
+          display: inline-flex;
+          margin-top: 24px;
         }
 
         .cycling-home__faq-list details {
-          border-bottom: 1px solid #dcd5c7;
-        }
-
-        .cycling-home__faq-list details:first-child {
-          border-top: 1px solid #dcd5c7;
+          margin-bottom: 12px;
+          overflow: hidden;
+          border: 1px solid #e5e0d6;
+          border-radius: 12px;
+          background: #fff;
+          box-shadow: 0 5px 18px rgba(31, 40, 34, .045);
+          transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
         }
 
         .cycling-home__faq-list summary {
           display: flex;
           align-items: center;
           justify-content: space-between;
-          gap: 20px;
-          padding: 18px 0;
-          color: #292e27;
+          gap: 24px;
+          min-height: 72px;
+          padding: 18px 22px;
+          color: #26382f;
           cursor: pointer;
-          font-size: 15px;
+          font-size: 16px;
           font-weight: 700;
+          line-height: 1.45;
           list-style: none;
         }
 
@@ -2267,18 +2275,40 @@ export default function Home() {
           display: none;
         }
 
-        .cycling-home__faq-list summary span {
-          color: #b47b25;
+        .cycling-home__faq-list summary .cycling-home__faq-question {
+          flex: 1;
+        }
+
+        .cycling-home__faq-list summary > span:last-child {
+          display: grid;
+          width: 32px;
+          height: 32px;
+          flex: 0 0 32px;
+          place-items: center;
+          border: 1px solid #e9dfcc;
+          border-radius: 50%;
+          background: #f8f4eb;
+          color: #b45a2b;
           font-size: 21px;
-          font-weight: 400;
+          font-weight: 500;
+          line-height: 1;
+          transition: transform .2s ease, background .2s ease, color .2s ease;
+        }
+
+        .cycling-home__faq-list details:hover {
+          border-color: #d5c5a8;
+          box-shadow: 0 10px 26px rgba(31, 40, 34, .08);
+          transform: translateY(-1px);
         }
 
         .cycling-home__faq-list details p {
-          margin: 0;
-          padding: 0 30px 19px 0;
+          margin: 0 22px;
+          padding: 0 48px 22px 0;
+          border-top: 1px solid #eee9e0;
+          padding-top: 16px;
           color: var(--home-muted);
-          font-size: 14px;
-          line-height: 1.8;
+          font-size: 15px;
+          line-height: 1.75;
         }
 
         /* FINAL CTA */
@@ -2389,8 +2419,18 @@ export default function Home() {
           flex-wrap: wrap;
         }
 
-        .cycling-home__faq-list details[open] summary span {
+        .cycling-home__faq-list details[open] summary > span:last-child {
           transform: rotate(45deg);
+        }
+
+        .cycling-home__faq-list details[open] {
+          border-color: #d8c8aa;
+          box-shadow: 0 10px 28px rgba(31, 40, 34, .075);
+        }
+
+        .cycling-home__faq-list details[open] summary > span:last-child {
+          background: #1b3b30;
+          color: #fff;
         }
 
         @media (prefers-reduced-motion: reduce) {
@@ -2677,6 +2717,19 @@ export default function Home() {
 
           .cycling-home__faq {
             padding: 60px 0;
+          }
+
+          .cycling-home__faq-list summary {
+            min-height: 66px;
+            gap: 14px;
+            padding: 16px;
+            font-size: 15px;
+          }
+
+          .cycling-home__faq-list details p {
+            margin: 0 16px;
+            padding: 14px 0 18px;
+            font-size: 14px;
           }
 
           .cycling-home__cta {

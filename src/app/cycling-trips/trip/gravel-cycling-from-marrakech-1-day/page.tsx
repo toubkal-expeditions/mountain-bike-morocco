@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Gravel Cycling from Marrakech – 1 Day",
+  title: "Guided Gravel Cycling from Marrakech – 1 Day",
   description:
     "Discover Morocco on a one-day gravel cycling adventure from Marrakech through the Agafay region and Atlas foothills on a private gravel ride.",
   alternates: { canonical: "/cycling-trips/trip/gravel-cycling-from-marrakech-1-day" },

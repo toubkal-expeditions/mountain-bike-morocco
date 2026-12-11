@@ -4,7 +4,7 @@ import EventsPageStyles from "@/components/events/EventsPageStyles";
 import EventCard from "@/components/events/EventCard";
 
 export const metadata: Metadata = {
-  title: "Cycling Events in Morocco",
+  title: "Morocco Cycling Events & Group Bike Trips",
   description:
     "Explore cycling events and tailor-made group rides in Morocco, from Atlas Mountains MTB weekends and Agafay Desert rides to Sahara gravel expeditions, E-MTB…",
 
@@ -21,7 +21,7 @@ const events = [
     duration: "3 days",
     location: "High Atlas Mountains",
     description:
-      "Bring your mountain bike club or riding group to the High Atlas for three days of technical trails, flowing singletrack and spectacular mountain scenery. Ride through traditional Berber villages, terraced valleys and rugged mountain terrain around the Atlas foothills. The route, climbing, daily distance and technical difficulty can be planned around your group's riding experience and fitness.",
+      "Ride High Atlas singletrack, village trails and mountain scenery on a three-day club trip planned around your group’s pace and experience.",
     highlights: [
       "High Atlas mountain trails",
       "Traditional Berber villages",
@@ -38,7 +38,7 @@ const events = [
     duration: "1 day",
     location: "Agafay Desert near Marrakech",
     description:
-      "Take your group into the rocky landscapes of the Agafay Desert for a day of off-road cycling across rugged tracks, dry riverbeds and rolling hills. With the High Atlas on the horizon, this is a distinctive setting for a club ride, private challenge or organised group outing close to Marrakech. Choose a suitable route and riding distance according to the group's ability and preferred pace.",
+      "Explore Agafay’s rocky tracks and open plateaus on a guided off-road cycling day close to Marrakech.",
     highlights: [
       "Rocky Agafay desert terrain",
       "Dry riverbeds and open plateaus",
@@ -55,7 +55,7 @@ const events = [
     duration: "8 days",
     location: "Desert regions of Morocco",
     description:
-      "Discover the wide-open landscapes of southern Morocco on an eight-day gravel cycling expedition. Ride remote desert tracks, quiet rural roads and dry valleys, passing small settlements and dramatic natural scenery along the way. The journey is planned around achievable daily stages, with route navigation, accommodation, water stops, luggage transfers and support arrangements considered for the group.",
+      "Ride remote gravel tracks and dry valleys across southern Morocco on an eight-day expedition, with route support planned for your group.",
     highlights: [
       "Remote desert cycling routes",
       "Quiet roads and dry valleys",
@@ -72,7 +72,7 @@ const events = [
     duration: "10 days",
     location: "Route planned across Morocco",
     description:
-      "Set off on a ten-day gravel cycling journey across Morocco, linking quiet rural roads, remote tracks and changing landscapes between mountain foothills and the country's southern regions. Travel together as a group, discover local communities and experience Morocco beyond the usual tourist routes. The itinerary can be shaped around your group's interests, with daily stages, accommodation, navigation, luggage transfers and logistical support planned in advance.",
+      "Cross Morocco on a ten-day gravel journey linking quiet roads, remote tracks and southern landscapes.",
     highlights: [
       "Cross-country gravel routes",
       "Rural roads and local communities",
@@ -89,7 +89,7 @@ const events = [
     duration: "9 days",
     location: "Marrakech to selected Sahara areas",
     description:
-      "Journey south from Marrakech on a nine-day electric mountain bike adventure towards Morocco's desert regions. Combine mountain trails and off-road riding as the scenery changes from Atlas valleys to the landscapes of the southern desert gateway. The route needs careful planning around battery range, charging opportunities, terrain and daily distances, with transfers and technical support considered throughout the journey.",
+      "Ride from Marrakech toward the Sahara by e-MTB, with stages planned around terrain, battery range and charging.",
     highlights: [
       "Electric mountain bike adventure",
       "Atlas valleys and southern landscapes",
@@ -106,7 +106,7 @@ const events = [
     duration: "8 days",
     location: "Morocco · route agreed with the group",
     description:
-      "Bring women together for an eight-day cycling adventure through Morocco, combining memorable rides, changing landscapes and opportunities to discover local culture. The programme can focus on mountain biking, E-MTB, gravel or road cycling, depending on the group's interests and experience. Discuss the route, daily distances, accommodation and riding support in advance to create a comfortable and rewarding shared journey.",
+      "Share an eight-day women’s cycling trip with a choice of MTB, e-MTB, gravel or road routes.",
     highlights: [
       "A shared eight-day adventure",
       "Choice of cycling disciplines",
@@ -123,7 +123,7 @@ const events = [
     duration: "9 days",
     location: "Sahara region · itinerary by arrangement",
     description:
-      "Give students the opportunity to explore Morocco through a nine-day cycling and outdoor-learning expedition in the Sahara region. The programme can combine guided cycling, desert landscapes, environmental discovery and encounters with local communities. Every itinerary must be assessed around the participants' ages and abilities, with appropriate supervision, safeguarding, accommodation, transport and emergency arrangements agreed before departure.",
+      "Combine guided cycling and outdoor learning in the Sahara, with supervision and logistics planned for student ages and needs.",
     highlights: [
       "Sahara outdoor discovery",
       "Cycling and environmental learning",
@@ -140,7 +140,7 @@ const events = [
     duration: "3 days",
     location: "Essaouira and the Atlantic coast",
     description:
-      "Spend three days cycling around Essaouira and Morocco's Atlantic coastline, discovering quiet roads, open countryside and traditional villages. Enjoy coastal scenery and the relaxed atmosphere of the region while riding together as a group. Road, gravel and suitable off-road routes can be considered according to your group's experience, preferred distances and available time.",
+      "Ride quiet roads and countryside around Essaouira on a three-day coastal cycling weekend.",
     highlights: [
       "Essaouira and Atlantic coastline",
       "Quiet roads and rural villages",
@@ -157,7 +157,7 @@ const events = [
     duration: "Custom",
     location: "Choose a Moroccan destination",
     description:
-      "Plan a private cycling experience for your club, company, friends or organised team in Morocco. Choose mountain biking, E-MTB, gravel or road cycling, then select a destination and route that match your group's ambitions. From a single guided ride to a multi-day expedition, the programme can be discussed around your dates, participant experience, accommodation, transfers and support requirements.",
+      "Plan a private MTB, e-MTB, gravel or road event for your club, team or friends in Morocco.",
     highlights: [
       "MTB, E-MTB, gravel or road",
       "Choose your Moroccan destination",
@@ -174,7 +174,7 @@ const eventFormats = [
     label: "ATLAS TRAILS & SHARED CYCLING EXPERIENCES",
     location: "Atlas Mountains and rural Morocco",
     duration: "One day or longer",
-    text: "Bring your cycling club, friends or riding community together for a shared adventure in Morocco. Choose Atlas Mountain singletrack, scenic valley trails or countryside routes for a group ride suited to your members' experience. Plan a one-day gathering or a longer weekend with route planning, local guiding, accommodation and transport support discussed in advance.",
+    text: "Bring your club or friends together for a guided Atlas trail or countryside ride, planned around the group’s experience and available time.",
     highlights: [
       "Atlas trails and scenic valleys",
       "Routes suited to your club",
@@ -188,7 +188,7 @@ const eventFormats = [
     label: "REMOTE TRACKS & MULTI-DAY GROUP JOURNEYS",
     location: "Southern Morocco and desert regions",
     duration: "Multi-day",
-    text: "Take your group beyond the familiar routes on a gravel adventure through Morocco's desert regions and remote rural landscapes. Ride open plateaus, quiet tracks and roads connecting traditional settlements, with a multi-day itinerary shaped around realistic distances and terrain. Navigation, accommodation, water and food stops, luggage transfers and vehicle support can be discussed as part of the plan.",
+    text: "Explore southern Morocco’s remote tracks and open landscapes on a gravel trip with stages, water, accommodation and support planned ahead.",
     highlights: [
       "Remote desert landscapes",
       "Gravel tracks and rural roads",
@@ -202,7 +202,7 @@ const eventFormats = [
     label: "CUSTOM EXPERIENCES FOR GROUPS & TEAMS",
     location: "Choose your Moroccan destination",
     duration: "Tailor-made",
-    text: "Create a cycling programme for a private group, school, company or team, with the destination and riding style selected around your objectives. From a guided mountain adventure to an organised outdoor-learning experience, the itinerary can be planned around participant needs, route difficulty, supervision, safety and practical logistics.",
+    text: "Shape a cycling event for your group, school or company around your destination, riding style, participant needs and support.",
     highlights: [
       "Private group and team events",
       "Flexible cycling disciplines",
@@ -427,22 +427,7 @@ export default function EventsPage() {
           </div>
         </section>
 
-        <section className="cl-planning cl-wrap">
-          <div className="cl-section-heading">
-            <div>
-              <p className="cl-eyebrow cl-eyebrow--dark">START YOUR EVENT ENQUIRY</p>
-              <h2>Three steps from your idea to a cycling event plan.</h2>
-            </div>
-            <p>
-              You can begin with an outline rather than a finished itinerary. Share what you have in mind and review the options before finalising the practical details.
-            </p>
-          </div>
-          <div className="cl-steps">
-            <article><span>STEP 01</span><h3>Tell us about the group</h3><p>Share participant numbers, age range where relevant, cycling experience, preferred discipline and the purpose of the event.</p></article>
-            <article><span>STEP 02</span><h3>Discuss location and timing</h3><p>Choose a destination, preferred dates and duration, then review route options and seasonal considerations.</p></article>
-            <article><span>STEP 03</span><h3>Confirm the arrangements</h3><p>Review availability, itinerary, inclusions, support and the booking terms before treating the event as confirmed.</p></article>
-          </div>
-        </section>
+
 
         <section className="cl-faq">
           <div className="cl-wrap cl-faq__inner">

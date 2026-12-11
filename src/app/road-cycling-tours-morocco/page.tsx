@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title:
-    "Road Bike Tours: Atlas Passes",
+    "Road Cycling Tours in Morocco | Atlas Passes",
   description:
     "Discover road cycling tours in Morocco, from High Atlas mountain passes to Marrakech, southern landscapes and Atlantic coastal roads.",
   alternates: {
@@ -216,7 +216,7 @@ function RoadTourCard({ tour }: { tour: (typeof roadTours)[number] }) {
   const href = tourDetailHref(tour.slug);
   const enquiryHref = contactHref(tour.title, "booking");
   return (
-    <article className="morocco-road-guide-page__card">
+    <article className="morocco-road-guide-page__card english-tour-card">
       <Link href={href} className="morocco-road-guide-page__card-image">
         <img src={tour.image} alt={tour.title} loading="lazy" />
 

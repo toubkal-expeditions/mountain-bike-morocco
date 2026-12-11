@@ -23,7 +23,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Atlas and Desert E-MTB Tour – 8 Days",
+    "Guided Atlas and Desert E-MTB Tour – 8 Days",
   description:
     "Explore the Atlas Mountains and Moroccan desert on an eight-day private electric mountain bike adventure.",
   alternates: {

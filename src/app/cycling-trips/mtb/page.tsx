@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Mountain Bike Tours in Morocco",
+  title: "Guided Mountain Bike Tours in Morocco",
   description:
     "Book guided mountain bike tours in Morocco's High Atlas.",
 
@@ -462,7 +462,7 @@ function MtbTourCard({ tour }: { tour: MtbTour }) {
   const region = tour.region || "Morocco";
   const enquiryHref = tourContactHref(tour.title, tour.region, "booking");
   return (
-    <article className="mtb-page__card">
+    <article className="mtb-page__card english-tour-card">
       <Link href={tour.href} className="mtb-page__card-image">
         <img src={tour.image} alt={tour.title} loading="lazy" />
 

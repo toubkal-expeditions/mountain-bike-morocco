@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Todra and Dades Road Tour – 6 Days",
+  title: "Guided Todra and Dades Road Tour – 6 Days",
   description:
     "Discover the spectacular Todra Gorge and Dades Valley on a six-day luxury road cycling journey through southern Morocco.",
   alternates: {

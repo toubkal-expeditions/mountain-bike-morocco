@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Agafay Desert Bike Tours",
+  title: "Agafay Desert Bike Tours from Marrakech",
   description:
     "Discover cycling tours in Morocco’s Agafay Desert.",
 
@@ -277,7 +277,7 @@ export default function AgafayDesertDestinationPage() {
                 );
 
                 return (
-                  <article className="agafay-destination-page__card" key={tour.number}>
+                  <article className="agafay-destination-page__card english-tour-card" key={tour.number}>
                     {tour.href ? (
                       <Link className="agafay-destination-page__card-image" href={tour.href}>
                         {photo}

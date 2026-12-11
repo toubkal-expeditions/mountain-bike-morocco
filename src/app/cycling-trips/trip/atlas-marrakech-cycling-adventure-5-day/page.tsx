@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Atlas and Marrakech Bike Tour – 5 Days",
+  title: "Guided Atlas and Marrakech Bike Tour – 5 Days",
   description:
     "Discover the Atlas Mountains on a five-day cycling adventure from Marrakech.",
   alternates: { canonical: "/cycling-trips/trip/atlas-marrakech-cycling-adventure-5-day" },

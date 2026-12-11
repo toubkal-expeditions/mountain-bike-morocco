@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Atlas Mountains MTB Tours | Guided MTB",
+    "Atlas Mountains MTB Tours | Guided Morocco Rides",
   description:
     "Explore the Atlas Mountains by mountain bike.",
   alternates: {
@@ -260,7 +260,7 @@ export default function AtlasMountainsMtbToursPage() {
 
             <div className="atlas-mtb-page__card-grid">
               {tours.map((tour) => (
-                <article className="atlas-mtb-page__card" key={tour.number}>
+                <article className="atlas-mtb-page__card english-tour-card" key={tour.number}>
                   <Link className="atlas-mtb-page__card-image" href={tour.href}>
                     <img
                       src={tour.image}

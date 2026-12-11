@@ -29,7 +29,7 @@ const pageUrl =
   "https://mountain-bike-morocco.com/cycling-trips/trip/agafay-and-southern-morocco-emtb-flexible-duration";
 
 export const metadata: Metadata = {
-  title: "Agafay & Southern e-MTB Tour",
+  title: "Guided Agafay & Southern e-MTB Tour",
   description:
     "Ride Agafay and southern Morocco by guided e-MTB on a flexible day or multi-day adventure from Marrakech.",
   alternates: {

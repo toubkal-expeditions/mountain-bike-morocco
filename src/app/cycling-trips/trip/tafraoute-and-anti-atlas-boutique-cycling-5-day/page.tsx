@@ -23,7 +23,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Tafraoute and Anti-Atlas Ride – 5 Days",
+    "Guided Tafraoute and Anti-Atlas Ride – 5 Days",
   description:
     "Discover Tafraoute and the Anti-Atlas on a five-day boutique cycling journey through dramatic granite mountains, Berber villages, palm-filled valleys and…",
   alternates: {

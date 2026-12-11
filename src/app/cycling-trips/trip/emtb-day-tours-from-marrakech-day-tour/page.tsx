@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Marrakech E-MTB Day Tour",
+  title: "Guided Marrakech E-MTB Day Tour",
   description:
     "Explore the landscapes around Marrakech on a guided electric mountain-bike tour through countryside tracks, foothills and scenic trails.",
   alternates: { canonical: "/cycling-trips/trip/emtb-day-tours-from-marrakech-day-tour" },

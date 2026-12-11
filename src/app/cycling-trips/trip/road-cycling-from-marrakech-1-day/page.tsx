@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Road Cycling from Marrakech – 1 Day",
+  title: "Guided Road Cycling from Marrakech – 1 Day",
   description:
     "Discover Morocco by road bike on a 1day cycling adventure from Marrakech.",
   alternates: {

@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "High Atlas Road Cycling Tour – 6 Days",
+  title: "Guided High Atlas Road Cycling Tour – 6 Days",
   description:
     "Discover the High Atlas on a 6-day private road cycling adventure through scenic mountain roads, challenging climbs, valleys and traditional villages in…",
   alternates: {

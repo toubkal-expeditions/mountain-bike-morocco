@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Ouirgane Boutique Bike Tour – 2 Days",
+  title: "Guided Ouirgane Boutique Bike Tour – 2 Days",
   description:
     "Enjoy a 2-day boutique cycling weekend in Ouirgane, Morocco.",
   alternates: {

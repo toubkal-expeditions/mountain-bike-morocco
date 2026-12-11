@@ -23,7 +23,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 
 export const metadata: Metadata = {
   title:
-    "Sahara Cycling Expedition – 7 Days",
+    "Guided Sahara Cycling Expedition – 7 Days",
   description:
     "Discover southern Morocco on a seven-day cycling expedition through the High Atlas Mountains, traditional Amazigh villages, Ouarzazate and the Draa Valley.",
   alternates: {

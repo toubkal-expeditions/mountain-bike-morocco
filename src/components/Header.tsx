@@ -384,9 +384,9 @@ export default function Header() {
           </button>
           {languageOpen && (
             <div className="language-switcher__menu" role="menu">
-              <Link role="menuitem" href={englishPath} lang="en" onClick={closeMenus}>English <span>{!isSpanish && !isItalian ? "✓" : ""}</span></Link>
-              <Link role="menuitem" href={spanishPath} lang="es" onClick={closeMenus}>Español <span>{isSpanish ? "✓" : ""}</span></Link>
-              <Link role="menuitem" href={italianPath} lang="it" onClick={closeMenus}>Italiano <span>{isItalian ? "✓" : ""}</span></Link>
+              <Link role="menuitem" href={englishPath} lang="en" onClick={closeMenus}><span className="language-switcher__option"><span className="language-switcher__flag" aria-hidden="true">🇬🇧</span>English</span><span>{!isSpanish && !isItalian ? "✓" : ""}</span></Link>
+              <Link role="menuitem" href={spanishPath} lang="es" onClick={closeMenus}><span className="language-switcher__option"><span className="language-switcher__flag" aria-hidden="true">🇪🇸</span>Español</span><span>{isSpanish ? "✓" : ""}</span></Link>
+              <Link role="menuitem" href={italianPath} lang="it" onClick={closeMenus}><span className="language-switcher__option"><span className="language-switcher__flag" aria-hidden="true">🇮🇹</span>Italiano</span><span>{isItalian ? "✓" : ""}</span></Link>
             </div>
           )}
         </div>

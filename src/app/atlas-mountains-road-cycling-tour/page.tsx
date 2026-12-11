@@ -3,9 +3,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Atlas Mountains Road Bike Tours",
+  title: "Atlas Mountains Road Cycling Tours in Morocco",
   description:
-    "Discover road cycling in Morocco's Atlas Mountains.",
+    "Explore guided road cycling in Morocco's Atlas Mountains, including scenic High Atlas roads, mountain climbs and routes around Marrakech.",
   alternates: {
     canonical: "/atlas-mountains-road-cycling-tour",
   },
@@ -164,10 +164,16 @@ const faqs = [
   },
 ];
 
+function shortCardDescription(copy: string) {
+  const words = copy.trim().split(/\s+/).filter(Boolean);
+  if (words.length <= 20) return copy;
+  return `${words.slice(0, 19).join(" ").replace(/[,:;–—-]+$/, "")}…`;
+}
+
 export default function AtlasMountainsRoadCyclingTourPage() {
   return (
     <>
-      <main className="cycling-listing gravel-page">
+      <main className="cycling-listing atlas-road-cycling-page">
         <section className="cl-hero">
           <img
             className="cl-hero__image"
@@ -186,17 +192,7 @@ export default function AtlasMountainsRoadCyclingTourPage() {
             <h1>Atlas Mountains Road Cycling Tours in Morocco</h1>
 
             <p className="cl-hero__intro">
-              Discover the Atlas Mountains on a road bike,
-              riding spectacular mountain roads, scenic
-              valleys and legendary passes through the
-              heart of Morocco. From the winding climbs
-              of Tizi n'Test and Tizi n'Tichka to the
-              mountain landscapes around Imlil and
-              Mount Toubkal, experience rewarding climbs,
-              beautiful descents and traditional Berber
-              villages. Explore guided road cycling
-              adventures shaped around your fitness,
-              cycling experience and travel ambitions.
+              Ride paved High Atlas roads, from the climbs of Tizi n’Test and Tizi n’Tichka to scenic routes around Imlil. Find a guided trip suited to your experience, fitness and preferred distance.
             </p>
 
             <div className="cl-actions">
@@ -320,11 +316,11 @@ export default function AtlasMountainsRoadCyclingTourPage() {
               </p>
             </div>
 
-            <div className="cl-tour-grid">
+            <div className="cl-tour-grid cycling-home__tour-grid">
               {tours.map((tour) => (
-                <article className="home-tour-card english-tour-card" key={tour.number}>
+                <article className="cycling-home__tour-card english-tour-card" key={tour.number}>
                   <Link
-                    className="home-tour-card__image"
+                    className="cycling-home__tour-image"
                     href={tour.href}
                     aria-label={`More details about ${tour.title}`}
                   >
@@ -333,58 +329,40 @@ export default function AtlasMountainsRoadCyclingTourPage() {
                       alt={tour.title}
                       loading="lazy"
                     />
-                    <span className="home-tour-card__category">
+                    <span className="cycling-home__tour-badge">
                       {tour.label}
                     </span>
-                    <span className="home-tour-card__level">
+                    <span className="cycling-home__tour-local">
                       {tour.destination}
                     </span>
                   </Link>
 
-                  <div className="home-tour-card__body">
-                    <p className="home-tour-card__eyebrow">
-                      ROAD CYCLING · {tour.destination}
-                    </p>
-
-                    <h3 className="home-tour-card__title">
+                  <div className="cycling-home__tour-content">
+                    <h3>
                       <Link href={tour.href}>{tour.title}</Link>
                     </h3>
 
-                    <p className="home-tour-card__description">
-                      {tour.description}
-                    </p>
+                    <p>{shortCardDescription(tour.description)}</p>
 
-                    <div className="home-tour-card__meta">
-                      <span className="home-tour-card__meta-item">
-                        <span
-                          className="home-tour-card__meta-icon"
-                          aria-hidden="true"
-                        >
-                          ◷
-                        </span>
-                        {tour.duration}
-                      </span>
+                    <div className="cycling-home__tour-included">
+                      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="m5 10 3.2 3.2L15 6.8" />
+                      </svg>
+                      <span>Guided road cycling experience</span>
                     </div>
 
-                    <div className="home-tour-card__actions">
-                      <Link
-                        className="home-tour-card__button"
-                        href={tour.href}
-                      >
-                        More Details
-                      </Link>
-                      <Link
-                        className="home-tour-card__link"
-                        href={{
-                          pathname: "/contact",
-                          query: {
-                            tour: tour.title,
-                            request: "booking",
-                          },
-                        }}
-                      >
-                        Enquire
-                      </Link>
+                    <div className="cycling-home__tour-bottom">
+                      <div className="cycling-home__tour-info">
+                        <span className="cycling-home__tour-info-label">DURATION</span>
+                        <strong>Guided tour</strong>
+                        <span className="cycling-home__tour-info-duration">{tour.duration}</span>
+                      </div>
+                      <div className="cycling-home__tour-actions">
+                        <Link className="cycling-home__tour-contact" style={{ width: "auto", paddingInline: 11, gap: 7, whiteSpace: "nowrap" }} href={{ pathname: "/contact", query: { tour: tour.title, request: "booking" } }} aria-label={`Enquire about ${tour.title}`}>
+                          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" /><path d="M9 9.2c.5 2 1.8 3.3 3.8 4" /></svg><span>Enquire</span>
+                        </Link>
+                        <Link className="cycling-home__tour-view" href={tour.href}><span>View Details</span><span className="cycling-home__tour-arrow" aria-hidden="true">→</span></Link>
+                      </div>
                     </div>
                   </div>
                 </article>
@@ -501,11 +479,11 @@ export default function AtlasMountainsRoadCyclingTourPage() {
             </p>
           </div>
 
-          <div className="cl-region-grid">
+          <div className="cl-region-grid cycling-home__tour-grid">
             {destinations.map((destination) => (
-              <article className="home-tour-card english-tour-card" key={destination.title}>
+              <article className="cycling-home__tour-card english-tour-card" key={destination.title}>
                 <Link
-                  className="home-tour-card__image"
+                  className="cycling-home__tour-image"
                   href={destination.href}
                   aria-label={destination.title}
                 >
@@ -514,42 +492,31 @@ export default function AtlasMountainsRoadCyclingTourPage() {
                     alt={destination.title}
                     loading="lazy"
                   />
-                  <span className="home-tour-card__category">
+                  <span className="cycling-home__tour-badge">
                     ROAD CYCLING DESTINATION
                   </span>
-                  <span className="home-tour-card__level">
+                  <span className="cycling-home__tour-local">
                     {destination.title}
                   </span>
                 </Link>
 
-                <div className="home-tour-card__body">
-                  <p className="home-tour-card__eyebrow">
-                    ROAD CYCLING · {destination.title}
-                  </p>
-
-                  <h3 className="home-tour-card__title">
+                <div className="cycling-home__tour-content">
+                  <h3>
                     <Link href={destination.href}>
                       {destination.title}
                     </Link>
                   </h3>
 
-                  <p className="home-tour-card__description">
-                    {destination.text}
-                  </p>
+                  <p>{shortCardDescription(destination.text)}</p>
 
-                  <div className="home-tour-card__actions">
-                    <Link
-                      className="home-tour-card__button"
-                      href={destination.href}
-                    >
-                      Explore Region
-                    </Link>
-                    <Link
-                      className="home-tour-card__link"
-                      href={destination.href}
-                    >
-                      Discover
-                    </Link>
+                  <div className="cycling-home__tour-bottom">
+                    <div className="cycling-home__tour-info">
+                      <span className="cycling-home__tour-info-label">REGION</span>
+                      <strong>Atlas Mountains</strong>
+                    </div>
+                    <div className="cycling-home__tour-actions">
+                      <Link className="cycling-home__tour-view" href={destination.href}><span>Explore Region</span><span className="cycling-home__tour-arrow" aria-hidden="true">→</span></Link>
+                    </div>
                   </div>
                 </div>
               </article>
@@ -862,60 +829,6 @@ export default function AtlasMountainsRoadCyclingTourPage() {
         </section>
       </main>
 
-      <footer className="site-footer cycling-listing__footer">
-        <div className="page-width footer-grid">
-          <div className="footer-brand">
-            <Link className="brand" href="/">
-              <img
-                className="brand__logo"
-                src="/images/mountain-bike-morocco-logo.png"
-                alt="Mountain Bike Morocco"
-              />
-
-              <span>
-                MOUNTAIN BIKE <em>MOROCCO</em>
-              </span>
-            </Link>
-
-            <p>
-              Guided mountain biking, E-MTB, gravel and road cycling
-              experiences across Morocco. Discover the landscapes,
-              trails and local culture at your own pace.
-            </p>
-          </div>
-
-          <div>
-            <h3>Explore</h3>
-            <Link href="/cycling-trips">All Cycling Tours</Link>
-            <Link href="/cycling-trips/mtb">Mountain Bike Tours</Link>
-            <Link href="/cycling-trips/e-mtb">E-MTB Tours</Link>
-            <Link href="/cycling-trips/gravel">Gravel Cycling</Link>
-            <Link href="/cycling-trips/road">Road Cycling</Link>
-          </div>
-
-          <div>
-            <h3>Destinations</h3>
-            <Link href="/destinations/atlas-mountains">Atlas Mountains</Link>
-            <Link href="/destinations/imlil">Imlil &amp; Toubkal</Link>
-            <Link href="/destinations/marrakech">Marrakech</Link>
-            <Link href="/destinations/agafay-desert">Agafay Desert</Link>
-            <Link href="/destinations">All Destinations</Link>
-          </div>
-
-          <div>
-            <h3>Let's Plan</h3>
-            <Link href="/about">About Us</Link>
-            <Link href="/journal">Journal</Link>
-            <Link href="/contact">Contact</Link>
-            <Link href="/contact">Plan Your Trip</Link>
-          </div>
-        </div>
-
-        <div className="page-width footer-bottom">
-          <span>© {2026} Mountain Bike Morocco</span>
-          <span>Morocco cycling adventures, thoughtfully planned.</span>
-        </div>
-      </footer>
     </>
   );
 }

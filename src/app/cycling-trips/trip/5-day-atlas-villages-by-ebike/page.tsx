@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { additionalCyclingTours } from "@/data/additionalCyclingTours";
 
 export const metadata: Metadata = {
-  title: "5-Day Atlas Villages by E-Bike",
+  title: "Guided 5-Day Atlas Villages by E-Bike",
   description: "Explore Atlas villages and valley tracks on a five-day guided electric mountain bike tour from Marrakech.",
   alternates: { canonical: "/cycling-trips/trip/5-day-atlas-villages-by-ebike" },
 };

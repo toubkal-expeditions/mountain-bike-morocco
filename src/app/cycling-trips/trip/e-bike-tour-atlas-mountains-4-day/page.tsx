@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "E-Bike Trip in the Atlas – 4 Days",
+  title: "Guided E-Bike Trip in the Atlas – 4 Days",
   description:
     "Discover the High Atlas Mountains on a four-day e-bike adventure from Marrakech through Ourika, Imlil, Azzaden and Ouirgane.",
   alternates: { canonical: "/cycling-trips/trip/e-bike-tour-atlas-mountains-4-day" },

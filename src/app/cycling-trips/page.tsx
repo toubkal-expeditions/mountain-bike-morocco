@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Cycling Tours in Morocco",
+  title: "Guided Cycling Tours in Morocco",
   description:
     "Explore cycling tours in Morocco, from Atlas Mountain bike trails and electric-assisted adventures to gravel tracks, road climbs, family rides and private…",
   alternates: {

@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Imlil & Toubkal Bike Tours",
+  title: "Imlil & Toubkal Bike Tours in Morocco",
   description:
     "Explore Imlil and the Mount Toubkal region by MTB, E-MTB, gravel or road bike.",
   alternates: { canonical: "/destinations/imlil-toubkal" },
@@ -319,7 +319,7 @@ export default function ImlilToubkalDestinationPage() {
                 );
 
                 return (
-                  <article className="imlil-page__card" key={tour.number}>
+                  <article className="imlil-page__card english-tour-card" key={tour.number}>
                     <Link className="imlil-page__card-image" href={detailsHref}>
                       {photo}
                     </Link>

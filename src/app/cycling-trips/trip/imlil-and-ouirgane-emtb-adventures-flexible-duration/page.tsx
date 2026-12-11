@@ -22,7 +22,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 }
 
 export const metadata: Metadata = {
-  title: "Imlil & Ouirgane E-MTB Tours",
+  title: "Guided Imlil & Ouirgane E-MTB Tours",
   description:
     "Discover Imlil and Ouirgane by electric mountain bike on a private guided adventure.",
   alternates: {
