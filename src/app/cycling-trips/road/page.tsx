@@ -183,6 +183,16 @@ const roadTours: Tour[] = [
       "Plan a private road cycling trip around your dates, pace and preferred climbs.",
     image: "/images/road-cycling-holiday-morocco.jpg",
   },
+  {
+    number: "05",
+    label: "ATLAS TO ATLANTIC · 10 DAYS",
+    title: "Cycling Morocco from Atlas to Atlantic",
+    destination: "HIGH ATLAS · SOUTHERN MOROCCO · ATLANTIC",
+    slug: "cycling-morocco-atlas-to-atlantic-10-day",
+    duration: "10 days",
+    description: "Ride from the High Atlas through southern Morocco to the Atlantic coast.",
+    image: "/images/atlas-to-desert-biking-tour.jpg",
+  },
 ];
 
 const destinations = [

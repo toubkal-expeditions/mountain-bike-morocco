@@ -1,0 +1,94 @@
+.page {
+  background: #f8f7f2;
+}
+
+.page :global(.annual-cycling-hero) {
+  min-height: min(760px, 82svh);
+}
+
+.page :global(.annual-cycling-hero h1) {
+  max-width: 17ch;
+}
+
+.page :global(.annual-cycling-intro) {
+  padding-block: clamp(56px, 7vw, 96px);
+}
+
+.page :global(.annual-cycling-selection) {
+  padding-block: clamp(54px, 7vw, 90px);
+  background: #f0eee7;
+}
+
+.page :global(.annual-cycling-tour-grid) {
+  gap: 24px;
+}
+
+.page :global(.cycling-home__tour-card) {
+  min-height: 100%;
+}
+
+.page :global(.annual-cycling-planning) {
+  padding-block: clamp(56px, 7vw, 92px);
+}
+
+.page :global(.annual-cycling-planning-grid) {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.page :global(.annual-cycling-planning-grid article) {
+  min-height: 210px;
+  padding: 25px;
+  border: 1px solid #e5e0d5;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(39, 44, 36, .04);
+}
+
+.page :global(.annual-cycling-planning-grid article > span) {
+  color: #a96742;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.page :global(.annual-cycling-planning-grid h3) {
+  margin: 22px 0 10px;
+  color: #20372e;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.page :global(.annual-cycling-planning-grid p) {
+  margin: 0;
+  color: #62645e;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.page :global(.annual-cycling-cta) {
+  min-height: 490px;
+}
+
+@media (max-width: 900px) {
+  .page :global(.annual-cycling-planning-grid) {
+    grid-template-columns: 1fr;
+  }
+
+  .page :global(.annual-cycling-planning-grid article) {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .page :global(.annual-cycling-tour-grid) {
+    grid-template-columns: 1fr;
+  }
+
+  .page :global(.annual-cycling-hero) {
+    min-height: 650px;
+  }
+}

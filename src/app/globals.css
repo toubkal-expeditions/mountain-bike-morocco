@@ -8970,3 +8970,186 @@ html body main.atlas-tour.at-editorial-tour .at-elevation-note {
   html body main.atlas-tour.at-editorial-tour .at-elevation-metric { min-height: 58px !important; padding: 10px !important; }
   html body main.atlas-tour.at-editorial-tour .at-elevation-chart { height: 165px !important; max-height: 165px !important; }
 }
+
+
+/* Site-wide premium FAQ treatment: tours, listings, events, articles and home. */
+html body :is(.at-faq-section, .cl-faq, .cycling-home__faq, .article-faq, .italian-route-faq, .italian-category-faq) {
+  background: #f6f4ef !important;
+}
+
+html body :is(.at-faq-section, .cl-faq, .cycling-home__faq, .italian-route-faq, .italian-category-faq) {
+  padding-block: clamp(52px, 7vw, 92px) !important;
+}
+
+html body :is(.at-faq-layout, .cl-faq__inner, .cycling-home__faq-grid) {
+  align-items: start !important;
+  gap: clamp(28px, 5vw, 72px) !important;
+}
+
+html body :is(.at-faq-section .at-heading, .cl-faq__intro h2, .cycling-home__faq-grid h2, .article-faq h2, .italian-route-faq h2, .italian-category-faq h2) {
+  color: #20372e !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: clamp(29px, 3.3vw, 44px) !important;
+  font-weight: 600 !important;
+  letter-spacing: -.035em !important;
+  line-height: 1.12 !important;
+  text-wrap: balance;
+}
+
+html body :is(.at-faq-section .at-copy, .cl-faq__intro > p, .cycling-home__faq-grid > div:first-child > p:not(.cycling-home__eyebrow), .article-faq > p) {
+  color: #62645e !important;
+  font-size: 15px !important;
+  line-height: 1.8 !important;
+}
+
+html body :is(.at-faq-list, .cl-faq-list, .cycling-home__faq-list, .faq-list, .italian-route-faq-list) {
+  display: grid !important;
+  gap: 10px !important;
+  border: 0 !important;
+}
+
+html body :is(.at-faq-list details, .cl-faq-item, .cycling-home__faq-list details, .faq-list details, .article-faq details, .italian-route-faq-list details) {
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 1px solid #e3dfd6 !important;
+  border-radius: 12px !important;
+  background: #fff !important;
+  box-shadow: 0 3px 12px rgba(38, 44, 36, .045) !important;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease !important;
+}
+
+html body :is(.at-faq-list details:hover, .cl-faq-item:hover, .cycling-home__faq-list details:hover, .faq-list details:hover, .article-faq details:hover, .italian-route-faq-list details:hover) {
+  border-color: #c6a66e !important;
+  box-shadow: 0 8px 22px rgba(38, 44, 36, .075) !important;
+}
+
+html body :is(.at-faq-list details[open], .cl-faq-item[open], .cycling-home__faq-list details[open], .faq-list details[open], .article-faq details[open], .italian-route-faq-list details[open]) {
+  border-color: #d0b37f !important;
+}
+
+html body :is(.at-faq-list summary, .cl-faq-item summary, .cycling-home__faq-list summary, .faq-list summary, .article-faq summary, .italian-route-faq-list summary) {
+  position: relative !important;
+  display: flex !important;
+  min-height: 62px !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 18px !important;
+  padding: 17px 22px !important;
+  color: #26372e !important;
+  font-family: var(--sans, Arial, sans-serif) !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  letter-spacing: -.012em !important;
+  line-height: 1.45 !important;
+  list-style: none !important;
+  cursor: pointer !important;
+}
+
+html body .at-faq-list summary::-webkit-details-marker,
+html body .cl-faq-item summary::-webkit-details-marker,
+html body .cycling-home__faq-list summary::-webkit-details-marker,
+html body .faq-list summary::-webkit-details-marker,
+html body .article-faq summary::-webkit-details-marker,
+html body .italian-route-faq-list summary::-webkit-details-marker {
+  display: none !important;
+}
+
+html body .at-faq-list summary::before,
+html body .faq-list summary::after {
+  display: grid !important;
+  width: 28px !important;
+  height: 28px !important;
+  flex: 0 0 28px !important;
+  place-items: center !important;
+  border: 1px solid #e8d8bb !important;
+  border-radius: 50% !important;
+  color: #b84d24 !important;
+  content: "+" !important;
+  font-family: Arial, sans-serif !important;
+  font-size: 19px !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+  transition: background .2s ease, color .2s ease, transform .2s ease !important;
+}
+
+html body .at-faq-list summary::before { order: 2 !important; }
+
+html body .article-faq summary::before { display: none !important; }
+html body .article-faq summary::after {
+  display: grid !important;
+  width: 28px !important;
+  height: 28px !important;
+  flex: 0 0 28px !important;
+  place-items: center !important;
+  border: 1px solid #e8d8bb !important;
+  border-radius: 50% !important;
+  color: #b84d24 !important;
+  content: "+" !important;
+  font-family: Arial, sans-serif !important;
+  font-size: 19px !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+  transition: background .2s ease, color .2s ease, transform .2s ease !important;
+}
+html body .article-faq details[open] summary::after {
+  border-color: #b84d24 !important;
+  background: #b84d24 !important;
+  color: #fff !important;
+  transform: rotate(45deg) !important;
+}
+
+html body .at-faq-list details[open] summary::before,
+html body .faq-list details[open] summary::after {
+  border-color: #b84d24 !important;
+  background: #b84d24 !important;
+  color: #fff !important;
+  transform: rotate(45deg) !important;
+}
+
+html body .cl-faq-item summary span,
+html body .cycling-home__faq-list summary > span:last-child,
+html body .italian-route-faq-list summary::after {
+  display: grid !important;
+  width: 28px !important;
+  height: 28px !important;
+  flex: 0 0 28px !important;
+  place-items: center !important;
+  border: 1px solid #e8d8bb !important;
+  border-radius: 50% !important;
+  color: #b84d24 !important;
+  font-size: 19px !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+}
+html body .italian-route-faq-list summary::after { content: "+" !important; }
+
+html body :is(.cl-faq-item[open] summary span, .cycling-home__faq-list details[open] summary > span:last-child) {
+  border-color: #b84d24 !important;
+  background: #b84d24 !important;
+  color: #fff !important;
+  transform: rotate(45deg) !important;
+}
+
+html body :is(.at-faq-list details > p, .cl-faq-item > p, .cycling-home__faq-list details > p, .faq-list details > p, .article-faq details > p, .italian-route-faq-list details > p) {
+  margin: 0 !important;
+  padding: 0 22px 20px !important;
+  color: #62645e !important;
+  font-family: var(--sans, Arial, sans-serif) !important;
+  font-size: 15px !important;
+  line-height: 1.75 !important;
+}
+
+html body .at-faq-list details > p { padding-left: 68px !important; }
+html body .cl-faq-list { border: 0 !important; }
+html body .article-faq { margin-top: 46px !important; padding: clamp(22px, 3vw, 34px) !important; border: 1px solid #e6e1d7 !important; border-radius: 16px !important; background: #f8f6f1 !important; }
+html body .article-faq h2 { margin: 0 0 20px !important; }
+html body .cycling-home__faq-list details { border-radius: 12px !important; }
+
+@media (max-width: 760px) {
+  html body :is(.at-faq-layout, .cl-faq__inner, .cycling-home__faq-grid) { grid-template-columns: minmax(0, 1fr) !important; gap: 22px !important; }
+  html body :is(.at-faq-list summary, .cl-faq-item summary, .cycling-home__faq-list summary, .faq-list summary, .article-faq summary, .italian-route-faq-list summary) { min-height: 58px !important; padding: 15px 16px !important; font-size: 15px !important; }
+  html body :is(.at-faq-list details > p, .cl-faq-item > p, .cycling-home__faq-list details > p, .faq-list details > p, .article-faq details > p, .italian-route-faq-list details > p) { padding: 0 16px 17px !important; font-size: 14px !important; }
+  html body .at-faq-list details > p { padding-left: 60px !important; }
+  html body .article-faq { margin-top: 34px !important; padding: 20px 15px !important; }
+}

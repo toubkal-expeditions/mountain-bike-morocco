@@ -271,6 +271,9 @@ export default function AllCyclingToursPage() {
             <Link className="cl-text-link" href="/destinations">
               Explore cycling destinations <span aria-hidden="true">↗</span>
             </Link>
+            <Link className="cl-text-link annual-planning-link" href="/morocco-cycling-holidays-2027-2028">
+              Plan a 2027/28 cycling holiday <span aria-hidden="true">↗</span>
+            </Link>
           </div>
         </section>
 

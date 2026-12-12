@@ -591,6 +591,9 @@ export default function MountainBikeToursMoroccoPage() {
             <Link className="cl-text-link" href="/cycling-holiday-morocco">
               Explore all cycling tours <span aria-hidden="true">↗</span>
             </Link>
+            <Link className="cl-text-link" href="/guided-mountain-bike-holidays-morocco">
+              Read our guided MTB holiday guide <span aria-hidden="true">↗</span>
+            </Link>
           </div>
         </section>
 

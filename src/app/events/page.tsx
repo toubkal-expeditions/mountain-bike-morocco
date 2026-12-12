@@ -165,6 +165,45 @@ const events = [
     ],
     image: "/images/group-cycling-tour-morocco.jpg",
   },
+  {
+    number: "10",
+    slug: "winter-cycling-training-camp",
+    discipline: "ROAD CYCLING · TRAINING CAMP",
+    label: "WINTER MILES · STRUCTURED GROUP RIDING",
+    title: "Morocco Winter Cycling Training Camp",
+    duration: "8 days",
+    location: "Anti-Atlas · final base to be confirmed",
+    description:
+      "Build a winter riding block in Morocco with progressive road-cycling stages, a planned recovery day and route support discussed around your group.",
+    highlights: ["A multi-day winter training format", "Progressive rides and recovery planning", "Routes and support confirmed for your dates"],
+    image: "/images/atlas-mountains-cycling-tour-morocco.jpg",
+  },
+  {
+    number: "11",
+    slug: "marrakech-cycling-retreat-one-day",
+    discipline: "CYCLING RETREAT · 1 DAY",
+    label: "A GUIDED RIDE AND A SLOWER DAY IN MARRAKECH",
+    title: "Marrakech One-Day Cycling Retreat",
+    duration: "1 day",
+    location: "Marrakech · route and meeting point by arrangement",
+    description:
+      "Pair a guided day ride near Marrakech with time to unwind. Choose a suitable bike style and pace, then confirm the route and any retreat extras with your enquiry.",
+    highlights: ["A one-day cycling escape from the city", "Ride style matched to your group", "Optional extras confirmed before booking"],
+    image: "/images/cycling-holiday-trip-from-marrakech.jpg",
+  },
+  {
+    number: "12",
+    slug: "morocco-cycling-training-camp",
+    discipline: "CYCLING · TEAM TRAINING CAMP",
+    label: "A TRAINING BLOCK BUILT AROUND YOUR RIDERS",
+    title: "Morocco Cycling Training Camp",
+    duration: "Custom multi-day",
+    location: "Morocco · region selected with your team",
+    description:
+      "Plan a focused training camp for a cycling club or team, with discipline, terrain, daily workload and logistics selected for your riders and dates.",
+    highlights: ["Road, gravel, MTB or e-MTB options", "Training stages shaped around the group", "Route, accommodation and support confirmed by proposal"],
+    image: "/images/group-cycling-tour-morocco.jpg",
+  },
 ];
 
 const eventFormats = [

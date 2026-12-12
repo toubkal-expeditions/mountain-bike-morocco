@@ -422,6 +422,51 @@ const faqs = [
   },
 ];
 
+const riderReviews = [
+  {
+    title: "A week that exceeded expectations",
+    summary:
+      "Chris praised the Imlil-based Atlas week for careful planning, attentive guiding, varied trails and fresh meals prepared along the route.",
+    name: "Chris B",
+    date: "May 2025",
+  },
+  {
+    title: "Singletrack, scenery and local hospitality",
+    summary:
+      "Bengt highlighted flexible trip planning, a friendly guide and support crew, memorable singletrack, mountain scenery and local food.",
+    name: "Bengt_10",
+    date: "November 2024",
+  },
+  {
+    title: "Three days of views and village trails",
+    summary:
+      "Trail674128 described a well-organized three-day ride, with beautiful villages, mountain views and welcoming support from Marrakech pickup to the finish.",
+    name: "Trail674128",
+    date: "April 2026",
+  },
+  {
+    title: "An Atlas week, smoothly organized",
+    summary:
+      "Catherine praised a guided mountain bike week covering Atlas highlights and the thoughtful organization from airport arrival through the end of the trip.",
+    name: "catherine c",
+    date: "April 2026",
+  },
+  {
+    title: "A memorable Ouirgane e-bike ride",
+    summary:
+      "Viktorija remembered the Ouirgane Valley ride for its striking views, energetic local guide and stories shared along the route.",
+    name: "Viktorija P",
+    date: "November 2025",
+  },
+  {
+    title: "A warm welcome in the mountains",
+    summary:
+      "Lisa valued the friendly local guides and the chance to learn about mountain village life, including local food and farming.",
+    name: "Lisa",
+    date: "October 2025",
+  },
+];
+
 const galleryImages = [
   {
     src: "/images/singletrack-mtb-atlas-mountains.jpg",
@@ -1065,6 +1110,52 @@ export default function Home() {
                 </div>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* TRIPADVISOR RIDER REVIEWS */}
+      <section className="cycling-home__reviews" aria-labelledby="cycling-home-reviews-title">
+        <div className="page-width">
+          <div className="cycling-home__reviews-heading">
+            <div>
+              <p className="cycling-home__eyebrow cycling-home__eyebrow--dark">
+                RIDER EXPERIENCES · TRIPADVISOR
+              </p>
+              <h2 id="cycling-home-reviews-title">Good rides are remembered.</h2>
+            </div>
+            <p>
+              A selection of feedback from riders who explored Morocco with
+              Mountain Bike Morocco. Read their full reviews on Tripadvisor.
+            </p>
+          </div>
+
+          <div className="cycling-home__review-grid">
+            {riderReviews.map((review) => (
+              <article className="cycling-home__review-card" key={review.name}>
+                <div className="cycling-home__review-mark" aria-hidden="true">“</div>
+                <p className="cycling-home__review-source">Tripadvisor member review</p>
+                <h3>{review.title}</h3>
+                <p className="cycling-home__review-summary">{review.summary}</p>
+                <div className="cycling-home__review-author">
+                  <span className="cycling-home__review-avatar" aria-hidden="true">
+                    {review.name.charAt(0).toUpperCase()}
+                  </span>
+                  <span><strong>{review.name}</strong><small>{review.date}</small></span>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="cycling-home__reviews-action">
+            <a
+              className="cycling-home__button cycling-home__button--dark"
+              href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read all reviews on Tripadvisor <span aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
       </section>
@@ -2219,6 +2310,154 @@ export default function Home() {
           grid-row: span 2;
         }
 
+        /* RIDER REVIEWS */
+
+        .cycling-home__reviews {
+          padding: clamp(64px, 7vw, 96px) 0;
+          background: #fff;
+        }
+
+        .cycling-home__reviews-heading {
+          display: grid;
+          grid-template-columns: minmax(0, 1fr) minmax(260px, .72fr);
+          gap: 32px;
+          align-items: end;
+          margin-bottom: 34px;
+        }
+
+        .cycling-home__reviews-heading h2 {
+          max-width: 680px;
+          margin: 10px 0 0;
+          color: #20392e;
+          font-family: var(--home-display);
+          font-size: clamp(34px, 4.2vw, 54px);
+          font-weight: 500;
+          line-height: 1.08;
+          letter-spacing: -.035em;
+        }
+
+        .cycling-home__reviews-heading > p {
+          max-width: 480px;
+          margin: 0 0 3px;
+          color: var(--home-muted);
+          font-size: 15px;
+          line-height: 1.8;
+        }
+
+        .cycling-home__review-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 16px;
+        }
+
+        .cycling-home__review-card {
+          position: relative;
+          display: flex;
+          min-height: 270px;
+          flex-direction: column;
+          padding: 25px 24px 22px;
+          overflow: hidden;
+          border: 1px solid #e6e1d7;
+          border-radius: 14px;
+          background: #fbfaf6;
+          box-shadow: 0 8px 24px rgba(32, 42, 35, .055);
+          transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .cycling-home__review-card:hover {
+          transform: translateY(-3px);
+          box-shadow: 0 14px 32px rgba(32, 42, 35, .09);
+        }
+
+        .cycling-home__review-mark {
+          position: absolute;
+          top: 13px;
+          right: 20px;
+          color: #e9dfcb;
+          font-family: Georgia, serif;
+          font-size: 74px;
+          line-height: 1;
+        }
+
+        .cycling-home__review-source {
+          position: relative;
+          margin: 0 0 15px;
+          color: #54735e;
+          font-size: 10px;
+          font-weight: 800;
+          letter-spacing: .13em;
+          text-transform: uppercase;
+        }
+
+        .cycling-home__review-card h3 {
+          position: relative;
+          max-width: 88%;
+          margin: 0 0 12px;
+          color: #20392e;
+          font-family: var(--home-display);
+          font-size: 22px;
+          font-weight: 600;
+          line-height: 1.25;
+        }
+
+        .cycling-home__review-summary {
+          margin: 0 0 22px;
+          color: #586159;
+          font-size: 14px;
+          line-height: 1.75;
+        }
+
+        .cycling-home__review-author {
+          display: flex;
+          align-items: center;
+          gap: 11px;
+          margin-top: auto;
+          padding-top: 15px;
+          border-top: 1px solid #e8e3d9;
+          color: #283b31;
+        }
+
+        .cycling-home__review-avatar {
+          display: grid;
+          width: 38px;
+          height: 38px;
+          flex: 0 0 38px;
+          place-items: center;
+          border-radius: 50%;
+          background: #e9eddf;
+          color: #254838;
+          font-family: var(--home-display);
+          font-size: 18px;
+        }
+
+        .cycling-home__review-author strong,
+        .cycling-home__review-author small {
+          display: block;
+        }
+
+        .cycling-home__review-author strong {
+          font-size: 13px;
+          font-weight: 750;
+        }
+
+        .cycling-home__review-author small {
+          margin-top: 3px;
+          color: #77776e;
+          font-size: 11px;
+        }
+
+        .cycling-home__reviews-action {
+          display: flex;
+          justify-content: center;
+          margin-top: 30px;
+        }
+
+        .cycling-home__reviews-action .cycling-home__button {
+          display: inline-flex;
+          align-items: center;
+          gap: 12px;
+        }
+
         /* FAQ */
 
         .cycling-home__faq {
@@ -2433,6 +2672,22 @@ export default function Home() {
           color: #fff;
         }
 
+        @media (max-width: 620px) {
+          .cycling-home__reviews {
+            padding: 58px 0;
+          }
+
+          .cycling-home__review-grid {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 12px;
+          }
+
+          .cycling-home__review-card {
+            min-height: 0;
+            padding: 22px 20px 19px;
+          }
+        }
+
         @media (prefers-reduced-motion: reduce) {
           .cycling-home :is(a, article, img) {
             transition: none;
@@ -2443,6 +2698,15 @@ export default function Home() {
         /* RESPONSIVE */
 
         @media (max-width: 1000px) {
+          .cycling-home__reviews-heading {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 15px;
+          }
+
+          .cycling-home__review-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+          }
+
           .cycling-home__partners-layout {
             grid-template-columns: minmax(0, 1fr);
           }

@@ -245,6 +245,16 @@ const gravelTours: Tour[] = [
     description: "Ride 523 km through the High Atlas, Dades Gorge, Imilchil and Happy Valley.",
     image: "/images/gravel-bike-atlas-mountains.JPG",
   },
+  {
+    number: "20",
+    label: "KASBAH COUNTRY · JBEL SAGHRO",
+    title: "Authentic Morocco by Bicycle",
+    destination: "HIGH ATLAS · DADES · JBEL SAGHRO",
+    slug: "authentic-morocco-by-bicycle-8-day",
+    duration: "8 days · 5 ride days",
+    description: "Ride the Ounila Valley, Skoura, Dades and Jbel Saghro on mixed surfaces.",
+    image: "/images/atlas-to-desert-biking-tour.jpg",
+  },
 ];
 
 const destinations = [

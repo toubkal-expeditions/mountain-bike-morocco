@@ -819,6 +819,90 @@ const articles = [
     ],
     "relatedLabel": "Explore cycling trips from Marrakech",
     "relatedHref": "/cycling-trips"
+  },
+  {
+      "slug": "mtb-tour-morocco-route-selection",
+      "category": "MOUNTAIN BIKE ROUTE GUIDE",
+      "readTime": "7 min read",
+      "title": "Mountain Bike Tours in Morocco: How to Choose Your Route",
+      "excerpt": "Learn how to compare guided MTB routes in Morocco, prepare for Atlas terrain and ask the right questions before booking.",
+      "image": "/images/singletrack-mtb-atlas-mountains.jpg",
+      "imageAlt": "Mountain bikers on a rugged trail in Morocco’s High Atlas",
+      "body": [],
+      "relatedLabel": "Explore MTB Tours",
+      "relatedHref": "/cycling-trips/mtb"
+  },
+  {
+      "slug": "morocco-e-bike-tour-battery-planning",
+      "category": "E-BIKE TOUR PLANNING",
+      "readTime": "7 min read",
+      "title": "E-Bike Tours in Morocco: Battery Range and Charging",
+      "excerpt": "A practical guide to e-bike tours in Morocco: battery range, Atlas climbs, charging access, equipment and the questions to ask before booking.",
+      "image": "/images/eBike-tour-atlas-mountains-morocco.jpg",
+      "imageAlt": "An electric mountain bike prepared for an Atlas Mountains tour",
+      "body": [],
+      "relatedLabel": "Explore E-MTB Tours",
+      "relatedHref": "/cycling-trips/e-mtb"
+  },
+  {
+      "slug": "gravel-bike-tour-morocco-setup",
+      "category": "GRAVEL CYCLING GUIDE",
+      "readTime": "7 min read",
+      "title": "Gravel Bike Tours in Morocco: Routes, Surfaces and Setup",
+      "excerpt": "Prepare for gravel bike tours in Morocco with advice on route surfaces, tyres, gearing, water, repairs and how to compare itineraries.",
+      "image": "/images/gravel-cycling-morocco.jpg",
+      "imageAlt": "A gravel bike ride through a rural Moroccan landscape",
+      "body": [],
+      "relatedLabel": "Explore Gravel Tours",
+      "relatedHref": "/cycling-trips/gravel"
+  },
+  {
+      "slug": "morocco-cycling-tour-booking-checklist",
+      "category": "CYCLING TOUR PLANNING",
+      "readTime": "6 min read",
+      "title": "Morocco Cycling Tour Checklist: What to Confirm Before Booking",
+      "excerpt": "Before booking a Morocco cycling tour, check route difficulty, daily distance, equipment, accommodation, transfers, support, inclusions and payment terms.",
+      "image": "/images/group-cycling-atlas-mountains.jpg",
+      "imageAlt": "A group preparing for a guided cycling tour in Morocco",
+      "body": [],
+      "relatedLabel": "Ask About a Cycling Trip",
+      "relatedHref": "/contact"
+  },
+  {
+      "slug": "private-cycling-tours-morocco-guide",
+      "category": "PRIVATE CYCLING HOLIDAYS",
+      "readTime": "6 min read",
+      "title": "Private Cycling Tours in Morocco: How to Plan Your Trip",
+      "excerpt": "Find out how private cycling tours in Morocco are planned, what details to share and what to confirm in a custom trip proposal.",
+      "image": "/images/group-cycling-tour-morocco.jpg",
+      "imageAlt": "A small group cycling together on a Morocco tour",
+      "body": [],
+      "relatedLabel": "Explore Private Trips",
+      "relatedHref": "/cycling-trips/private-groups"
+  },
+  {
+      "slug": "marrakech-bike-rental-what-to-check",
+      "category": "BIKE HIRE & EQUIPMENT",
+      "readTime": "6 min read",
+      "title": "Bike Rental in Marrakech: What Cyclists Should Check",
+      "excerpt": "A practical Marrakech bike rental guide covering bike fit, equipment, mechanical checks, rental terms and transfers to Morocco cycling routes.",
+      "image": "/images/day-ebike-tour-from-marrakech.jpg",
+      "imageAlt": "Bicycles ready for a guided ride outside Marrakech",
+      "body": [],
+      "relatedLabel": "Ask About Bike Options",
+      "relatedHref": "/contact"
+  },
+  {
+      "slug": "morocco-atlas-mtb-trip-preparation",
+      "category": "RIDER PREPARATION",
+      "readTime": "6 min read",
+      "title": "Preparing for an Atlas Mountain Bike Trip in Morocco",
+      "excerpt": "Get ready for an Atlas MTB trip with practical guidance on training, bike checks, altitude, equipment and multi-day stages.",
+      "image": "/images/atlas-valley-cycling-morocco.jpg",
+      "imageAlt": "A cyclist riding an Atlas Mountains route in Morocco",
+      "body": [],
+      "relatedLabel": "Explore MTB Tours",
+      "relatedHref": "/cycling-trips/mtb"
   }
 ];
 
@@ -961,20 +1045,47 @@ export default function JournalPage() {
           </div>
         </section>
 
-        <section className="journal-destination-band" id="category-destinations">
+        <section className="journal-destination-band" id="category-destinations" aria-labelledby="journal-landscape-title">
           <div className="cl-wrap">
-            <div className="cl-section-heading">
+            <div className="cl-section-heading journal-destination-heading">
               <div>
                 <p className="cl-eyebrow cl-eyebrow--dark">FIND YOUR LANDSCAPE</p>
-                <h2>Continue exploring Morocco.</h2>
+                <h2 id="journal-landscape-title">Choose the Morocco you want to ride.</h2>
               </div>
-              <p>Start with a region that fits your interests, then compare the routes and cycling styles available for your dates.</p>
+              <p>
+                Match your cycling style to the place. Explore Atlas mountain trails,
+                rural valleys, desert terrain and coastal roads, then compare the
+                routes and tour formats available for your dates.
+              </p>
             </div>
             <div className="journal-destination-grid">
-              <Link href="/destinations/atlas-mountains" className="journal-destination-card"><img src="/images/atlas-mountains-cycling-expedition.jpg" alt="Atlas Mountains" loading="lazy" /><span>HIGH ATLAS</span><h3>Mountain trails and valleys</h3><b>Explore destination ↗</b></Link>
-              <Link href="/destinations/agafay-desert" className="journal-destination-card"><img src="/images/Agafay-desert-morocco.jpg" alt="Agafay rocky desert near Marrakech" loading="lazy" /><span>AGAFAY</span><h3>Rocky desert landscapes</h3><b>Explore destination ↗</b></Link>
-              <Link href="/destinations/sahara-desert" className="journal-destination-card"><img src="/images/sahara-desert-cycling-expeditions.jpg" alt="Cycling holiday through Morocco’s desert regions" loading="lazy" /><span>SAHARA & SOUTH</span><h3>Longer desert journeys</h3><b>Explore destination ↗</b></Link>
-              <Link href="/destinations/atlantic-coast" className="journal-destination-card"><img src="/images/atlantic-coast-cycling-tour-morocco.jpg" alt="Cycling landscape along Morocco’s Atlantic Coast" loading="lazy" /><span>ATLANTIC COAST</span><h3>Coastal roads and rural tracks</h3><b>Explore destination ↗</b></Link>
+              <Link href="/destinations/atlas-mountains" className="journal-destination-card">
+                <img src="/images/atlas-mountains-cycling-expedition.jpg" alt="Mountain bike terrain in Morocco’s High Atlas" loading="lazy" />
+                <div className="journal-destination-card__content"><span>HIGH ATLAS · MTB &amp; E-MTB</span><h3>Atlas Mountains</h3><p>Explore mountain valleys, village paths and routes shaped by elevation and terrain.</p><b>Explore the Atlas <span aria-hidden="true">↗</span></b></div>
+              </Link>
+              <Link href="/destinations/imlil-toubkal" className="journal-destination-card">
+                <img src="/images/toubkal-imlil-enduro-mtb-expedition.jpg" alt="Cycling landscape around Imlil and Mount Toubkal" loading="lazy" />
+                <div className="journal-destination-card__content"><span>IMLIL &amp; TOUBKAL · MOUNTAIN RIDES</span><h3>Imlil &amp; Mount Toubkal</h3><p>Plan rides among high mountain villages, valley tracks and dramatic Atlas scenery.</p><b>Explore Imlil &amp; Toubkal <span aria-hidden="true">↗</span></b></div>
+              </Link>
+              <Link href="/destinations/agafay-desert" className="journal-destination-card">
+                <img src="/images/Agafay-desert-morocco.jpg" alt="Rocky Agafay Desert outside Marrakech" loading="lazy" />
+                <div className="journal-destination-card__content"><span>AGAFAY · GRAVEL &amp; E-MTB</span><h3>Agafay Desert</h3><p>Discover rocky tracks and open desert scenery within reach of Marrakech.</p><b>Explore Agafay <span aria-hidden="true">↗</span></b></div>
+              </Link>
+              <Link href="/destinations/anti-atlas" className="journal-destination-card">
+                <img src="/images/anti-atlas-cycling-tour.jpg" alt="Mountain cycling landscape in Morocco’s Anti-Atlas" loading="lazy" />
+                <div className="journal-destination-card__content"><span>ANTI-ATLAS · GRAVEL &amp; MTB</span><h3>Anti-Atlas</h3><p>Compare quieter mountain roads, remote tracks and southern landscapes.</p><b>Explore the Anti-Atlas <span aria-hidden="true">↗</span></b></div>
+              </Link>
+              <Link href="/destinations/sahara-desert" className="journal-destination-card">
+                <img src="/images/sahara-desert-cycling-expeditions.jpg" alt="Desert cycling landscapes in southern Morocco" loading="lazy" />
+                <div className="journal-destination-card__content"><span>SAHARA &amp; SOUTH · MULTI-DAY RIDES</span><h3>Sahara &amp; Southern Morocco</h3><p>Explore longer journeys across desert-edge regions, valleys and historic routes.</p><b>Explore the South <span aria-hidden="true">↗</span></b></div>
+              </Link>
+              <Link href="/destinations/atlantic-coast" className="journal-destination-card">
+                <img src="/images/atlantic-coast-cycling-tour-morocco.jpg" alt="Cycling along Morocco’s Atlantic Coast" loading="lazy" />
+                <div className="journal-destination-card__content"><span>ATLANTIC COAST · ROAD &amp; GRAVEL</span><h3>Atlantic Coast</h3><p>Ride coastal roads and rural tracks, with Essaouira and the shoreline in view.</p><b>Explore the coast <span aria-hidden="true">↗</span></b></div>
+              </Link>
+            </div>
+            <div className="journal-destination-action">
+              <Link className="cl-button cl-button--dark" href="/destinations">Browse all Morocco destinations <span aria-hidden="true">↗</span></Link>
             </div>
           </div>
         </section>
@@ -1122,20 +1233,28 @@ export default function JournalPage() {
         .journal-article-read-link { display: inline-flex; align-items: center; gap: 10px; min-height: 42px; padding: 11px 14px; background: #24251f; color: #fff; text-decoration: none; font-size: 12px; font-weight: 800; letter-spacing: .02em; transition: background .2s ease; }
         .journal-article-read-link:hover { background: #bd5a36; }
         .journal-long-article__actions .cl-text-link { display: inline-flex; align-self: flex-start; margin-top: 0; padding-top: 0; }
-        .journal-destination-band { padding: clamp(70px, 8vw, 100px) 0; background: #eeece6; }
-        .journal-destination-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 34px; }
-        .journal-destination-card { position: relative; display: flex; min-height: 325px; flex-direction: column; justify-content: flex-end; overflow: hidden; padding: 22px; color: #fff; text-decoration: none; background: #25251f; }
-        .journal-destination-card::after { position: absolute; inset: 0; content: ""; background: linear-gradient(180deg, rgba(0,0,0,.02) 14%, rgba(0,0,0,.75) 100%); }
-        .journal-destination-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
-        .journal-destination-card:hover img { transform: scale(1.05); }
-        .journal-destination-card > *:not(img) { position: relative; z-index: 1; }
-        .journal-destination-card span { font-size: 10px; font-weight: 800; letter-spacing: .15em; }
-        .journal-destination-card h3 { margin: 11px 0 14px; font-size: 23px; line-height: 1.15; }
-        .journal-destination-card b { font-size: 12px; }
+        .journal-destination-band { padding: clamp(68px, 7vw, 96px) 0; background: #f3f0e8; }
+        .journal-destination-heading { margin-bottom: 30px; }
+        .journal-destination-heading h2 { max-width: 670px; }
+        .journal-destination-heading > p { max-width: 510px; }
+        .journal-destination-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 30px; }
+        .journal-destination-card { position: relative; display: flex; min-width: 0; min-height: 370px; flex-direction: column; justify-content: flex-end; overflow: hidden; padding: 0; border: 1px solid rgba(31,47,37,.14); border-radius: 13px; color: #fff; text-decoration: none; background: #25251f; box-shadow: 0 7px 20px rgba(39,38,31,.09); isolation: isolate; }
+        .journal-destination-card::after { position: absolute; z-index: 0; inset: 0; content: ""; background: linear-gradient(180deg, rgba(13,25,19,.02) 12%, rgba(13,25,19,.22) 42%, rgba(13,25,19,.88) 100%); transition: background .25s ease; }
+        .journal-destination-card img { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+        .journal-destination-card:hover img { transform: scale(1.045); }
+        .journal-destination-card:hover::after { background: linear-gradient(180deg, rgba(13,25,19,.05) 8%, rgba(13,25,19,.35) 45%, rgba(13,25,19,.92) 100%); }
+        .journal-destination-card__content { position: relative; z-index: 1; padding: 25px 23px 22px; }
+        .journal-destination-card__content > span { display: inline-block; margin-bottom: 12px; color: #f0c982; font-size: 10px; font-weight: 800; letter-spacing: .12em; line-height: 1.5; }
+        .journal-destination-card__content h3 { margin: 0 0 9px; color: #fff; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(24px, 2.3vw, 31px); font-weight: 500; line-height: 1.12; }
+        .journal-destination-card__content p { max-width: 390px; margin: 0 0 17px; color: rgba(255,255,255,.86); font-size: 14px; line-height: 1.65; }
+        .journal-destination-card__content b { display: inline-flex; align-items: center; gap: 9px; color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .02em; }
+        .journal-destination-action { display: flex; justify-content: center; margin-top: 28px; }
+        .journal-destination-action .cl-button { display: inline-flex; align-items: center; gap: 12px; }
         .journal-faq { padding-top: 20px; }
         .journal-final-cta { margin-top: 0; }
         @media (max-width: 1000px) {
-          .journal-category-grid, .journal-destination-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+          .journal-category-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+          .journal-destination-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
           .journal-article-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
           .journal-long-reads__list { gap: 20px; }
           .journal-long-article__image { margin-right: 17px; margin-left: 17px; }
@@ -1145,6 +1264,7 @@ export default function JournalPage() {
         @media (max-width: 680px) {
           .journal-page .cl-hero { min-height: 620px; }
           .journal-category-grid, .journal-article-grid, .journal-destination-grid { grid-template-columns: 1fr; }
+          .journal-destination-card { min-height: 320px; }
           .journal-category-card { min-height: 195px; }
           .journal-featured__grid, .journal-dark-band__inner { grid-template-columns: 1fr; }
           .journal-featured__image, .journal-featured__image img { min-height: 280px; }
