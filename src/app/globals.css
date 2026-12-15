@@ -6540,6 +6540,7 @@ html body main.atlas-tour .at-rider-reviews-note { margin: 16px 0 0 !important; 
     font-size: 18px !important;
   }
 }
+
 /* Match the supplied accordion screenshot: full-width white rows and orange chevrons. */
 html body main.atlas-tour .at-faq-section { padding-block: clamp(30px, 4vw, 54px) !important; background: #f8f7f5 !important; }
 html body main.atlas-tour .at-faq-layout { display: grid !important; grid-template-columns: minmax(0,1fr) !important; gap: 18px !important; }
@@ -9152,4 +9153,558 @@ html body .cycling-home__faq-list details { border-radius: 12px !important; }
   html body :is(.at-faq-list details > p, .cl-faq-item > p, .cycling-home__faq-list details > p, .faq-list details > p, .article-faq details > p, .italian-route-faq-list details > p) { padding: 0 16px 17px !important; font-size: 14px !important; }
   html body .at-faq-list details > p { padding-left: 60px !important; }
   html body .article-faq { margin-top: 34px !important; padding: 20px 15px !important; }
+}
+
+/* =========================================================
+   MOUNTAIN BIKE MOROCCO — NAVBAR + FOOTER FINISH
+   ========================================================= */
+
+.site-header.premium-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  border-bottom: 1px solid #e8e8e1;
+  background: rgba(255, 254, 250, .98);
+  color: #153d32;
+  box-shadow: 0 5px 20px rgba(17, 48, 39, .045);
+  backdrop-filter: blur(12px);
+}
+
+.site-header.premium-header.is-scrolled {
+  box-shadow: 0 8px 24px rgba(17, 48, 39, .1);
+}
+
+.premium-header-inner {
+  width: min(1500px, calc(100% - 64px));
+  min-height: 82px;
+  gap: clamp(15px, 1.65vw, 26px);
+}
+
+.premium-logo img {
+  width: 184px;
+  height: 62px;
+}
+
+.premium-desktop-nav {
+  gap: clamp(12px, 1.45vw, 23px);
+}
+
+.premium-nav-link,
+.premium-nav-trigger {
+  min-height: 46px;
+  color: #173d32;
+  font-size: clamp(12px, .9vw, 15px);
+  font-weight: 700;
+}
+
+.premium-nav-link::after,
+.premium-nav-trigger::after {
+  bottom: 2px;
+  height: 2px;
+  background: #e3ad2d;
+}
+
+.premium-nav-link:hover,
+.premium-nav-trigger:hover,
+.premium-nav-item.is-open > .premium-nav-trigger {
+  color: #a9622d;
+}
+
+.premium-header-inner > .premium-header-cta {
+  width: 160px;
+  min-width: 160px;
+  max-width: 160px;
+  height: 44px;
+  min-height: 44px;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: #f4b72f;
+  color: #173d32;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0;
+  line-height: 1;
+  text-transform: none;
+}
+
+.premium-header-inner > .premium-header-cta:hover {
+  background: #ffc64c;
+  color: #173d32;
+}
+
+.premium-header-inner > .premium-header-cta > span:last-child {
+  color: inherit;
+  font-size: 17px;
+}
+
+.premium-mega-menu {
+  top: calc(100% - 1px);
+  left: 50%;
+  grid-template-columns: minmax(155px, .62fr) minmax(390px, 1.6fr) minmax(210px, .9fr);
+  gap: 22px;
+  width: min(1010px, calc(100vw - 56px));
+  max-height: min(70vh, 560px);
+  padding: 22px;
+  border: 1px solid #e8e5dc;
+  border-radius: 0 0 16px 16px;
+  background: #fffefa;
+  box-shadow: 0 22px 46px rgba(18, 43, 34, .16);
+  transform: translateX(-50%);
+}
+
+.mega-menu-heading {
+  padding: 6px 18px 6px 0;
+  border-color: #e5e2d8;
+}
+
+.mega-eyebrow {
+  margin-bottom: 13px;
+  color: #9c6825;
+  font-size: 9px;
+  letter-spacing: .13em;
+}
+
+.mega-menu-title {
+  color: #173d32;
+  font-size: 22px;
+  line-height: 1.18;
+}
+
+.mega-menu-description {
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.mega-menu-links {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px 14px;
+}
+
+.mega-menu-link {
+  min-height: 54px;
+  padding: 8px 7px;
+  border-bottom-color: #eeece5;
+  border-radius: 5px;
+}
+
+.mega-menu-link:hover {
+  background: #f5f3eb;
+  color: #a9622d;
+}
+
+.mega-link-title {
+  color: #193e33;
+  font-size: 12px;
+}
+
+.mega-link-detail {
+  font-size: 10px;
+}
+
+.mega-menu-feature {
+  position: relative;
+  display: flex;
+  min-height: 250px;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #19483a;
+  color: white;
+  text-decoration: none;
+}
+
+.mega-menu-feature__image {
+  position: absolute;
+  inset: 0;
+  background-position: center;
+  background-size: cover;
+  transition: transform .4s ease;
+}
+
+.mega-menu-feature:hover .mega-menu-feature__image {
+  transform: scale(1.05);
+}
+
+.mega-menu-feature__copy {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-height: 112px;
+  justify-content: flex-end;
+  padding: 36px 16px 15px;
+  background: linear-gradient(180deg, transparent, rgba(8, 32, 25, .9));
+}
+
+.mega-menu-feature__copy > span:first-child {
+  color: #f3c34f;
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: .12em;
+}
+
+.mega-menu-feature__copy strong {
+  max-width: 190px;
+  font-size: 17px;
+  line-height: 1.2;
+}
+
+.mega-menu-feature__arrow {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  font-size: 19px;
+}
+
+/* Footer association band: partner wordmarks above a cycling landscape. */
+.morocco-footer__association {
+  overflow: hidden;
+  padding-top: clamp(30px, 4vw, 56px);
+  background: #f3f1e9;
+  color: #173d31;
+  text-align: center;
+}
+
+.morocco-footer__association > h2 {
+  margin: 0 20px clamp(20px, 2.5vw, 34px);
+  color: #20392e;
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: clamp(18px, 1.8vw, 27px);
+  font-weight: 800;
+  letter-spacing: .055em;
+  line-height: 1.2;
+}
+
+.morocco-footer__association-logos {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(10px, 1.8vw, 28px);
+  width: min(1180px, calc(100% - 64px));
+  min-height: 54px;
+  margin: 0 auto clamp(20px, 2.5vw, 34px);
+}
+
+.morocco-footer__association-logo {
+  display: inline-flex;
+  min-width: 0;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  color: #243b32;
+  font-family: Arial, sans-serif;
+  font-size: clamp(11px, 1.1vw, 17px);
+  font-weight: 800;
+  line-height: 1.05;
+  text-decoration: none;
+  transition: transform .2s ease, opacity .2s ease;
+}
+
+.morocco-footer__association-logo:hover {
+  transform: translateY(-2px);
+  opacity: .75;
+}
+
+.morocco-footer__association-logo--tripadvisor { color: #39754b; }
+.morocco-footer__association-logo--pinkbike { color: #20251f; font-style: italic; letter-spacing: -.08em; }
+.morocco-footer__association-logo--lonelyplanet { color: #294f91; font-family: Georgia, serif; letter-spacing: -.08em; }
+.morocco-footer__association-logo--kayak { color: #1769aa; font-size: clamp(13px, 1.25vw, 20px); letter-spacing: -.08em; }
+.morocco-footer__association-logo--nomadicmatt { color: #30352e; font-family: Georgia, serif; }
+.morocco-footer__association-logo--radavist { color: #222; font-family: Georgia, serif; letter-spacing: -.06em; }
+.morocco-footer__association-logo--rockshox { color: #bf542f; font-style: italic; letter-spacing: -.05em; }
+.morocco-footer__association-logo--scott { color: #1d292c; letter-spacing: .12em; }
+.morocco-footer__association-logo--shimano { color: #075ca9; font-style: italic; }
+.morocco-footer__association-logo--sram { color: #a8342d; letter-spacing: .12em; }
+
+.morocco-footer__landscape {
+  position: relative;
+  height: clamp(145px, 16vw, 265px);
+  overflow: hidden;
+  background: #f3f1e9;
+}
+
+.morocco-footer__landscape > svg {
+  display: block;
+  width: 100%;
+  min-width: 1200px;
+  height: 100%;
+}
+
+.morocco-footer__bike-icons {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+}
+
+.morocco-footer__type-icon {
+  position: absolute;
+  display: block;
+  width: clamp(23px, 2vw, 31px);
+  height: clamp(23px, 2vw, 31px);
+  flex: 0 0 auto;
+  overflow: visible;
+  fill: #173d31;
+}
+
+.morocco-footer__type-icon--mtb { left: 13%; bottom: 38%; fill: #173d31; }
+.morocco-footer__type-icon--emtb { left: 36%; bottom: 51%; fill: #173d31; }
+.morocco-footer__type-icon--road { left: 61%; bottom: 41%; fill: #315d4c; }
+.morocco-footer__type-icon--gravel { left: 83%; bottom: 48%; fill: #173d31; }
+.morocco-footer__type-accent {
+  fill: none;
+  stroke: #e3b22e;
+  stroke-width: .8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.morocco-footer__type-icon--emtb .morocco-footer__type-accent,
+.morocco-footer__type-icon--gravel .morocco-footer__type-accent { fill: #e3b22e; stroke: none; }
+
+.footer-mountain-back { fill: #d5ded5; }
+.footer-mountain-mid { fill: #aabcae; }
+.footer-mountain-front,
+.footer-trail { fill: #173d31; }
+@media (max-width: 1050px) {
+  .morocco-footer__association-logos {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    width: min(800px, calc(100% - 48px));
+    row-gap: 4px;
+  }
+}
+
+@media (max-width: 560px) {
+  .morocco-footer__association { padding-top: 28px; }
+  .morocco-footer__association > h2 { margin-bottom: 16px; font-size: 16px; }
+  .morocco-footer__association-logos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: calc(100% - 36px);
+    gap: 2px 14px;
+    margin-bottom: 16px;
+  }
+  .morocco-footer__association-logo { min-height: 34px; font-size: 13px; }
+  .morocco-footer__landscape { height: 145px; }
+  .morocco-footer__landscape > svg { min-width: 850px; }
+  .morocco-footer__type-icon { width: 20px; height: 20px; }
+  .morocco-footer__type-icon--mtb { left: 8%; bottom: 33%; }
+  .morocco-footer__type-icon--emtb { left: 32%; bottom: 46%; }
+  .morocco-footer__type-icon--road { left: 59%; bottom: 35%; }
+  .morocco-footer__type-icon--gravel { left: 83%; bottom: 44%; }
+}
+
+@media (max-width: 1180px) and (min-width: 961px) {
+  .premium-header-inner { width: calc(100% - 40px); min-height: 76px; gap: 12px; }
+  .premium-logo img { width: 150px; height: 54px; }
+  .premium-desktop-nav { gap: 10px; }
+  .premium-nav-link,
+  .premium-nav-trigger { font-size: 11px; }
+  .premium-header-inner > .premium-header-cta {
+    width: 145px;
+    min-width: 145px;
+    max-width: 145px;
+    padding-inline: 11px;
+    font-size: 11px;
+  }
+  .premium-mega-menu {
+    grid-template-columns: 145px minmax(340px, 1fr) 210px;
+    width: min(900px, calc(100vw - 36px));
+    gap: 15px;
+    padding: 18px;
+  }
+}
+
+@media (max-width: 960px) {
+  .premium-header-inner { width: calc(100% - 36px); min-height: 76px; }
+  .premium-logo img { width: 160px; height: 56px; }
+  .premium-desktop-nav,
+  .premium-header-inner > .premium-header-cta { display: none; }
+  .premium-mobile-toggle { display: inline-flex; }
+}
+
+@media (max-width: 600px) {
+  .premium-header-inner { width: calc(100% - 30px); min-height: 70px; }
+  .premium-logo img { width: 142px; height: 50px; }
+}
+
+/* Small bike-type marks on tour-card photos. */
+:is(
+  .cycling-home__tour-image,
+  .agafay-destination-page__card-image,
+  .anti-atlas-page__card-image,
+  .atlantic-coast-destination-page__card-image,
+  .atlas-ebike-page__card-image,
+  .atlas-mountains-page__card-image,
+  .atlas-mtb-guide-page__card-image,
+  .atlas-mtb-page__card-image,
+  .beginner-mtb-page__card-image,
+  .emtb-page__card-image,
+  .enduro-mtb-page__card-image,
+  .family-mtb-page__card-image,
+  .gravel-page__card-image,
+  .imlil-page__card-image,
+  .luxury-mtb-guide-page__card-image,
+  .luxury-page__card-image,
+  .marrakech-atlas-ebike-page__card-image,
+  .marrakech-cycling-page__card-image,
+  .marrakech-destination-page__card-image,
+  .marrakech-mtb-guide-page__card-image,
+  .morocco-ebike-page__card-image,
+  .morocco-gravel-guide-page__card-image,
+  .morocco-road-guide-page__card-image,
+  .mtb-page__card-image,
+  .one-day-mtb-page__card-image,
+  .private-groups-page__card-image,
+  .private-mtb-guide-page__card-image,
+  .road-page__card-image
+)::before {
+  position: absolute;
+  z-index: 4;
+  right: 14px;
+  bottom: 14px;
+  display: block;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, .9);
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, .96);
+  background-image: url("/images/tour-card-icons/mtb.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 25px 25px;
+  box-shadow: 0 5px 18px rgba(14, 30, 23, .23);
+  content: "";
+  pointer-events: none;
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+
+.cycling-home__tour-image[data-bike-type="emtb"]::before,
+.emtb-page__card-image::before,
+.atlas-ebike-page__card-image::before,
+.marrakech-atlas-ebike-page__card-image::before,
+.morocco-ebike-page__card-image::before,
+.cycling-home__tour-image[href*="e-bike"]::before,
+.cycling-home__tour-image[href*="ebike"]::before,
+.cycling-home__tour-image[href*="emtb"]::before,
+.cycling-home__tour-image[href*="electric"]::before,
+[class*="card-image"][href*="e-bike"]::before,
+[class*="card-image"][href*="ebike"]::before,
+[class*="card-image"][href*="emtb"]::before {
+  background-image: url("/images/tour-card-icons/emtb.svg");
+}
+
+.cycling-home__tour-image[data-bike-type="gravel"]::before,
+.gravel-page__card-image::before,
+.morocco-gravel-guide-page__card-image::before,
+.cycling-home__tour-image[href*="gravel"]::before,
+[class*="card-image"][href*="gravel"]::before {
+  background-image: url("/images/tour-card-icons/gravel.svg");
+}
+
+.cycling-home__tour-image[data-bike-type="road"]::before,
+.road-page__card-image::before,
+.morocco-road-guide-page__card-image::before,
+.cycling-home__tour-image[href*="road"]::before,
+[class*="card-image"][href*="road"]::before {
+  background-image: url("/images/tour-card-icons/road.svg");
+}
+
+.cycling-home__tour-image[href*="mtb"]::before,
+.cycling-home__tour-image[href*="enduro"]::before,
+.mtb-page__card-image::before,
+.family-mtb-page__card-image::before,
+.atlas-mtb-guide-page__card-image::before,
+.atlas-mtb-page__card-image::before,
+.beginner-mtb-page__card-image::before,
+.enduro-mtb-page__card-image::before,
+.luxury-mtb-guide-page__card-image::before,
+.marrakech-mtb-guide-page__card-image::before,
+.one-day-mtb-page__card-image::before,
+.private-mtb-guide-page__card-image::before,
+[class*="card-image"][href*="mtb"]::before,
+[class*="card-image"][href*="enduro"]::before {
+  background-image: url("/images/tour-card-icons/mtb.svg");
+}
+
+/* Explicit card type always wins over slug-based guesses (for example, e-MTB slugs). */
+.cycling-home__tour-image[data-bike-type="emtb"]::before { background-image: url("/images/tour-card-icons/emtb.svg"); }
+.cycling-home__tour-image[data-bike-type="gravel"]::before { background-image: url("/images/tour-card-icons/gravel.svg"); }
+.cycling-home__tour-image[data-bike-type="road"]::before { background-image: url("/images/tour-card-icons/road.svg"); }
+
+.cycling-home__tour-card:hover .cycling-home__tour-image::before,
+.mtb-page__card:hover .mtb-page__card-image::before,
+.emtb-page__card:hover .emtb-page__card-image::before,
+.gravel-page__card:hover .gravel-page__card-image::before,
+.road-page__card:hover .road-page__card-image::before,
+.luxury-page__card:hover .luxury-page__card-image::before,
+.private-groups-page__card:hover .private-groups-page__card-image::before,
+.marrakech-cycling-page__card:hover .marrakech-cycling-page__card-image::before,
+.family-mtb-page__card:hover .family-mtb-page__card-image::before {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 8px 22px rgba(14, 30, 23, .28);
+}
+
+.events-page .cycling-home__tour-image::before {
+  display: none;
+}
+
+@media (max-width: 620px) {
+  :is(
+    .cycling-home__tour-image,
+    .agafay-destination-page__card-image,
+    .anti-atlas-page__card-image,
+    .atlantic-coast-destination-page__card-image,
+    .atlas-ebike-page__card-image,
+    .atlas-mountains-page__card-image,
+    .atlas-mtb-guide-page__card-image,
+    .atlas-mtb-page__card-image,
+    .beginner-mtb-page__card-image,
+    .mtb-page__card-image,
+    .family-mtb-page__card-image,
+    .emtb-page__card-image,
+    .enduro-mtb-page__card-image,
+    .gravel-page__card-image,
+    .imlil-page__card-image,
+    .luxury-mtb-guide-page__card-image,
+    .road-page__card-image,
+    .luxury-page__card-image,
+    .private-groups-page__card-image,
+    .marrakech-cycling-page__card-image,
+    .marrakech-atlas-ebike-page__card-image,
+    .marrakech-destination-page__card-image,
+    .marrakech-mtb-guide-page__card-image,
+    .morocco-ebike-page__card-image,
+    .morocco-gravel-guide-page__card-image,
+    .morocco-road-guide-page__card-image,
+    .one-day-mtb-page__card-image,
+    .private-mtb-guide-page__card-image,
+    .atlas-mtb-page__card-image
+  )::before {
+    right: 11px;
+    bottom: 11px;
+    width: 38px;
+    height: 38px;
+    background-size: 23px 23px;
+  }
+}
+/* Itinerary only: one outer frame; keep its table content and styling inside it. */
+html body main.atlas-tour.at-editorial-tour .at-itinerary-section > .at-container {
+  padding: 24px !important;
+  border: 1px solid #d5d1c8 !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  box-shadow: 0 4px 16px rgba(40,35,25,.07) !important;
+}
+html body main.atlas-tour.at-editorial-tour .at-itinerary-section .at-itinerary-table-head {
+  border: 0 !important;
+  border-radius: 11px 11px 0 0 !important;
+}
+html body main.atlas-tour.at-editorial-tour .at-itinerary-section .at-itinerary-list {
+  border: 0 !important;
+  border-radius: 0 0 11px 11px !important;
+  box-shadow: none !important;
 }

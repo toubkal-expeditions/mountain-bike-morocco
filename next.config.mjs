@@ -6,6 +6,11 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: "/atlas-mountains-e-bike-tour",
+        destination: "/cycling-trips/trip/atlas-mountains-e-bike-tour-4-day",
+        permanent: true,
+      },
+      {
         source: "/cycling-trips/trip/atlas-bike-adventure-4-day",
         destination: "/cycling-trips/trip/atlas-berber-villages-cycling-tour-3-day",
         permanent: true,

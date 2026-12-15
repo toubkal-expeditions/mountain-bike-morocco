@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 
 const cyclingLinks = [
@@ -139,24 +139,55 @@ const italianNavLabels: Record<string, string> = {
 };
 
 function MegaMenu({
+  kind,
   label,
   links,
   open,
   onToggle,
+  onHover,
+  onLeave,
   onNavigate,
   isSpanish,
   isItalian,
 }: {
+  kind: MenuName;
   label: string;
   links: NavLink[];
   open: boolean;
   onToggle: () => void;
+  onHover: () => void;
+  onLeave: () => void;
   onNavigate: () => void;
   isSpanish: boolean;
   isItalian: boolean;
 }) {
+  const featured = {
+    cycling: {
+      image: "/images/atlas-mountains-cycling-tour-morocco.jpg",
+      href: "/cycling-trips",
+      eyebrow: "RIDE MOROCCO",
+      title: "All Cycling Tours",
+    },
+    guides: {
+      image: "/images/singletrack-mtb-atlas-mountains.jpg",
+      href: "/mountain-bike-tours-from-marrakech",
+      eyebrow: "LOCAL KNOWLEDGE",
+      title: "MTB Guides",
+    },
+    destinations: {
+      image: "/images/Atlas-Mountains-Bike-trip-From-Marrakech.jpg",
+      href: "/destinations",
+      eyebrow: "EXPLORE THE LANDSCAPES",
+      title: "All Destinations",
+    },
+  }[kind];
+
   return (
-    <div className={`premium-nav-item nav-dropdown ${open ? "is-open" : ""}`}>
+    <div
+      className={`premium-nav-item nav-dropdown ${open ? "is-open" : ""}`}
+      onMouseEnter={onHover}
+      onMouseLeave={onLeave}
+    >
       <button
         type="button"
         className="premium-nav-trigger nav-dropdown-trigger"
@@ -214,6 +245,15 @@ function MegaMenu({
             </Link>
           ))}
         </div>
+
+        <Link className="mega-menu-feature" href={links[0]?.href ?? featured.href} onClick={onNavigate}>
+          <span className="mega-menu-feature__image" style={{ backgroundImage: `url("${featured.image}")` }} />
+          <span className="mega-menu-feature__copy">
+            <span>{featured.eyebrow}</span>
+            <strong>{links[0]?.label ?? featured.title}</strong>
+            <span className="mega-menu-feature__arrow" aria-hidden="true">↗</span>
+          </span>
+        </Link>
       </div>
     </div>
   );
@@ -248,21 +288,44 @@ export default function Header() {
   const [languageOpen, setLanguageOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [showBackToTop, setShowBackToTop] = useState(false);
+  const menuCloseTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const englishPath = pathname?.replace(/^\/(?:es|it)(?=\/|$)/, "") || "/";
   const spanishPath = `/es${englishPath === "/" ? "" : englishPath}`;
   const italianPath = `/it${englishPath === "/" ? "" : englishPath}`;
 
+  const clearMenuCloseTimer = () => {
+    if (menuCloseTimer.current) {
+      clearTimeout(menuCloseTimer.current);
+      menuCloseTimer.current = null;
+    }
+  };
+
+  const openMenu = (menu: MenuName) => {
+    clearMenuCloseTimer();
+    setActiveMenu(menu);
+  };
+
+  const toggleMenu = (menu: MenuName) => {
+    clearMenuCloseTimer();
+    setActiveMenu((current) => (current === menu ? null : menu));
+  };
+
+  const scheduleMenuClose = () => {
+    clearMenuCloseTimer();
+    menuCloseTimer.current = setTimeout(() => {
+      setActiveMenu(null);
+      menuCloseTimer.current = null;
+    }, 550);
+  };
+
   const closeMenus = () => {
+    clearMenuCloseTimer();
     setActiveMenu(null);
     setMobileOpen(false);
     setMobileCyclingOpen(false);
     setMobileGuidesOpen(false);
     setMobileDestinationsOpen(false);
     setLanguageOpen(false);
-  };
-
-  const toggleDesktopMenu = (menu: MenuName) => {
-    setActiveMenu((current) => (current === menu ? null : menu));
   };
 
   useEffect(() => {
@@ -279,6 +342,7 @@ export default function Header() {
     window.addEventListener("scroll", updateScrollState, { passive: true });
     window.addEventListener("keydown", handleKeyDown);
     return () => {
+      clearMenuCloseTimer();
       window.removeEventListener("scroll", updateScrollState);
       window.removeEventListener("keydown", handleKeyDown);
     };
@@ -325,30 +389,39 @@ export default function Header() {
           </Link>
 
           <MegaMenu
+            kind="cycling"
             label={isSpanish ? "Rutas en bicicleta" : isItalian ? "Tour in bici" : "Cycling Trips"}
             links={localizeLinks(cyclingLinks)}
             open={activeMenu === "cycling"}
-            onToggle={() => toggleDesktopMenu("cycling")}
+            onToggle={() => toggleMenu("cycling")}
+            onHover={() => openMenu("cycling")}
+            onLeave={scheduleMenuClose}
             onNavigate={closeMenus}
             isSpanish={isSpanish}
             isItalian={isItalian}
           />
 
           <MegaMenu
+            kind="guides"
             label={isSpanish ? "Guías MTB" : isItalian ? "Guide MTB" : "MTB Guides"}
             links={localizeLinks(guideLinks)}
             open={activeMenu === "guides"}
-            onToggle={() => toggleDesktopMenu("guides")}
+            onToggle={() => toggleMenu("guides")}
+            onHover={() => openMenu("guides")}
+            onLeave={scheduleMenuClose}
             onNavigate={closeMenus}
             isSpanish={isSpanish}
             isItalian={isItalian}
           />
 
           <MegaMenu
+            kind="destinations"
             label={isSpanish ? "Destinos" : isItalian ? "Destinazioni" : "Destinations"}
             links={localizeLinks(destinationLinks)}
             open={activeMenu === "destinations"}
-            onToggle={() => toggleDesktopMenu("destinations")}
+            onToggle={() => toggleMenu("destinations")}
+            onHover={() => openMenu("destinations")}
+            onLeave={scheduleMenuClose}
             onNavigate={closeMenus}
             isSpanish={isSpanish}
             isItalian={isItalian}
@@ -414,15 +487,6 @@ export default function Header() {
           </span>
         </button>
       </div>
-
-      {activeMenu && (
-        <button
-          type="button"
-          className="mega-menu-backdrop"
-          aria-label={isSpanish ? "Cerrar el menú de navegación" : isItalian ? "Chiudi il menu" : "Close navigation menu"}
-          onClick={() => setActiveMenu(null)}
-        />
-      )}
 
       <nav
         id="premium-mobile-navigation"

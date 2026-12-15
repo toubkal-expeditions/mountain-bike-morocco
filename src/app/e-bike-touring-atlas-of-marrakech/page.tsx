@@ -42,7 +42,7 @@ const tours = [
     description:
       "Explore the High Atlas by electric mountain bike on a guided journey through mountain valleys, traditional villages and scenic mountain tracks. Electric assistance makes sustained climbs more accessible while preserving the experience of riding through the mountains. The itinerary can be adapted around your fitness, preferred riding pace and the terrain you want to discover.",
     image: "/images/atlas-mountains-cycling-tour-morocco.jpg",
-    href: "/cycling-trips/trip/atlas-mountains-e-bike-4-day",
+    href: "/cycling-trips/trip/atlas-mountains-e-bike-tour-4-day",
   },
   {
     number: "02",

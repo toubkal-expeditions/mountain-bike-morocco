@@ -518,19 +518,6 @@ const guides = [
   },
 ];
 
-const partnerTiles = [
-  { name: "Tripadvisor", className: "tripadvisor", href: "https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" },
-  { name: "pinkbike", className: "pinkbike", href: "https://www.pinkbike.com/" },
-  { name: "lonely planet", className: "lonelyplanet", href: "https://www.lonelyplanet.com/" },
-  { name: "KAYAK", className: "kayak", href: "https://www.kayak.fr/" },
-  { name: "nomadic matt", className: "nomadicmatt", href: "https://www.nomadicmatt.com/travel-blogs/best-tour-companies-morocco/" },
-  { name: "the Radavist", className: "radavist", href: "https://theradavist.com/riding-moroccos-singletrack" },
-  { name: "ROCKSHOX", className: "rockshox", href: "https://www.sram.com/en/rockshox" },
-  { name: "SCOTT", className: "scott", href: "https://www.scott-sports.com/" },
-  { name: "SHIMANO", className: "shimano", href: "https://bike.shimano.com/" },
-  { name: "SRAM", className: "sram", href: "https://www.sram.com/" },
-];
-
 type TourCardProps = {
   tour: (typeof tours)[number];
 };
@@ -544,9 +531,17 @@ function getTourCardDescription(tour: TourCardProps["tour"]) {
 }
 
 function TourCard({ tour }: TourCardProps) {
+  const bikeType = tour.category.includes("E-MTB")
+    ? "emtb"
+    : tour.category.includes("GRAVEL")
+      ? "gravel"
+      : tour.category.includes("ROAD")
+        ? "road"
+        : "mtb";
+
   return (
     <article className="cycling-home__tour-card english-tour-card">
-      <Link href={tour.href} className="cycling-home__tour-image">
+      <Link href={tour.href} className="cycling-home__tour-image" data-bike-type={bikeType}>
         <img src={tour.image} alt={tour.title} loading="lazy" />
 
         <span className="cycling-home__tour-badge">
@@ -1014,30 +1009,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* RIDER TRUST AND LOCAL CYCLING NETWORK */}
-      <section className="cycling-home__partners" aria-labelledby="cycling-home-partners-title">
-        <div className="page-width cycling-home__partners-layout">
-          <div className="cycling-home__partners-intro">
-            <span className="cycling-home__partners-kicker">Cycling &amp; travel</span>
-            <h2 id="cycling-home-partners-title">The names and resources behind every great ride.</h2>
-            <p>
-              Explore rider reviews, cycling publications, travel resources and
-              bike brands that help inspire and prepare you for a cycling trip
-              in Morocco.
-            </p>
-          </div>
-          <div className="cycling-home__partners-grid" aria-label="Cycling and travel websites, communities, and bike brands">
-            {partnerTiles.map((tile) => {
-              return (
-                <a className={`cycling-home__partner-tile cycling-home__partner-tile--${tile.className}`} href={tile.href} target="_blank" rel="noreferrer" key={tile.name} aria-label={`Visit ${tile.name}`}>
-                  <strong>{tile.name}</strong>
-                </a>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
       {/* CYCLING GALLERY */}
       <section className="cycling-home__section">
         <div className="page-width">
@@ -1161,7 +1132,7 @@ export default function Home() {
       </section>
 
       {/* FAQ */}
-      <section className="cycling-home__faq">
+      <section id="faqs" className="cycling-home__faq">
         <div className="page-width cycling-home__faq-grid">
           <div>
             <p className="cycling-home__eyebrow cycling-home__eyebrow--dark">
@@ -2164,116 +2135,101 @@ export default function Home() {
           line-height: 1.7;
         }
 
-        /* RIDER TRUST / LOCAL CYCLING NETWORK */
+        /* PARTNERS — centered wordmarks over the Morocco riding landscape */
 
         .cycling-home__partners {
-          padding: 58px 0;
-          background: #f3f3f0;
+          overflow: hidden;
+          padding: clamp(52px, 6.8vw, 98px) 0 0;
+          background: var(--home-sand);
         }
 
-        .cycling-home__partners-layout {
-          display: grid;
-          grid-template-columns: minmax(330px, .92fr) minmax(0, 1.48fr);
-          gap: 24px;
-          align-items: stretch;
+        .cycling-home__partners-content {
+          position: relative;
+          z-index: 1;
+          padding-bottom: clamp(36px, 4vw, 58px);
+          text-align: center;
         }
 
-        .cycling-home__partners-intro {
-          display: flex;
-          flex-direction: column;
-          justify-content: center;
-          min-height: 540px;
-          padding: clamp(32px, 4vw, 54px);
-          border-radius: 22px;
-          background: #10474b;
-          color: #fff;
-        }
-
-        .cycling-home__partners-kicker {
-          display: inline-flex;
-          align-self: flex-start;
-          margin-bottom: 34px;
-          padding: 10px 18px;
-          border-radius: 999px;
-          background: #e99b32;
-          color: #273b38;
-          font-size: 14px;
-          font-weight: 700;
-          letter-spacing: .02em;
-        }
-
-        .cycling-home__partners-intro h2 {
-          max-width: 540px;
-          margin: 0 0 22px;
-          color: #fff;
-          font-family: var(--home-serif);
-          font-size: clamp(38px, 4.1vw, 62px);
-          font-weight: 500;
-          line-height: 1.08;
-          letter-spacing: -.035em;
-        }
-
-        .cycling-home__partners-intro p {
-          max-width: 510px;
-          margin: 0;
-          color: rgba(255,255,255,.84);
-          font-size: clamp(16px, 1.35vw, 21px);
-          line-height: 1.65;
+        .cycling-home__partners-content h2 {
+          margin: 0 0 clamp(28px, 3.4vw, 48px);
+          color: var(--home-green);
+          font-family: var(--home-body);
+          font-size: clamp(22px, 2.15vw, 34px);
+          font-weight: 800;
+          letter-spacing: .035em;
+          line-height: 1.15;
         }
 
         .cycling-home__partners-grid {
           display: grid;
-          grid-template-columns: repeat(5, minmax(0, 1fr));
-          grid-template-rows: repeat(2, minmax(170px, 1fr));
-          overflow: hidden;
-          border-top: 1px solid #d9dbd7;
-          border-left: 1px solid #d9dbd7;
-          background: #fff;
+          grid-template-columns: repeat(10, minmax(0, 1fr));
+          align-items: center;
+          gap: clamp(12px, 1.7vw, 28px);
+          width: min(1460px, 100%);
+          margin: 0 auto;
         }
 
         .cycling-home__partner-tile {
-          display: flex;
+          display: grid;
           min-width: 0;
-          align-items: center;
-          justify-content: center;
-          padding: 18px 10px;
-          border-right: 1px solid #d9dbd7;
-          border-bottom: 1px solid #d9dbd7;
-          background: #fff;
-          color: #24464a;
+          min-height: 52px;
+          place-items: center;
+          padding: 6px 2px;
+          border: 0;
+          background: transparent;
+          color: var(--home-green);
           text-align: center;
           text-decoration: none;
-          transition: background .2s ease, color .2s ease;
+          transition: transform .2s ease, opacity .2s ease;
         }
 
         .cycling-home__partner-tile:hover {
-          background: #f7f5ef;
-          color: #b75b27;
+          transform: translateY(-3px);
+          opacity: .78;
         }
 
         .cycling-home__partner-tile strong {
           color: currentColor;
-          font-size: clamp(17px, 1.55vw, 25px);
+          font-size: clamp(13px, 1.05vw, 20px);
           font-weight: 800;
-          letter-spacing: .025em;
-          line-height: 1.1;
+          letter-spacing: -.035em;
+          line-height: 1.08;
           text-align: center;
         }
 
-        .cycling-home__partner-tile--tripadvisor strong { color: #2f6b43; letter-spacing: -.04em; }
-        .cycling-home__partner-tile--pinkbike strong { color: #222; font-size: clamp(18px, 1.8vw, 29px); font-style: italic; letter-spacing: -.07em; }
+        .cycling-home__partner-tile--tripadvisor strong { color: #2f6b43; letter-spacing: -.055em; }
+        .cycling-home__partner-tile--pinkbike strong { color: #20251f; font-size: clamp(14px, 1.2vw, 22px); font-style: italic; letter-spacing: -.07em; }
         .cycling-home__partner-tile--lonelyplanet strong { color: #25529b; font-family: Georgia, serif; font-weight: 700; letter-spacing: -.075em; }
-        .cycling-home__partner-tile--kayak strong { color: #1769aa; font-size: clamp(21px, 2vw, 31px); font-weight: 900; letter-spacing: -.075em; }
+        .cycling-home__partner-tile--kayak strong { color: #1769aa; font-size: clamp(15px, 1.3vw, 24px); font-weight: 900; letter-spacing: -.075em; }
         .cycling-home__partner-tile--nomadicmatt strong { color: #30352e; font-family: Georgia, serif; letter-spacing: -.06em; }
         .cycling-home__partner-tile--radavist strong { color: #222; font-family: Georgia, serif; font-weight: 700; letter-spacing: -.06em; }
-        .cycling-home__partner-tile--rockshox strong { color: #e55c2e; font-style: italic; letter-spacing: -.055em; }
-        .cycling-home__partner-tile--scott strong { color: #1d292c; font-size: clamp(21px, 2vw, 31px); font-weight: 900; letter-spacing: .13em; }
-        .cycling-home__partner-tile--shimano strong { color: #075ca9; font-size: clamp(18px, 1.8vw, 29px); font-style: italic; letter-spacing: -.05em; }
-        .cycling-home__partner-tile--sram strong { color: #cb2727; font-size: clamp(22px, 2vw, 31px); font-weight: 900; letter-spacing: .12em; }
+        .cycling-home__partner-tile--rockshox strong { color: #bf542f; font-style: italic; letter-spacing: -.055em; }
+        .cycling-home__partner-tile--scott strong { color: #1d292c; font-size: clamp(15px, 1.25vw, 23px); font-weight: 900; letter-spacing: .13em; }
+        .cycling-home__partner-tile--shimano strong { color: #075ca9; font-size: clamp(14px, 1.1vw, 21px); font-style: italic; letter-spacing: -.05em; }
+        .cycling-home__partner-tile--sram strong { color: #a8342d; font-size: clamp(15px, 1.25vw, 23px); font-weight: 900; letter-spacing: .12em; }
 
-        .cycling-home__partner-tile:hover strong {
-          filter: brightness(.86);
+        .cycling-home__partners-landscape {
+          height: clamp(180px, 17vw, 310px);
+          overflow: hidden;
+          background: var(--home-sand);
         }
+
+        .cycling-home__partners-landscape svg {
+          display: block;
+          width: 100%;
+          min-width: 1000px;
+          height: 100%;
+        }
+
+        .partners-mountain-back { fill: #d9ded3; }
+        .partners-mountain-mid { fill: #a8b8a5; }
+        .partners-mountain-front { fill: #526d58; }
+        .partners-trail { fill: #263d30; }
+        .partners-sun { fill: #d9aa43; }
+        .partners-wheel,
+        .partners-bike { fill: none; stroke: #263d30; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+        .partners-rider,
+        .partners-rider-head { fill: #263d30; }
 
         /* GALLERY */
 
@@ -2707,21 +2663,8 @@ export default function Home() {
             grid-template-columns: repeat(2, minmax(0, 1fr));
           }
 
-          .cycling-home__partners-layout {
-            grid-template-columns: minmax(0, 1fr);
-          }
-
-          .cycling-home__partners-intro {
-            min-height: 0;
-          }
-
           .cycling-home__partners-grid {
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            grid-template-rows: auto;
-          }
-
-          .cycling-home__partner-tile {
-            min-height: 128px;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
           }
 
           .cycling-home__intro-layout {
@@ -2769,25 +2712,27 @@ export default function Home() {
         }
 
         @media (max-width: 680px) {
-          .cycling-home__partners {
-            padding: 30px 0;
-          }
-
-          .cycling-home__partners-intro {
-            padding: 28px 24px;
-            border-radius: 16px;
-          }
-
-          .cycling-home__partners-kicker {
-            margin-bottom: 24px;
-          }
-
           .cycling-home__partners-grid {
             grid-template-columns: repeat(2, minmax(0, 1fr));
+            max-width: 520px;
+            gap: 10px 18px;
+          }
+
+          .cycling-home__partners-content {
+            padding-bottom: 25px;
+          }
+
+          .cycling-home__partners-content h2 {
+            margin-bottom: 22px;
+            font-size: 21px;
+          }
+
+          .cycling-home__partners-landscape {
+            height: 165px;
           }
 
           .cycling-home__partner-tile {
-            min-height: 104px;
+            min-height: 42px;
           }
 
           .cycling-home__hero {

@@ -28,6 +28,19 @@ const discoverLinks = [
   { label: "All cycling tours", href: "/cycling-trips" },
 ];
 
+const associationLinks = [
+  { name: "Tripadvisor", className: "tripadvisor", href: "https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" },
+  { name: "pinkbike", className: "pinkbike", href: "https://www.pinkbike.com/" },
+  { name: "lonely planet", className: "lonelyplanet", href: "https://www.lonelyplanet.com/" },
+  { name: "KAYAK", className: "kayak", href: "https://www.kayak.fr/" },
+  { name: "nomadic matt", className: "nomadicmatt", href: "https://www.nomadicmatt.com/travel-blogs/best-tour-companies-morocco/" },
+  { name: "the Radavist", className: "radavist", href: "https://theradavist.com/riding-moroccos-singletrack" },
+  { name: "ROCKSHOX", className: "rockshox", href: "https://www.sram.com/en/rockshox" },
+  { name: "SCOTT", className: "scott", href: "https://www.scott-sports.com/" },
+  { name: "SHIMANO", className: "shimano", href: "https://bike.shimano.com/" },
+  { name: "SRAM", className: "sram", href: "https://www.sram.com/" },
+];
+
 function FooterLinks({
   title,
   links,
@@ -68,21 +81,30 @@ export default function SiteFooter() {
 
   return (
     <footer className="morocco-footer">
-      <div className="morocco-footer__pattern" aria-hidden="true">
-        <svg viewBox="0 0 96 34" preserveAspectRatio="xMinYMid slice">
-          <defs>
-            <pattern id="morocco-zellige" width="48" height="34" patternUnits="userSpaceOnUse">
-              <path d="M0 0h48v34H0z" fill="#17455a" />
-              <path d="M0 17 12 5l12 12-12 12zm24-17 12 12-12 12-12-12zm24 17L36 5 24 17l12 12z" fill="none" stroke="#e4b332" strokeWidth="2" />
-              <path d="m12 9 8 8-8 8-8-8zm24-8 8 8-8 8-8-8zm0 16 8 8-8 8-8-8z" fill="#f4eee0" stroke="#0c342d" strokeWidth="1.5" />
-              <circle cx="12" cy="17" r="3" fill="#17836d" />
-              <circle cx="36" cy="9" r="3" fill="#17836d" />
-              <circle cx="36" cy="25" r="3" fill="#17836d" />
-            </pattern>
-          </defs>
-          <rect width="100%" height="34" fill="url(#morocco-zellige)" />
-        </svg>
-      </div>
+      <section className="morocco-footer__association" aria-labelledby="morocco-footer-association-title">
+        <h2 id="morocco-footer-association-title">WE’RE ASSOCIATED WITH</h2>
+        <div className="morocco-footer__association-logos">
+          {associationLinks.map((partner) => (
+            <a className={`morocco-footer__association-logo morocco-footer__association-logo--${partner.className}`} href={partner.href} target="_blank" rel="noreferrer" key={partner.name} aria-label={`Visit ${partner.name}`}>
+              {partner.name}
+            </a>
+          ))}
+        </div>
+        <div className="morocco-footer__landscape" aria-hidden="true">
+          <div className="morocco-footer__bike-icons">
+            <svg className="morocco-footer__type-icon morocco-footer__type-icon--mtb" viewBox="0 0 16 16"><path d="M4 4.5a.5.5 0 0 1 .5-.5H6a.5.5 0 0 1 0 1v.5h4.14l.386-1.158A.5.5 0 0 1 11 4h1a.5.5 0 0 1 0 1h-.64l-.311.935.807 1.29a3 3 0 1 1-.848.53l-.508-.812-2.076 3.322A.5.5 0 0 1 8 10.5H5.959a3 3 0 1 1-1.815-3.274L5 5.856V5h-.5a.5.5 0 0 1-.5-.5m1.5 2.443-.508.814c.5.444.85 1.054.967 1.743h1.139zM8 9.057 9.598 6.5H6.402zM4.937 9.5a2 2 0 0 0-.487-.877l-.548.877zM3.603 8.092A2 2 0 1 0 4.937 10.5H3a.5.5 0 0 1-.424-.765zm7.947.53a2 2 0 1 0 .848-.53l1.026 1.643a.5.5 0 1 1-.848.53z"/><path className="morocco-footer__type-accent" d="m1 5 2-2 2 2"/></svg>
+            <svg className="morocco-footer__type-icon morocco-footer__type-icon--emtb" viewBox="0 0 16 16"><path d="M4 4.5a.5.5 0 0 1 .5-.5H6a.5.5 0 0 1 0 1v.5h4.14l.386-1.158A.5.5 0 0 1 11 4h1a.5.5 0 0 1 0 1h-.64l-.311.935.807 1.29a3 3 0 1 1-.848.53l-.508-.812-2.076 3.322A.5.5 0 0 1 8 10.5H5.959a3 3 0 1 1-1.815-3.274L5 5.856V5h-.5a.5.5 0 0 1-.5-.5m1.5 2.443-.508.814c.5.444.85 1.054.967 1.743h1.139zM8 9.057 9.598 6.5H6.402zM4.937 9.5a2 2 0 0 0-.487-.877l-.548.877zM3.603 8.092A2 2 0 1 0 4.937 10.5H3a.5.5 0 0 1-.424-.765zm7.947.53a2 2 0 1 0 .848-.53l1.026 1.643a.5.5 0 1 1-.848.53z"/><path className="morocco-footer__type-accent" d="m8.5 1.2-1.2 2h1.3l-.9 1.8 2.2-2.4H8.6l.8-1.4z"/></svg>
+            <svg className="morocco-footer__type-icon morocco-footer__type-icon--road" viewBox="0 0 16 16"><path d="M4 4.5a.5.5 0 0 1 .5-.5H6a.5.5 0 0 1 0 1v.5h4.14l.386-1.158A.5.5 0 0 1 11 4h1a.5.5 0 0 1 0 1h-.64l-.311.935.807 1.29a3 3 0 1 1-.848.53l-.508-.812-2.076 3.322A.5.5 0 0 1 8 10.5H5.959a3 3 0 1 1-1.815-3.274L5 5.856V5h-.5a.5.5 0 0 1-.5-.5m1.5 2.443-.508.814c.5.444.85 1.054.967 1.743h1.139zM8 9.057 9.598 6.5H6.402zM4.937 9.5a2 2 0 0 0-.487-.877l-.548.877zM3.603 8.092A2 2 0 1 0 4.937 10.5H3a.5.5 0 0 1-.424-.765zm7.947.53a2 2 0 1 0 .848-.53l1.026 1.643a.5.5 0 1 1-.848.53z"/><path className="morocco-footer__type-accent" d="M1 14.4h2m2 0h2m2 0h2m2 0h2"/></svg>
+            <svg className="morocco-footer__type-icon morocco-footer__type-icon--gravel" viewBox="0 0 16 16"><path d="M4 4.5a.5.5 0 0 1 .5-.5H6a.5.5 0 0 1 0 1v.5h4.14l.386-1.158A.5.5 0 0 1 11 4h1a.5.5 0 0 1 0 1h-.64l-.311.935.807 1.29a3 3 0 1 1-.848.53l-.508-.812-2.076 3.322A.5.5 0 0 1 8 10.5H5.959a3 3 0 1 1-1.815-3.274L5 5.856V5h-.5a.5.5 0 0 1-.5-.5m1.5 2.443-.508.814c.5.444.85 1.054.967 1.743h1.139zM8 9.057 9.598 6.5H6.402zM4.937 9.5a2 2 0 0 0-.487-.877l-.548.877zM3.603 8.092A2 2 0 1 0 4.937 10.5H3a.5.5 0 0 1-.424-.765zm7.947.53a2 2 0 1 0 .848-.53l1.026 1.643a.5.5 0 1 1-.848.53z"/><g className="morocco-footer__type-accent"><circle cx="2" cy="13.5" r=".45"/><circle cx="5" cy="14.2" r=".45"/><circle cx="11" cy="13.6" r=".45"/><circle cx="14" cy="14.2" r=".45"/></g></svg>
+          </div>
+          <svg viewBox="0 0 2048 300" preserveAspectRatio="xMidYMax slice">
+            <path className="footer-mountain-back" d="m0 226 102-33 98 15 132-72 116 38 103-104 127 98 127-45 110 51 119-95 126 84 126-48 151 74 130-56 111 55 132-37 157 70v79H0z" />
+            <path className="footer-mountain-mid" d="m0 245 133-27 121 23 134-49 123 41 120-33 146 52 124-54 151 47 116-35 150 50 135-39 137 46 158-22v55H0z" />
+            <path className="footer-mountain-front" d="m0 270 135-26 149 24 132-27 148 34 144-25 159 18 133-33 147 22 141-26 153 34 152-21 147 27 108-14v43H0z" />
+            <path className="footer-trail" d="M0 281c202-9 346 7 525-2 171-9 285-23 451-9 147 12 244 15 376-1 156-19 278-12 403 1 116 12 207 0 293-7v37H0z" />
+          </svg>
+        </div>
+      </section>
 
       <div className="morocco-footer__main">
         <div className="morocco-footer__brand">

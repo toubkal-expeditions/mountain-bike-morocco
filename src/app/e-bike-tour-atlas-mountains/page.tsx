@@ -42,7 +42,7 @@ const tours = [
     description:
       "Discover the High Atlas on a four-day electric mountain bike journey through mountain valleys, traditional Berber villages and spectacular landscapes. Explore the area around Imlil and Toubkal, with routes combining mountain tracks, scenic climbs and rewarding descents. Pedal assistance makes it possible to explore more of the region while enjoying the experience at a comfortable pace.",
     image: "/images/day-ebike-tour-from-marrakech.jpg",
-    href: "/cycling-trips/trip/atlas-mountains-e-bike-4-day",
+    href: "/cycling-trips/trip/atlas-mountains-e-bike-tour-4-day",
   },
   {
     number: "02",
