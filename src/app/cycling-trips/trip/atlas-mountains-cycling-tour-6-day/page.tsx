@@ -205,7 +205,7 @@ const relatedTours = [
 
 export default function AtlasMountainsCyclingTour6DayPage() {
   return (
-    <main className="atlas-tour at-editorial-tour">
+    <main className="atlas-tour at-editorial-tour atlas-mountains-six-day">
 
       <section className="at-hero at-landscape-hero">
         <figure className="at-landscape-photo">
@@ -247,6 +247,17 @@ export default function AtlasMountainsCyclingTour6DayPage() {
           <a className="at-trip-action at-trip-action-primary" href="#overview-form">Reserve Now <span aria-hidden="true">→</span></a>
         </div>
       </section>
+
+      <nav className="atlas-section-nav" aria-label="Tour sections">
+        <div className="at-container atlas-section-nav-inner">
+          <a href="#overview">Overview</a>
+          <a href="#itinerary">Day by day</a>
+          <a href="#route">The route</a>
+          <a href="#dates-prices">Dates &amp; prices</a>
+          <a href="#included">Included</a>
+          <a href="#faqs">FAQs</a>
+        </div>
+      </nav>
 
       <div className="at-container at-tour-body">
         <div className="at-tour-detail">
@@ -452,6 +463,59 @@ export default function AtlasMountainsCyclingTour6DayPage() {
         </div></div>
       </section>
 
+      <section className="atlas-expedition-route" id="route" aria-labelledby="route-heading">
+        <div className="at-container">
+          <div className="atlas-expedition-section-heading">
+            <div>
+              <span className="at-eyebrow">THE ROUTE</span>
+              <h2 id="route-heading">From Marrakech into the High Atlas</h2>
+            </div>
+            <p>Four riding stages connect Imlil, Azzaden, Ouirgane and Amizmiz. Your guide confirms the final route and riding surfaces with the group before departure.</p>
+          </div>
+          <div className="atlas-route-board">
+            <div className="atlas-route-map" role="img" aria-label="Illustrative route from Marrakech through Imlil, Azzaden Valley, Ouirgane and Amizmiz">
+              <span className="atlas-route-place atlas-route-marrakech">Marrakech</span>
+              <span className="atlas-route-place atlas-route-imlil">Imlil</span>
+              <span className="atlas-route-place atlas-route-azzaden">Azzaden</span>
+              <span className="atlas-route-place atlas-route-ouirgane">Ouirgane</span>
+              <span className="atlas-route-place atlas-route-amizmiz">Amizmiz</span>
+              <svg viewBox="0 0 760 420" aria-hidden="true" focusable="false">
+                <path className="atlas-route-contour" d="M24 80 C120 45 173 105 236 80 S356 94 402 146 S480 229 559 197 S662 225 728 330" />
+                <path className="atlas-route-line" d="M90 78 C180 118 190 194 294 173 S363 254 455 277 S581 247 654 323" />
+                <circle cx="90" cy="78" r="9" /><circle cx="294" cy="173" r="9" /><circle cx="455" cy="277" r="9" /><circle cx="654" cy="323" r="9" />
+              </svg>
+              <span className="atlas-route-note">Illustrative route · final GPX shared before departure</span>
+            </div>
+            <div className="atlas-route-profile">
+              <div className="atlas-route-profile-head"><span>RIDE PROFILE</span><strong>≈ 128 km · ≈ 2,550 m</strong></div>
+              <svg viewBox="0 0 520 220" role="img" aria-label="Illustrative elevation profile">
+                <defs><linearGradient id="atlasProfileFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stopColor="#d49a37" stopOpacity=".42"/><stop offset="1" stopColor="#d49a37" stopOpacity=".04"/></linearGradient></defs>
+                <path className="atlas-profile-area" d="M24 194 L24 170 C78 160 81 105 140 132 S198 50 250 105 S317 67 356 112 S407 79 474 34 L496 194 Z" />
+                <path className="atlas-profile-line" d="M24 170 C78 160 81 105 140 132 S198 50 250 105 S317 67 356 112 S407 79 474 34" />
+                {[24, 140, 250, 356, 474].map((x) => <line key={x} x1={x} y1="20" x2={x} y2="194" />)}
+                <text x="24" y="212">Marrakech</text><text x="200" y="212">Imlil</text><text x="360" y="212">Ouirgane</text><text x="456" y="212">Amizmiz</text>
+              </svg>
+              <p>Daily climbing is planned around the group’s pace. Exact gradients and surfaces are confirmed in the final route file.</p>
+            </div>
+          </div>
+          <div className="atlas-route-rider-image"><img src={images.cycling} alt="Cyclists riding a High Atlas mountain track" loading="lazy" /></div>
+        </div>
+      </section>
+
+      <section className="atlas-dates-section" id="dates-prices" aria-labelledby="dates-prices-heading">
+        <div className="at-container">
+          <div className="atlas-expedition-section-heading">
+            <div><span className="at-eyebrow">DATES &amp; PRICES</span><h2 id="dates-prices-heading">Plan your Atlas departure</h2></div>
+            <p>This is a private guided tour, so you choose the dates that suit your group. We confirm availability, accommodation and the final price in a personalised proposal.</p>
+          </div>
+          <div className="atlas-dates-card">
+            <div className="atlas-dates-row atlas-dates-header"><span>DEPARTURE</span><span>TRIP STYLE</span><span>STATUS</span><span>PRICE</span><span /></div>
+            <div className="atlas-dates-row"><strong>Your preferred dates</strong><span>Private guided · 6 days</span><b className="atlas-status">On request</b><strong>Price on request</strong><a href="#overview-form">Ask for dates</a></div>
+          </div>
+          <div className="atlas-booking-strip"><div><span className="atlas-booking-icon">↗</span><div><strong>How booking works</strong><p>Send your dates, group size and riding experience. We reply with a clear itinerary, availability and a transparent quote before you decide.</p></div></div><a className="at-button" href="#overview-form">Check availability</a></div>
+        </div>
+      </section>
+
       <section className="at-section" id="included">
         <div className="at-container">
           <div className="at-section-head">
@@ -488,6 +552,13 @@ export default function AtlasMountainsCyclingTour6DayPage() {
 
 
 
+      </section>
+
+      <section className="atlas-difficulty-section" id="difficulty" aria-labelledby="difficulty-heading">
+        <div className="at-container atlas-difficulty-grid">
+          <div className="atlas-difficulty-image"><img src={images.valley} alt="Mountain bikers on a High Atlas trail" loading="lazy" /></div>
+          <div className="atlas-difficulty-copy"><span className="at-eyebrow">HOW HARD IS IT?</span><h2 id="difficulty-heading">A rewarding mountain tour, adapted to your group</h2><p>The route combines paved mountain roads, compact rural tracks and sustained climbs between valleys. You should be comfortable riding for several hours and managing repeated climbs, but the guide can adjust the pace, stops and exact line to match your group.</p><ul><li><strong>Riding level</strong><span>Intermediate fitness and confidence on mixed surfaces</span></li><li><strong>Typical riding day</strong><span>≈ 28–42 km · ≈ 400–950 m ascent</span></li><li><strong>Support</strong><span>Local guide, route briefing and agreed transfer support</span></li></ul></div>
+        </div>
       </section>
 
 
