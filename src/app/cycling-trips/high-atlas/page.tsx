@@ -2,16 +2,16 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "High Atlas MTB Tours | Guided Morocco Trips",
+  title: "High Atlas Cycling Tours | Guided Morocco Trips",
   description:
-    "Explore Morocco's High Atlas on a mountain bike adventure featuring rugged singletrack, technical descents, remote valleys and traditional Amazigh villages.",
+    "Explore guided MTB, e-bike, gravel and road cycling tours through Morocco’s High Atlas Mountains, from village rides to multi-day trips.",
   alternates: {
     canonical: "/cycling-trips/high-atlas",
   },
   openGraph: {
-    title: "High Atlas Singletrack Expedition | Mountain Bike Morocco",
+    title: "High Atlas Cycling Tours | Mountain Bike Morocco",
     description:
-      "Discover mountain biking adventures across Morocco's High Atlas Mountains.",
+      "Discover guided cycling tours across Morocco’s High Atlas Mountains.",
     url: "/cycling-trips/high-atlas",
     type: "website",
   },
@@ -19,88 +19,160 @@ export const metadata: Metadata = {
 
 const tripOptions = [
   {
-    number: "01",
-    duration: "6 days",
-    label: "MULTI-DAY SINGLETRACK",
-    title: "Atlas Singletrack Mountain Bike Tour",
-    description:
-      "Explore mountain tracks and singletrack through the Atlas region. Balance challenging riding, mountain scenery and rural communities with daily stages tailored to your experience.",
-    image: "/images/atlas-mountains-singletrack.jpg",
-    href: "/cycling-trips/trip/atlas-singletrack-mountain-bike-tour-6-day",
+    "number": "01",
+    "duration": "6 days",
+    "label": "MTB",
+    "title": "Atlas Singletrack Mountain Bike Tour",
+    "description": "Ride rocky singletrack and village trails through the High Atlas.",
+    "image": "/images/atlas-mountains-cycling-expedition.jpg",
+    "href": "/cycling-trips/trip/atlas-singletrack-mountain-bike-tour-6-day"
   },
   {
-    number: "02",
-    duration: "8 days",
-    label: "EPIC TRAIL EXPEDITION",
-    title: "Epic Singletrack Atlas Mountains",
-    description:
-      "Allow more time for an extended mountain biking journey across varied Atlas terrain. Discuss technical trails, daily distances, elevation and support when planning your expedition.",
-    image: "/images/singletrack-biking-morocco.jpg",
-    href: "/cycling-trips/trip/epic-singletrack-atlas-mountains-8-day",
+    "number": "02",
+    "duration": "2 days",
+    "label": "MTB",
+    "title": "Atlas Mountains MTB Tour",
+    "description": "A short mountain biking escape on Atlas tracks and trails.",
+    "image": "/images/mtb-tour-atlas-mountains.jpg",
+    "href": "/cycling-trips/trip/2-day-atlas-mountains-mtb-tour"
   },
   {
-    number: "03",
-    duration: "5 days",
-    label: "TECHNICAL DESCENTS",
-    title: "Atlas Enduro MTB Tour",
-    description:
-      "Combine mountain climbs with technical descents and rugged trails. Choose routes according to your bike setup, riding ability, trail conditions and preferred level of challenge.",
-    image: "/images/atlas-mountains-enduro-biking-tour.jpg",
-    href: "/cycling-trips/trip/atlas-enduro-mtb-tour-5-day",
+    "number": "03",
+    "duration": "8 days",
+    "label": "MTB",
+    "title": "Atlas Mountains MTB Expedition",
+    "description": "Explore the mountains over eight days of varied riding.",
+    "image": "/images/mountain-biking-atlas-mountains-morocco.jpg",
+    "href": "/cycling-trips/trip/8-day-atlas-mountains-mtb-tour"
   },
   {
-    number: "04",
-    duration: "8 days",
-    label: "PRIVATE MTB ADVENTURE",
-    title: "Mountain Biking Atlas Mountains",
-    description:
-      "Create a mountain biking holiday around your group, preferred terrain and riding pace. Discuss accommodation, transfers, guiding and recovery time when planning your journey.",
-    image: "/images/mountain-biking-atlas-mountains-morocco.jpg",
-    href: "/cycling-trips/trip/mountain-biking-atlas-mountains-8-day",
+    "number": "04",
+    "duration": "5 days",
+    "label": "Enduro",
+    "title": "Atlas Enduro MTB Tour",
+    "description": "Focus on technical descents and rugged mountain trails.",
+    "image": "/images/atlas-mountains-cycling-tour-morocco.jpg",
+    "href": "/cycling-trips/trip/atlas-enduro-mtb-tour-5-day"
   },
+  {
+    "number": "05",
+    "duration": "5 days",
+    "label": "E-MTB",
+    "title": "Atlas Villages by E-Bike",
+    "description": "Ride between Atlas villages with electric assistance.",
+    "image": "/images/atlas_mountain_ebike_tour_3days-6.jpg",
+    "href": "/cycling-trips/trip/5-day-atlas-villages-by-ebike"
+  },
+  {
+    "number": "06",
+    "duration": "6 days",
+    "label": "E-MTB",
+    "title": "Atlas Mountains E-Bike Tour",
+    "description": "Explore mountain valleys and climbs on an e-bike.",
+    "image": "/images/e-bike-tour-atlas-mountains.jpg",
+    "href": "/cycling-trips/trip/6-day-ebike-tour-atlas-mountains"
+  },
+  {
+    "number": "07",
+    "duration": "3 days",
+    "label": "Gravel",
+    "title": "Atlas Mountains Gravel Experience",
+    "description": "Discover unpaved Atlas roads on a three-day gravel ride.",
+    "image": "/images/gravel-cycling-atlas-mountains.jpg",
+    "href": "/cycling-trips/trip/atlas-mountains-gravel-experience-3-day"
+  },
+  {
+    "number": "08",
+    "duration": "4 days",
+    "label": "Gravel",
+    "title": "Atlas Mountains Gravel Ride",
+    "description": "Spend four days exploring gravel tracks in the Atlas.",
+    "image": "/images/gravel-bike-atlas-mountains.JPG",
+    "href": "/cycling-trips/trip/atlas-mountains-gravel-ride-4-day"
+  },
+  {
+    "number": "09",
+    "duration": "4 days",
+    "label": "Road",
+    "title": "Atlas Mountains Road Cycling Tour",
+    "description": "Ride paved mountain roads and scenic Atlas climbs.",
+    "image": "/images/atlas-mountains-road-cycling-tour.jpg",
+    "href": "/cycling-trips/trip/atlas-mountains-road-cycling-tour-4-day"
+  },
+  {
+    "number": "10",
+    "duration": "6 days",
+    "label": "Road",
+    "title": "High Atlas Road Cycling Tour",
+    "description": "A longer road cycling journey through the High Atlas.",
+    "image": "/images/8-Day-Morocco-Cycling-Tour-Atlas-Mountains.jpg",
+    "href": "/cycling-trips/trip/high-atlas-road-cycling-tour-6-day"
+  },
+  {
+    "number": "11",
+    "duration": "3 days",
+    "label": "Village cycling",
+    "title": "Atlas Berber Villages Cycling Tour",
+    "description": "Discover mountain villages on a three-day cycling journey.",
+    "image": "/images/atlas-berber-valley-bike.JPG",
+    "href": "/cycling-trips/trip/atlas-berber-villages-cycling-tour-3-day"
+  },
+  {
+    "number": "12",
+    "duration": "3 days",
+    "label": "MTB",
+    "title": "Atlas Biking Expedition",
+    "description": "Explore Atlas trails on a compact mountain biking expedition.",
+    "image": "/images/singletrack-biking-morocco.jpg",
+    "href": "/cycling-trips/trip/atlas-biking-expedition-3-day"
+  }
 ];
 
 const destinations = [
   {
-    title: "High Atlas Mountains",
-    text:
-      "Explore dramatic mountain scenery, rocky trails and remote valleys. Route selection depends on altitude, trail access, technical difficulty and your group's riding experience.",
-    image: "/images/atlas-mountains-singletrack.jpg",
-    href: "/destinations/atlas-mountains",
+    "title": "High Atlas Mountains",
+    "tag": "Mountain trails",
+    "text": "Explore mountain tracks, high passes and connected valleys. Choose a route around your climbing experience and the conditions.",
+    "image": "/images/atlas-valley-cycling-morocco.jpg",
+    "href": "/destinations/atlas-mountains",
+    "link": "Explore the destination"
   },
   {
-    title: "Imlil and Toubkal Region",
-    text:
-      "Discover traditional Amazigh villages, terraced fields and rugged mountain tracks around Imlil. The route should reflect local conditions and the technical abilities of your group.",
-    image: "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
-    href: "/destinations/imlil-toubkal",
+    "title": "Imlil Valley",
+    "tag": "Village trails",
+    "text": "Ride around the villages and terraced slopes of Imlil, beneath the peaks of the Toubkal massif.",
+    "image": "/images/imlil-cycling-adventure-tour.jpeg",
+    "href": "/destinations/imlil",
+    "link": "Explore Imlil"
   },
   {
-    title: "Marrakech and the Foothills",
-    text:
-      "Start from Marrakech and explore the countryside leading towards the Atlas Mountains. Combine riding with scenic viewpoints, rural tracks and opportunities to experience local culture.",
-    image: "/images/mountain-biking-atlas-mountains-morocco.jpg",
-    href: "/destinations/marrakech",
+    "title": "Ouirgane Valley",
+    "tag": "E-bike riding",
+    "text": "Discover the red earth and quieter valley tracks around Ouirgane on an electric mountain bike.",
+    "image": "/images/ouirgane-valley-ebike-tour.jpg",
+    "href": "/cycling-trips/trip/e-bike-day-tour-ouirgane-valley",
+    "link": "Explore the Ouirgane ride"
   },
   {
-    title: "Agafay and Open Terrain",
-    text:
-      "Experience open, rocky landscapes beyond the mountain valleys. Consider loose surfaces, temperature, water requirements and route conditions when planning your ride.",
-    image: "/images/Agafay-desert-morocco.jpg",
-    href: "/destinations/agafay-desert",
-  },
+    "title": "Toubkal Region",
+    "tag": "High mountain terrain",
+    "text": "Explore the landscapes around Toubkal, where steep slopes and mountain paths call for careful route selection.",
+    "image": "/images/toubkal-imlil-enduro-mtb-expedition.jpg",
+    "href": "/destinations/toubkal",
+    "link": "Explore Toubkal"
+  }
 ];
 
 const benefits = [
   {
     number: "01",
-    title: "Authentic Atlas singletrack",
+    title: "Varied Atlas terrain",
     text:
-      "Discover narrow mountain trails, rocky paths and traditional routes connecting valleys and Amazigh villages, subject to local access and trail conditions.",
+      "Choose mountain trails, gravel tracks or paved roads connecting valleys and Amazigh villages. Access and conditions can change with the season.",
   },
   {
     number: "02",
-    title: "Technical mountain descents",
+    title: "Climbs and descents",
     text:
       "Explore varied terrain and rewarding descents on routes selected to match your bike setup, handling skills and comfort on technical ground.",
   },
@@ -118,37 +190,16 @@ const benefits = [
   },
 ];
 
-const planningSteps = [
-  {
-    number: "STEP 01",
-    title: "Tell us about your riding",
-    text:
-      "Share your experience, fitness, group size, bike type and preferred terrain so the trip can be considered around your abilities.",
-  },
-  {
-    number: "STEP 02",
-    title: "Discuss your route",
-    text:
-      "Compare trail options, daily distances, elevation, technical sections and seasonal conditions for your preferred travel dates.",
-  },
-  {
-    number: "STEP 03",
-    title: "Review the details",
-    text:
-      "Discuss accommodation, transfers, equipment, guiding and support arrangements before confirming your expedition.",
-  },
-];
-
 const faqs = [
   {
-    question: "What experience do I need for a High Atlas singletrack trip?",
+    question: "What experience do I need to cycle in the High Atlas?",
     answer:
-      "It depends on the chosen route. Rocky, narrow or steep trails can require confident bike handling and previous mountain biking experience. Share your fitness, riding history and comfort on descents when enquiring.",
+      "It depends on the route and bike. Technical singletrack requires confident mountain bike handling. For road, gravel and e-bike rides, discuss your fitness, distance preferences and comfort with climbs and descents.",
   },
   {
     question: "How long should I plan for the expedition?",
     answer:
-      "Options include a six-day singletrack tour or an eight-day extended expedition. Confirm the riding days, route, transfers and overnight arrangements for your selected trip before booking.",
+      "Options range from short rides to multi-day mountain, e-bike, gravel and road tours. Confirm the riding days, transfers and overnight arrangements for your chosen trip.",
   },
   {
     question: "When is the best time to ride in the High Atlas?",
@@ -174,53 +225,89 @@ const faqs = [
 
 function enquiryHref(request: "details" | "booking" = "details") {
   return `/contact?tour=${encodeURIComponent(
-    "High Atlas Singletrack Expedition"
+    "High Atlas Cycling Tours"
   )}&destination=${encodeURIComponent(
     "High Atlas Mountains, Morocco"
   )}&request=${request}`;
 }
 
-export default function HighAtlasSingletrackPage() {
+export default function HighAtlasCyclingPage() {
   return (
     <>
-      <main className="cycling-listing mtb-page">
+      <main className="cycling-listing mtb-page high-atlas-page">
+        <style>{`
+          .high-atlas-page .cl-region-card {
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            border: 1px solid #e9e4da;
+            border-radius: 16px;
+            background: #fff;
+            box-shadow: 0 3px 12px rgba(34,39,31,.045);
+            transition: transform .25s ease, box-shadow .25s ease;
+          }
+          .high-atlas-page .cl-region-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 14px 32px rgba(34,39,31,.11);
+          }
+          .high-atlas-page .cl-region-card__image-wrap { aspect-ratio: 1.45 / 1; }
+          .high-atlas-page .cl-region-card__image-wrap span {
+            bottom: 12px;
+            left: 12px;
+            padding: 6px 10px;
+            border-radius: 4px;
+            background: #263d30;
+            color: #fff;
+            font: 700 12px/1.3 Arial, sans-serif;
+            text-shadow: none;
+          }
+          .high-atlas-page .cl-region-card__body {
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 20px;
+          }
+          .high-atlas-page .cl-region-card__body > p {
+            font-size: 15px;
+            line-height: 1.6;
+          }
+          .high-atlas-page .cl-region-card__body > .cl-text-link { margin-top: auto; }
+        `}</style>
         <section className="cl-hero">
           <img
             className="cl-hero__image"
-            src="/images/singletrack-mtb-atlas-mountains.jpg"
+            src="/images/singletrack-cycling-morocco.jpg"
             alt="Mountain biking through the High Atlas Mountains of Morocco"
             fetchPriority="high"
           />
           <div className="cl-hero__shade" />
           <div className="cl-wrap cl-hero__content">
             <p className="cl-eyebrow">
-              MOUNTAIN BIKE · SINGLETRACK · MOROCCO
+              MTB · E-MTB · GRAVEL · ROAD
             </p>
-            <h1>High Atlas Singletrack Expedition</h1>
+            <h1>High Atlas Cycling Tours</h1>
             <p className="cl-hero__intro">
-              Ride beyond the ordinary on a mountain biking adventure through
-              Morocco's High Atlas, discovering rugged singletrack, dramatic
-              mountain scenery, remote valleys and traditional Amazigh
-              villages. Explore the available journeys and discuss a route
-              that suits your riding experience, preferred terrain and travel
-              dates.
+              Explore Morocco’s High Atlas on mountain bikes, e-bikes, gravel bikes
+              or road bikes. Ride through mountain valleys and Amazigh villages
+              on a trip matched to your experience and travel dates.
             </p>
             <div className="cl-actions">
               <Link
                 className="cl-button cl-button--gold"
                 href={enquiryHref("booking")}
               >
-                Plan Your Expedition
+                Enquire About a Tour
               </Link>
               <Link
                 className="cl-button cl-button--outline"
                 href="#high-atlas-tours"
               >
-                Explore MTB Tours
+                Explore Cycling Tours
               </Link>
             </div>
             <div className="cl-hero__meta">
-              <span>HIGH ATLAS SINGLETRACK</span>
+              <span>HIGH ATLAS CYCLING</span>
               <span>PRIVATE TRIP OPTIONS</span>
               <span>ROUTES TO SUIT YOUR LEVEL</span>
             </div>
@@ -232,22 +319,20 @@ export default function HighAtlasSingletrackPage() {
             <p className="cl-eyebrow cl-eyebrow--dark">
               RIDE THE HIGH ATLAS
             </p>
-            <h2>Mountain biking shaped by the landscape.</h2>
+            <h2>Cycling shaped by the landscape.</h2>
           </div>
           <div className="cl-intro__copy">
             <p>
-              Morocco's High Atlas Mountains offer a striking setting for
-              mountain biking, with rocky paths, remote valleys, mountain
-              villages and sweeping views across rugged terrain. A carefully
-              planned trip can combine rewarding climbs, technical descents
-              and quieter trails away from busy roads.
+              The High Atlas offers rocky mountain trails, quiet paved climbs,
+              gravel tracks and village roads. The right route depends on
+              your bike, your preferred distance and the elevation you want
+              to ride each day.
             </p>
             <p>
-              Every group has different goals. Some riders want challenging
-              singletrack and enduro-style descents, while others prefer a
-              longer journey that balances riding with cultural discovery.
-              Discuss your experience, fitness, preferred terrain and travel
-              dates so the route can be planned around your group.
+              Choose technical singletrack and enduro descents, an assisted
+              e-bike climb, a gravel valley ride or a road cycling journey.
+              Short rides can fit around a Marrakech stay, while multi-day
+              tours leave time to explore several valleys.
             </p>
             <p>
               Trail access, weather, altitude and local conditions can affect
@@ -268,62 +353,52 @@ export default function HighAtlasSingletrackPage() {
                 <p className="cl-eyebrow cl-eyebrow--dark">
                   CHOOSE YOUR ADVENTURE
                 </p>
-                <h2>High Atlas mountain bike tours</h2>
+                <h2>Explore High Atlas cycling tours</h2>
               </div>
               <p>
-                Compare singletrack journeys, technical trail adventures and
-                private mountain biking holidays. Each trip can be discussed
-                according to your available time, preferred terrain and riding
-                experience.
+                Compare mountain biking, E-MTB, gravel and road trips across the Atlas, from short village rides to multi-day expeditions.
               </p>
             </div>
 
-            <div className="cl-tour-grid">
+            <div className="cycling-home__tour-grid cycling-home__tour-grid--related">
               {tripOptions.map((tour) => (
-                <article className="cl-tour-card english-tour-card" key={tour.number}>
-                  <Link
-                    className="cl-tour-card__image-link"
-                    href={tour.href}
-                    aria-label={`More details about ${tour.title}`}
-                  >
-                    <img
-                      className="cl-tour-card__image"
-                      src={tour.image}
-                      alt={tour.title}
-                      loading="lazy"
-                    />
-                    <span className="cl-tour-card__number">
-                      {tour.number}
-                    </span>
+                <article className="cycling-home__tour-card english-tour-card" key={tour.number}>
+                  <Link href={tour.href} className="cycling-home__tour-image" data-bike-type={tour.label === "E-MTB" ? "emtb" : tour.label === "Gravel" ? "gravel" : tour.label === "Road" ? "road" : "mtb"}>
+                    <img src={tour.image} alt={tour.title} loading="lazy" />
+                    <span className="cycling-home__tour-badge">{tour.label}</span>
+                    <span className="cycling-home__tour-local">Local Guides</span>
                   </Link>
-                  <div className="cl-tour-card__body">
-                    <p className="cl-card-label">
-                      {tour.label} · {tour.duration}
-                    </p>
-                    <h3>
-                      <Link href={tour.href}>{tour.title}</Link>
-                    </h3>
+                  <div className="cycling-home__tour-content">
+                    <h3><Link href={tour.href}>{tour.title}</Link></h3>
                     <p>{tour.description}</p>
-                    <div className="cl-tour-card__actions">
-                      <Link
-                        className="cl-button cl-button--dark"
-                        href={tour.href}
-                      >
-                        More Details
-                      </Link>
-                      <Link
-                        className="cl-button cl-button--gold"
-                        href={{
-                          pathname: "/contact",
-                          query: {
-                            tour: tour.title,
-                            destination: "High Atlas Mountains, Morocco",
-                            request: "booking",
-                          },
-                        }}
-                      >
-                        Booking
-                      </Link>
+                    <div className="cycling-home__tour-included">
+                      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="m5 10 3.2 3.2L15 6.8" />
+                      </svg>
+                      <span>Guided Cycling Experience</span>
+                    </div>
+                    <div className="cycling-home__tour-bottom">
+                      <div className="cycling-home__tour-info">
+                        <span className="cycling-home__tour-info-label">DURATION</span>
+                        <strong>{tour.duration}</strong>
+                        <span className="cycling-home__tour-info-duration">High Atlas</span>
+                      </div>
+                      <div className="cycling-home__tour-actions">
+                        <Link
+                          className="cycling-home__tour-contact"
+                          href={{ pathname: "/contact", query: { tour: tour.title, destination: "High Atlas Mountains, Morocco", request: "booking" } }}
+                          aria-label={`Enquire about ${tour.title}`}
+                        >
+                          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M20 11.5a8 8 0 0 1-12.1 6.9L4 20l1.6-3.7A8 8 0 1 1 20 11.5Z" />
+                            <path d="M9 9.2c.5 2 1.8 3.3 3.8 4" />
+                          </svg>
+                        </Link>
+                        <Link className="cycling-home__tour-view" href={tour.href}>
+                          <span>View Tour</span>
+                          <span className="cycling-home__tour-arrow" aria-hidden="true">→</span>
+                        </Link>
+                      </div>
                     </div>
                   </div>
                 </article>
@@ -340,7 +415,7 @@ export default function HighAtlasSingletrackPage() {
             </div>
             <div>
               <p>
-                A High Atlas expedition is about more than the descent. The
+                A High Atlas cycling trip connects valleys and villages. The
                 landscape shifts between mountain ridges, terraced fields,
                 traditional villages and wide-open valleys. Between rides,
                 there may be time to enjoy local hospitality and experience
@@ -362,24 +437,21 @@ export default function HighAtlasSingletrackPage() {
           </div>
         </section>
 
-        <section className="cl-regions cl-wrap">
+        <section className="cl-regions cl-wrap" id="high-atlas-riding-areas">
           <div className="cl-section-heading">
             <div>
               <p className="cl-eyebrow cl-eyebrow--dark">
                 WHERE TO RIDE
               </p>
-              <h2>Explore the landscapes of the High Atlas</h2>
+              <h2>Where to ride in the High Atlas</h2>
             </div>
             <p>
-              Explore mountain trails, traditional villages and the
-              countryside around Marrakech. The best riding area depends
-              on your experience, available time, route access and seasonal
-              conditions.
+              From Imlil’s village paths to Ouirgane’s valley tracks, explore the riding areas and find a route that suits your trip.
             </p>
           </div>
 
           <div className="cl-region-grid">
-            {destinations.map((destination, index) => (
+            {destinations.map((destination) => (
               <article className="cl-region-card" key={destination.title}>
                 <Link
                   className="cl-region-card__image-wrap"
@@ -391,7 +463,7 @@ export default function HighAtlasSingletrackPage() {
                     alt={destination.title}
                     loading="lazy"
                   />
-                  <span>0{index + 1}</span>
+                  <span>{destination.tag}</span>
                 </Link>
                 <div className="cl-region-card__body">
                   <h3>
@@ -401,7 +473,7 @@ export default function HighAtlasSingletrackPage() {
                   </h3>
                   <p>{destination.text}</p>
                   <Link className="cl-text-link" href={destination.href}>
-                    Explore the region <span aria-hidden="true">↗</span>
+                    {destination.link} <span aria-hidden="true">↗</span>
                   </Link>
                 </div>
               </article>
@@ -412,7 +484,7 @@ export default function HighAtlasSingletrackPage() {
         <section className="cl-editorial">
           <div className="cl-editorial__image">
             <img
-              src="/images/mountain-biking-atlas-mountains-morocco.jpg"
+              src="/images/Explore-Atlas-Mountains-by-bike.jpg"
               alt="Mountain biking through the rugged Atlas Mountains"
               loading="lazy"
             />
@@ -447,13 +519,11 @@ export default function HighAtlasSingletrackPage() {
             <div className="cl-section-heading cl-section-heading--light">
               <div>
                 <p className="cl-eyebrow">WHY PLAN YOUR RIDE WITH US</p>
-                <h2>Local insight and practical planning for your MTB holiday.</h2>
+                <h2>Local insight for your Atlas cycling holiday.</h2>
               </div>
               <p>
-                A successful mountain biking expedition balances exciting
-                trails with sensible planning. Discussing your experience,
-                preferred terrain and practical requirements helps shape
-                an itinerary that suits your group.
+                Discuss your bike type, experience, preferred terrain and
+                daily riding goals to find a route that suits your group.
               </p>
             </div>
 
@@ -469,40 +539,13 @@ export default function HighAtlasSingletrackPage() {
           </div>
         </section>
 
-        <section className="cl-planning cl-wrap">
-          <div className="cl-section-heading">
-            <div>
-              <p className="cl-eyebrow cl-eyebrow--dark">
-                PLAN YOUR EXPEDITION
-              </p>
-              <h2>Three steps to start planning your High Atlas ride.</h2>
-            </div>
-            <p>
-              You do not need to have every detail decided before making an
-              enquiry. Start with your dates, riding preferences and group
-              requirements, then discuss the routes and practical arrangements
-              that might suit your plans.
-            </p>
-          </div>
-
-          <div className="cl-steps">
-            {planningSteps.map((step) => (
-              <article key={step.number}>
-                <span>{step.number}</span>
-                <h3>{step.title}</h3>
-                <p>{step.text}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
         <section className="cl-faq">
           <div className="cl-wrap cl-faq__inner">
             <div className="cl-faq__intro">
               <p className="cl-eyebrow cl-eyebrow--dark">
                 GOOD TO KNOW
               </p>
-              <h2>High Atlas mountain biking: frequently asked questions.</h2>
+              <h2>High Atlas cycling: frequently asked questions.</h2>
               <p>
                 Find answers to common questions about trail difficulty,
                 trip duration, seasonal conditions and preparing for your
@@ -534,14 +577,14 @@ export default function HighAtlasSingletrackPage() {
 
         <section className="cl-final-cta">
           <img
-            src="/images/singletrack-mtb-atlas-mountains.jpg"
-            alt="High Atlas mountain biking trails in Morocco"
+            src="/images/toubkal-cycling-expedition.jpg"
+            alt="Cycling landscapes in Morocco’s High Atlas"
             loading="lazy"
           />
           <div className="cl-final-cta__overlay" />
           <div className="cl-wrap cl-final-cta__content">
-            <p className="cl-eyebrow">YOUR NEXT MTB ADVENTURE</p>
-            <h2>Ready for your High Atlas singletrack expedition?</h2>
+            <p className="cl-eyebrow">YOUR NEXT CYCLING ADVENTURE</p>
+            <h2>Ready to ride the High Atlas?</h2>
             <p>
               Tell us your travel dates, group size, riding experience and
               preferred terrain. We can discuss suitable routes, accommodation,
@@ -552,11 +595,11 @@ export default function HighAtlasSingletrackPage() {
                 className="cl-button cl-button--gold"
                 href={enquiryHref("booking")}
               >
-                Plan Your Expedition
+                Enquire About a Tour
               </Link>
               <Link
                 className="cl-button cl-button--outline"
-                href="/cycling-trips/mtb"
+                href="/cycling-trips"
               >
                 Explore MTB Tours
               </Link>
@@ -565,58 +608,6 @@ export default function HighAtlasSingletrackPage() {
         </section>
       </main>
 
-      <footer className="site-footer cycling-listing__footer">
-        <div className="page-width footer-grid">
-          <div className="footer-brand">
-            <Link className="brand" href="/">
-              <img
-                className="brand__logo"
-                src="/images/mountain-bike-morocco-logo.png"
-                alt="Mountain Bike Morocco"
-              />
-              <span>
-                MOUNTAIN BIKE <em>MOROCCO</em>
-              </span>
-            </Link>
-            <p>
-              Guided mountain biking, E-MTB, gravel and road cycling
-              experiences across Morocco. Discover the landscapes, trails
-              and local culture at your own pace.
-            </p>
-          </div>
-
-          <div>
-            <h3>Explore</h3>
-            <Link href="/cycling-trips">All Cycling Tours</Link>
-            <Link href="/cycling-trips/mtb">Mountain Bike Tours</Link>
-            <Link href="/cycling-trips/e-mtb">E-MTB Tours</Link>
-            <Link href="/cycling-trips/gravel">Gravel Cycling</Link>
-            <Link href="/cycling-trips/road">Road Cycling</Link>
-          </div>
-
-          <div>
-            <h3>Destinations</h3>
-            <Link href="/destinations/atlas-mountains">Atlas Mountains</Link>
-            <Link href="/destinations/imlil-toubkal">Imlil &amp; Toubkal</Link>
-            <Link href="/destinations/marrakech">Marrakech</Link>
-            <Link href="/destinations/agafay-desert">Agafay Desert</Link>
-            <Link href="/destinations">All Destinations</Link>
-          </div>
-
-          <div>
-            <h3>Let's Plan</h3>
-            <Link href="/about">About Us</Link>
-            <Link href="/journal">Journal</Link>
-            <Link href="/contact">Contact</Link>
-            <Link href="/contact">Plan Your Trip</Link>
-          </div>
-        </div>
-
-        <div className="page-width footer-bottom">
-          <span>© 2026 Mountain Bike Morocco</span>
-          <span>Morocco cycling adventures, thoughtfully planned.</span>
-        </div>
-      </footer>
     </>
   );
 }

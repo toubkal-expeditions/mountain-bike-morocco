@@ -1,4 +1,5 @@
-import { readdir, mkdir, writeFile } from "node:fs/promises";
+import { readdir, mkdir, writeFile, readFile, access } from "node:fs/promises";
+import nextConfig from "../next.config.mjs";
 import path from "node:path";
 
 const BASE_URL = "https://mountain-bike-morocco.com";
@@ -79,30 +80,76 @@ function escapeXml(value) {
 
 const routes = await collectRoutes(APP_DIR);
 
-// Next.js dynamic segments are excluded from filesystem discovery above.
-// Add the Italian pages whose route parameters come from the site's content.
+// Dynamic routes need their actual route parameters. The Spanish tour
+// catalog is built from these same English page.tsx files.
+async function existingPageSlugs(directory) {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const slugs = await Promise.all(entries
+    .filter((entry) => entry.isDirectory() && !entry.name.startsWith("[") && !entry.name.startsWith("."))
+    .map(async (entry) => {
+      try {
+        await access(path.join(directory, entry.name, "page.tsx"));
+        return entry.name;
+      } catch {
+        return null;
+      }
+    }));
+  return slugs.filter(Boolean);
+}
+
+// Read the keys of the Spanish landing-page records used by generateStaticParams.
+// These records are plain object literals in the corresponding route files.
+async function recordSlugs(file, name) {
+  const source = await readFile(path.join(APP_DIR, file), "utf8");
+  const declaration = new RegExp(`(?:export )?const ${name}\\b[^\\n]*= \{`);
+  const match = declaration.exec(source);
+  if (!match) throw new Error(`Cannot find ${name} in ${file}`);
+  const end = source.indexOf("\n};", match.index);
+  if (end < 0) throw new Error(`Cannot find end of ${name} in ${file}`);
+  const body = source.slice(match.index + match[0].length, end);
+  return [...body.matchAll(/^  (?:"([^"]+)"|'([^']+)'|([a-zA-Z][\w-]*)):\s*\{/gm)]
+    .map((entry) => entry[1] ?? entry[2] ?? entry[3]);
+}
+
+const tripSlugs = await existingPageSlugs(path.join(APP_DIR, "cycling-trips", "trip"));
+const journalSlugs = await existingPageSlugs(path.join(APP_DIR, "journal"));
+const spanishRecords = [
+  { prefix: ["es", "cycling-trips"], file: "es/cycling-trips/[slug]/page.tsx", name: "categories" },
+  { prefix: ["es", "destinations"], file: "es/destinations/[slug]/page.tsx", name: "destinations" },
+  { prefix: ["es", "events"], file: "es/events/[slug]/page.tsx", name: "events" },
+  { prefix: ["es", "journal"], file: "es/journal/articles.ts", name: "spanishArticles" },
+  { prefix: ["es"], file: "es/[slug]/page.tsx", name: "pages" },
+];
+for (const { prefix, file, name } of spanishRecords) {
+  routes.push(...(await recordSlugs(file, name)).map((slug) => [...prefix, slug]));
+}
+routes.push(...tripSlugs.map((slug) => ["es", "cycling-trips", "trip", slug]));
+
 const italianCategories = ["e-mtb", "family-mtb", "from-marrakech", "gravel", "high-atlas", "luxury", "mtb", "private-groups", "road"];
 const italianDestinations = ["agafay-desert", "anti-atlas", "atlantic-coast", "atlas-mountains", "imlil", "imlil-toubkal", "marrakech", "sahara-desert", "toubkal"];
 const italianEvents = ["agafay-desert-cycling-challenge", "atlantic-coast-cycling-weekend", "atlas-mountains-mtb-gathering", "marrakech-to-sahara-e-mtb-caravan", "morocco-desert-cycling-expedition", "morocco-gravel-bike-caravan", "private-group-team-cycling-event", "school-cycling-sahara-expedition", "women-cycling-tour"];
 const italianGuides = ["atlas-mountains-mtb-tours", "atlas-mountains-road-cycling-tour", "beginner-mountain-biking-morocco", "cycling-holiday-morocco", "e-bike-tour-atlas-mountains", "e-bike-touring-atlas-of-marrakech", "e-bike-tours-morocco", "e-mtb-morocco", "enduro-mtb-biking-tour-morocco", "gravel-bike-tour-in-the-high-atlas-mountains", "gravel-bike-tours-morocco", "luxury-mountain-biking-tour", "mountain-bike-tours-from-marrakech", "mountain-biking-atlas-mountains", "one-day-mtb-trips-from-marrakech", "private-mountain-bike-tours-morocco", "road-cycling-tours-morocco"];
-const italianTripEntries = await readdir(path.join(APP_DIR, "cycling-trips", "trip"), { withFileTypes: true });
-const italianJournalEntries = await readdir(path.join(APP_DIR, "journal"), { withFileTypes: true });
-const italianRoutes = [
+routes.push(
   ...italianCategories.map((slug) => ["it", "cycling-trips", slug]),
   ...italianDestinations.map((slug) => ["it", "destinations", slug]),
   ...italianEvents.map((slug) => ["it", "events", slug]),
   ...italianGuides.map((slug) => ["it", slug]),
-  ...italianTripEntries.filter((entry) => entry.isDirectory()).map((entry) => ["it", "cycling-trips", "trip", entry.name]),
-  ...italianJournalEntries.filter((entry) => entry.isDirectory()).map((entry) => ["it", "journal", entry.name]),
-];
-routes.push(...italianRoutes);
+  ...tripSlugs.map((slug) => ["it", "cycling-trips", "trip", slug]),
+  ...journalSlugs.map((slug) => ["it", "journal", slug]),
+);
+
+// Redirected URLs should not be submitted as canonical sitemap entries.
+const redirects = nextConfig.redirects ? await nextConfig.redirects() : [];
+const redirectSources = new Set(redirects
+  .map(({ source }) => source)
+  .filter((source) => !/[:*()]/.test(source)));
 
 const urls = [...new Set(
   routes
     .filter((segments) => {
       const route = segments.map(encodeURIComponent).join("/");
       const pathname = route ? `/${route}` : "/";
-      return !EXCLUDED_ROUTES.has(pathname);
+      return !EXCLUDED_ROUTES.has(pathname) && !redirectSources.has(pathname);
     })
     .map((segments) => {
       const route = segments.map(encodeURIComponent).join("/");

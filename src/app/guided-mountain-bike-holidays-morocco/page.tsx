@@ -3,14 +3,14 @@ import Link from "next/link";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Guided Mountain Bike Holidays in Morocco | Atlas MTB Tours",
+  title: "Guided Mountain Bike Vacations in Morocco | Atlas MTB Tours",
   description:
-    "Explore guided mountain bike holidays in Morocco, from Atlas singletrack and enduro trails to Anti-Atlas and Saghro adventures. Compare tours and ask about private dates.",
+    "Explore guided mountain bike vacations in Morocco, from Atlas singletrack and enduro trails to Anti-Atlas and Saghro adventures. Compare tours and ask about private dates.",
   alternates: { canonical: "/guided-mountain-bike-holidays-morocco" },
   openGraph: {
-    title: "Guided Mountain Bike Holidays in Morocco",
+    title: "Guided Mountain Bike Vacations in Morocco",
     description:
-      "Find guided MTB holidays across Morocco, with Atlas, enduro, Anti-Atlas and Saghro routes for different trip lengths and riding styles.",
+      "Find guided MTB vacations across Morocco, with Atlas, enduro, Anti-Atlas and Saghro routes for different trip lengths and riding styles.",
     url: "/guided-mountain-bike-holidays-morocco",
     type: "website",
   },
@@ -100,12 +100,6 @@ const tours = [
   },
 ];
 
-const planning = [
-  { number: "01", title: "Match the trail to your riding", text: "Share your off-road experience, fitness, confidence on technical terrain and the daily effort you enjoy." },
-  { number: "02", title: "Choose a region and trip length", text: "Compare Atlas, Imlil, Anti-Atlas and Saghro options, from short escapes to longer expeditions." },
-  { number: "03", title: "Confirm your itinerary", text: "Ask us to confirm dates, route details, daily distance, elevation, accommodation and which support services are included." },
-];
-
 const faqs = [
   { question: "What is included in a guided MTB holiday?", answer: "Inclusions vary by tour. Check the selected itinerary or ask us to confirm guiding, accommodation, meals, transfers, luggage handling, bike support and any vehicle support before booking." },
   { question: "Are the mountain bike holidays suitable for beginners?", answer: "Some routes may suit riders with basic off-road skills, while technical singletrack, enduro trails and long mountain stages require more experience. Share your riding background so the route can be assessed for your ability." },
@@ -114,20 +108,27 @@ const faqs = [
   { question: "Are the tour distances and elevation fixed?", answer: "Published figures are planning information and can depend on the final route and conditions. Confirm the daily itinerary and route metrics for your dates before arranging travel." },
 ];
 
+const marrakechGuide = [
+  { number: "01", title: "A city base with mountain access", text: "Marrakech places you close to the Atlas foothills while giving you time to enjoy the medina, souks, gardens and riads before or after your ride." },
+  { number: "02", title: "From day rides to expeditions", text: "Choose a short outing, a singletrack journey or a supported multi-day route. The surrounding Atlas valleys offer options for different trip lengths and riding goals." },
+  { number: "03", title: "Different landscapes in one trip", text: "Routes can move from mountain tracks and village paths to open plateaus, palm-filled valleys and desert-edge landscapes in southern Morocco." },
+  { number: "04", title: "A route for your experience", text: "Non-technical rides, family-friendly terrain, long climbs, singletrack and technical descents are all possible. We help match the route to your handling skills and fitness." },
+];
+
 export default function GuidedMountainBikeHolidaysMoroccoPage() {
   return (
     <main className={`cycling-listing guided-mtb-holidays ${styles.page}`}>
       <section className="cl-hero guided-mtb-hero">
         <img
           className="cl-hero__image"
-          src="/images/mountain-bike-morocco-hero.jpg"
+          src="/images/mountain-biking-atlas-mountains-morocco.jpg"
           alt="Guided mountain biking in Morocco’s High Atlas"
           fetchPriority="high"
         />
         <div className="cl-hero__shade" />
         <div className="cl-wrap cl-hero__content">
-          <p className="cl-eyebrow">MOROCCO · GUIDED MTB HOLIDAYS</p>
-          <h1>Guided Mountain Bike Holidays in Morocco</h1>
+          <p className="cl-eyebrow">MOROCCO · GUIDED MTB VACATIONS</p>
+          <h1>Guided Mountain Bike Vacations in Morocco</h1>
           <p className="cl-hero__intro">
             Ride Atlas singletrack, mountain trails and southern landscapes with a trip planned around your experience and the terrain you want to explore. Compare guided MTB and enduro holidays, then ask about dates, route details and the support available for your chosen tour.
           </p>
@@ -150,10 +151,10 @@ export default function GuidedMountainBikeHolidaysMoroccoPage() {
         </div>
         <div className="cl-intro__copy">
           <p>
-            A guided mountain bike holiday can take you from the trails and villages of the High Atlas to the rocky landscapes of the Anti-Atlas and the remote terrain of Jbel Saghro. Each region has a different character, so route, season, altitude and daily riding should be considered together.
+            A guided mountain bike vacation can take you from the trails and villages of the High Atlas to the rocky landscapes of the Anti-Atlas and the remote terrain of Jbel Saghro. Each region has a different character, so route, season, altitude and daily riding should be considered together.
           </p>
           <p>
-            The tour collection below includes short MTB breaks, singletrack journeys, enduro-focused trips and longer mountain expeditions. Technical difficulty and support vary by itinerary. Tell us what you have ridden before and we can discuss which tour is a sensible fit.
+            The tour collection below includes short MTB breaks, singletrack journeys, enduro-focused trips and longer mountain expeditions. Technical difficulty and support vary by itinerary. Tell us what you have ridden before and we can discuss which vacation is a sensible fit.
           </p>
           <Link className="cl-text-link" href="/cycling-trips/mtb">Browse all MTB options <span aria-hidden="true">↗</span></Link>
         </div>
@@ -163,7 +164,7 @@ export default function GuidedMountainBikeHolidaysMoroccoPage() {
         <div className="cl-wrap">
           <div className="cl-section-heading">
             <div>
-              <p className="cl-eyebrow cl-eyebrow--dark">FIND YOUR MTB HOLIDAY</p>
+            <p className="cl-eyebrow cl-eyebrow--dark">FIND YOUR MTB VACATION</p>
               <h2>Guided mountain bike tours across Morocco</h2>
             </div>
             <p>Open a tour for its itinerary, then ask us to confirm availability and trip arrangements for your dates.</p>
@@ -204,17 +205,23 @@ export default function GuidedMountainBikeHolidaysMoroccoPage() {
         </div>
       </section>
 
-      <section className="guided-mtb-planning">
+      <section className="guided-mtb-guide">
         <div className="cl-wrap">
           <div className="cl-section-heading">
             <div>
-              <p className="cl-eyebrow cl-eyebrow--dark">PLAN A BETTER-FIT RIDE</p>
-              <h2>Good MTB holidays start with honest route planning.</h2>
+              <p className="cl-eyebrow cl-eyebrow--dark">WHY START IN MARRAKECH?</p>
+              <h2>A practical base for mountain biking in Morocco</h2>
             </div>
-            <p>Terrain, fitness, handling skills and logistics all shape the right mountain-bike itinerary.</p>
+            <p>Marrakech combines a rich city stay with quick access to the Atlas and the wider Moroccan riding landscape. Choose the riding style, region and pace that suit your group.</p>
           </div>
-          <div className="guided-mtb-planning-grid">
-            {planning.map((item) => <article key={item.number}><span>{item.number}</span><h3>{item.title}</h3><p>{item.text}</p></article>)}
+          <div className="guided-mtb-guide-grid">
+            {marrakechGuide.map((item) => (
+              <article key={item.number}>
+                <span>{item.number}</span>
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </article>
+            ))}
           </div>
         </div>
       </section>
@@ -223,9 +230,9 @@ export default function GuidedMountainBikeHolidaysMoroccoPage() {
         <div className="cl-wrap cl-faq__inner">
           <div className="cl-faq__intro">
             <p className="cl-eyebrow cl-eyebrow--dark">GOOD TO KNOW</p>
-            <h2>Mountain bike holidays in Morocco: FAQs</h2>
+            <h2>Mountain bike vacations in Morocco: FAQs</h2>
             <p>Check the practical details with us before you choose your tour and travel dates.</p>
-            <Link className="cl-text-link" href="/contact">Ask about an MTB holiday <span aria-hidden="true">↗</span></Link>
+            <Link className="cl-text-link" href="/contact">Ask about an MTB vacation <span aria-hidden="true">↗</span></Link>
           </div>
           <div className="cl-faq-list">
             {faqs.map((item, index) => <details className="cl-faq-item" key={item.question} open={index === 0}><summary>{item.question}<span aria-hidden="true">+</span></summary><p>{item.answer}</p></details>)}
@@ -238,7 +245,7 @@ export default function GuidedMountainBikeHolidaysMoroccoPage() {
         <div className="cl-final-cta__overlay" />
         <div className="cl-wrap cl-final-cta__content">
           <p className="cl-eyebrow">YOUR NEXT TRAIL STARTS HERE</p>
-          <h2>Ready to plan your mountain bike holiday in Morocco?</h2>
+          <h2>Ready to plan your mountain bike vacation in Morocco?</h2>
           <p>Tell us which tour interests you, when you want to travel and what kind of trails you enjoy. We’ll help you check the details and availability.</p>
           <div className="cl-actions">
             <Link className="cl-button cl-button--gold" href="/contact?request=guided-mtb-holiday">Plan your MTB holiday</Link>

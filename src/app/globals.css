@@ -7188,6 +7188,110 @@ html body main.atlas-tour.at-editorial-tour .at-landscape-copy .at-hero-itinerar
           .atlas-tour .at-related-grid { grid-template-columns: minmax(0, 1fr); }
           .atlas-tour .at-enquiry-section .contact-enquiry-form { padding: 20px 16px; }
         }
+
+/* Atlas Mountains 6-day expedition test layout — screenshot-inspired, page-scoped */
+.atlas-mountains-six-day {
+  --expedition-ink: #193d3b;
+  --expedition-deep: #123638;
+  --expedition-orange: #bd5a19;
+  --expedition-gold: #d7a13b;
+  --expedition-paper: #f7f1e6;
+  --expedition-line: #ded5c7;
+  background: var(--expedition-paper) !important;
+  color: #263332;
+}
+.atlas-mountains-six-day .at-trip-summary {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: 16px max(24px, calc((100% - 1136px) / 2));
+  background: #fffdf8;
+  border-bottom: 1px solid var(--expedition-line);
+}
+.atlas-mountains-six-day .at-trip-duration { color: var(--expedition-orange); }
+.atlas-mountains-six-day .at-trip-duration strong { font: 700 40px/1 Georgia, serif; }
+.atlas-mountains-six-day .at-trip-duration span { display: block; font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.atlas-mountains-six-day .at-trip-summary-copy h2 { margin: 0; color: var(--expedition-ink); font: 400 clamp(22px, 3vw, 31px)/1.15 Georgia, serif; }
+.atlas-mountains-six-day .at-trip-proof { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 8px; color: #6d756e; font-size: 13px; }
+.atlas-mountains-six-day .at-trip-proof span::before { margin-right: 6px; color: var(--expedition-orange); content: "•"; }
+.atlas-mountains-six-day .at-trip-actions { display: flex; gap: 10px; align-items: center; }
+.atlas-mountains-six-day .at-trip-action { padding: 10px 14px; color: var(--expedition-ink); font-size: 13px; font-weight: 700; text-decoration: none; }
+.atlas-mountains-six-day .at-trip-action-primary { background: var(--expedition-orange); color: #fff; border-radius: 3px; }
+.atlas-mountains-six-day .atlas-section-nav { position: sticky; top: 0; z-index: 20; background: #fffdf8; border-bottom: 1px solid var(--expedition-line); box-shadow: 0 3px 12px rgba(30, 45, 38, .04); }
+.atlas-mountains-six-day .atlas-section-nav-inner { display: flex; flex-wrap: wrap; gap: 0 27px; align-items: center; min-height: 47px; }
+.atlas-mountains-six-day .atlas-section-nav a { padding: 13px 0 11px; color: #51605a; font-size: 12px; font-weight: 700; text-decoration: none; }
+.atlas-mountains-six-day .atlas-section-nav a:hover { color: var(--expedition-orange); }
+.atlas-mountains-six-day .at-tour-body { width: min(1136px, calc(100% - 48px)); }
+.atlas-mountains-six-day .at-overview-v2 { padding-top: clamp(46px, 6vw, 78px); }
+.atlas-mountains-six-day .at-overview-v2-grid { align-items: start; }
+.atlas-mountains-six-day .at-tour-information-card,
+.atlas-mountains-six-day .at-tour-highlights-card,
+.atlas-mountains-six-day .at-overview-copy-card { background: #fffdf8; border: 1px solid var(--expedition-line); border-radius: 4px; box-shadow: 0 8px 26px rgba(40, 47, 42, .045); }
+.atlas-mountains-six-day .at-tour-information-card { padding: 20px 24px; }
+.atlas-mountains-six-day .at-tour-information-card h2,
+.atlas-mountains-six-day .at-tour-highlights-card h2,
+.atlas-mountains-six-day .at-overview-copy-card h2 { color: var(--expedition-ink); font: 400 26px/1.2 Georgia, serif; }
+.atlas-mountains-six-day .at-tour-information-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+.atlas-mountains-six-day .at-tour-information-item { display: flex; gap: 10px; min-height: 72px; padding: 13px 14px 4px 0; border-right: 1px solid var(--expedition-line); }
+.atlas-mountains-six-day .at-tour-information-item + .at-tour-information-item { padding-left: 14px; }
+.atlas-mountains-six-day .at-tour-information-item:last-child { border-right: 0; }
+.atlas-mountains-six-day .at-tour-information-icon { color: var(--expedition-orange); font-size: 22px; line-height: 1; }
+.atlas-mountains-six-day .at-tour-information-item span:not(.at-tour-information-icon) { display: block; color: #7c837b; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.atlas-mountains-six-day .at-tour-information-item strong { display: block; margin-top: 3px; color: #263332; font-size: 13px; line-height: 1.4; }
+.atlas-mountains-six-day .at-tour-highlights-card { margin-top: 16px; padding: 22px 24px; }
+.atlas-mountains-six-day .at-tour-highlights-card ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 24px; margin: 0; padding: 0; list-style: none; }
+.atlas-mountains-six-day .at-tour-highlights-card li { display: flex; gap: 8px; color: #55635e; font-size: 14px; line-height: 1.55; }
+.atlas-mountains-six-day .at-tour-highlight-check { color: var(--expedition-orange); font-weight: 700; }
+.atlas-mountains-six-day .at-overview-copy-card { margin-top: 16px; padding: 22px 24px; }
+.atlas-mountains-six-day .at-overview-copy-card h2 { margin-top: 0; }
+.atlas-mountains-six-day .at-overview-form { position: sticky; top: 90px; padding: 0; }
+.atlas-mountains-six-day .at-overview-form-intro { padding: 19px 20px; background: var(--expedition-deep); color: #fff; border-radius: 5px 5px 0 0; }
+.atlas-mountains-six-day .at-overview-form-intro strong { font: 400 22px/1.2 Georgia, serif; }
+.atlas-mountains-six-day .at-overview-form-intro p { margin: 7px 0 0; color: #dfe9df; font-size: 13px; line-height: 1.55; }
+.atlas-mountains-six-day .at-overview-form .contact-enquiry-form { border-radius: 0 0 5px 5px !important; border-top: 0 !important; box-shadow: 0 12px 30px rgba(20, 35, 30, .1) !important; }
+.atlas-mountains-six-day .at-overview-form .contact-enquiry-form__submit { background: var(--expedition-orange) !important; border-color: var(--expedition-orange) !important; }
+.atlas-mountains-six-day .at-itinerary-section { background: #fffdf8 !important; }
+.atlas-mountains-six-day .at-itinerary-section .at-section-head { border-bottom: 1px solid var(--expedition-line); padding-bottom: 18px; }
+.atlas-mountains-six-day .at-itinerary-list { border-left-color: #d6b37d; }
+.atlas-mountains-six-day .at-itinerary-section .at-day { border-color: var(--expedition-line); border-radius: 5px; box-shadow: 0 8px 22px rgba(44, 49, 43, .045); background: #fff; }
+.atlas-mountains-six-day .at-itinerary-section .at-day::before { background: var(--expedition-orange); border-color: #fff; }
+.atlas-mountains-six-day .at-stage-title { color: var(--expedition-ink) !important; }
+.atlas-mountains-six-day .at-day-stats { border-color: #e4d7c3; background: #e4d7c3; }
+.atlas-mountains-six-day .at-day-stats > div { background: #f9f3e8; }
+.atlas-mountains-six-day .at-day-stats dt { color: #966427; }
+.atlas-mountains-six-day .at-day-stats dd { color: var(--expedition-ink); }
+.atlas-mountains-six-day .atlas-expedition-route { padding: clamp(52px, 7vw, 92px) 0; background: #e9f0ee; }
+.atlas-mountains-six-day .atlas-expedition-section-heading { display: grid; grid-template-columns: 1fr .75fr; align-items: end; gap: 40px; margin-bottom: 28px; }
+.atlas-mountains-six-day .atlas-expedition-section-heading h2 { margin: 8px 0 0; color: var(--expedition-ink); font: 400 clamp(31px, 4vw, 49px)/1.08 Georgia, serif; }
+.atlas-mountains-six-day .atlas-expedition-section-heading p { max-width: 470px; margin: 0 0 3px auto; color: #536560; font-size: 14px; line-height: 1.75; }
+.atlas-mountains-six-day .atlas-route-board { display: grid; grid-template-columns: 1.25fr .75fr; gap: 12px; }
+.atlas-mountains-six-day .atlas-route-map,
+.atlas-mountains-six-day .atlas-route-profile { position: relative; min-height: 360px; overflow: hidden; background: #f8f4ea; border: 1px solid #d7dcd3; border-radius: 4px; }
+.atlas-mountains-six-day .atlas-route-map { background-image: linear-gradient(rgba(221, 213, 193, .42) 1px, transparent 1px), linear-gradient(90deg, rgba(221, 213, 193, .42) 1px, transparent 1px); background-size: 46px 46px; }
+.atlas-mountains-six-day .atlas-route-map::after { position: absolute; inset: 12% 7%; border: 1px solid rgba(126, 157, 145, .55); border-radius: 45% 55% 36% 61%; content: ""; transform: rotate(-12deg); }
+.atlas-mountains-six-day .atlas-route-map svg { position: absolute; inset: 7% 5%; width: 90%; height: 84%; }
+.atlas-mountains-six-day .atlas-route-contour { fill: none; stroke: rgba(145, 163, 153, .58); stroke-width: 2; stroke-dasharray: 7 9; }
+.atlas-mountains-six-day .atlas-route-line { fill: none; stroke: var(--expedition-orange); stroke-width: 5; stroke-linecap: round; }
+.atlas-mountains-six-day .atlas-route-map circle { fill: var(--expedition-orange); stroke: #fff; stroke-width: 4; }
+.atlas-mountains-six-day .atlas-route-place { position: absolute; z-index: 2; color: var(--expedition-ink); font-size: 11px; font-weight: 700; }
+.atlas-mountains-six-day .atlas-route-marrakech { top: 15%; left: 12%; }.atlas-mountains-six-day .atlas-route-imlil { top: 37%; left: 37%; }.atlas-mountains-six-day .atlas-route-azzaden { top: 61%; left: 53%; }.atlas-mountains-six-day .atlas-route-ouirgane { top: 54%; left: 66%; }.atlas-mountains-six-day .atlas-route-amizmiz { top: 78%; left: 80%; }
+.atlas-mountains-six-day .atlas-route-note { position: absolute; right: 16px; bottom: 13px; z-index: 2; color: #6a756f; font-size: 11px; }
+.atlas-mountains-six-day .atlas-route-profile { padding: 20px; background: #fffdf8; }
+.atlas-mountains-six-day .atlas-route-profile-head { display: flex; justify-content: space-between; gap: 12px; color: #76817a; font-size: 10px; font-weight: 700; letter-spacing: .12em; }
+.atlas-mountains-six-day .atlas-route-profile-head strong { color: var(--expedition-orange); font-size: 12px; letter-spacing: 0; }
+.atlas-mountains-six-day .atlas-route-profile svg { width: 100%; height: auto; margin-top: 50px; overflow: visible; }
+.atlas-mountains-six-day .atlas-route-profile svg line { stroke: #d8ded8; stroke-dasharray: 3 4; }.atlas-mountains-six-day .atlas-route-profile text { fill: #69756d; font-size: 10px; }.atlas-mountains-six-day .atlas-profile-area { fill: url(#atlasProfileFill); }.atlas-mountains-six-day .atlas-profile-line { fill: none; stroke: var(--expedition-orange); stroke-width: 4; stroke-linecap: round; }
+.atlas-mountains-six-day .atlas-route-profile p { margin: 22px 0 0; color: #65726b; font-size: 12px; line-height: 1.6; }
+.atlas-mountains-six-day .atlas-route-rider-image { height: 275px; margin-top: 12px; overflow: hidden; border-radius: 4px; }.atlas-mountains-six-day .atlas-route-rider-image img { object-position: center 52%; }
+.atlas-mountains-six-day .atlas-dates-section { padding: clamp(52px, 7vw, 88px) 0; background: #fffdf8; }
+.atlas-mountains-six-day .atlas-dates-card { overflow: hidden; border: 1px solid var(--expedition-line); border-radius: 4px; background: #fff; }
+.atlas-mountains-six-day .atlas-dates-row { display: grid; grid-template-columns: 1.2fr 1.1fr .8fr 1fr .65fr; align-items: center; gap: 16px; padding: 18px 22px; border-top: 1px solid var(--expedition-line); font-size: 14px; }.atlas-mountains-six-day .atlas-dates-row:first-child { border-top: 0; }.atlas-mountains-six-day .atlas-dates-header { color: #8d7554; font-size: 10px; font-weight: 700; letter-spacing: .13em; }.atlas-mountains-six-day .atlas-dates-row a { color: var(--expedition-orange); font-weight: 700; text-decoration: none; }.atlas-mountains-six-day .atlas-status { width: fit-content; padding: 6px 10px; border-radius: 18px; background: #e7efe3; color: #35663c; font-size: 12px; }
+.atlas-mountains-six-day .atlas-booking-strip { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 16px; padding: 22px 25px; background: var(--expedition-deep); color: #fff; border-radius: 4px; }.atlas-mountains-six-day .atlas-booking-strip > div { display: flex; gap: 14px; align-items: flex-start; }.atlas-mountains-six-day .atlas-booking-icon { color: #f0bd5a; font-size: 27px; }.atlas-mountains-six-day .atlas-booking-strip strong { font: 400 23px/1.2 Georgia, serif; }.atlas-mountains-six-day .atlas-booking-strip p { max-width: 620px; margin: 5px 0 0; color: #d3e2dc; font-size: 13px; line-height: 1.55; }.atlas-mountains-six-day .atlas-booking-strip .at-button { flex: 0 0 auto; background: var(--expedition-orange); border-color: var(--expedition-orange); color: #fff; }
+.atlas-mountains-six-day .atlas-difficulty-section { padding: clamp(52px, 7vw, 88px) 0; background: #eee4d3; }.atlas-mountains-six-day .atlas-difficulty-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(30px, 6vw, 80px); align-items: center; }.atlas-mountains-six-day .atlas-difficulty-image { height: 410px; overflow: hidden; border-radius: 4px; }.atlas-mountains-six-day .atlas-difficulty-copy h2 { max-width: 16ch; margin: 8px 0 16px; color: var(--expedition-ink); font: 400 clamp(30px, 4vw, 48px)/1.1 Georgia, serif; }.atlas-mountains-six-day .atlas-difficulty-copy > p { max-width: 58ch; color: #59635d; font-size: 15px; line-height: 1.8; }.atlas-mountains-six-day .atlas-difficulty-copy ul { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 25px 0 0; padding: 0; list-style: none; }.atlas-mountains-six-day .atlas-difficulty-copy li { padding-top: 12px; border-top: 1px solid #cfc2ad; }.atlas-mountains-six-day .atlas-difficulty-copy li strong { display: block; color: var(--expedition-ink); font-size: 12px; }.atlas-mountains-six-day .atlas-difficulty-copy li span { display: block; margin-top: 4px; color: #66706a; font-size: 12px; line-height: 1.5; }
+.atlas-mountains-six-day .at-rider-reviews { background: var(--expedition-deep) !important; }.atlas-mountains-six-day .at-rider-reviews-inner { width: min(1136px, calc(100% - 48px)); margin: auto; }.atlas-mountains-six-day .at-rider-reviews-heading h2 { color: #fff; font: 400 38px/1.15 Georgia, serif; }.atlas-mountains-six-day .at-rider-review-card { background: #f8f4ea; border-color: #f8f4ea; }.atlas-mountains-six-day .at-rider-reviews-note { color: #bfd0c8; }
+@media (max-width: 860px) { .atlas-mountains-six-day .at-trip-summary { grid-template-columns: 68px 1fr; }.atlas-mountains-six-day .at-trip-actions { grid-column: 1 / -1; }.atlas-mountains-six-day .at-tour-information-grid { grid-template-columns: repeat(2, 1fr); }.atlas-mountains-six-day .at-tour-information-item:nth-child(2) { border-right: 0; }.atlas-mountains-six-day .at-tour-information-item:nth-child(n+3) { border-top: 1px solid var(--expedition-line); }.atlas-mountains-six-day .atlas-expedition-section-heading, .atlas-mountains-six-day .atlas-route-board, .atlas-mountains-six-day .atlas-difficulty-grid { grid-template-columns: 1fr; }.atlas-mountains-six-day .atlas-expedition-section-heading p { margin-left: 0; }.atlas-mountains-six-day .atlas-route-profile { min-height: 300px; }.atlas-mountains-six-day .atlas-dates-row { grid-template-columns: 1fr 1fr; }.atlas-mountains-six-day .atlas-dates-header { display: none; }.atlas-mountains-six-day .atlas-booking-strip { align-items: flex-start; flex-direction: column; }.atlas-mountains-six-day .atlas-difficulty-copy h2 { max-width: none; }.atlas-mountains-six-day .atlas-difficulty-copy ul { grid-template-columns: 1fr; } }
+@media (max-width: 540px) { .atlas-mountains-six-day .at-trip-summary { padding-inline: 16px; }.atlas-mountains-six-day .at-tour-body, .atlas-mountains-six-day .atlas-rider-reviews-inner { width: calc(100% - 32px); }.atlas-mountains-six-day .atlas-section-nav-inner { gap: 0 16px; overflow-x: auto; flex-wrap: nowrap; }.atlas-mountains-six-day .atlas-section-nav a { flex: 0 0 auto; font-size: 11px; }.atlas-mountains-six-day .at-tour-information-grid { grid-template-columns: 1fr; }.atlas-mountains-six-day .at-tour-information-item, .atlas-mountains-six-day .at-tour-information-item + .at-tour-information-item { padding-left: 0; border-right: 0; }.atlas-mountains-six-day .at-tour-information-item + .at-tour-information-item { border-top: 1px solid var(--expedition-line); }.atlas-mountains-six-day .at-tour-highlights-card ul { grid-template-columns: 1fr; }.atlas-mountains-six-day .atlas-route-map { min-height: 300px; }.atlas-mountains-six-day .atlas-route-place { font-size: 10px; }.atlas-mountains-six-day .atlas-dates-row { grid-template-columns: 1fr; gap: 6px; }.atlas-mountains-six-day .atlas-dates-row + .atlas-dates-row { padding-block: 16px; }.atlas-mountains-six-day .atlas-route-rider-image { height: 220px; } }
         .atlas-tour.at-editorial-tour {
           --ink: #1e3027;
           --muted: #4b5a51;

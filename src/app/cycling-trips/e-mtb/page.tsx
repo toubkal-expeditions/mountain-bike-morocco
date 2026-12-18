@@ -273,6 +273,17 @@ const emtbTours = [
     image: "/images/atlas-mountains-ebike-tour.jpg",
     href: "/cycling-trips/trip/5-day-atlas-villages-by-ebike",
   },
+  {
+    number: "23",
+    duration: "5 days / 4 nights",
+    destination: "Agafay Desert & High Atlas",
+    label: "DESERT TO MOUNTAIN EXPEDITION",
+    title: "Agafay to Atlas by E-Mountain Bike",
+    description:
+      "Ride from the rocky Agafay Desert into the High Atlas on a supported 5-day E-MTB expedition through Amizmiz, Marigha and Imlil, with approximately 142 km of riding and 4,720 m of climbing.",
+  image: "/images/ebike-riders-mountain-dirt-road.webp",
+    href: "/cycling-trips/trip/agafay-to-atlas-e-mtb-tour-5-day",
+  },
 ];
 
 const destinations = [
