@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Berber Villages Group Tour – 4–6 Days",
   description:
-    "Explore traditional Berber villages and High Atlas valleys on a guided four-to-six-day group cycling journey.",
+    "Explore traditional Berber villages and High Atlas valleys on a guided 4-to-6-day group cycling journey.",
   alternates: { canonical: "/cycling-trips/trip/berber-villages-group-tour-4-to-6-days" },
 }
 

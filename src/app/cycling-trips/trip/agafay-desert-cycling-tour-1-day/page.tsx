@@ -27,7 +27,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Agafay Desert Cycling Tour – 1 Day",
   description:
-    "Ride the rocky landscapes of the Agafay Desert on a guided one-day cycling adventure from Marrakech, with a route selected around your experience, preferred…",
+    "Ride the rocky landscapes of the Agafay Desert on a guided 1-day cycling adventure from Marrakech, with a route selected around your experience, preferred…",
   alternates: {
     canonical:
       "/cycling-trips/trip/agafay-desert-cycling-tour-1-day",
@@ -498,7 +498,7 @@ export default function AgafayDesertCyclingTourPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">

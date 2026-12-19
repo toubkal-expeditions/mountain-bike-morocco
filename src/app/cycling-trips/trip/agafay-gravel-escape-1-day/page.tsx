@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Agafay Gravel Escape – 1 Day",
   description:
-    "Escape Marrakech on a one-day gravel cycling adventure in the Agafay region.",
+    "Escape Marrakech on a 1-day gravel cycling adventure in the Agafay region.",
   alternates: {
     canonical: "/cycling-trips/trip/agafay-gravel-escape-1-day",
   },
@@ -158,7 +158,7 @@ const preparation = [
 const faqs = [
   {
     q: "How long is the Agafay Gravel Escape?",
-    a: "The Agafay Gravel Escape is planned as a one-day cycling experience from Marrakech. The exact riding time and total distance depend on the confirmed route and your group's preferences.",
+    a: "The Agafay Gravel Escape is planned as a 1-day cycling experience from Marrakech. The exact riding time and total distance depend on the confirmed route and your group's preferences.",
   },
   {
     q: "Where does the tour start?",
@@ -202,14 +202,14 @@ const relatedTours = [
   {
     category: "GRAVEL CYCLING",
     title: "Atlas Mountains Gravel Ride",
-    text: "Discover mountain roads, rural valleys and traditional villages on a one-day gravel cycling adventure.",
+    text: "Discover mountain roads, rural valleys and traditional villages on a 1-day gravel cycling adventure.",
     image: "/images/gravel-cycling-atlas-mountains.jpg",
     href: "/cycling-trips/trip/atlas-mountains-gravel-ride-4-day",
   },
   {
     category: "GRAVEL CYCLING",
     title: "Gravel Cycling from Marrakech",
-    text: "Explore the countryside surrounding Marrakech on a private one-day gravel cycling experience.",
+    text: "Explore the countryside surrounding Marrakech on a private 1-day gravel cycling experience.",
     image: "/images/gravel-desert-cycling-morocco.JPG",
     href: "/cycling-trips/trip/gravel-cycling-from-marrakech-1-day",
   },
@@ -539,7 +539,7 @@ export default function AgafayGravelEscape1DayPage() {
                 <span className="at-eyebrow">GOOD TO KNOW</span>
                 <h2 className="at-heading">Frequently Asked Questions</h2>
                 <p className="at-copy">
-                  Find answers about the one-day tour, gravel bike equipment,
+                  Find answers about the 1-day tour, gravel bike equipment,
                   route difficulty and planning your Agafay ride from Marrakech.
                 </p>
                 <button className="at-text-link" type="button" popoverTarget="enquiry">
@@ -564,7 +564,7 @@ export default function AgafayGravelEscape1DayPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">

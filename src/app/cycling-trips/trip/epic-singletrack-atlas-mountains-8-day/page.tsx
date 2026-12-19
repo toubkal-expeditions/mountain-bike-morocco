@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided High Atlas Singletrack MTB – 8 Days",
   description:
-    "Ride eight days of epic mountain biking in Morocco's High Atlas through natural singletrack, remote valleys, Amazigh villages and spectacular mountain descents.",
+    "Ride 8-day of epic mountain biking in Morocco's High Atlas through natural singletrack, remote valleys, Amazigh villages and spectacular mountain descents.",
   alternates: { canonical: "/cycling-trips/trip/epic-singletrack-atlas-mountains-8-day" },
 }
 

@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Atlas Luxury E-Bike Tour – 5 Days",
   description:
-    "Discover the Atlas Mountains on a five-day private luxury E-bike tour from Marrakech.",
+    "Discover the Atlas Mountains on a 5-day private luxury E-bike tour from Marrakech.",
   alternates: { canonical: "/cycling-trips/trip/atlas-luxury-e-bike-tour-5-day" },
 };
 
@@ -40,7 +40,7 @@ const images = {
 };
 
 const facts = [
-  ["Tour format", "Private five-day luxury E-bike journey"],
+  ["Tour format", "Private 5-day luxury E-bike journey"],
   ["Destination", "Atlas Mountains, Morocco"],
   ["Starting point", "Marrakech – agreed meeting point"],
   ["Main areas", "High Atlas valleys and traditional villages"],
@@ -66,11 +66,11 @@ const beyondTrail = [
 ];
 
 const itinerary = [
-  { day: "01", title: "Arrival in Marrakech and Private Welcome", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Arrival and trip preparation", image: images.overview, text: "Arrive in Marrakech and begin your private Atlas Mountains experience. Meet the local team, review the five-day programme and confirm the E-bike, accommodation and transfer arrangements. The day is reserved for a relaxed welcome and preparation before travelling into the mountains. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Private welcome in Marrakech", "Review the five-day cycling programme", "Discuss E-bike options and equipment", "Confirm accommodation and transfer details", "Prepare for the journey into the Atlas"] },
+  { day: "01", title: "Arrival in Marrakech and Private Welcome", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Arrival and trip preparation", image: images.overview, text: "Arrive in Marrakech and begin your private Atlas Mountains experience. Meet the local team, review the 5-day programme and confirm the E-bike, accommodation and transfer arrangements. The day is reserved for a relaxed welcome and preparation before travelling into the mountains. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Private welcome in Marrakech", "Review the 5-day cycling programme", "Discuss E-bike options and equipment", "Confirm accommodation and transfer details", "Prepare for the journey into the Atlas"] },
   { day: "02", title: "Marrakech – Atlas Mountains Introductory Ride", location: "Marrakech · Atlas foothills · Imlil area", distance: "28 km", elevation: "450 m", riding: "Transfer and introductory E-bike stage", image: images.mountains, text: "Leave Marrakech and travel towards the Atlas Mountains as the landscape changes from the city to valleys and traditional settlements. After adjusting the E-bikes, enjoy an introductory stage through the foothills and settle into the mountain environment before the longer routes begin. Settle into the rhythm of the route and use the first climb to find a steady pace. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Travel from Marrakech towards the Atlas", "Prepare and adjust the E-bikes", "Ride a gentle introductory mountain route", "Discover villages and foothill landscapes", "Overnight in the selected Atlas accommodation"] },
   { day: "03", title: "E-bike Adventure through the Atlas Valleys", location: "High Atlas valleys", distance: "48 km", elevation: "950 m", riding: "Full-day private E-bike exploration", image: images.trails, text: "Enjoy a full day exploring selected cycling routes through the Atlas valleys. Ride rural tracks, mountain roads and traditional settlements with scenic stops along the way. Electric assistance helps make the selected climbs more manageable while the private format allows the pace and breaks to follow your preferences. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Explore selected mountain cycling routes", "Ride through traditional villages and rural landscapes", "Enjoy scenic stops and a planned lunch break", "Adapt the riding pace to your experience", "Return to the accommodation after the route"] },
   { day: "04", title: "Discover More of the Atlas Mountains", location: "Atlas Mountains and surrounding valleys", distance: "42 km", elevation: "850 m", riding: "Private luxury E-bike adventure", image: images.valley, text: "Continue the journey with another private E-bike stage through a different part of the Atlas. Discover changing mountain scenery, valley roads and village surroundings, with the route adapted to the riding conditions and the comfort level agreed for your group. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Discover another selected Atlas cycling route", "Explore mountain valleys and rural surroundings", "Enjoy time for photographs and scenic breaks", "Follow a programme adapted to your preferences", "Relax at the confirmed accommodation"] },
-  { day: "05", title: "Final Ride and Return to Marrakech", location: "Atlas Mountains · Marrakech", distance: "18 km", elevation: "250 m", riding: "Final E-bike loop and return transfer", image: images.final, text: "Enjoy breakfast and a final scenic E-bike loop before returning towards Marrakech. The shorter final stage allows time for views and a relaxed finish, followed by the confirmed transfer and onward arrangements in the city. Build toward the final scenic section, then regroup before the planned finish or transfer. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Breakfast and final preparations", "Ride a relaxed final mountain loop", "Complete the E-bike and luggage arrangements", "Return journey towards Marrakech", "End of the five-day Atlas luxury experience"] },
+  { day: "05", title: "Final Ride and Return to Marrakech", location: "Atlas Mountains · Marrakech", distance: "18 km", elevation: "250 m", riding: "Final E-bike loop and return transfer", image: images.final, text: "Enjoy breakfast and a final scenic E-bike loop before returning towards Marrakech. The shorter final stage allows time for views and a relaxed finish, followed by the confirmed transfer and onward arrangements in the city. Build toward the final scenic section, then regroup before the planned finish or transfer. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Breakfast and final preparations", "Ride a relaxed final mountain loop", "Complete the E-bike and luggage arrangements", "Return journey towards Marrakech", "End of the 5-day Atlas luxury experience"] },
 ];
 
 const inclusions = ["Private trip planning and itinerary coordination", "Local cycling guide and support as specified in your itinerary", "Four nights of accommodation according to your confirmed luxury itinerary", "Meals explicitly listed in your confirmed itinerary", "E-bike rental if specifically included in your proposal", "Private transfers where specified in your proposal", "Support vehicle and luggage assistance where agreed"];
@@ -82,13 +82,13 @@ const preparation = [
   { title: "Pack for Comfort", text: "Bring comfortable cycling clothing, suitable footwear, gloves and personal essentials. Confirm what equipment, luggage support and transfers are included." },
 ];
 const faqs = [
-  { q: "What is the Atlas Luxury E-bike Tour?", a: "It is a five-day private cycling journey from Marrakech into the Atlas Mountains, combining selected E-bike routes, mountain scenery and a personalised itinerary." },
+  { q: "What is the Atlas Luxury E-bike Tour?", a: "It is a 5-day private cycling journey from Marrakech into the Atlas Mountains, combining selected E-bike routes, mountain scenery and a personalised itinerary." },
   { q: "How much riding is planned each day?", a: "Day 1 is 0 km and 0 m for arrival. Day 2 is planned at 28 km and 450 m, Day 3 at 48 km and 950 m, Day 4 at 42 km and 850 m, and Day 5 at 18 km and 250 m." },
   { q: "Are the daily distances fixed?", a: "The page shows the planned route figures for this itinerary. Final daily stages can be adjusted around route access, weather, your riding experience and the services confirmed in your proposal." },
   { q: "Are E-bikes included?", a: "E-bike rental is included only when specifically listed in your personalised proposal. Bicycle models, sizes and availability should be confirmed before booking." },
   { q: "What type of accommodation is included?", a: "Accommodation depends on the itinerary and services confirmed in your final proposal. The specific properties and room arrangements should be agreed before booking." },
   { q: "Is this a private tour?", a: "Yes. The journey is presented as a private experience, with routes, pace, accommodation and additional services discussed around your travel dates and preferences." },
-  { q: "Can I customise the five-day itinerary?", a: "Yes. Travel dates, riding level, route style, accommodation preferences, transfers and non-cycling arrangements can be discussed before the final itinerary is confirmed." },
+  { q: "Can I customise the 5-day itinerary?", a: "Yes. Travel dates, riding level, route style, accommodation preferences, transfers and non-cycling arrangements can be discussed before the final itinerary is confirmed." },
   { q: "What is the best time for an Atlas E-bike tour?", a: "Spring and autumn are often comfortable periods for cycling in Morocco. Conditions vary by location and elevation, so dates should be considered alongside the planned routes." },
 ];
 const relatedTours = [
@@ -111,11 +111,11 @@ export default function AtlasLuxuryEBikeTourPage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE LUXURY E-BIKE · ATLAS MOUNTAINS</span>
             <h1>Atlas Luxury E-bike Tour</h1>
-            <p className="at-landscape-lead">Five days of private E-bike routes, mountain valleys and comfortable travel.</p>
+            <p className="at-landscape-lead">5-day of private E-bike routes, mountain valleys and comfortable travel.</p>
             <p className="at-hero-description">
               Travel from Marrakech into the Atlas Mountains and ride selected
               mountain roads, rural tracks and valley routes on a private,
-              fully supported five-day luxury E-bike journey.
+              fully supported 5-day luxury E-bike journey.
             </p>
             <div className="at-hero-actions">
               <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
@@ -133,7 +133,7 @@ export default function AtlasLuxuryEBikeTourPage() {
           <h2>Atlas Luxury E-bike Tour</h2>
           <div className="at-trip-proof"><span>Atlas Mountains, Morocco</span>
               <span>Luxury E-bike adventure</span>
-              <span>Private five-day luxury E-bike journey</span></div>
+              <span>Private 5-day luxury E-bike journey</span></div>
         </div>
         <div className="at-trip-actions">
           <span className="at-trip-save" aria-hidden="true">♡</span>
@@ -164,7 +164,7 @@ export default function AtlasLuxuryEBikeTourPage() {
               </div>
               <div className="at-tour-information-item">
                 <span className="at-tour-information-icon" aria-hidden="true">◇</span>
-                <div><span>Tour Type</span><strong>Private five-day luxury E-bike journey</strong></div>
+                <div><span>Tour Type</span><strong>Private 5-day luxury E-bike journey</strong></div>
               </div></div>
             </section>
             <section className="at-tour-highlights-card" aria-labelledby="tour-highlights-heading">
@@ -177,7 +177,7 @@ export default function AtlasLuxuryEBikeTourPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Atlas Luxury E-bike Tour is a five-day cycling experience
+                    The Atlas Luxury E-bike Tour is a 5-day cycling experience
                     connecting Marrakech with the Atlas Mountains and surrounding valleys.
                     Ride selected roads and rural tracks with private local support.
                   </p>
@@ -225,11 +225,11 @@ export default function AtlasLuxuryEBikeTourPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">FIVE DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">5-day IN MOROCCO</span>
               <h2 className="at-heading">Atlas Luxury E-bike Tour Itinerary</h2>
             </div>
             <p>
-              Five days connecting Marrakech,
+              5-day connecting Marrakech,
               Atlas valleys, rural routes and
               traditional mountain villages.
             </p>
@@ -440,7 +440,7 @@ export default function AtlasLuxuryEBikeTourPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -479,7 +479,7 @@ export default function AtlasLuxuryEBikeTourPage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can organise this five-day Luxury E-bike Cycling
+            We can organise this 5-day Luxury E-bike Cycling
             adventure around your group, riding level and
             preferred equipment.
           </p>

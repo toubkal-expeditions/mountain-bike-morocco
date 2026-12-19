@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Atlantic Coast Road Cycling – 4 Days",
   description:
-    "Discover Morocco by road bike on a four-day cycling journey through the Atlas Mountains towards the Atlantic Coast.",
+    "Discover Morocco by road bike on a 4-day cycling journey through the Atlas Mountains towards the Atlantic Coast.",
   alternates: {
     canonical:
       "/cycling-trips/trip/atlantic-coast-road-cycling-tour-4-day",
@@ -72,7 +72,7 @@ const highlights = [
   },
   {
     number: "04",
-    title: "Four Days of Road Cycling",
+    title: "4-day of Road Cycling",
     text: "Enjoy a multi-day cycling escape combining mountain roads, varied scenery and the atmosphere of Morocco's Atlantic region.",
   },
 ];
@@ -105,10 +105,10 @@ const itinerary = [
     elevation: "700–1,000 m",
     riding: "Road cycling – mountain roads",
     image: images.overview,
-    text: "Begin your four-day road cycling journey with the agreed departure arrangements from the confirmed starting point. Meet the team, review the programme and prepare your bicycle before setting out on the first selected route through the Atlas region. Discover mountain scenery, rural landscapes and traditional settlements along the way. The exact starting location, cycling route, distance, elevation gain and overnight arrangements will be confirmed in your final programme. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Follow paved country and mountain roads, holding a sustainable climbing rhythm and taking controlled descents. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+    text: "Begin your 4-day road cycling journey with the agreed departure arrangements from the confirmed starting point. Meet the team, review the programme and prepare your bicycle before setting out on the first selected route through the Atlas region. Discover mountain scenery, rural landscapes and traditional settlements along the way. The exact starting location, cycling route, distance, elevation gain and overnight arrangements will be confirmed in your final programme. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Follow paved country and mountain roads, holding a sustainable climbing rhythm and taking controlled descents. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
     details: [
       "Meet the team at the agreed starting point",
-      "Review the four-day route and travel arrangements",
+      "Review the 4-day route and travel arrangements",
       "Check your road bicycle and cycling equipment",
       "Begin the selected Atlas mountain road cycling route",
       "Discover the mountain scenery and rural landscapes",
@@ -165,7 +165,7 @@ const itinerary = [
     elevation: "300–700 m",
     riding: "Road cycling – coastal and scenic roads",
     image: images.final,
-    text: "Complete your four-day cycling journey with the final selected road ride in the Atlantic region. Enjoy the landscapes and atmosphere of the coast before finishing at the agreed destination. Depending on the confirmed programme, the tour may finish at the coast or at another agreed location. Any return transfer, luggage arrangements and additional services will be specified in your final proposal. Build toward the final scenic section, then regroup before the planned finish or transfer. Follow paved country and mountain roads, holding a sustainable climbing rhythm and taking controlled descents. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+    text: "Complete your 4-day cycling journey with the final selected road ride in the Atlantic region. Enjoy the landscapes and atmosphere of the coast before finishing at the agreed destination. Depending on the confirmed programme, the tour may finish at the coast or at another agreed location. Any return transfer, luggage arrangements and additional services will be specified in your final proposal. Build toward the final scenic section, then regroup before the planned finish or transfer. Follow paved country and mountain roads, holding a sustainable climbing rhythm and taking controlled descents. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
     details: [
       "Enjoy breakfast if included in your accommodation arrangements",
       "Prepare your bicycle and equipment for the final ride",
@@ -174,13 +174,13 @@ const itinerary = [
       "Complete the ride at the agreed finishing point",
       "Pack your cycling equipment and luggage",
       "Arrange the return transfer if included in your proposal",
-      "Finish your four-day road cycling journey",
+      "Finish your 4-day road cycling journey",
     ],
   },
 ];
 
 const inclusions = [
-  "Four-day route planning and cycling arrangements",
+  "4-day route planning and cycling arrangements",
   "Local cycling support as agreed in your itinerary",
   "Accommodation only if specifically included in your proposal",
   "Road bicycle rental if specifically included",
@@ -224,7 +224,7 @@ const preparation = [
 const faqs = [
   {
     q: "How long is the Atlantic Coast Road Cycling Tour?",
-    a: "This is a four-day road cycling experience travelling from the Atlas region towards Morocco's Atlantic region. The programme combines selected cycling routes with the agreed travel and overnight arrangements.",
+    a: "This is a 4-day road cycling experience travelling from the Atlas region towards Morocco's Atlantic region. The programme combines selected cycling routes with the agreed travel and overnight arrangements.",
   },
   {
     q: "Where does the tour start?",
@@ -236,7 +236,7 @@ const faqs = [
   },
   {
     q: "What areas will we cycle through?",
-    a: "The tour connects the Atlas region with the Atlantic region. The exact roads, towns, villages and overnight stops depend on the route confirmed for your four-day programme.",
+    a: "The tour connects the Atlas region with the Atlantic region. The exact roads, towns, villages and overnight stops depend on the route confirmed for your 4-day programme.",
   },
   {
     q: "Is this tour suitable for beginner cyclists?",
@@ -279,7 +279,7 @@ const faqs = [
     a: "Yes. The experience can be discussed as a private cycling journey, with the routes and arrangements planned around your group, cycling experience and preferred dates.",
   },
   {
-    q: "What should I bring for the four days?",
+    q: "What should I bring for the 4-day?",
     a: "Bring a helmet, road cycling clothing, gloves, suitable shoes, hydration, sun protection, a windproof layer and personal bicycle repair supplies. You should also bring any personal items needed for the agreed overnight arrangements.",
   },
 ];
@@ -322,10 +322,10 @@ export default function AtlanticCoastRoadCyclingTour4DaysPage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED ROAD CYCLING · ATLAS TO ATLANTIC COAST</span>
             <h1>Atlantic Coast Road Cycling Tour</h1>
-            <p className="at-landscape-lead">Four days from the Atlas Mountains towards Morocco’s Atlantic Coast.</p>
+            <p className="at-landscape-lead">4-day from the Atlas Mountains towards Morocco’s Atlantic Coast.</p>
             <p className="at-hero-description">
               Ride the mountain roads and remote road routes of southern Morocco,
-              with a four-day programme through the Ameln Valley, Aït Mansour Gorge
+              with a 4-day programme through the Ameln Valley, Aït Mansour Gorge
               and the granite landscapes around Atlas Mountains.
             </p>
             <div className="at-hero-actions">
@@ -388,7 +388,7 @@ export default function AtlanticCoastRoadCyclingTour4DaysPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Atlantic Coast Road Cycling Tour is a four-day cycling experience
+                    The Atlantic Coast Road Cycling Tour is a 4-day cycling experience
                     based around Atlas Mountains, one of southern Morocco’s most distinctive
                     mountain destinations. Ride through rugged granite landscapes,
                     remote valleys and traditional rural communities.
@@ -438,7 +438,7 @@ export default function AtlanticCoastRoadCyclingTour4DaysPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">FOUR DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">4-day IN MOROCCO</span>
               <h2 className="at-heading">Atlantic Coast Road Cycling Tour Itinerary</h2>
             </div>
             <p>
@@ -657,7 +657,7 @@ export default function AtlanticCoastRoadCyclingTour4DaysPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -696,7 +696,7 @@ export default function AtlanticCoastRoadCyclingTour4DaysPage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can discuss this four-day road adventure
+            We can discuss this 4-day road adventure
             around Atlas Mountains, the Ameln Valley and
             Aït Mansour Gorge, and help plan an
             experience suited to your riding style.

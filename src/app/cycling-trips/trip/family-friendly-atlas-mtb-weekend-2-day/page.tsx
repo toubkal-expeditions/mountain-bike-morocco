@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Family Atlas MTB Weekend – 2 Days",
   description:
-    "Enjoy a two-day family-friendly MTB weekend through Ouirgane Valley, the High Atlas and Agafay, with scenic tracks and routes adapted to your family.",
+    "Enjoy a 2-day family-friendly MTB weekend through Ouirgane Valley, the High Atlas and Agafay, with scenic tracks and routes adapted to your family.",
   alternates: { canonical: "/cycling-trips/trip/family-friendly-atlas-mtb-weekend-2-day" },
 }
 

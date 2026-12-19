@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Family E-Bike & MTB Adventure – 2 Days",
   description:
-    "Enjoy a two-day family e-bike and MTB adventure through Ouirgane Valley, the High Atlas and Agafay, with scenic tracks and a route planned around your family.",
+    "Enjoy a 2-day family e-bike and MTB adventure through Ouirgane Valley, the High Atlas and Agafay, with scenic tracks and a route planned around your family.",
   alternates: { canonical: "/cycling-trips/trip/family-e-bike-and-mtb-adventure-2-day" },
 }
 

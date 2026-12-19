@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Atlas Cycling Club Tour – 4 Days",
   description:
-    "Bring your cycling club to Morocco's High Atlas for a four-day guided group cycling tour.",
+    "Bring your cycling club to Morocco's High Atlas for a 4-day guided group cycling tour.",
   alternates: {
     canonical: "/cycling-trips/trip/atlas-cycling-club-tour-4-day",
   },
@@ -40,7 +40,7 @@ const images = {
 };
 
 const facts = [
-  ["Tour format", "Private four-day guided cycling club journey"],
+  ["Tour format", "Private 4-day guided cycling club journey"],
   ["Destination", "High Atlas Mountains, Morocco"],
   ["Starting point", "Marrakech – agreed meeting point"],
   ["Main areas", "Mountain roads, valleys and traditional villages"],
@@ -52,7 +52,7 @@ const facts = [
 ];
 
 const highlights = [
-  { number: "01", title: "Ride the High Atlas Together", text: "Bring your cycling club to Morocco for four days of shared mountain roads, rural valleys and memorable riding stages planned around your group." },
+  { number: "01", title: "Ride the High Atlas Together", text: "Bring your cycling club to Morocco for 4-day of shared mountain roads, rural valleys and memorable riding stages planned around your group." },
   { number: "02", title: "Routes Planned for Your Club", text: "Discuss your riders' ability, preferred pace, daily distance, climbing and support needs before the route is confirmed." },
   { number: "03", title: "Mountain Roads and Villages", text: "Ride through changing Atlas scenery, from open mountain slopes and valley roads to traditional settlements and cultivated terraces." },
   { number: "04", title: "A Supported Group Experience", text: "Keep the club together with local route support, planned regrouping points, scenic stops and time to enjoy the landscape away from training roads." },
@@ -70,7 +70,7 @@ const itinerary = [
     day: "01", title: "Marrakech – Asni – Ouirgane Valley", location: "Marrakech · Asni · Ouirgane",
     distance: "45 km", elevation: "820 m", riding: "Foothill roads and first Atlas villages", image: images.atlas,
     text: "Meet the local team in Marrakech, complete the bicycle checks and begin the first riding stage towards Asni and the Ouirgane valley. The route leaves the city behind and follows quiet foothill roads past cultivated terraces, traditional homes and the first Atlas villages. Finish at the valley accommodation with time to review the next stage together. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
-    details: ["Meet the guide and review the four-day club programme", "Complete bicycle, helmet and support-equipment checks", "Ride through Asni and the first High Atlas villages", "Stop for lunch and photographs in the valley", "Overnight in the Ouirgane area"],
+    details: ["Meet the guide and review the 4-day club programme", "Complete bicycle, helmet and support-equipment checks", "Ride through Asni and the first High Atlas villages", "Stop for lunch and photographs in the valley", "Overnight in the Ouirgane area"],
   },
   {
     day: "02", title: "Ouirgane – Amazigh Villages – Imlil Valley", location: "Ouirgane · High Atlas villages · Imlil area",
@@ -87,13 +87,13 @@ const itinerary = [
   {
     day: "04", title: "Asni – Kik Plateau – Lalla Takerkoust – Marrakech", location: "Asni · Kik Plateau · Lalla Takerkoust · Marrakech",
     distance: "48 km", elevation: "520 m", riding: "Final plateau ride and return transfer", image: images.final,
-    text: "Complete the final cycling stage across the Kik Plateau, with open views towards the Toubkal range and the Marrakech plain. Follow the plateau roads and village lanes down towards Lalla Takerkoust, where the ride finishes. After lunch, pack the bicycles and return to Marrakech to close the four-day club adventure. Build toward the final scenic section, then regroup before the planned finish or transfer. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+    text: "Complete the final cycling stage across the Kik Plateau, with open views towards the Toubkal range and the Marrakech plain. Follow the plateau roads and village lanes down towards Lalla Takerkoust, where the ride finishes. After lunch, pack the bicycles and return to Marrakech to close the 4-day club adventure. Build toward the final scenic section, then regroup before the planned finish or transfer. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
     details: ["Breakfast and final-stage route briefing", "Cross the Kik Plateau with views towards the Atlas peaks", "Ride through the final villages to Lalla Takerkoust", "Finish the cycling programme and pack the bicycles", "Return to Marrakech after lunch"],
   },
 ];
 
 const inclusions = [
-  "Pre-trip planning for the four-day cycling club programme",
+  "Pre-trip planning for the 4-day cycling club programme",
   "Route planning based on the club's agreed riding level and preferences",
   "Local cycling guide or ride support as specified in your proposal",
   "Three nights of accommodation where listed in your package",
@@ -120,12 +120,12 @@ const preparation = [
   { title: "Share Your Club's Riding Profile", text: "Tell us the number of riders, typical pace, fitness level and preferred daily distances so the route and regrouping plan can be prepared correctly." },
   { title: "Prepare Your Bicycle", text: "Bring a well-maintained bike with reliable brakes, tyres and gearing. Discuss bike transport, rental options, sizes and mechanical support before confirming the trip." },
   { title: "Pack for Mountain Conditions", text: "Bring a helmet, gloves, suitable shoes, water bottles, sun protection and layers for changing temperatures between valleys and higher roads." },
-  { title: "Plan for Four Days", text: "Confirm luggage limits, accommodation arrangements, meals and support services in advance so every rider knows what is included." },
+  { title: "Plan for 4-day", text: "Confirm luggage limits, accommodation arrangements, meals and support services in advance so every rider knows what is included." },
 ];
 
 const faqs = [
   { q: "Who is the Atlas Cycling Club Tour designed for?", a: "The tour is designed for organised cycling clubs and private groups who want to ride together in the High Atlas. Share your group size, experience and preferred riding style before booking." },
-  { q: "How long is the tour?", a: "The programme is planned over four days and three nights, with four defined cycling stages from Marrakech through the High Atlas and back." },
+  { q: "How long is the tour?", a: "The programme is planned over 4-day and three nights, with four defined cycling stages from Marrakech through the High Atlas and back." },
   { q: "How much distance and elevation are planned each day?", a: "Day 1 is planned at 45 km and 820 m, Day 2 at 58 km and 1,150 m, Day 3 at 65 km and 1,100 m, and Day 4 at 48 km and 520 m." },
   { q: "What kind of roads will we ride?", a: "The route combines paved mountain roads, quiet valley roads and connecting roads through rural settlements. The final surfaces and support plan are confirmed around your club's bikes and ability." },
   { q: "Can the itinerary be adapted for our club?", a: "Yes. Dates, group size, riding level, pace, daily distances, equipment and support arrangements can be discussed before your personalised proposal is confirmed." },
@@ -154,10 +154,10 @@ export default function AtlasCyclingClubTourPage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED CYCLING · HIGH ATLAS CLUB TOUR</span>
             <h1>Atlas Cycling Club Tour</h1>
-            <p className="at-landscape-lead">Four days through High Atlas mountain roads, valleys and villages.</p>
+            <p className="at-landscape-lead">4-day through High Atlas mountain roads, valleys and villages.</p>
             <p className="at-hero-description">
               Ride from Marrakech through the Atlas foothills, cultivated terraces and
-              High Atlas villages on a fully supported four-day cycling journey.
+              High Atlas villages on a fully supported 4-day cycling journey.
             </p>
             <div className="at-hero-actions">
               <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
@@ -175,7 +175,7 @@ export default function AtlasCyclingClubTourPage() {
           <h2>Atlas Cycling Club Tour</h2>
           <div className="at-trip-proof"><span>High Atlas Mountains, Morocco</span>
               <span>Guided road and valley cycling</span>
-              <span>Private four-day guided cycling club journey</span></div>
+              <span>Private 4-day guided cycling club journey</span></div>
         </div>
         <div className="at-trip-actions">
           <span className="at-trip-save" aria-hidden="true">♡</span>
@@ -202,7 +202,7 @@ export default function AtlasCyclingClubTourPage() {
               </div>
               <div className="at-tour-information-item">
                 <span className="at-tour-information-icon" aria-hidden="true">◇</span>
-                <div><span>Tour Type</span><strong>Private four-day guided cycling club journey</strong></div>
+                <div><span>Tour Type</span><strong>Private 4-day guided cycling club journey</strong></div>
               </div></div>
             </section>
             <section className="at-tour-highlights-card" aria-labelledby="tour-highlights-heading">
@@ -215,7 +215,7 @@ export default function AtlasCyclingClubTourPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Atlas Cycling Club Tour is a four-day cycling experience
+                    The Atlas Cycling Club Tour is a 4-day cycling experience
                     connecting Marrakech with High Atlas foothills and traditional villages.
                     Ride rural roads, cultivated terraces and valley tracks with local support.
                   </p>
@@ -263,7 +263,7 @@ export default function AtlasCyclingClubTourPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">FOUR DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">4-day IN MOROCCO</span>
               <h2 className="at-heading">Atlas Cycling Club Tour Itinerary</h2>
             </div>
             <p>
@@ -480,7 +480,7 @@ export default function AtlasCyclingClubTourPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -519,7 +519,7 @@ export default function AtlasCyclingClubTourPage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can organise this four-day Atlas Cycling Club
+            We can organise this 4-day Atlas Cycling Club
             adventure around your group, riding level and
             preferred equipment.
           </p>

@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Atlas Enduro Trail Adventure – 8 Days",
   description:
-    "Ride the Atlas Mountains on an eight-day enduro mountain biking adventure in Morocco.",
+    "Ride the Atlas Mountains on an 8-day enduro mountain biking adventure in Morocco.",
   alternates: { canonical: "/cycling-trips/trip/atlas-enduro-trail-adventure-8-day" },
 };
 
@@ -40,7 +40,7 @@ const images = {
 };
 
 const facts = [
-  ["Tour format", "Private eight-day guided enduro MTB adventure"],
+  ["Tour format", "Private 8-day guided enduro MTB adventure"],
   ["Destination", "High Atlas Mountains and remote valleys"],
   ["Starting point", "Marrakech – agreed meeting point"],
   ["Main areas", "Imlil, Atlas valleys and mountain singletrack"],
@@ -66,14 +66,14 @@ const beyondTrail = [
 ];
 
 const itinerary = [
-  { day: "01", title: "Arrival in Marrakech", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Arrival and preparation", image: images.overview, text: "Arrive in Marrakech and meet the local team. Settle into the confirmed accommodation, review your riding experience and discuss the eight-day enduro programme. The day is reserved for arrival and preparation before travelling towards the Atlas Mountains. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Arrival and welcome in Marrakech", "Meet the local cycling team", "Review the enduro programme and equipment", "Confirm transfers and accommodation arrangements", "Prepare bikes and protective equipment"] },
+  { day: "01", title: "Arrival in Marrakech", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Arrival and preparation", image: images.overview, text: "Arrive in Marrakech and meet the local team. Settle into the confirmed accommodation, review your riding experience and discuss the 8-day enduro programme. The day is reserved for arrival and preparation before travelling towards the Atlas Mountains. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Arrival and welcome in Marrakech", "Meet the local cycling team", "Review the enduro programme and equipment", "Confirm transfers and accommodation arrangements", "Prepare bikes and protective equipment"] },
   { day: "02", title: "Marrakech – High Atlas and Introductory Ride", location: "Marrakech · Asni · Imlil area", distance: "22 km", elevation: "450 m", riding: "Transfer and progressive introductory ride", image: images.atlas, text: "Leave Marrakech and travel towards the High Atlas. After reaching the mountain region, complete the bike and suspension check and ride a short introductory loop near the base. This stage allows the group to settle into the altitude, surface and rhythm before the full trail days begin. Settle into the rhythm of the route and use the first climb to find a steady pace. Ride natural trails, rocky traverses and technical descents selected to match the group’s confidence. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Transfer from Marrakech towards the Atlas", "Discover mountain scenery and traditional villages", "Complete the bicycle and protective-equipment check", "Ride a short introductory trail loop", "Overnight in the Imlil or selected Atlas area"] },
   { day: "03", title: "First Enduro Trails around Imlil", location: "Imlil and surrounding mountain trails", distance: "35 km", elevation: "1,100 m", riding: "Natural singletrack and progressive descents", image: images.cycling, text: "Begin the main enduro programme on natural trails around Imlil. Climb through mountain villages and connecting tracks before riding selected singletrack and descending lines. The guide introduces the terrain gradually and adapts the technical sections to the group. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Ride natural trails, rocky traverses and technical descents selected to match the group’s confidence. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Morning trail briefing and safety check", "Climb on mountain roads and connecting tracks", "Ride natural singletrack around Imlil", "Complete progressive technical descents", "Regroup for views and mountain refreshments"] },
   { day: "04", title: "Mountain Singletrack and Technical Descents", location: "Atlas mountain trails", distance: "42 km", elevation: "1,350 m", riding: "Full-day enduro trail stage", image: images.trail, text: "Continue across the Atlas trail network with a full day focused on mountain singletrack and technical descending. Expect varied natural terrain, rocky sections and changing trail characteristics as the route moves between open slopes and village landscapes. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Ride natural trails, rocky traverses and technical descents selected to match the group’s confidence. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Ride selected mountain singletrack", "Climb towards the day's trail zone", "Complete guided technical descending sections", "Pause for lunch and panoramic views", "Return to the overnight accommodation"] },
   { day: "05", title: "Remote Valleys and New Mountain Trails", location: "High Atlas valleys", distance: "38 km", elevation: "1,050 m", riding: "Enduro riding and valley exploration", image: images.valley, text: "Discover another part of the Atlas Mountains and explore a different mountain environment. The stage combines climbing, natural tracks and selected descents through remote valleys, traditional settlements and open mountain landscapes. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Ride natural trails, rocky traverses and technical descents selected to match the group’s confidence. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Transfer or ride to the selected valley", "Explore natural trails and mountain tracks", "Ride selected descents suited to the group", "Discover villages and cultivated valley slopes", "Finish at the confirmed mountain accommodation"] },
   { day: "06", title: "A Full Day of Atlas Enduro Riding", location: "High Atlas region", distance: "45 km", elevation: "1,450 m", riding: "Main enduro riding stage", image: images.cycling, text: "Enjoy the principal riding stage of the adventure, linking longer climbs with technical trail sections and rewarding descents. The guide selects the most suitable lines for the group while the support plan keeps riders supplied throughout the day. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Ride natural trails, rocky traverses and technical descents selected to match the group’s confidence. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Full planned enduro riding day", "Climb through high mountain terrain", "Ride technical sections where suitable", "Take a supported lunch and regrouping breaks", "Complete the day's main descent"] },
   { day: "07", title: "Final Mountain Ride and Return to Marrakech", location: "Atlas Mountains · Marrakech", distance: "28 km", elevation: "650 m", riding: "Final trail stage and return transfer", image: images.village, text: "Enjoy the final opportunity to ride in the Atlas Mountains on a shorter scenic trail stage. After the final descent, prepare the bikes and luggage and return towards Marrakech. The adventure closes with a final evening in the city. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Ride natural trails, rocky traverses and technical descents selected to match the group’s confidence. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Final trail briefing and equipment check", "Ride the selected final mountain loop", "Complete the last natural descent", "Pack bikes and prepare luggage", "Return transfer towards Marrakech"] },
-  { day: "08", title: "Departure from Marrakech", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Departure", image: images.final, text: "Enjoy breakfast and your remaining time in Marrakech before departure. The eight-day Atlas Enduro Trail Adventure concludes with the airport or onward-transfer arrangements confirmed in your booking. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Breakfast according to accommodation arrangements", "Prepare luggage and cycling equipment", "Airport or onward transfer if included", "End of the Morocco enduro adventure"] },
+  { day: "08", title: "Departure from Marrakech", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Departure", image: images.final, text: "Enjoy breakfast and your remaining time in Marrakech before departure. The 8-day Atlas Enduro Trail Adventure concludes with the airport or onward-transfer arrangements confirmed in your booking. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Breakfast according to accommodation arrangements", "Prepare luggage and cycling equipment", "Airport or onward transfer if included", "End of the Morocco enduro adventure"] },
 ];
 
 const inclusions = ["Private trip planning and itinerary coordination", "Local mountain-biking guide as specified in your proposal", "Seven nights of accommodation according to your confirmed package", "Meals explicitly listed in your itinerary", "Private transfers where specified in your proposal", "Support vehicle where included in your arrangements", "Luggage assistance where included", "On-trip coordination and practical assistance"];
@@ -85,7 +85,7 @@ const preparation = [
   { title: "Personal Essentials", text: "Bring hydration equipment, sun protection, basic repair items and layers for changing mountain temperatures. Confirm any additional equipment requirements before departure." },
 ];
 const faqs = [
-  { q: "How long is the Atlas Enduro Trail Adventure?", a: "The programme is planned over eight days and seven nights, beginning in Marrakech and exploring High Atlas trails, valleys and mountain villages." },
+  { q: "How long is the Atlas Enduro Trail Adventure?", a: "The programme is planned over 8-day and seven nights, beginning in Marrakech and exploring High Atlas trails, valleys and mountain villages." },
   { q: "How much riding is planned each day?", a: "Day 1 is 0 km and 0 m for arrival. Day 2 is 22 km and 450 m, Day 3 is 35 km and 1,100 m, Day 4 is 42 km and 1,350 m, Day 5 is 38 km and 1,050 m, Day 6 is 45 km and 1,450 m, Day 7 is 28 km and 650 m, and Day 8 is 0 km and 0 m for departure." },
   { q: "What type of trails can I expect?", a: "The adventure includes natural singletrack, rocky mountain tracks, technical sections and selected descents. Trail choices depend on your ability, weather, access and current conditions." },
   { q: "Is this tour suitable for beginners?", a: "Previous mountain-biking experience is recommended. Riders should be comfortable with sustained climbing, uneven surfaces and technical descents before booking this enduro programme." },
@@ -94,7 +94,7 @@ const faqs = [
   { q: "Are accommodation, meals and transfers included?", a: "These services are included only when listed in your confirmed proposal. The final itinerary will specify accommodation, meals, luggage support and transfers." },
 ];
 const relatedTours = [
-  { category: "ENDURO MTB", title: "Atlas Enduro MTB Tour Morocco", text: "Ride a shorter five-day enduro programme around Imlil, with technical trails and supported mountain descents.", image: "/images/atlas-mountains-enduro-biking-tour.jpg", href: "/cycling-trips/trip/atlas-enduro-mtb-tour-5-day" },
+  { category: "ENDURO MTB", title: "Atlas Enduro MTB Tour Morocco", text: "Ride a shorter 5-day enduro programme around Imlil, with technical trails and supported mountain descents.", image: "/images/atlas-mountains-enduro-biking-tour.jpg", href: "/cycling-trips/trip/atlas-enduro-mtb-tour-5-day" },
   { category: "SINGLETRACK MTB", title: "Atlas Singletrack Mountain Bike Tour", text: "Discover natural singletrack, mountain trails and traditional villages in the High Atlas.", image: "/images/atlas-mtb-tour-6.jpg", href: "/cycling-trips/trip/atlas-singletrack-mountain-bike-tour-6-day" },
   { category: "ATLAS MTB", title: "Epic Atlas Mountains Singletrack", text: "Explore remote Atlas valleys and demanding mountain trails on a supported multi-day MTB adventure.", image: "/images/singletrack-mtb-atlas-mountains.jpg", href: "/cycling-trips/trip/epic-singletrack-atlas-mountains-8-day" },
 ];
@@ -113,11 +113,11 @@ export default function AtlasEnduroTrailAdventurePage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED MTB · ATLAS ENDURO ADVENTURE</span>
             <h1>Enduro Mountain Biking Adventure</h1>
-            <p className="at-landscape-lead">Eight days of singletrack, technical descents and remote Atlas valleys.</p>
+            <p className="at-landscape-lead">8-day of singletrack, technical descents and remote Atlas valleys.</p>
             <p className="at-hero-description">
               Travel from Marrakech to Imlil and ride natural Atlas singletrack,
               technical descents and remote mountain valleys on a fully supported
-              eight-day enduro MTB journey.
+              8-day enduro MTB journey.
             </p>
             <div className="at-hero-actions">
               <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
@@ -135,7 +135,7 @@ export default function AtlasEnduroTrailAdventurePage() {
           <h2>Enduro Mountain Biking Adventure</h2>
           <div className="at-trip-proof"><span>High Atlas Mountains and remote valleys</span>
               <span>Enduro mountain biking</span>
-              <span>Private eight-day guided enduro MTB adventure</span></div>
+              <span>Private 8-day guided enduro MTB adventure</span></div>
         </div>
         <div className="at-trip-actions">
           <span className="at-trip-save" aria-hidden="true">♡</span>
@@ -166,7 +166,7 @@ export default function AtlasEnduroTrailAdventurePage() {
               </div>
               <div className="at-tour-information-item">
                 <span className="at-tour-information-icon" aria-hidden="true">◇</span>
-                <div><span>Tour Type</span><strong>Private eight-day guided enduro MTB adventure</strong></div>
+                <div><span>Tour Type</span><strong>Private 8-day guided enduro MTB adventure</strong></div>
               </div></div>
             </section>
             <section className="at-tour-highlights-card" aria-labelledby="tour-highlights-heading">
@@ -179,7 +179,7 @@ export default function AtlasEnduroTrailAdventurePage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Enduro Mountain Biking Adventure is a eight-day cycling experience
+                    The Enduro Mountain Biking Adventure is a 8-day cycling experience
                     connecting Marrakech with the Atlas Mountains, Imlil and remote valleys.
                     Ride natural singletrack, rocky trails and technical descents with local support.
                   </p>
@@ -227,11 +227,11 @@ export default function AtlasEnduroTrailAdventurePage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">EIGHT DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">8-day IN MOROCCO</span>
               <h2 className="at-heading">Enduro Mountain Biking Adventure Itinerary</h2>
             </div>
             <p>
-              Eight days connecting Marrakech,
+              8-day connecting Marrakech,
               Imlil, natural Atlas singletrack and
               remote mountain valleys.
             </p>
@@ -442,7 +442,7 @@ export default function AtlasEnduroTrailAdventurePage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -481,7 +481,7 @@ export default function AtlasEnduroTrailAdventurePage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can organise this eight-day Enduro Mountain Biking
+            We can organise this 8-day Enduro Mountain Biking
             adventure around your group, riding level and
             preferred equipment.
           </p>

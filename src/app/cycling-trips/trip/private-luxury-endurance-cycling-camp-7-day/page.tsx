@@ -59,7 +59,7 @@ const highlights = [
   {
     number: "01",
     title: "A Private Endurance Cycling Camp",
-    text: "Spend seven days focused on cycling, endurance and discovery with a programme planned around your fitness, riding experience and personal objectives.",
+    text: "Spend 7-day focused on cycling, endurance and discovery with a programme planned around your fitness, riding experience and personal objectives.",
   },
   {
     number: "02",
@@ -105,11 +105,11 @@ const itinerary = [
     distance: "≈ 32–54 km",
     elevation: "≈ 420–1020 m", riding: "Arrival, bicycle preparation and introductory ride if agreed",
     image: images.overview,
-    text: "Arrive at the agreed meeting point and begin your private endurance cycling camp. Meet the local team, review the seven-day programme and discuss your cycling objectives, experience and preferred riding pace. Allow time for bicycle preparation and equipment checks. If arrival time and conditions permit, an introductory ride can be arranged to familiarise yourself with the local roads. The meeting point, transfer arrangements, overnight accommodation and any introductory riding will be confirmed in your personalised itinerary. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+    text: "Arrive at the agreed meeting point and begin your private endurance cycling camp. Meet the local team, review the 7-day programme and discuss your cycling objectives, experience and preferred riding pace. Allow time for bicycle preparation and equipment checks. If arrival time and conditions permit, an introductory ride can be arranged to familiarise yourself with the local roads. The meeting point, transfer arrangements, overnight accommodation and any introductory riding will be confirmed in your personalised itinerary. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
     details: [
       "Meet the team at the agreed arrival point",
       "Review your personal cycling objectives",
-      "Discuss the seven-day training programme",
+      "Discuss the 7-day training programme",
       "Check bicycle condition and equipment",
       "Review the planned routes and local conditions",
       "Complete an introductory ride if agreed",
@@ -219,20 +219,20 @@ const itinerary = [
     distance: "0 km",
     elevation: "0 m", riding: "Departure and transfer arrangements",
     image: images.final,
-    text: "Enjoy breakfast and a relaxed final morning according to your departure schedule and confirmed accommodation arrangements. Complete any final travel arrangements and meet your agreed transfer if included in your proposal. Your private luxury endurance cycling camp comes to an end after seven days of cycling, mountain scenery and time spent discovering Morocco. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.",
+    text: "Enjoy breakfast and a relaxed final morning according to your departure schedule and confirmed accommodation arrangements. Complete any final travel arrangements and meet your agreed transfer if included in your proposal. Your private luxury endurance cycling camp comes to an end after 7-day of cycling, mountain scenery and time spent discovering Morocco. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.",
     details: [
       "Enjoy your final morning in Morocco",
       "Complete accommodation check-out",
       "Review departure arrangements",
       "Meet the agreed transfer if included",
       "Travel to the confirmed departure point",
-      "Complete your seven-day cycling camp",
+      "Complete your 7-day cycling camp",
     ],
   },
 ];
 
 const inclusions = [
-  "Seven-day private cycling camp programme planning",
+  "7-day private cycling camp programme planning",
   "Route planning based on your cycling objectives",
   "Local cycling support as agreed in your itinerary",
   "Luxury or boutique accommodation only when specifically included",
@@ -260,7 +260,7 @@ const exclusions = [
 const preparation = [
   {
     title: "Prepare for Endurance Riding",
-    text: "Build a consistent cycling base before travelling. Your fitness and training background should be discussed so the seven-day programme can be planned at an appropriate level.",
+    text: "Build a consistent cycling base before travelling. Your fitness and training background should be discussed so the 7-day programme can be planned at an appropriate level.",
   },
   {
     title: "Bring a Suitable Bicycle",
@@ -279,7 +279,7 @@ const preparation = [
 const faqs = [
   {
     q: "How long is the Private Luxury Endurance Cycling Camp?",
-    a: "The camp is planned as a seven-day private cycling experience in Morocco. The programme combines selected cycling routes with the accommodation and travel arrangements confirmed for your group.",
+    a: "The camp is planned as a 7-day private cycling experience in Morocco. The programme combines selected cycling routes with the accommodation and travel arrangements confirmed for your group.",
   },
   {
     q: "Who is this endurance cycling camp designed for?",
@@ -347,14 +347,14 @@ const relatedTours = [
   {
     category: "ROAD CYCLING",
     title: "High Atlas Luxury Cycling Escape",
-    text: "Enjoy a five-day private cycling escape through selected mountain roads and landscapes of the High Atlas.",
+    text: "Enjoy a 5-day private cycling escape through selected mountain roads and landscapes of the High Atlas.",
     image: "/images/atlas-mountains-road-cycling-tour.jpg",
     href: "/cycling-trips/trip/high-atlas-luxury-cycling-escape-5-day",
   },
   {
     category: "ROAD CYCLING",
     title: "Private Morocco Road Cycling Holiday",
-    text: "Discover Morocco on a private seven-day road cycling holiday planned around your group and preferred routes.",
+    text: "Discover Morocco on a private 7-day road cycling holiday planned around your group and preferred routes.",
     image: "/images/road-cycling-holiday-morocco.jpg",
     href: "/cycling-trips/trip/private-morocco-road-cycling-holiday-7-day",
   },
@@ -383,7 +383,7 @@ export default function PrivateLuxuryEnduranceCyclingCamp7DaysPage() {
             <h1>Private Luxury Endurance Cycling Camp</h1>
             <p className="at-landscape-lead">7 days of cycling through Morocco.</p>
             <p className="at-hero-description">
-            Seven days dedicated to cycling,
+            7-day dedicated to cycling,
             endurance and discovery in Morocco.
             Ride selected Atlas mountain roads,
             develop your endurance and enjoy
@@ -451,7 +451,7 @@ export default function PrivateLuxuryEnduranceCyclingCamp7DaysPage() {
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
               The Private Luxury Endurance
-              Cycling Camp is a seven-day
+              Cycling Camp is a 7-day
               experience for cyclists who want
               to dedicate a week to riding,
               endurance and mountain scenery
@@ -499,11 +499,11 @@ export default function PrivateLuxuryEnduranceCyclingCamp7DaysPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">SEVEN DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">7-day IN MOROCCO</span>
               <h2 className="at-heading">Private Luxury Endurance Cycling Camp Itinerary</h2>
             </div>
             <p>
-              Seven days combining
+              7-day combining
               selected cycling routes,
               endurance sessions,
               mountain scenery and
@@ -514,7 +514,7 @@ export default function PrivateLuxuryEnduranceCyclingCamp7DaysPage() {
           </div>
           <p className="at-itinerary-intro">
             This itinerary outlines a proposed
-            structure for the seven-day camp.
+            structure for the 7-day camp.
             Exact route selection, daily distance,
             elevation gain, training intensity,
             meeting point, accommodation,
@@ -644,7 +644,7 @@ export default function PrivateLuxuryEnduranceCyclingCamp7DaysPage() {
               for accommodation, transport,
               meals, bicycle support and
               additional services included
-              in your seven-day experience.
+              in your 7-day experience.
             </p>
           </div>
           <div className="at-inclusions-grid">
@@ -699,7 +699,7 @@ export default function PrivateLuxuryEnduranceCyclingCamp7DaysPage() {
               about the Private Luxury Endurance
               Cycling Camp. Contact our team
               if you need more details before
-              planning your seven days in Morocco.
+              planning your 7-day in Morocco.
             </p>
             <a className="at-text-link" href="/contact">Ask Us a Question →</a>
           </div>
@@ -721,7 +721,7 @@ export default function PrivateLuxuryEnduranceCyclingCamp7DaysPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -758,7 +758,7 @@ export default function PrivateLuxuryEnduranceCyclingCamp7DaysPage() {
             the daily routes, accommodation,
             support services, transfers
             and arrangements for your
-            seven-day cycling experience.
+            7-day cycling experience.
           </p>
           <a className="at-button" href="/contact">Plan Your Cycling Camp <span>→</span></a>
         </div>

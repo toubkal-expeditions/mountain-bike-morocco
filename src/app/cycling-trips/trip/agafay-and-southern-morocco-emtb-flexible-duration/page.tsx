@@ -208,7 +208,7 @@ const faqs = [
   },
   {
     q: "How long are the Agafay and southern Morocco e-MTB adventures?",
-    a: "Duration is flexible. Enquire about a day ride, a two- or three-day escape or a longer private holiday. The final programme depends on your dates, riding level and preferred pace.",
+    a: "Duration is flexible. Enquire about a day ride, a two- or 3-day escape or a longer private holiday. The final programme depends on your dates, riding level and preferred pace.",
   },
   {
     q: "Do I need previous e-MTB experience?",
@@ -240,7 +240,7 @@ const relatedTours = [
   {
     category: "ATLAS E-MTB TOUR",
     title: "Morocco e-MTB Tour – 3 Days",
-    text: "Enjoy a guided three-day electric mountain-bike adventure in Morocco, with routes planned around your group and riding experience.",
+    text: "Enjoy a guided 3-day electric mountain-bike adventure in Morocco, with routes planned around your group and riding experience.",
     image: "/images/atlas_mountain_ebike_tour_3days-2.jpg",
     href: "/cycling-trips/trip/morocco-emtb-tour-3-day",
   },
@@ -392,12 +392,12 @@ export default function AgafayAndSouthernMoroccoEmtbPage() {
                 <p>
                   This sample four-stage outline shows how a flexible e-MTB
                   adventure could be arranged. Choose a single-day ride in Agafay,
-                  continue south over two or three days, or extend the experience
+                  continue south over two or 3-day, or extend the experience
                   with additional riding days.
                 </p>
               </div>
               <p className="at-itinerary-intro">
-                This is an illustrative programme, not a fixed four-day package.
+                This is an illustrative programme, not a fixed 4-day package.
                 Your final proposal will confirm the actual duration, which
                 valleys are included, routes, distances, elevation, e-MTB
                 equipment, charging arrangements, accommodation, meals and
@@ -605,7 +605,7 @@ export default function AgafayAndSouthernMoroccoEmtbPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -665,7 +665,7 @@ export default function AgafayAndSouthernMoroccoEmtbPage() {
             </div>
             <p>
               Explore related electric mountain-bike journeys, from a
-              three-day Atlas escape to a private e-MTB holiday and a longer
+              3-day Atlas escape to a private e-MTB holiday and a longer
               ride towards the Atlantic coast.
             </p>
           </div>

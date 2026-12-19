@@ -71,7 +71,7 @@ const highlights = [
   },
   {
     number: "04",
-    title: "Seven Days of Road Cycling",
+    title: "7-day of Road Cycling",
     text: "Enjoy a multi-day cycling holiday combining mountain climbs, scenic roads, local experiences and time to discover the landscapes of Morocco.",
   },
 ];
@@ -96,17 +96,17 @@ const beyondTrail = [
 ];
 
 const itinerary = [
-  { day: "1", title: "Marrakech arrival", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Arrival and bike preparation", image: images.overview, text: "Arrive in Marrakech and meet the local cycling team. Settle into your accommodation, review the seven-day programme and check the road bicycle, clothing and equipment before the mountain stages begin. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Arrival and welcome in Marrakech", "Meet the cycling team", "Review the mountain-pass programme", "Check bicycle and personal equipment", "Overnight in Marrakech"] },
+  { day: "1", title: "Marrakech arrival", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Arrival and bike preparation", image: images.overview, text: "Arrive in Marrakech and meet the local cycling team. Settle into your accommodation, review the 7-day programme and check the road bicycle, clothing and equipment before the mountain stages begin. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Arrival and welcome in Marrakech", "Meet the cycling team", "Review the mountain-pass programme", "Check bicycle and personal equipment", "Overnight in Marrakech"] },
   { day: "2", title: "Marrakech to the Atlas Foothills", location: "Marrakech · Asni · Ouirgane", distance: "≈ 62 km", elevation: "≈ 700 m", riding: "Road cycling towards the mountains", image: images.road, text: "Leave Marrakech and ride south towards the Atlas foothills. The route passes through changing countryside, olive groves and rural communities before reaching the Ouirgane area. This opening stage builds a steady rhythm and introduces the mountain roads used throughout the holiday. Settle into the rhythm of the route and use the first climb to find a steady pace. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Depart Marrakech after the morning briefing", "Ride towards Asni and the Atlas foothills", "Pass rural villages and cultivated landscapes", "Climb gradually towards Ouirgane", "Finish at the confirmed accommodation"] },
   { day: "3", title: "Climbing into the High Atlas", location: "Ouirgane · High Atlas", distance: "≈ 84 km", elevation: "≈ 1,450 m", riding: "Long mountain-road climbing stage", image: images.mountains, text: "Continue deeper into the High Atlas on a demanding road stage. The route climbs through mountain valleys and traditional settlements, with long steady gradients and rewarding views from higher ground. Planned stops allow the group to refuel, recover and enjoy the changing landscape. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Prepare for a full mountain-road stage", "Climb through Atlas valleys and villages", "Ride sustained gradients at a controlled pace", "Take planned refreshment and recovery stops", "Descend or transfer to the overnight location"] },
   { day: "4", title: "Tizi n’Test Mountain Pass", location: "High Atlas · Tizi n’Test pass", distance: "≈ 92 km", elevation: "≈ 1,800 m", riding: "Major pass crossing and descent", image: images.valley, text: "Take on the principal mountain-pass day of the journey. Follow the approach roads towards Tizi n’Test, climb through increasingly dramatic terrain and cross the pass according to the confirmed route. The descent reveals wide valley views before the stage finishes at the agreed overnight location. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Morning route and safety briefing", "Ride the approach to Tizi n’Test", "Complete the main pass climb", "Stop at viewpoints and regrouping points", "Descend towards the next valley and recover"] },
   { day: "5", title: "Atlas Valleys and Mountain Villages", location: "High Atlas valleys", distance: "≈ 78 km", elevation: "≈ 1,250 m", riding: "Scenic valley road cycling", image: images.cycling, text: "Continue across the Atlas road network through a sequence of valleys and mountain villages. The stage combines rolling roads, further climbs and long scenic sections, giving the group time to experience rural Morocco away from the main tourist routes. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Ride through selected Atlas valleys", "Pass traditional Amazigh villages", "Climb and descend between rural communities", "Enjoy planned lunch and water stops", "Finish near the confirmed overnight accommodation"] },
   { day: "6", title: "Final Atlas Cycling Stage and Marrakech", location: "Atlas foothills · Marrakech", distance: "≈ 65 km", elevation: "≈ 800 m", riding: "Final road stage and return", image: images.road, text: "Enjoy the final planned road-cycling stage before returning to Marrakech. Follow a scenic route out of the mountains, complete the last climbs and descents of the holiday and meet the support vehicle or transfer according to the confirmed arrangements. Finish with a final evening in the city. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Breakfast and final route briefing", "Ride the last selected Atlas road stage", "Complete the final mountain climbs and descents", "Return towards Marrakech", "Check in and prepare for departure"] },
-  { day: "7", title: "Departure", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Departure arrangements", image: images.final, text: "Enjoy breakfast and your remaining time in Marrakech before the onward journey. The seven-day Atlas Mountain Passes Cycling Holiday ends with the airport or transfer arrangements confirmed in your booking. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Breakfast at the accommodation", "Pack bicycle and personal equipment", "Transfer if included in your proposal", "End of the road-cycling holiday"] },
+  { day: "7", title: "Departure", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Departure arrangements", image: images.final, text: "Enjoy breakfast and your remaining time in Marrakech before the onward journey. The 7-day Atlas Mountain Passes Cycling Holiday ends with the airport or transfer arrangements confirmed in your booking. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Breakfast at the accommodation", "Pack bicycle and personal equipment", "Transfer if included in your proposal", "End of the road-cycling holiday"] },
 ];
 
 const inclusions = [
-  "Seven-day cycling holiday arrangements as specified in your proposal",
+  "7-day cycling holiday arrangements as specified in your proposal",
   "Accommodation according to the confirmed itinerary",
   "Breakfasts and other meals where specified",
   "Local cycling guide or support as agreed",
@@ -149,7 +149,7 @@ const preparation = [
 const faqs = [
   {
     q: "How long is the Atlas Mountain Passes cycling holiday?",
-    a: "The programme is designed as a seven-day cycling holiday. It includes arrival, cycling stages and departure arrangements. The final daily programme will be confirmed in your itinerary.",
+    a: "The programme is designed as a 7-day cycling holiday. It includes arrival, cycling stages and departure arrangements. The final daily programme will be confirmed in your itinerary.",
   },
   {
     q: "Where does the cycling holiday start?",
@@ -173,7 +173,7 @@ const faqs = [
   },
   {
     q: "Is this holiday suitable for beginner cyclists?",
-    a: "A seven-day mountain-pass cycling holiday may be demanding for beginners. Share your cycling experience, usual riding distance and climbing background so the team can discuss whether the programme is suitable.",
+    a: "A 7-day mountain-pass cycling holiday may be demanding for beginners. Share your cycling experience, usual riding distance and climbing background so the team can discuss whether the programme is suitable.",
   },
   {
     q: "Do I need to bring my own road bicycle?",
@@ -204,7 +204,7 @@ const faqs = [
     a: "Yes. The holiday can be discussed as a private cycling experience, with the route, dates and arrangements planned around your group.",
   },
   {
-    q: "What should I bring for the seven-day trip?",
+    q: "What should I bring for the 7-day trip?",
     a: "Bring your helmet, road cycling clothing, gloves, suitable shoes, hydration equipment, sun protection, warm layers, rain protection and personal bicycle repair supplies.",
   },
 ];
@@ -213,7 +213,7 @@ const relatedTours = [
   {
     category: "ROAD CYCLING",
     title: "Road Cycling from Marrakech",
-    text: "Discover the countryside and Atlas foothills on a private one-day road cycling experience from Marrakech.",
+    text: "Discover the countryside and Atlas foothills on a private 1-day road cycling experience from Marrakech.",
     image: "/images/cycling-tour-from-marrakech.jpg",
     href: "/cycling-trips/trip/road-cycling-from-marrakech-1-day",
   },
@@ -247,11 +247,11 @@ export default function AtlasMountainPassesCyclingHoliday7DayPage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED ROAD CYCLING · MARRAKECH & ATLAS</span>
             <h1>Atlas Mountain Passes Cycling Holiday</h1>
-            <p className="at-landscape-lead">Seven days of mountain roads, legendary passes and Atlas villages.</p>
+            <p className="at-landscape-lead">7-day of mountain roads, legendary passes and Atlas villages.</p>
             <p className="at-hero-description">
               Travel from Marrakech into the Atlas Mountains and ride selected
               mountain roads, legendary passes and valley routes on a fully supported
-              seven-day road-cycling holiday.
+              7-day road-cycling holiday.
             </p>
             <div className="at-hero-actions">
               <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
@@ -313,7 +313,7 @@ export default function AtlasMountainPassesCyclingHoliday7DayPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Atlas Mountain Passes Cycling Holiday is a seven-day road-cycling experience
+                    The Atlas Mountain Passes Cycling Holiday is a 7-day road-cycling experience
                     connecting Marrakech with the High Atlas, legendary passes, traditional villages and
                     scenic mountain roads with local guide support.
                   </p>
@@ -360,11 +360,11 @@ export default function AtlasMountainPassesCyclingHoliday7DayPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">SEVEN DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">7-day IN MOROCCO</span>
               <h2 className="at-heading">Atlas Mountain Passes Cycling Holiday Itinerary</h2>
             </div>
             <p>
-              Seven days connecting Marrakech,
+              7-day connecting Marrakech,
               legendary Atlas passes, traditional villages
               and scenic mountain roads.
             </p>
@@ -574,7 +574,7 @@ export default function AtlasMountainPassesCyclingHoliday7DayPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -613,7 +613,7 @@ export default function AtlasMountainPassesCyclingHoliday7DayPage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can organise this seven-day guided road-cycling
+            We can organise this 7-day guided road-cycling
             adventure around your group, riding level and
             preferred equipment.
           </p>

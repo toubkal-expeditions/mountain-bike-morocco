@@ -325,6 +325,14 @@ export default function SaharaDesertDestinationPage() {
                   },
                 };
 
+                const bikeType = tour.discipline.includes("E-MTB")
+                  ? "emtb"
+                  : tour.discipline.includes("GRAVEL")
+                    ? "gravel"
+                    : tour.discipline.includes("ROAD")
+                      ? "road"
+                      : "mtb";
+
                 const photo = (
                   <>
                     <img src={tour.image} alt={tour.title} loading="lazy" />
@@ -334,7 +342,7 @@ export default function SaharaDesertDestinationPage() {
 
                 return (
                   <article className="sahara-desert-destination-page__card" key={tour.number}>
-                    <Link className="sahara-desert-destination-page__card-image" href={detailsHref}>
+                    <Link className="sahara-desert-destination-page__card-image" href={detailsHref} data-bike-type={bikeType}>
                       {photo}
                     </Link>
                     <div className="sahara-desert-destination-page__card-content">
@@ -807,6 +815,45 @@ export default function SaharaDesertDestinationPage() {
           line-height: 1.3;
           text-overflow: ellipsis;
           white-space: nowrap;
+        }
+
+        /* Match the homepage tour-card bike mark exactly. */
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-image[data-bike-type]::before {
+          position: absolute;
+          z-index: 4;
+          right: 14px;
+          bottom: 14px;
+          display: block;
+          width: 42px;
+          height: 42px;
+          border: 1px solid rgba(255,255,255,.9);
+          border-radius: 50%;
+          background-color: rgba(255,255,255,.96);
+          background-image: url("/images/tour-card-icons/mtb.svg");
+          background-repeat: no-repeat;
+          background-position: center;
+          background-size: 25px 25px;
+          box-shadow: 0 5px 18px rgba(14,30,23,.23);
+          content: "";
+          pointer-events: none;
+          transition: transform .22s ease, box-shadow .22s ease;
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-image[data-bike-type="emtb"]::before {
+          background-image: url("/images/tour-card-icons/emtb.svg");
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-image[data-bike-type="gravel"]::before {
+          background-image: url("/images/tour-card-icons/gravel.svg");
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card-image[data-bike-type="road"]::before {
+          background-image: url("/images/tour-card-icons/road.svg");
+        }
+
+        .sahara-desert-destination-page .sahara-desert-destination-page__card:hover .sahara-desert-destination-page__card-image[data-bike-type]::before {
+          transform: translateY(-2px) scale(1.04);
+          box-shadow: 0 8px 22px rgba(14,30,23,.28);
         }
 
         .sahara-desert-destination-page .sahara-desert-destination-page__card-content {

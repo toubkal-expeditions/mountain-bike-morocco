@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Anti-Atlas Gravel Discovery – 4 Days",
   description:
-    "Discover the Anti-Atlas on a four-day gravel cycling adventure from Tafraoute through the Ameln Valley, Aït Mansour Gorge and the Painted Rocks of southern…",
+    "Discover the Anti-Atlas on a 4-day gravel cycling adventure from Tafraoute through the Ameln Valley, Aït Mansour Gorge and the Painted Rocks of southern…",
   alternates: {
     canonical: "/cycling-trips/trip/anti-atlas-gravel-discovery-4-day",
   },
@@ -108,7 +108,7 @@ const itinerary = [
     text: "Arrive in Tafraoute and settle into the mountain surroundings of the Anti-Atlas. After meeting the local team and checking your gravel bicycle and equipment, enjoy an introductory ride through the beautiful Ameln Valley. Follow selected gravel tracks and quiet roads past traditional Berber villages, cultivated terraces and impressive granite formations. This first stage offers a relaxed introduction to the region and its riding conditions before returning to Tafraoute for the evening. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Link gravel pistes with quiet paved connectors, adapting the pace to changing surfaces and rolling climbs. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
     details: [
       "Arrive in Tafraoute and meet the local team",
-      "Review the four-day cycling programme",
+      "Review the 4-day cycling programme",
       "Check your gravel bicycle and personal equipment",
       "Ride through the Ameln Valley and surrounding villages",
       "Enjoy views of the granite mountains and rural landscapes",
@@ -159,14 +159,14 @@ const itinerary = [
     elevation: "500–750 m",
     riding: "Gravel loop and scenic mountain roads",
     image: images.trails,
-    text: "Complete your four-day gravel adventure with a final ride through the remarkable landscapes surrounding Tafraoute. Follow selected gravel tracks and quiet roads towards the famous Painted Rocks, where enormous granite boulders create one of the region's most unusual natural landscapes. Continue through the surrounding countryside and the Ameln Valley before returning to Tafraoute. Celebrate the end of your Anti-Atlas gravel adventure before your onward journey or departure. Build toward the final scenic section, then regroup before the planned finish or transfer. Link gravel pistes with quiet paved connectors, adapting the pace to changing surfaces and rolling climbs. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+    text: "Complete your 4-day gravel adventure with a final ride through the remarkable landscapes surrounding Tafraoute. Follow selected gravel tracks and quiet roads towards the famous Painted Rocks, where enormous granite boulders create one of the region's most unusual natural landscapes. Continue through the surrounding countryside and the Ameln Valley before returning to Tafraoute. Celebrate the end of your Anti-Atlas gravel adventure before your onward journey or departure. Build toward the final scenic section, then regroup before the planned finish or transfer. Link gravel pistes with quiet paved connectors, adapting the pace to changing surfaces and rolling climbs. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
     details: [
       "Breakfast and final equipment check",
       "Begin the final gravel cycling stage from Tafraoute",
       "Ride towards the famous Painted Rocks",
       "Explore the surrounding granite formations and countryside",
       "Continue through selected Ameln Valley routes",
-      "Return to Tafraoute and finish the four-day adventure",
+      "Return to Tafraoute and finish the 4-day adventure",
     ],
   },
 ];
@@ -204,10 +204,10 @@ const preparation = [
   },
   {
     title: "Build Your Cycling Endurance",
-    text: "This four-day experience includes approximately 170–200 km of riding, with consecutive days in the saddle. Previous cycling experience and preparation for mountain gravel stages are recommended.",
+    text: "This 4-day experience includes approximately 170–200 km of riding, with consecutive days in the saddle. Previous cycling experience and preparation for mountain gravel stages are recommended.",
   },
   {
-    title: "Pack for Four Days of Cycling",
+    title: "Pack for 4-day of Cycling",
     text: "Bring a suitable helmet, gloves, cycling glasses, comfortable clothing, footwear, sun protection, hydration equipment and personal repair supplies. Pack appropriate clothing for changing mountain temperatures.",
   },
 ];
@@ -215,7 +215,7 @@ const preparation = [
 const faqs = [
   {
     q: "How long is the Anti-Atlas Gravel Discovery tour?",
-    a: "The tour is planned as a four-day gravel cycling experience, with approximately 170–200 km of total riding across the four stages. Daily distances are estimated and depend on the final route selection.",
+    a: "The tour is planned as a 4-day gravel cycling experience, with approximately 170–200 km of total riding across the four stages. Daily distances are estimated and depend on the final route selection.",
   },
   {
     q: "Where does the tour start?",
@@ -267,7 +267,7 @@ const faqs = [
   },
   {
     q: "What should I bring for the tour?",
-    a: "Bring a helmet, cycling clothing, gloves, suitable footwear, hydration equipment, sun protection and personal bicycle tools. You should also pack clothing for changing temperatures and the four-day programme.",
+    a: "Bring a helmet, cycling clothing, gloves, suitable footwear, hydration equipment, sun protection and personal bicycle tools. You should also pack clothing for changing temperatures and the 4-day programme.",
   },
 ];
 
@@ -289,7 +289,7 @@ const relatedTours = [
   {
     category: "GRAVEL CYCLING",
     title: "Gravel Cycling from Marrakech",
-    text: "Enjoy a private one-day gravel ride through selected countryside routes around Marrakech.",
+    text: "Enjoy a private 1-day gravel ride through selected countryside routes around Marrakech.",
     image: "/images/gravel-desert-cycling-morocco.JPG",
     href: "/cycling-trips/trip/gravel-cycling-from-marrakech-1-day",
   },
@@ -309,10 +309,10 @@ export default function AntiAtlasGravelDiscovery4DayPage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED GRAVEL CYCLING · TAFRAOUTE</span>
             <h1>Anti-Atlas Gravel Discovery</h1>
-            <p className="at-landscape-lead">Four days through Tafraoute, Aït Mansour and the Painted Rocks.</p>
+            <p className="at-landscape-lead">4-day through Tafraoute, Aït Mansour and the Painted Rocks.</p>
             <p className="at-hero-description">
               Ride the mountain roads and remote gravel routes of southern Morocco,
-              with a four-day programme through the Ameln Valley, Aït Mansour Gorge
+              with a 4-day programme through the Ameln Valley, Aït Mansour Gorge
               and the granite landscapes around Tafraoute.
             </p>
             <div className="at-hero-actions">
@@ -375,7 +375,7 @@ export default function AntiAtlasGravelDiscovery4DayPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Anti-Atlas Gravel Discovery is a four-day cycling experience
+                    The Anti-Atlas Gravel Discovery is a 4-day cycling experience
                     based around Tafraoute, one of southern Morocco’s most distinctive
                     mountain destinations. Ride through rugged granite landscapes,
                     remote valleys and traditional rural communities.
@@ -425,7 +425,7 @@ export default function AntiAtlasGravelDiscovery4DayPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">FOUR DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">4-day IN MOROCCO</span>
               <h2 className="at-heading">Anti-Atlas Gravel Discovery Itinerary</h2>
             </div>
             <p>
@@ -639,7 +639,7 @@ export default function AntiAtlasGravelDiscovery4DayPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -671,7 +671,7 @@ export default function AntiAtlasGravelDiscovery4DayPage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can discuss this four-day gravel adventure
+            We can discuss this 4-day gravel adventure
             around Tafraoute, the Ameln Valley and
             Aït Mansour Gorge, and help plan an
             experience suited to your riding style.

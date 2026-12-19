@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Private Group Bike Tour – 3 – 5 Days",
   description:
-    "Enjoy a three-to-five-day private cycling break in Morocco designed for mixed-ability groups.",
+    "Enjoy a 3-to-5-day private cycling break in Morocco designed for mixed-ability groups.",
   alternates: {
     canonical: "/cycling-trips/trip/mixed-ability-private-cycling-break-3-to-5-days",
   },

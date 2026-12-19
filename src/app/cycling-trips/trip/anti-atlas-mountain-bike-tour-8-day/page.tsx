@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title:
     "Guided Anti-Atlas MTB Tour – 8 Days",
   description:
-    "Explore Morocco's Anti-Atlas Mountains on an eight-day mountain bike adventure.",
+    "Explore Morocco's Anti-Atlas Mountains on an 8-day mountain bike adventure.",
   alternates: {
     canonical: "/cycling-trips/trip/anti-atlas-mountain-bike-tour-8-day",
   },
@@ -217,7 +217,7 @@ const itinerary = [
     elevation: "0 m",
     riding: "Return transfer and departure arrangements",
     image: images.final,
-    text: "After breakfast, begin the return journey towards Marrakech according to your travel arrangements. Depending on your departure time, there may be an opportunity to enjoy some time in the city before the end of your eight-day Anti-Atlas mountain biking adventure. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.",
+    text: "After breakfast, begin the return journey towards Marrakech according to your travel arrangements. Depending on your departure time, there may be an opportunity to enjoy some time in the city before the end of your 8-day Anti-Atlas mountain biking adventure. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.",
     details: [
       "Breakfast and check-out",
       "Return journey towards Marrakech",
@@ -269,7 +269,7 @@ const preparation = [
 const faqs = [
   {
     q: "How long is the Anti-Atlas Mountain Bike Tour?",
-    a: "The tour is planned over eight days and seven nights, with arrival and departure arrangements based around Marrakech. The programme includes several days of mountain biking in the Anti-Atlas region.",
+    a: "The tour is planned over 8-day and seven nights, with arrival and departure arrangements based around Marrakech. The programme includes several days of mountain biking in the Anti-Atlas region.",
   },
   {
     q: "Where does the tour start?",
@@ -343,10 +343,10 @@ export default function AntiAtlasMountainBikeTour8DayPage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED MOUNTAIN BIKING · ANTI-ATLAS</span>
             <h1>Anti-Atlas Mountain Bike Tour</h1>
-            <p className="at-landscape-lead">Eight days across the rugged Anti-Atlas mountains, valleys and traditional villages.</p>
+            <p className="at-landscape-lead">8-day across the rugged Anti-Atlas mountains, valleys and traditional villages.</p>
             <p className="at-hero-description">
               Ride the mountain roads and remote mountain-bike routes of southern Morocco,
-              with an eight-day programme through the Anti-Atlas valleys and mountain trails
+              with an 8-day programme through the Anti-Atlas valleys and mountain trails
               and the granite landscapes around Marrakech.
             </p>
             <div className="at-hero-actions">
@@ -409,7 +409,7 @@ export default function AntiAtlasMountainBikeTour8DayPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Anti-Atlas Mountain Bike Tour is an eight-day cycling experience
+                    The Anti-Atlas Mountain Bike Tour is an 8-day cycling experience
                     based around Marrakech, one of southern Morocco’s most distinctive
                     mountain destinations. Ride through rugged granite landscapes,
                     remote valleys and traditional rural communities.
@@ -459,7 +459,7 @@ export default function AntiAtlasMountainBikeTour8DayPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">EIGHT DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">8-day IN MOROCCO</span>
               <h2 className="at-heading">Anti-Atlas Mountain Bike Tour Itinerary</h2>
             </div>
             <p>
@@ -678,7 +678,7 @@ export default function AntiAtlasMountainBikeTour8DayPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -717,7 +717,7 @@ export default function AntiAtlasMountainBikeTour8DayPage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can discuss this eight-day mountain-bike adventure
+            We can discuss this 8-day mountain-bike adventure
             around Marrakech, the Ameln Valley and
             Aït Mansour Gorge, and help plan an
             experience suited to your riding style.

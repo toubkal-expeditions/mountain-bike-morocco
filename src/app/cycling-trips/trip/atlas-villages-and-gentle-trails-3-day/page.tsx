@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Atlas Villages and Trails – 3 Days",
   description:
-    "Enjoy three days of gentle mountain biking through traditional Atlas villages and scenic valleys in Morocco.",
+    "Enjoy 3-day of gentle mountain biking through traditional Atlas villages and scenic valleys in Morocco.",
   alternates: { canonical: "/cycling-trips/trip/atlas-villages-and-gentle-trails-3-day" },
 }
 

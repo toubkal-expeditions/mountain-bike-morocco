@@ -24,8 +24,8 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "4-Day Family Cycling Atlas Explorer",
   description:
-    "Explore Morocco’s High Atlas together on a four-day family cycling adventure through Ourika, Imlil and scenic valley routes planned around your family.",
-  alternates: { canonical: "/cycling-trips/trip/four-day-family-atlas-explorer-4-day" },
+    "Explore Morocco’s High Atlas together on a 4-day family cycling adventure through Ourika, Imlil and scenic valley routes planned around your family.",
+  alternates: { canonical: "/cycling-trips/trip/4-day-family-atlas-explorer-4-day" },
 }
 
 const images = {

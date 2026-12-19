@@ -72,7 +72,7 @@ const highlights = [
   {
     number: "04",
     title: "A Memorable Escape from Marrakech",
-    text: "Make the most of one day in the Atlas with time for riding, scenic pauses and refreshments where arranged. Meeting times, transfers and the day's schedule are confirmed before departure.",
+    text: "Make the most of 1-day in the Atlas with time for riding, scenic pauses and refreshments where arranged. Meeting times, transfers and the day's schedule are confirmed before departure.",
   },
 ];
 
@@ -90,7 +90,7 @@ const beyondTrail = [
     text: "Discuss your off-road experience, technical confidence and preferred terrain in advance. This helps the guide identify a suitable route and explain its expected challenge before the day trip is confirmed.",
   },
   {
-    title: "One Day, Carefully Planned",
+    title: "1-day, Carefully Planned",
     text: "The meeting point, transfer arrangements, ride duration, breaks and return time are agreed before departure. Any transport, meals, bike rental or equipment are included only when confirmed in your proposal.",
   },
 ];
@@ -110,7 +110,7 @@ const itinerary = [
 ];
 
 const inclusions = [
-  "One-day private MTB route planning based on your riding experience",
+  "1-day private MTB route planning based on your riding experience",
   "Local mountain-bike guide when specified in your proposal",
   "Selected Atlas route and day-of-ride briefing",
   "Bike rental if specifically included and confirmed",
@@ -155,7 +155,7 @@ const preparation = [
 const faqs = [
   {
     q: "How long is the Atlas Mountain Bike Day Trip?",
-    a: "This is a one-day experience. The exact start time, riding duration and return time depend on the selected riding area, route, season and transfer arrangements, and will be confirmed before departure.",
+    a: "This is a 1-day experience. The exact start time, riding duration and return time depend on the selected riding area, route, season and transfer arrangements, and will be confirmed before departure.",
   },
   {
     q: "Where does the day trip start?",
@@ -233,7 +233,7 @@ export default function AtlasMountainBikeDayTripPage() {
             <p className="at-hero-description">
               Travel from Marrakech into the Atlas Mountains and ride selected
               mountain paths, rural tracks and suitable singletrack on a fully supported
-              one-day guided MTB journey.
+              1-day guided MTB journey.
             </p>
             <div className="at-hero-actions">
               <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
@@ -295,7 +295,7 @@ export default function AtlasMountainBikeDayTripPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Atlas Mountain Bike Day Trip is a private one-day mountain biking experience
+                    The Atlas Mountain Bike Day Trip is a private 1-day mountain biking experience
                     connecting Marrakech with selected High Atlas trails, villages and
                     mountain landscapes with local guide support.
                   </p>
@@ -342,11 +342,11 @@ export default function AtlasMountainBikeDayTripPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">ONE DAY IN MOROCCO</span>
+              <span className="at-eyebrow">1-day IN MOROCCO</span>
               <h2 className="at-heading">Atlas Mountain Bike Day Trip Itinerary</h2>
             </div>
             <p>
-              One day connecting Marrakech with
+              1-day connecting Marrakech with
               selected High Atlas trails, villages
               and mountain landscapes.
             </p>
@@ -556,7 +556,7 @@ export default function AtlasMountainBikeDayTripPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">

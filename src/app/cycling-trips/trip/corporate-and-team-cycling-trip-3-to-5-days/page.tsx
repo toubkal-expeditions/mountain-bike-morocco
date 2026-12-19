@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Corporate Cycling Tour – 3–5 Days",
   description:
-    "Bring colleagues together in Morocco for a three-to-five-day corporate cycling trip in the Atlas region.",
+    "Bring colleagues together in Morocco for a 3-to-5-day corporate cycling trip in the Atlas region.",
   alternates: { canonical: "/cycling-trips/trip/corporate-and-team-cycling-trip-3-to-5-days" },
 }
 

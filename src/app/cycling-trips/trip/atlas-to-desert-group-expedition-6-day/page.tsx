@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Atlas to Desert Group Tour – 6 Days",
   description:
-    "Ride from Morocco’s Atlas Mountains towards the desert on a six-day guided group cycling expedition through Tinghir, Todra Gorge, Dades Valley and N’Kob.",
+    "Ride from Morocco’s Atlas Mountains towards the desert on a 6-day guided group cycling expedition through Tinghir, Todra Gorge, Dades Valley and N’Kob.",
   alternates: { canonical: "/cycling-trips/trip/atlas-to-desert-group-expedition-6-day" },
 }
 

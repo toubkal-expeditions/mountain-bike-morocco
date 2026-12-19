@@ -97,12 +97,12 @@ const beyondTrail = [
 ];
 
 const itinerary = [
-  { day: "1", title: "Marrakech arrival", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Arrival and bike preparation", image: images.overview, text: "Arrive in Marrakech and meet the local cycling team. Settle into your accommodation, review the six-day programme and check the bicycle and equipment before the High Atlas stages begin. Depending on your arrival time, enjoy a first walk through the Medina and a welcome briefing with the guide. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Airport welcome and transfer", "Check in to the accommodation", "Meet the cycling team", "Review the route and daily logistics", "Check bicycle and personal equipment"] },
+  { day: "1", title: "Marrakech arrival", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Arrival and bike preparation", image: images.overview, text: "Arrive in Marrakech and meet the local cycling team. Settle into your accommodation, review the 6-day programme and check the bicycle and equipment before the High Atlas stages begin. Depending on your arrival time, enjoy a first walk through the Medina and a welcome briefing with the guide. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Airport welcome and transfer", "Check in to the accommodation", "Meet the cycling team", "Review the route and daily logistics", "Check bicycle and personal equipment"] },
   { day: "2", title: "Marrakech to Imlil – Into the High Atlas", location: "Marrakech · Asni · Imlil", distance: "≈ 18 km", elevation: "≈ 400 m", riding: "Introductory Atlas cycling stage", image: images.imlil, text: "Leave Marrakech and travel towards Imlil in the High Atlas. After the landscape changes from the plains to mountain foothills and traditional villages, prepare the bicycles and complete an introductory ride around the Imlil Valley. The stage is designed to settle into the altitude and terrain before the longer route through Azzaden. Settle into the rhythm of the route and use the first climb to find a steady pace. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Breakfast and departure from Marrakech", "Travel into the High Atlas", "Discover Imlil and its traditional villages", "Complete the introductory valley ride", "Dinner and overnight in Imlil"] },
   { day: "3", title: "Imlil to Ouirgane via Azzaden Valley", location: "Imlil · Azzaden Valley · Ouirgane", distance: "≈ 42 km", elevation: "≈ 950 m", riding: "Mountain climbs, village tracks and descents", image: images.valley, text: "Ride from Imlil towards the spectacular Azzaden Valley, following mountain routes through traditional villages, terraced farmland and walnut groves. The stage includes a sustained climb and rewarding descents before continuing along rural tracks towards Ouirgane. Stop for a traditional lunch and scenic regrouping breaks along the route. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Depart from Imlil after breakfast", "Ride through Amazigh mountain villages", "Climb towards the Azzaden Valley", "Follow rural tracks and scenic descents", "Enjoy lunch and arrive in Ouirgane"] },
   { day: "4", title: "Ouirgane to Amizmiz Valley", location: "Ouirgane · Amizmiz Valley", distance: "≈ 40 km", elevation: "≈ 650 m", riding: "Rural tracks and rolling valley roads", image: images.ouirgane, text: "Continue from Ouirgane towards the Amizmiz Valley through the quieter landscapes of the Atlas foothills. Ride between olive groves, agricultural terraces and traditional villages on a mix of mountain roads and rural tracks. The day combines rolling riding with occasional climbs and broad valley viewpoints before reaching Amizmiz. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Breakfast and departure from Ouirgane", "Cycle through villages and olive groves", "Ride the rural tracks between valleys", "Stop at scenic viewpoints and regrouping points", "Arrive in the Amizmiz Valley"] },
   { day: "5", title: "Amizmiz Valley Loop and Return to Marrakech", location: "Amizmiz Valley · Marrakech", distance: "≈ 28 km", elevation: "≈ 550 m", riding: "Final loop ride and return transfer", image: images.cycling, text: "Enjoy a final loop through the Amizmiz Valley, combining traditional villages, agricultural terraces, mountain tracks and views across the Atlas foothills. After the ride and a final lunch, return to the accommodation to freshen up before the afternoon transfer to Marrakech. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Breakfast and preparation for the final ride", "Complete the Amizmiz Valley loop", "Discover villages and Atlas foothill landscapes", "Enjoy the final cycling stage and lunch", "Transfer from Amizmiz to Marrakech"] },
-  { day: "6", title: "Departure", location: "Marrakech · Airport", distance: "0 km", elevation: "0 m", riding: "Departure arrangements", image: images.final, text: "Enjoy breakfast and your remaining time in Marrakech before the airport or onward transfer. The six-day Atlas Mountains Cycling Tour ends with the arrangements confirmed in your booking. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Breakfast at the accommodation", "Free time depending on the flight schedule", "Transfer to Marrakech Menara Airport if included", "End of the cycling adventure"] },
+  { day: "6", title: "Departure", location: "Marrakech · Airport", distance: "0 km", elevation: "0 m", riding: "Departure arrangements", image: images.final, text: "Enjoy breakfast and your remaining time in Marrakech before the airport or onward transfer. The 6-day Atlas Mountains Cycling Tour ends with the arrangements confirmed in your booking. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Breakfast at the accommodation", "Free time depending on the flight schedule", "Transfer to Marrakech Menara Airport if included", "End of the cycling adventure"] },
 ];
 
 const inclusions = [
@@ -147,7 +147,7 @@ const preparation = [
 const faqs = [
   {
     q: "How long is the Atlas Mountains Cycling Tour?",
-    a: "The tour is planned over six days and five nights, starting and finishing in Marrakech and exploring the High Atlas Mountains through Imlil, Azzaden Valley, Ouirgane and Amizmiz.",
+    a: "The tour is planned over 6-day and five nights, starting and finishing in Marrakech and exploring the High Atlas Mountains through Imlil, Azzaden Valley, Ouirgane and Amizmiz.",
   },
   {
     q: "Where does the cycling tour start?",
@@ -205,7 +205,7 @@ const relatedTours = [
 
 export default function AtlasMountainsCyclingTour6DayPage() {
   return (
-    <main className="atlas-tour at-editorial-tour atlas-mountains-six-day">
+    <main className="atlas-tour at-editorial-tour atlas-mountains-6-day">
 
       <section className="at-hero at-landscape-hero">
         <figure className="at-landscape-photo">
@@ -217,11 +217,11 @@ export default function AtlasMountainsCyclingTour6DayPage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED CYCLING · MARRAKECH & HIGH ATLAS</span>
             <h1>Atlas Mountains Cycling Tour</h1>
-            <p className="at-landscape-lead">Six days of Imlil, Azzaden, Ouirgane and Amizmiz cycling.</p>
+            <p className="at-landscape-lead">6-day of Imlil, Azzaden, Ouirgane and Amizmiz cycling.</p>
             <p className="at-hero-description">
               Travel from Marrakech into the Atlas Mountains and ride selected
               mountain roads, rural tracks and valley routes on a fully supported
-              five-day guided cycling journey.
+              5-day guided cycling journey.
             </p>
             <div className="at-hero-actions">
               <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
@@ -294,7 +294,7 @@ export default function AtlasMountainsCyclingTour6DayPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Atlas Mountains Cycling Tour is a six-day guided cycling experience
+                    The Atlas Mountains Cycling Tour is a 6-day guided cycling experience
                     connecting Marrakech with Imlil, Azzaden Valley, Ouirgane and Amizmiz
                     through mountain roads, rural tracks and traditional villages.
                   </p>
@@ -341,11 +341,11 @@ export default function AtlasMountainsCyclingTour6DayPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">SIX DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">6-day IN MOROCCO</span>
               <h2 className="at-heading">Atlas Mountains Cycling Tour Itinerary</h2>
             </div>
             <p>
-              Six days connecting Marrakech with
+              6-day connecting Marrakech with
               Imlil, Azzaden, Ouirgane, Amizmiz
               and the High Atlas villages.
             </p>
@@ -615,7 +615,7 @@ export default function AtlasMountainsCyclingTour6DayPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -654,7 +654,7 @@ export default function AtlasMountainsCyclingTour6DayPage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can organise this six-day guided cycling
+            We can organise this 6-day guided cycling
             adventure around your group, riding level and
             preferred equipment.
           </p>

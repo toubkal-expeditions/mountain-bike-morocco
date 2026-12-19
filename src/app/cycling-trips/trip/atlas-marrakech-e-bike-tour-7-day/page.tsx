@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Atlas Marrakech E-Bike Tour – 7 Days",
   description:
-    "Discover Marrakech and the Atlas Mountains on a seven-day private E-MTB adventure in Morocco.",
+    "Discover Marrakech and the Atlas Mountains on a 7-day private E-MTB adventure in Morocco.",
   alternates: { canonical: "/cycling-trips/trip/atlas-marrakech-e-bike-tour-7-day" },
 }
 

@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Atlas Berber Valley E-Bike – 2 Days",
   description:
-    "Ride through the Atlas foothills on a two-day guided e-bike adventure.",
+    "Ride through the Atlas foothills on a 2-day guided e-bike adventure.",
   alternates: {
     canonical: "/cycling-trips/trip/atlas-berber-valley-e-bike-tour-2-day",
   },
@@ -54,17 +54,17 @@ const facts = [
 ];
 
 const highlights = [
-  { number: "01", title: "Ride Through Berber Valley Landscapes", text: "Spend two days exploring the Atlas foothills, following selected tracks through cultivated valleys, mountain scenery and traditional village surroundings. Routes are chosen around your group's ability and local trail conditions." },
+  { number: "01", title: "Ride Through Berber Valley Landscapes", text: "Spend 2-day exploring the Atlas foothills, following selected tracks through cultivated valleys, mountain scenery and traditional village surroundings. Routes are chosen around your group's ability and local trail conditions." },
   { number: "02", title: "Discover Traditional Villages", text: "Enjoy the rural character of the Atlas, with opportunities to pass through or near traditional Berber settlements and appreciate the architecture, terraces and everyday landscapes respectfully." },
-  { number: "03", title: "Two Days of Guided E-Bike Riding", text: "Enjoy a short mountain escape with time for riding, scenic stops and a relaxed overnight stay. The daily distance, climbing and technical features are agreed after your experience and preferred pace are discussed." },
+  { number: "03", title: "2-day of Guided E-Bike Riding", text: "Enjoy a short mountain escape with time for riding, scenic stops and a relaxed overnight stay. The daily distance, climbing and technical features are agreed after your experience and preferred pace are discussed." },
   { number: "04", title: "Private Routes and E-MTB Support", text: "Your guide matches the route to your technical confidence, fitness and battery range. Bike rental, charging, transfers, accommodation and support are confirmed in your individual proposal." },
 ];
 
 const beyondTrail = [
   { title: "Atlas Valley Scenery", text: "Ride through a changing landscape of mountain foothills, cultivated terraces, open countryside and valley tracks." },
   { title: "Traditional Berber Villages", text: "Depending on the selected route, pass through or near rural settlements and discover the character of traditional Atlas communities." },
-  { title: "A Slower Pace Beyond the Bike", text: "Two days leave room for viewpoints, photographs, refreshments and time to appreciate the landscape rather than treating every ride as a race." },
-  { title: "A Private Two-Day Escape", text: "Enjoy a guided experience planned around your dates, riding ability and preferred balance between cycling and exploring the valley." },
+  { title: "A Slower Pace Beyond the Bike", text: "2-day leave room for viewpoints, photographs, refreshments and time to appreciate the landscape rather than treating every ride as a race." },
+  { title: "A Private 2-day Escape", text: "Enjoy a guided experience planned around your dates, riding ability and preferred balance between cycling and exploring the valley." },
 ];
 
 const itinerary = [
@@ -78,7 +78,7 @@ const itinerary = [
     day: "02", title: "Explore More Valley Trails and Return to Marrakech", location: "Atlas foothills – Kik Plateau – Marrakech", distance: "48 km", elevation: "700 m", riding: "Guided e-MTB ride and return transfer",
     image: images.valley,
     text: "After breakfast, ride deeper into the Atlas foothills through village tracks and cultivated terraces. Continue across the Kik Plateau before descending towards the Marrakech plain. Finish the ride at the agreed transfer point and return to Marrakech with the bicycles. Build toward the final scenic section, then regroup before the planned finish or transfer. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
-    details: ["Breakfast and a route briefing", "Ride the valley tracks and mountain viewpoints", "Cross the Kik Plateau and descend towards Marrakech", "Return the e-bike and finish the two-day tour"],
+    details: ["Breakfast and a route briefing", "Ride the valley tracks and mountain viewpoints", "Cross the Kik Plateau and descend towards Marrakech", "Return the e-bike and finish the 2-day tour"],
   },
 ];
 
@@ -109,23 +109,23 @@ const preparation = [
 ];
 
 const faqs = [
-  { q: "How long is the Atlas Berber Valley E-Bike Tour?", a: "The tour is planned as a two-day experience with one overnight stay. The final programme, riding times and transfer arrangements are confirmed with your booking." },
+  { q: "How long is the Atlas Berber Valley E-Bike Tour?", a: "The tour is planned as a 2-day experience with one overnight stay. The final programme, riding times and transfer arrangements are confirmed with your booking." },
   { q: "Where does the tour start?", a: "The trip can be arranged with a meeting in Marrakech or at another agreed location. The exact pickup point and transfer time will be confirmed before departure." },
   { q: "Do I need previous e-MTB experience?", a: "Previous e-MTB experience is useful but not essential for every route. You should be comfortable riding a mountain bike on the selected terrain. Share your experience so a suitable route can be recommended." },
   { q: "Is an electric mountain bike included?", a: "Bike rental may be arranged but is not automatically included. Confirm the bike model, frame size, battery, charger, pedals, helmet and rental cost in your written proposal." },
   { q: "Are the routes suitable for beginners?", a: "Some easier valley tracks may suit confident recreational riders with basic mountain-bike handling skills. Loose stones, steep sections and technical trails require suitable skills, so discuss difficulty before booking." },
   { q: "Will we visit Berber villages?", a: "The route can include tracks through or near traditional villages, depending on the selected valley, local access and trail conditions. Stops should be respectful of residents and private property." },
   { q: "What is included in the price?", a: "Inclusions vary by service level. Your proposal should list guiding, bike rental, transfers, accommodation, meals and technical support individually." },
-  { q: "Can the two-day itinerary be customised?", a: "Yes. The route, riding pace, daily distance and overnight arrangements can be discussed around your dates, riding experience and preferred level of challenge." },
+  { q: "Can the 2-day itinerary be customised?", a: "Yes. The route, riding pace, daily distance and overnight arrangements can be discussed around your dates, riding experience and preferred level of challenge." },
 ];
 
 const relatedTours = [
   {
     category: "ATLAS E-BIKE ESCAPE",
-    title: "Three-Day Atlas E-Bike Escape",
-    text: "Extend your time in the mountains on a guided three-day electric-bike journey through the Atlas.",
+    title: "3-day Atlas E-Bike Escape",
+    text: "Extend your time in the mountains on a guided 3-day electric-bike journey through the Atlas.",
     image: "/images/atlas_mountain_ebike_tour_3days-2.jpg",
-    href: "/cycling-trips/trip/three-day-atlas-e-bike-escape-3-day",
+    href: "/cycling-trips/trip/3-day-atlas-e-bike-escape-3-day",
   },
   {
     category: "VILLAGES & VALLEYS",
@@ -157,10 +157,10 @@ export default function AtlasBerberValleyEbikeTourPage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED E-MTB · ATLAS BERBER VALLEYS</span>
             <h1>Atlas Berber Valley E-Bike Tour</h1>
-            <p className="at-landscape-lead">Two days through the Atlas foothills and Berber valleys.</p>
+            <p className="at-landscape-lead">2-day through the Atlas foothills and Berber valleys.</p>
             <p className="at-hero-description">
               Ride from Marrakech through the Atlas foothills, cultivated terraces and
-              Berber villages on a fully supported two-day e-bike journey.
+              Berber villages on a fully supported 2-day e-bike journey.
             </p>
             <div className="at-hero-actions">
               <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
@@ -222,7 +222,7 @@ export default function AtlasBerberValleyEbikeTourPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Atlas Berber Valley E-Bike Tour is a two-day e-bike experience
+                    The Atlas Berber Valley E-Bike Tour is a 2-day e-bike experience
                     connecting Marrakech with the Atlas foothills and traditional valleys.
                     Ride village tracks, cultivated terraces and mountain roads with local support.
                   </p>
@@ -270,7 +270,7 @@ export default function AtlasBerberValleyEbikeTourPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">TWO DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">2-day IN MOROCCO</span>
               <h2 className="at-heading">Atlas Berber Valley E-Bike Tour Itinerary</h2>
             </div>
             <p>
@@ -486,7 +486,7 @@ export default function AtlasBerberValleyEbikeTourPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -525,7 +525,7 @@ export default function AtlasBerberValleyEbikeTourPage() {
           <p>
             Tell us your preferred dates, group size,
             e-bike experience and bicycle requirements.
-            We can organise this two-day Atlas Berber Valley
+            We can organise this 2-day Atlas Berber Valley
             adventure around your group, riding level and
             preferred equipment.
           </p>

@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Ouirgane Valley E-Bike Tour – 1 Day",
   description:
-    "Discover the Ouirgane Valley and High Atlas Mountains on a private one-day e-bike tour through mountain villages, scenic valleys and spectacular Atlas…",
+    "Discover the Ouirgane Valley and High Atlas Mountains on a private 1-day e-bike tour through mountain villages, scenic valleys and spectacular Atlas…",
   alternates: { canonical: "/cycling-trips/trip/e-bike-day-tour-ouirgane-valley" },
 }
 

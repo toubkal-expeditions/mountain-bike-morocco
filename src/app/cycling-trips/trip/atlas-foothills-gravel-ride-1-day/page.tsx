@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Atlas Foothills Gravel Ride – 1 Day",
   description:
-    "Ride the scenic foothills of Morocco's High Atlas on a guided one-day gravel adventure from Marrakech, following rural lanes and mountain tracks selected…",
+    "Ride the scenic foothills of Morocco's High Atlas on a guided 1-day gravel adventure from Marrakech, following rural lanes and mountain tracks selected…",
   alternates: { canonical: "/cycling-trips/trip/atlas-foothills-gravel-ride-1-day" },
 };
 
@@ -39,7 +39,7 @@ const images = {
 };
 
 const facts = [
-  ["Tour format", "Guided one-day gravel cycling adventure"],
+  ["Tour format", "Guided 1-day gravel cycling adventure"],
   ["Destination", "High Atlas foothills near Marrakech"],
   ["Starting point", "Marrakech – agreed meeting point"],
   ["Main areas", "Foothill gravel roads, tracks and rural valleys"],
@@ -81,7 +81,7 @@ const preparation = [
   { title: "Bring Day-Ride Essentials", text: "Pack gloves, suitable shoes, eye protection, snacks, a small repair kit and personal medication for the full foothills stage." },
 ];
 const faqs = [
-  { q: "What is the Atlas Foothills Gravel Ride?", a: "It is a guided one-day gravel cycling adventure from Marrakech into the High Atlas foothills, using rural lanes, compacted tracks and selected mountain roads." },
+  { q: "What is the Atlas Foothills Gravel Ride?", a: "It is a guided 1-day gravel cycling adventure from Marrakech into the High Atlas foothills, using rural lanes, compacted tracks and selected mountain roads." },
   { q: "How far will we ride?", a: "The planned route is 52 km with approximately 720 m of elevation gain, including the foothills loop and return connection. The final route is confirmed around access and conditions." },
   { q: "What type of terrain should I expect?", a: "Expect a mix of compacted gravel roads, rural lanes, mountain tracks and occasional uneven surfaces. The route is selected around your bike and riding confidence." },
   { q: "Do I need previous gravel experience?", a: "Some cycling experience is recommended. You should be comfortable with braking, cornering and riding on loose or uneven surfaces." },
@@ -91,7 +91,7 @@ const faqs = [
   { q: "Can the route be adapted?", a: "Yes. The distance, climbing, surfaces, pace and sightseeing balance can be discussed around your group and current local conditions." },
 ];
 const relatedTours = [
-  { category: "GRAVEL CYCLING", title: "Anti-Atlas Gravel Discovery", text: "Ride remote gravel roads, mountain landscapes and traditional villages on a four-day gravel adventure.", image: "/images/gravel-cycling-morocco.jpg", href: "/cycling-trips/trip/anti-atlas-gravel-discovery-4-day" },
+  { category: "GRAVEL CYCLING", title: "Anti-Atlas Gravel Discovery", text: "Ride remote gravel roads, mountain landscapes and traditional villages on a 4-day gravel adventure.", image: "/images/gravel-cycling-morocco.jpg", href: "/cycling-trips/trip/anti-atlas-gravel-discovery-4-day" },
   { category: "ATLAS GRAVEL", title: "Atlas Mountains Gravel Ride", text: "Explore foothill tracks and open mountain landscapes on a guided gravel cycling journey.", image: "/images/gravel-bike-atlas-mountains.JPG", href: "/cycling-trips/trip/atlas-mountains-gravel-ride-4-day" },
   { category: "MOROCCO CYCLING", title: "Atlas Berber Villages Cycling Tour", text: "Connect traditional villages, valleys and mountain scenery on a guided multi-day ride.", image: "/images/atlas-berber-valley-bike.JPG", href: "/cycling-trips/trip/atlas-berber-villages-cycling-tour-3-day" },
 ];
@@ -110,10 +110,10 @@ export default function AtlasFoothillsGravelRidePage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED GRAVEL · ATLAS FOOTHILLS</span>
             <h1>Atlas Foothills Gravel Ride</h1>
-            <p className="at-landscape-lead">One day of gravel roads, rural tracks and Atlas foothill scenery.</p>
+            <p className="at-landscape-lead">1-day of gravel roads, rural tracks and Atlas foothill scenery.</p>
             <p className="at-hero-description">
               Travel from Marrakech into the Atlas foothills and ride gravel roads,
-              rural tracks and mountain lanes on a fully supported one-day gravel
+              rural tracks and mountain lanes on a fully supported 1-day gravel
               cycling journey.
             </p>
             <div className="at-hero-actions">
@@ -132,7 +132,7 @@ export default function AtlasFoothillsGravelRidePage() {
           <h2>Atlas Foothills Gravel Ride</h2>
           <div className="at-trip-proof"><span>High Atlas foothills near Marrakech</span>
               <span>Gravel cycling</span>
-              <span>Guided one-day gravel cycling adventure</span></div>
+              <span>Guided 1-day gravel cycling adventure</span></div>
         </div>
         <div className="at-trip-actions">
           <span className="at-trip-save" aria-hidden="true">♡</span>
@@ -163,7 +163,7 @@ export default function AtlasFoothillsGravelRidePage() {
               </div>
               <div className="at-tour-information-item">
                 <span className="at-tour-information-icon" aria-hidden="true">◇</span>
-                <div><span>Tour Type</span><strong>Guided one-day gravel cycling adventure</strong></div>
+                <div><span>Tour Type</span><strong>Guided 1-day gravel cycling adventure</strong></div>
               </div></div>
             </section>
             <section className="at-tour-highlights-card" aria-labelledby="tour-highlights-heading">
@@ -176,7 +176,7 @@ export default function AtlasFoothillsGravelRidePage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Atlas Foothills Gravel Ride is a one-day cycling experience
+                    The Atlas Foothills Gravel Ride is a 1-day cycling experience
                     connecting Marrakech with the Atlas foothills near Marrakech.
                     Ride gravel roads, rural tracks and village lanes with local support.
                   </p>
@@ -224,7 +224,7 @@ export default function AtlasFoothillsGravelRidePage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">ONE DAY IN MOROCCO</span>
+              <span className="at-eyebrow">1-day IN MOROCCO</span>
               <h2 className="at-heading">Atlas Foothills Gravel Ride Itinerary</h2>
             </div>
             <p>
@@ -236,7 +236,7 @@ export default function AtlasFoothillsGravelRidePage() {
           <p className="at-itinerary-intro">
             The itinerary below gives the planned route,
             riding distance and elevation gain for each day.
-            This one-day itinerary gives the planned route,
+            This 1-day itinerary gives the planned route,
             ride distance and elevation gain for the full stage:
             52 km and 720 m of planned climbing.
           </p>
@@ -440,7 +440,7 @@ export default function AtlasFoothillsGravelRidePage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -479,7 +479,7 @@ export default function AtlasFoothillsGravelRidePage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can organise this one-day Gravel Cycling
+            We can organise this 1-day Gravel Cycling
             adventure around your group, riding level and
             preferred equipment.
           </p>

@@ -57,7 +57,7 @@ const highlights = [
   {
     number: "01",
     title: "Discover the High Atlas Mountains",
-    text: "Explore the mountain landscapes of the High Atlas, with rugged peaks, quiet roads, open valleys and changing scenery throughout your four-day cycling journey.",
+    text: "Explore the mountain landscapes of the High Atlas, with rugged peaks, quiet roads, open valleys and changing scenery throughout your 4-day cycling journey.",
   },
   {
     number: "02",
@@ -71,7 +71,7 @@ const highlights = [
   },
   {
     number: "04",
-    title: "Four Days of Mountain Gravel",
+    title: "4-day of Mountain Gravel",
     text: "Enjoy a multi-day cycling experience combining gravel roads, mountain landscapes and the freedom to explore Morocco at your own pace.",
   },
 ];
@@ -103,7 +103,7 @@ const itinerary = [
     distance: "≈ 47–74 km",
     elevation: "≈ 470–1070 m", riding: "Gravel cycling",
     image: images.overview,
-    text: "Meet the local team and review the arrangements for your four-day High Atlas gravel adventure. Depending on the confirmed programme, travel from Marrakech towards the selected starting point in the mountains. After checking your bicycle and equipment, begin the first cycling stage on selected mountain roads and gravel routes. The ride introduces the landscapes and terrain of the High Atlas. The exact starting location, distance, elevation gain and accommodation arrangements will be confirmed in your final itinerary. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Link gravel pistes with quiet paved connectors, adapting the pace to changing surfaces and rolling climbs. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+    text: "Meet the local team and review the arrangements for your 4-day High Atlas gravel adventure. Depending on the confirmed programme, travel from Marrakech towards the selected starting point in the mountains. After checking your bicycle and equipment, begin the first cycling stage on selected mountain roads and gravel routes. The ride introduces the landscapes and terrain of the High Atlas. The exact starting location, distance, elevation gain and accommodation arrangements will be confirmed in your final itinerary. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Link gravel pistes with quiet paved connectors, adapting the pace to changing surfaces and rolling climbs. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
     details: [
       "Meet the team and review the trip arrangements",
       "Travel to the agreed starting point if required",
@@ -154,13 +154,13 @@ const itinerary = [
     distance: "≈ 47–74 km",
     elevation: "≈ 470–1070 m", riding: "Gravel cycling",
     image: images.trails,
-    text: "Complete your four-day adventure with a final cycling stage through the landscapes selected for your programme. Enjoy the last mountain roads and rural routes before reaching the agreed finishing point. Depending on the final arrangements, the day may include an onward transfer towards Marrakech. The final destination, cycling distance and transfer details will be confirmed before departure. Build toward the final scenic section, then regroup before the planned finish or transfer. Link gravel pistes with quiet paved connectors, adapting the pace to changing surfaces and rolling climbs. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
+    text: "Complete your 4-day adventure with a final cycling stage through the landscapes selected for your programme. Enjoy the last mountain roads and rural routes before reaching the agreed finishing point. Depending on the final arrangements, the day may include an onward transfer towards Marrakech. The final destination, cycling distance and transfer details will be confirmed before departure. Build toward the final scenic section, then regroup before the planned finish or transfer. Link gravel pistes with quiet paved connectors, adapting the pace to changing surfaces and rolling climbs. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.",
     details: [
       "Breakfast and final equipment check",
       "Begin the last gravel cycling stage",
       "Explore the final selected mountain routes",
       "Enjoy scenic stops along the ride",
-      "Complete the four-day cycling programme",
+      "Complete the 4-day cycling programme",
       "Arrange onward travel according to the confirmed itinerary",
     ],
   },
@@ -202,7 +202,7 @@ const preparation = [
     text: "This is a multi-day cycling experience. Previous cycling experience and preparation for consecutive days in the saddle are recommended. Share your usual riding distances and fitness level when planning.",
   },
   {
-    title: "Pack for Four Days of Cycling",
+    title: "Pack for 4-day of Cycling",
     text: "Bring a suitable helmet, gloves, cycling glasses, comfortable clothing, footwear, sun protection, hydration equipment and personal repair supplies. Pack appropriate clothing for changing mountain temperatures.",
   },
 ];
@@ -210,7 +210,7 @@ const preparation = [
 const faqs = [
   {
     q: "How long is the High Atlas and Ouirgane Gravel Tour?",
-    a: "The tour is planned as a four-day gravel cycling experience. Exact riding time and daily distances depend on the final route and the group's preferences.",
+    a: "The tour is planned as a 4-day gravel cycling experience. Exact riding time and daily distances depend on the final route and the group's preferences.",
   },
   {
     q: "Where does the tour start?",
@@ -254,7 +254,7 @@ const faqs = [
   },
   {
     q: "What should I bring for the tour?",
-    a: "Bring a helmet, cycling clothing, gloves, suitable footwear, hydration equipment, sun protection and personal bicycle tools. You should also pack clothing for changing mountain temperatures and the four-day programme.",
+    a: "Bring a helmet, cycling clothing, gloves, suitable footwear, hydration equipment, sun protection and personal bicycle tools. You should also pack clothing for changing mountain temperatures and the 4-day programme.",
   },
 ];
 
@@ -269,14 +269,14 @@ const relatedTours = [
   {
     category: "GRAVEL CYCLING",
     title: "Anti-Atlas Gravel Discovery",
-    text: "Explore the rugged landscapes of southern Morocco on a four-day gravel cycling adventure.",
+    text: "Explore the rugged landscapes of southern Morocco on a 4-day gravel cycling adventure.",
     image: "/images/gravel-atlas-to-sahara-desert-mtb-tour.jpg",
     href: "/cycling-trips/trip/anti-atlas-gravel-discovery-4-day",
   },
   {
     category: "GRAVEL CYCLING",
     title: "Gravel Cycling from Marrakech",
-    text: "Enjoy a private one-day gravel ride through selected countryside routes around Marrakech.",
+    text: "Enjoy a private 1-day gravel ride through selected countryside routes around Marrakech.",
     image: "/images/gravel-desert-cycling-morocco.JPG",
     href: "/cycling-trips/trip/gravel-cycling-from-marrakech-1-day",
   },
@@ -299,7 +299,7 @@ export default function HighAtlasOuirganeGravelTour4DayPage() {
             <p className="at-landscape-lead">4 days of cycling through High Atlas Mountains and Ouirgane.</p>
             <p className="at-hero-description">
             Discover the mountain landscapes of Morocco
-            on a four-day gravel cycling adventure through
+            on a 4-day gravel cycling adventure through
             the High Atlas and Ouirgane Valley, exploring
             rural roads, mountain scenery and traditional villages.
           </p>
@@ -363,7 +363,7 @@ export default function HighAtlasOuirganeGravelTour4DayPage() {
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
               The High Atlas &amp; Ouirgane Gravel Tour is a
-              four-day cycling experience designed to explore
+              4-day cycling experience designed to explore
               the mountain landscapes southwest of Marrakech.
               Discover rugged terrain, rural valleys and
               traditional mountain communities.
@@ -408,11 +408,11 @@ export default function HighAtlasOuirganeGravelTour4DayPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">FOUR DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">4-day IN MOROCCO</span>
               <h2 className="at-heading">High Atlas &amp; Ouirgane Gravel Tour Itinerary</h2>
             </div>
             <p>
-              A suggested four-day structure exploring
+              A suggested 4-day structure exploring
               selected gravel routes through the High
               Atlas and Ouirgane region. The final route,
               daily distances, riding time and transfers
@@ -622,7 +622,7 @@ export default function HighAtlasOuirganeGravelTour4DayPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -654,7 +654,7 @@ export default function HighAtlasOuirganeGravelTour4DayPage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can discuss a four-day gravel adventure
+            We can discuss a 4-day gravel adventure
             through the High Atlas and Ouirgane region
             and help plan an experience suited to your riding style.
           </p>

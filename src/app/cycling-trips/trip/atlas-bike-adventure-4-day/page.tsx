@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Atlas Bike Adventure – 4 Days",
   description:
-    "Explore traditional Amazigh villages and High Atlas valleys on a guided three-day cycling tour from Marrakech, with two overnight stays and riding stages…",
+    "Explore traditional Amazigh villages and High Atlas valleys on a guided 4-day cycling tour from Marrakech, with 2 overnight stays and riding stages…",
   alternates: {
     canonical:
       "/cycling-trips/trip/atlas-berber-villages-cycling-tour-3-day",
@@ -43,7 +43,7 @@ const images = {
 };
 
 const facts = [
-  ["Tour format", "Guided three-day village-to-village cycling journey"],
+  ["Tour format", "Guided 3-day village-to-village cycling journey"],
   ["Destination", "Amazigh villages and valleys of the High Atlas"],
   ["Starting point", "Marrakech – agreed meeting point"],
   ["Main areas", "Atlas foothills, rural valleys and traditional villages"],
@@ -57,7 +57,7 @@ const facts = [
 const highlights = [
   { number: "01", title: "Ride Between Traditional Atlas Villages", text: "Follow a guided cycling journey through selected High Atlas valleys, connecting rural settlements, cultivated terraces and mountain scenery. The final route is chosen around your group and local conditions." },
   { number: "02", title: "Discover Amazigh Mountain Culture", text: "Experience the character of Amazigh communities, traditional stone and earthen architecture, village life and the hospitality of the Atlas along the journey." },
-  { number: "03", title: "Three Days of Changing Landscapes", text: "Enjoy a varied multi-day experience, from valley roads and rural tracks to mountain viewpoints and quiet village lanes, with daily stages confirmed in your proposal." },
+  { number: "03", title: "3-day of Changing Landscapes", text: "Enjoy a varied multi-day experience, from valley roads and rural tracks to mountain viewpoints and quiet village lanes, with daily stages confirmed in your proposal." },
   { number: "04", title: "A Journey Planned Around Your Group", text: "Discuss your riding experience, preferred pace, bike choice, accommodation style and cultural interests before the route and support arrangements are confirmed." },
 ];
 
@@ -65,7 +65,7 @@ const beyondTrail = [
   { title: "Amazigh village hospitality", text: "Meet the landscapes and communities of the High Atlas, with opportunities to appreciate local traditions and everyday mountain life along the agreed route." },
   { title: "Terraced fields and mountain homes", text: "Ride through rural settings shaped by terraced agriculture, stone-built houses and dramatic mountain backdrops." },
   { title: "Moroccan mountain cuisine", text: "Enjoy regional dishes and local flavours during planned meal stops, with the exact meals and venues confirmed in your itinerary." },
-  { title: "A slower rhythm of travel", text: "Three days on the bike create time to enjoy the changing scenery, pause in villages and experience the Atlas beyond a single-day excursion." },
+  { title: "A slower rhythm of travel", text: "3-day on the bike create time to enjoy the changing scenery, pause in villages and experience the Atlas beyond a single-day excursion." },
 ];
 
 const itinerary = [
@@ -90,7 +90,7 @@ const itinerary = [
 ];
 
 const inclusions = [
-  "Pre-trip coordination and planning of the three-day cycling programme",
+  "Pre-trip coordination and planning of the 3-day cycling programme",
   "Local cycling guide where specified in your proposal",
   "Two nights of accommodation where listed in your package",
   "Mountain-bike rental if included in your confirmed package",
@@ -121,8 +121,8 @@ const preparation = [
 ];
 
 const faqs = [
-  { q: "What is the Atlas Berber Villages Cycling Tour?", a: "It is a guided three-day cycling journey through selected High Atlas valleys and traditional Amazigh villages. The route combines riding with opportunities to appreciate mountain landscapes and rural culture." },
-  { q: "How long is the tour?", a: "The programme is planned as three days and two nights. Daily riding distances, elevation and exact stages are confirmed in your personalised proposal." },
+  { q: "What is the Atlas Berber Villages Cycling Tour?", a: "It is a guided 3-day cycling journey through selected High Atlas valleys and traditional Amazigh villages. The route combines riding with opportunities to appreciate mountain landscapes and rural culture." },
+  { q: "How long is the tour?", a: "The programme is planned as 3-day and two nights. Daily riding distances, elevation and exact stages are confirmed in your personalised proposal." },
   { q: "Where does the tour start?", a: "Marrakech can be arranged as the meeting and departure point. Your final booking documents will confirm the meeting point, transfer arrangements and return details." },
   { q: "What kind of terrain should I expect?", a: "Depending on the selected route, riding may include paved mountain roads, quiet village lanes, compacted tracks and uneven or loose surfaces. The exact mix is confirmed around your experience and current conditions." },
   { q: "Is the tour suitable for beginner cyclists?", a: "It depends on the chosen route and your fitness. Some previous cycling experience is recommended for a multi-day trip. Share your ability honestly so the stages can be discussed at a suitable level." },
@@ -132,12 +132,12 @@ const faqs = [
   { q: "How much distance will we cycle each day?", a: "The planned stages are 45 km on Day 1, 52 km on Day 2 and 38 km on Day 3. The planned elevation gains are 820 m, 950 m and 420 m respectively." },
   { q: "Is luggage transported between overnight stops?", a: "Luggage transfer or support-vehicle services are included only when specified in your proposal. Confirm the luggage allowance and what you should carry during each ride." },
   { q: "What is the best season for this cycling tour?", a: "Spring and autumn are often comfortable periods for cycling in the Atlas, although conditions vary by altitude and weather. Check the forecast for your dates and follow local guidance." },
-  { q: "Can the three-day itinerary be customised?", a: "Yes. You can discuss travel dates, group size, riding level, preferred terrain, accommodation and cultural interests. The final programme depends on availability, route access and local conditions." },
+  { q: "Can the 3-day itinerary be customised?", a: "Yes. You can discuss travel dates, group size, riding level, preferred terrain, accommodation and cultural interests. The final programme depends on availability, route access and local conditions." },
 ];
 
 const relatedTours = [
-  { category: "HIGH ATLAS MOUNTAIN CYCLING", title: "Marrakech to Atlas Cycling Escape", text: "A two-day ride from Marrakech into the High Atlas, with a route and overnight arrangements agreed in advance.", image: "/images/atlas-mountains-cycling-tour.jpg", href: "/cycling-trips/trip/marrakech-to-atlas-cycling-escape-2-days" },
-  { category: "ATLAS MOUNTAIN BIKE TOUR", title: "Atlas Mountain Bike Day Trip", text: "Discover selected mountain trails and rural landscapes on a guided one-day ride.", image: "/images/atlas-mountains-singletrack.jpg", href: "/cycling-trips/trip/atlas-mountain-bike-day-trip-1-day" },
+  { category: "HIGH ATLAS MOUNTAIN CYCLING", title: "Marrakech to Atlas Cycling Escape", text: "A 2-day ride from Marrakech into the High Atlas, with a route and overnight arrangements agreed in advance.", image: "/images/atlas-mountains-cycling-tour.jpg", href: "/cycling-trips/trip/marrakech-to-atlas-cycling-escape-2-days" },
+  { category: "ATLAS MOUNTAIN BIKE TOUR", title: "Atlas Mountain Bike Day Trip", text: "Discover selected mountain trails and rural landscapes on a guided 1-day ride.", image: "/images/atlas-mountains-singletrack.jpg", href: "/cycling-trips/trip/atlas-mountain-bike-day-trip-1-day" },
   { category: "MOROCCO GRAVEL CYCLING", title: "Atlas Foothills Gravel Ride", text: "Explore mountain foothills and open rural landscapes on a guided gravel cycling experience.", image: "/images/gravel-cycling-atlas-mountains.jpg", href: "/cycling-trips/trip/atlas-foothills-gravel-ride-1-day" },
 ];
 
@@ -155,10 +155,10 @@ export default function AtlasBerberVillagesCyclingTourPage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED CYCLING · ATLAS BERBER VILLAGES</span>
             <h1>Atlas Berber Villages Cycling Tour</h1>
-            <p className="at-landscape-lead">Three days through High Atlas villages and rural valleys.</p>
+            <p className="at-landscape-lead">3-day through High Atlas villages and rural valleys.</p>
             <p className="at-hero-description">
               Ride from Marrakech through the Atlas foothills, cultivated terraces and
-              Berber villages on a fully supported three-day cycling journey.
+              Berber villages on a fully supported 3-day cycling journey.
             </p>
             <div className="at-hero-actions">
               <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
@@ -176,7 +176,7 @@ export default function AtlasBerberVillagesCyclingTourPage() {
           <h2>Atlas Berber Villages Cycling Tour</h2>
           <div className="at-trip-proof"><span>Amazigh villages and valleys of the High Atlas</span>
               <span>Mountain and rural-road cycling</span>
-              <span>Guided three-day village-to-village cycling journey</span></div>
+              <span>Guided 3-day village-to-village cycling journey</span></div>
         </div>
         <div className="at-trip-actions">
           <span className="at-trip-save" aria-hidden="true">♡</span>
@@ -207,7 +207,7 @@ export default function AtlasBerberVillagesCyclingTourPage() {
               </div>
               <div className="at-tour-information-item">
                 <span className="at-tour-information-icon" aria-hidden="true">◇</span>
-                <div><span>Tour Type</span><strong>Guided three-day village-to-village cycling journey</strong></div>
+                <div><span>Tour Type</span><strong>Guided 3-day village-to-village cycling journey</strong></div>
               </div></div>
             </section>
             <section className="at-tour-highlights-card" aria-labelledby="tour-highlights-heading">
@@ -220,7 +220,7 @@ export default function AtlasBerberVillagesCyclingTourPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Atlas Berber Villages Cycling Tour is a three-day cycling experience
+                    The Atlas Berber Villages Cycling Tour is a 3-day cycling experience
                     connecting Marrakech with High Atlas foothills and traditional villages.
                     Ride rural roads, cultivated terraces and valley tracks with local support.
                   </p>
@@ -268,7 +268,7 @@ export default function AtlasBerberVillagesCyclingTourPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">THREE DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">3-day IN MOROCCO</span>
               <h2 className="at-heading">Atlas Berber Villages Cycling Tour Itinerary</h2>
             </div>
             <p>
@@ -485,7 +485,7 @@ export default function AtlasBerberVillagesCyclingTourPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -524,7 +524,7 @@ export default function AtlasBerberVillagesCyclingTourPage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can organise this three-day Atlas Berber Villages
+            We can organise this 3-day Atlas Berber Villages
             adventure around your group, riding level and
             preferred equipment.
           </p>

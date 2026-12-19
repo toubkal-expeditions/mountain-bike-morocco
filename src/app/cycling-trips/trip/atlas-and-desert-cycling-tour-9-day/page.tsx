@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title:
     "Guided Atlas and Desert Cycling Tour – 9 Days",
   description:
-    "Explore Morocco on a nine-day Atlas and desert cycling adventure.",
+    "Explore Morocco on a 9-day Atlas and desert cycling adventure.",
   alternates: {
     canonical: "/cycling-trips/trip/atlas-and-desert-cycling-tour-9-day",
   },
@@ -233,7 +233,7 @@ const itinerary = [
     elevation: "0 m",
     riding: "Departure arrangements",
     image: images.final,
-    text: "After breakfast, enjoy your final time in Marrakech before your departure. Transfer arrangements and any additional nights can be discussed during trip planning. Your nine-day Atlas and desert cycling adventure comes to an end. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.",
+    text: "After breakfast, enjoy your final time in Marrakech before your departure. Transfer arrangements and any additional nights can be discussed during trip planning. Your 9-day Atlas and desert cycling adventure comes to an end. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.",
     details: [
       "Breakfast and check-out",
       "Final travel arrangements",
@@ -285,7 +285,7 @@ const preparation = [
 const faqs = [
   {
     q: "How long is the Atlas and Desert Cycling Tour?",
-    a: "The tour is planned over nine days and eight nights, starting and finishing in Marrakech. It combines a journey through the Atlas region with cycling in the dry landscapes around Agafay.",
+    a: "The tour is planned over 9-day and eight nights, starting and finishing in Marrakech. It combines a journey through the Atlas region with cycling in the dry landscapes around Agafay.",
   },
   {
     q: "Where does the tour start?",
@@ -359,10 +359,10 @@ export default function AtlasAndDesertCyclingTour9DayPage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED CYCLING · HIGH ATLAS & AGAFAY DESERT</span>
             <h1>Atlas and Desert Cycling Tour</h1>
-            <p className="at-landscape-lead">Nine days from the High Atlas to the Agafay desert region.</p>
+            <p className="at-landscape-lead">9-day from the High Atlas to the Agafay desert region.</p>
             <p className="at-hero-description">
               Ride from Marrakech into the High Atlas, across rural valleys and
-              through the rocky Agafay desert on a fully planned nine-day journey.
+              through the rocky Agafay desert on a fully planned 9-day journey.
             </p>
             <div className="at-hero-actions">
               <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
@@ -424,7 +424,7 @@ export default function AtlasAndDesertCyclingTour9DayPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Atlas and Desert Cycling Tour is a nine-day cycling experience
+                    The Atlas and Desert Cycling Tour is a 9-day cycling experience
                     connecting Marrakech, the High Atlas and the Agafay desert region.
                     Ride through mountain valleys, traditional communities and open rocky
                     landscapes with local support throughout the journey.
@@ -474,7 +474,7 @@ export default function AtlasAndDesertCyclingTour9DayPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">NINE DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">9-day IN MOROCCO</span>
               <h2 className="at-heading">Atlas and Desert Cycling Tour Itinerary</h2>
             </div>
             <p>
@@ -690,7 +690,7 @@ export default function AtlasAndDesertCyclingTour9DayPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -729,7 +729,7 @@ export default function AtlasAndDesertCyclingTour9DayPage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can organise this nine-day Atlas and desert
+            We can organise this 9-day Atlas and desert
             adventure around your group, riding level and
             preferred equipment.
           </p>

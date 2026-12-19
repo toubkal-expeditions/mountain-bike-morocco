@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   title:
     "Guided Atlas and Desert E-MTB Tour – 8 Days",
   description:
-    "Explore the Atlas Mountains and Moroccan desert on an eight-day private electric mountain bike adventure.",
+    "Explore the Atlas Mountains and Moroccan desert on an 8-day private electric mountain bike adventure.",
   alternates: {
     canonical: "/cycling-trips/trip/atlas-and-desert-emtb-tour-8-day",
   },
@@ -73,7 +73,7 @@ const highlights = [
   },
   {
     number: "04",
-    title: "An Eight-Day Private Adventure",
+    title: "An 8-day Private Adventure",
     text: "Combine mountain and desert environments in one extended cycling journey, with a programme discussed around your group's experience and preferred riding style.",
   },
 ];
@@ -106,7 +106,7 @@ const itinerary = [
     elevation: "0 m",
     riding: "Arrival and E-MTB preparation",
     image: images.overview,
-    text: "Arrive in Marrakech and meet the local team. After settling into your accommodation, discuss the eight-day Atlas and desert E-MTB programme. Review the proposed riding stages, bicycle arrangements and equipment. There will be time to check your electric mountain bike, battery and personal equipment before beginning the journey. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.",
+    text: "Arrive in Marrakech and meet the local team. After settling into your accommodation, discuss the 8-day Atlas and desert E-MTB programme. Review the proposed riding stages, bicycle arrangements and equipment. There will be time to check your electric mountain bike, battery and personal equipment before beginning the journey. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.",
     details: [
       "Arrival and welcome in Marrakech",
       "Meet the local cycling team",
@@ -218,12 +218,12 @@ const itinerary = [
     elevation: "0 m",
     riding: "Departure and onward travel",
     image: images.overview,
-    text: "Enjoy breakfast before your onward journey. Depending on your travel arrangements, a transfer can be organised to the airport or another agreed departure point. Your eight-day Atlas and desert electric mountain biking adventure comes to an end. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.",
+    text: "Enjoy breakfast before your onward journey. Depending on your travel arrangements, a transfer can be organised to the airport or another agreed departure point. Your 8-day Atlas and desert electric mountain biking adventure comes to an end. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.",
     details: [
       "Breakfast and check-out",
       "Departure arrangements",
       "Transfer according to your confirmed proposal",
-      "End of the eight-day E-MTB adventure",
+      "End of the 8-day E-MTB adventure",
     ],
   },
 ];
@@ -270,7 +270,7 @@ const preparation = [
 const faqs = [
   {
     q: "How long is the Atlas and Desert E-MTB Tour?",
-    a: "The tour is planned over eight days and seven nights, starting and finishing in Marrakech. The programme combines selected mountain and desert riding experiences with the transfers and overnight arrangements agreed in your final itinerary.",
+    a: "The tour is planned over 8-day and seven nights, starting and finishing in Marrakech. The programme combines selected mountain and desert riding experiences with the transfers and overnight arrangements agreed in your final itinerary.",
   },
   {
     q: "Where does the tour start?",
@@ -309,7 +309,7 @@ const faqs = [
     a: "Spring and autumn are generally suitable periods for cycling in Morocco. Weather conditions can vary between mountain and desert areas, so travel dates should be selected with the planned locations and riding stages in mind.",
   },
   {
-    q: "Can I customise the eight-day itinerary?",
+    q: "Can I customise the 8-day itinerary?",
     a: "The private tour can be discussed around your travel dates, group size, cycling experience and preferred riding style. The final route, bicycle arrangements, accommodation and support services are agreed before booking.",
   },
 ];
@@ -318,7 +318,7 @@ const relatedTours = [
   {
     category: "E-MTB ADVENTURE",
     title: "Atlas Mountains E-Bike Tour – 4 Days",
-    text: "Explore selected mountain routes, traditional villages and spectacular landscapes on a private eight-day electric mountain bike experience.",
+    text: "Explore selected mountain routes, traditional villages and spectacular landscapes on a private 8-day electric mountain bike experience.",
     image: "/images/atlas-mountains-ebike-tour.jpg",
     href: "/cycling-trips/trip/atlas-mountains-e-bike-tour-4-day",
   },
@@ -352,10 +352,10 @@ export default function AtlasAndDesertEMTBTour8DayPage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED E-MTB · HIGH ATLAS & AGAFAY DESERT</span>
             <h1>Atlas and Desert E-MTB Tour</h1>
-            <p className="at-landscape-lead">Eight days from the High Atlas to the Agafay desert region.</p>
+            <p className="at-landscape-lead">8-day from the High Atlas to the Agafay desert region.</p>
             <p className="at-hero-description">
               Ride from Marrakech into the High Atlas, across rural valleys and
-              through the rocky Agafay desert on a fully supported eight-day e-MTB journey.
+              through the rocky Agafay desert on a fully supported 8-day e-MTB journey.
             </p>
             <div className="at-hero-actions">
               <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
@@ -417,7 +417,7 @@ export default function AtlasAndDesertEMTBTour8DayPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Atlas and Desert E-MTB Tour is an eight-day e-MTB experience
+                    The Atlas and Desert E-MTB Tour is an 8-day e-MTB experience
                     connecting Marrakech, the High Atlas and the Agafay desert region.
                     Ride through mountain valleys, traditional communities and open rocky
                     landscapes with local support throughout the journey.
@@ -467,7 +467,7 @@ export default function AtlasAndDesertEMTBTour8DayPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">EIGHT DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">8-day IN MOROCCO</span>
               <h2 className="at-heading">Atlas and Desert E-MTB Tour Itinerary</h2>
             </div>
             <p>
@@ -683,7 +683,7 @@ export default function AtlasAndDesertEMTBTour8DayPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -722,7 +722,7 @@ export default function AtlasAndDesertEMTBTour8DayPage() {
           <p>
             Tell us your preferred dates, group size,
             e-MTB experience and bicycle requirements.
-            We can organise this eight-day Atlas and desert
+            We can organise this 8-day Atlas and desert
             adventure around your group, riding level and
             preferred equipment.
           </p>

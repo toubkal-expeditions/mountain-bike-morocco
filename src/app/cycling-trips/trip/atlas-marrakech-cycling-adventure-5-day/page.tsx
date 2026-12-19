@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Atlas and Marrakech Bike Tour – 5 Days",
   description:
-    "Discover the Atlas Mountains on a five-day cycling adventure from Marrakech.",
+    "Discover the Atlas Mountains on a 5-day cycling adventure from Marrakech.",
   alternates: { canonical: "/cycling-trips/trip/atlas-marrakech-cycling-adventure-5-day" },
 };
 
@@ -40,7 +40,7 @@ const images = {
 };
 
 const facts = [
-  ["Tour format", "Private five-day guided cycling adventure"],
+  ["Tour format", "Private 5-day guided cycling adventure"],
   ["Destination", "Marrakech and the Atlas Mountains"],
   ["Starting point", "Marrakech – agreed meeting point"],
   ["Main areas", "High Atlas valleys, villages and mountain routes"],
@@ -55,22 +55,22 @@ const highlights = [
   { number: "01", title: "From Marrakech to the Atlas", text: "Leave Marrakech behind and discover the mountain landscapes surrounding the city, travelling through changing scenery and traditional villages." },
   { number: "02", title: "Scenic Mountain Routes", text: "Explore selected cycling routes through the Atlas Mountains, with daily riding planned around your experience, preferred terrain and available time." },
   { number: "03", title: "Amazigh Villages and Culture", text: "Discover traditional communities, terraced fields and rural landscapes while experiencing the hospitality and culture of the Atlas region." },
-  { number: "04", title: "Five Days of Discovery", text: "Enjoy a compact private journey combining Marrakech, mountain scenery and selected cycling experiences arranged for your group." },
+  { number: "04", title: "5-day of Discovery", text: "Enjoy a compact private journey combining Marrakech, mountain scenery and selected cycling experiences arranged for your group." },
 ];
 
 const beyondTrail = [
   { title: "Amazigh hospitality", text: "Discover traditional mountain communities and experience the local hospitality that makes travelling through the Atlas memorable." },
   { title: "Moroccan cuisine", text: "Enjoy opportunities to discover regional dishes, traditional cooking and local flavours during your journey." },
   { title: "Mountain villages", text: "Explore traditional settlements, terraced fields and stone-built houses set among the landscapes surrounding the High Atlas." },
-  { title: "The Marrakech experience", text: "Combine the atmosphere of Marrakech with the peaceful landscapes of the Atlas Mountains on one varied five-day journey." },
+  { title: "The Marrakech experience", text: "Combine the atmosphere of Marrakech with the peaceful landscapes of the Atlas Mountains on one varied 5-day journey." },
 ];
 
 const itinerary = [
-  { day: "1", title: "Marrakech arrival", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Arrival and programme briefing", image: images.overview, text: "Arrive in Marrakech and meet the local team according to your confirmed travel arrangements. Settle into your accommodation, discuss your cycling experience and review the five-day programme before travelling into the Atlas Mountains. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Arrival and welcome in Marrakech", "Check in to the confirmed accommodation", "Discuss cycling experience and preferences", "Review the route, equipment and support plan", "Prepare bicycles and personal equipment"] },
+  { day: "1", title: "Marrakech arrival", location: "Marrakech", distance: "0 km", elevation: "0 m", riding: "Arrival and programme briefing", image: images.overview, text: "Arrive in Marrakech and meet the local team according to your confirmed travel arrangements. Settle into your accommodation, discuss your cycling experience and review the 5-day programme before travelling into the Atlas Mountains. This is a non-riding day for arrival, departure, transfer or rest. Planned cycling distance and climbing are 0 km and 0 m; ask the team in advance if you would like to add an optional ride.", details: ["Arrival and welcome in Marrakech", "Check in to the confirmed accommodation", "Discuss cycling experience and preferences", "Review the route, equipment and support plan", "Prepare bicycles and personal equipment"] },
   { day: "2", title: "Marrakech to the Atlas Mountains", location: "Marrakech · Atlas foothills · High Atlas", distance: "≈ 32 km", elevation: "≈ 550 m", riding: "Introductory mountain cycling stage", image: images.atlas, text: "Leave Marrakech and travel towards the Atlas Mountains as the landscape changes from the plains to mountain valleys, traditional villages and dramatic peaks. Begin the first guided stage on quiet roads and foothill tracks, settling into the terrain before the longer mountain routes. Settle into the rhythm of the route and use the first climb to find a steady pace. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Transfer from Marrakech towards the Atlas region", "Discover mountain scenery and traditional villages", "Complete the first guided cycling stage", "Stop for views and refreshments", "Overnight in the confirmed Atlas accommodation"] },
   { day: "3", title: "Cycling Through the Atlas Mountains", location: "High Atlas Mountains", distance: "≈ 48 km", elevation: "≈ 1,000 m", riding: "Full-day guided mountain cycling", image: images.cycling, text: "Enjoy a full day exploring the Atlas Mountains by bike. Follow selected routes through mountain landscapes, rural tracks and traditional settlements, with scenic stops and a planned lunch. The guide manages the route and pace around your experience and the conditions on the day. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Guided cycling through the Atlas", "Explore selected mountain routes and rural tracks", "Discover villages and open mountain landscapes", "Enjoy scenic stops and a lunch break", "Return to the confirmed accommodation"] },
   { day: "4", title: "Mountain Valleys and Traditional Villages", location: "Atlas mountain valleys", distance: "≈ 42 km", elevation: "≈ 850 m", riding: "Cycling and cultural discovery", image: images.valley, text: "Continue through the Atlas region, discovering mountain valleys and traditional Amazigh villages along the route. The stage combines scenic riding with time to appreciate local landscapes and rural life, following a programme adapted to the confirmed itinerary and group pace. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Explore a selected mountain cycling route", "Discover traditional Amazigh villages", "Ride through valley roads and rural surroundings", "Enjoy time for photographs and scenic breaks", "Follow the confirmed evening arrangements"] },
-  { day: "5", title: "Final Cycling Experience and Return to Marrakech", location: "Atlas Mountains · Marrakech", distance: "≈ 24 km", elevation: "≈ 300 m", riding: "Final scenic ride and return transfer", image: images.final, text: "Enjoy a final planned cycling experience in the Atlas region on a shorter scenic stage. After the ride, prepare the bicycles and luggage for the return journey towards Marrakech. The five-day adventure concludes with your confirmed onward arrangements in the city. Build toward the final scenic section, then regroup before the planned finish or transfer. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Breakfast and final route briefing", "Ride the final selected mountain stage", "Enjoy the last Atlas landscapes", "Prepare bicycles and luggage", "Return to Marrakech according to the itinerary"] },
+  { day: "5", title: "Final Cycling Experience and Return to Marrakech", location: "Atlas Mountains · Marrakech", distance: "≈ 24 km", elevation: "≈ 300 m", riding: "Final scenic ride and return transfer", image: images.final, text: "Enjoy a final planned cycling experience in the Atlas region on a shorter scenic stage. After the ride, prepare the bicycles and luggage for the return journey towards Marrakech. The 5-day adventure concludes with your confirmed onward arrangements in the city. Build toward the final scenic section, then regroup before the planned finish or transfer. Follow a mix of scenic roads and rural tracks, with the day’s pace shaped by the terrain and group. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Breakfast and final route briefing", "Ride the final selected mountain stage", "Enjoy the last Atlas landscapes", "Prepare bicycles and luggage", "Return to Marrakech according to the itinerary"] },
 ];
 
 const inclusions = ["Private trip planning and itinerary coordination", "Local cycling guide as specified in your proposal", "Four nights of accommodation according to your confirmed package", "Meals explicitly listed in your confirmed itinerary", "Private transfers where specified in your proposal", "Support vehicle where included in your arrangements", "Luggage assistance where included", "On-trip coordination and practical assistance"];
@@ -82,13 +82,13 @@ const preparation = [
   { title: "Pack Personal Essentials", text: "Bring sun protection, hydration equipment, suitable layers and personal medication. Mountain temperatures and weather can change during the day." },
 ];
 const faqs = [
-  { q: "How long is the Atlas Marrakech Cycling Adventure?", a: "The journey is planned over five days and four nights, starting in Marrakech and exploring selected cycling areas in the surrounding Atlas Mountains." },
+  { q: "How long is the Atlas Marrakech Cycling Adventure?", a: "The journey is planned over 5-day and four nights, starting in Marrakech and exploring selected cycling areas in the surrounding Atlas Mountains." },
   { q: "How much riding is planned each day?", a: "Day 1 is 0 km and 0 m for arrival. Day 2 is approximately 32 km and 550 m, Day 3 approximately 48 km and 1,000 m, Day 4 approximately 42 km and 850 m, and Day 5 approximately 24 km and 300 m." },
   { q: "What type of cycling can I expect?", a: "The programme focuses on exploring Marrakech and the Atlas Mountains by bike. Routes can include mountain roads, rural tracks and village lanes, with the final surfaces matched to your experience." },
   { q: "Is this tour suitable for beginners?", a: "Suitability depends on your cycling experience, fitness and final routes. Share your experience before booking so the programme can be discussed realistically." },
   { q: "Can I bring my own bicycle?", a: "Yes. Discuss bringing your own bicycle, transport and equipment arrangements with the team before travelling. Rental may be available when arranged in advance." },
   { q: "Are accommodation, meals and transfers included?", a: "These services are included only when listed in your confirmed proposal. The final itinerary specifies accommodation, meals, transfers and support." },
-  { q: "Can the five-day itinerary be customised?", a: "Yes. Travel dates, riding level, route style, accommodation preferences and transfers can be discussed before the personalised itinerary is confirmed." },
+  { q: "Can the 5-day itinerary be customised?", a: "Yes. Travel dates, riding level, route style, accommodation preferences and transfers can be discussed before the personalised itinerary is confirmed." },
 ];
 const relatedTours = [
   { category: "ATLAS CYCLING", title: "Atlas Mountains Cycling Tour", text: "Explore mountain roads, valleys and traditional villages on a longer guided cycling journey.", image: "/images/atlas-mountains-cycling-tour-morocco.jpg", href: "/cycling-trips/trip/atlas-mountains-cycling-tour-6-day" },
@@ -110,11 +110,11 @@ export default function AtlasMarrakechCyclingAdventurePage() {
             <a className="at-hero-back" href="/cycling-trips">← All cycling tours</a>
             <span className="at-eyebrow">PRIVATE GUIDED CYCLING · MARRAKECH & ATLAS</span>
             <h1>Atlas Marrakech Cycling Adventure</h1>
-            <p className="at-landscape-lead">Five days of Marrakech discovery, mountain routes and Atlas villages.</p>
+            <p className="at-landscape-lead">5-day of Marrakech discovery, mountain routes and Atlas villages.</p>
             <p className="at-hero-description">
               Travel from Marrakech into the Atlas Mountains and ride selected
               mountain roads, rural tracks and valley routes on a fully supported
-              five-day guided cycling journey.
+              5-day guided cycling journey.
             </p>
             <div className="at-hero-actions">
               <a className="at-button" href="#overview-form">Check availability <span aria-hidden="true">→</span></a>
@@ -132,7 +132,7 @@ export default function AtlasMarrakechCyclingAdventurePage() {
           <h2>Atlas Marrakech Cycling Adventure</h2>
           <div className="at-trip-proof"><span>Marrakech and the Atlas Mountains</span>
               <span>Guided mountain and rural-road cycling</span>
-              <span>Private five-day guided cycling adventure</span></div>
+              <span>Private 5-day guided cycling adventure</span></div>
         </div>
         <div className="at-trip-actions">
           <span className="at-trip-save" aria-hidden="true">♡</span>
@@ -163,7 +163,7 @@ export default function AtlasMarrakechCyclingAdventurePage() {
               </div>
               <div className="at-tour-information-item">
                 <span className="at-tour-information-icon" aria-hidden="true">◇</span>
-                <div><span>Tour Type</span><strong>Private five-day guided cycling adventure</strong></div>
+                <div><span>Tour Type</span><strong>Private 5-day guided cycling adventure</strong></div>
               </div></div>
             </section>
             <section className="at-tour-highlights-card" aria-labelledby="tour-highlights-heading">
@@ -176,7 +176,7 @@ export default function AtlasMarrakechCyclingAdventurePage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-                    The Atlas Marrakech Cycling Adventure is a five-day cycling experience
+                    The Atlas Marrakech Cycling Adventure is a 5-day cycling experience
                     connecting Marrakech with the Atlas Mountains, traditional villages and
                     scenic rural routes with local support.
                   </p>
@@ -224,11 +224,11 @@ export default function AtlasMarrakechCyclingAdventurePage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">FIVE DAYS IN MOROCCO</span>
+              <span className="at-eyebrow">5-day IN MOROCCO</span>
               <h2 className="at-heading">Atlas Marrakech Cycling Adventure Itinerary</h2>
             </div>
             <p>
-              Five days connecting Marrakech,
+              5-day connecting Marrakech,
               the Atlas Mountains, traditional villages
               and scenic cycling routes.
             </p>
@@ -439,7 +439,7 @@ export default function AtlasMarrakechCyclingAdventurePage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -478,7 +478,7 @@ export default function AtlasMarrakechCyclingAdventurePage() {
           <p>
             Tell us your preferred dates, group size,
             cycling experience and bicycle requirements.
-            We can organise this five-day guided cycling
+            We can organise this 5-day guided cycling
             adventure around your group, riding level and
             preferred equipment.
           </p>

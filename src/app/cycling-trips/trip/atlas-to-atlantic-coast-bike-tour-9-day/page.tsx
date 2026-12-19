@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Atlas to Atlantic Coast Ride – 9 Days",
   description:
-    "Ride from Morocco’s Atlas Mountains to the Atlantic coast on a private nine-day cycling adventure.",
+    "Ride from Morocco’s Atlas Mountains to the Atlantic coast on a private 9-day cycling adventure.",
   alternates: { canonical: "/cycling-trips/trip/atlas-to-atlantic-coast-bike-tour-9-day" },
 }
 

@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Kik Plateau E-Bike Day Tour – 1 Day",
   description:
-    "Discover the Kik Plateau near Marrakech on a private one-day e-bike tour through High Atlas foothills, traditional villages and spectacular mountain landscapes.",
+    "Discover the Kik Plateau near Marrakech on a private 1-day e-bike tour through High Atlas foothills, traditional villages and spectacular mountain landscapes.",
   alternates: { canonical: "/cycling-trips/trip/e-bike-day-tour-kik-plateau" },
 }
 

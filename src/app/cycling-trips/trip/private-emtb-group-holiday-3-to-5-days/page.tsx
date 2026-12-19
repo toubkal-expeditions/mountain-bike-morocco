@@ -57,7 +57,7 @@ const facts = [
 const highlights = [
   { number: "01", title: "A Private Ride for Your Group", text: "Enjoy a dedicated E-MTB holiday planned around your own group, preferred dates, riding experience and the kind of mountain-bike terrain you want to explore." },
   { number: "02", title: "Explore the High Atlas by E-MTB", text: "Ride selected mountain tracks, valley trails and scenic routes with electric assistance helping you manage longer climbs and enjoy more time exploring." },
-  { number: "03", title: "Choose Three, Four or Five Days", text: "Shape the holiday around your schedule. Choose a three-day escape or add further riding days for a longer Atlas experience." },
+  { number: "03", title: "Choose Three, Four or 5-day", text: "Shape the holiday around your schedule. Choose a 3-day escape or add further riding days for a longer Atlas experience." },
   { number: "04", title: "Ride at a Group-Friendly Pace", text: "Your guide can discuss suitable routes, regrouping points and daily objectives after learning about the group's fitness, trail skills and E-MTB experience." },
 ];
 
@@ -71,15 +71,15 @@ const beyondTrail = [
 const itinerary = [
   { day: "01", title: "Arrive in the Atlas – Bike Setup and First Trails", location: "Marrakech and the selected Atlas riding area", distance: "≈ 27–44 km", elevation: "≈ 520–1120 m", riding: "Arrival, E-MTB checks and introductory ride", image: "/images/e-mtb-tour-holiday-morocco.jpg", text: "Meet your guide at the agreed point and travel to the selected Atlas riding area if this transfer is part of your package. Check the E-MTBs, battery condition, brakes, tyres and rider equipment before heading out for an introductory ride suited to the group's arrival time and ability. Begin with a route briefing and a comfortable warm-up before settling into the main stage. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Meet your guide and review the private holiday plan", "Check each E-MTB, battery, charger and riding equipment", "Discuss assistance modes, range and battery management", "Enjoy an introductory trail ride if timing and conditions allow", "Review the following day's route and arrangements"] },
   { day: "02", title: "Atlas Mountain Trails – A Full Day on the E-MTB", location: "Selected High Atlas mountain and valley trails", distance: "≈ 30–47 km", elevation: "≈ 600–1200 m", riding: "Guided E-MTB trail ride", image: "/images/atlas_mountain_ebike_tour_3days-6.jpg", text: "Set out on a longer guided ride through the Atlas terrain chosen for your group's skills. The day may combine mountain tracks, flowing trail sections and scenic climbs. Your guide will set the route and pace around the group's confidence, battery range and local trail conditions. Settle into the rhythm of the route and use the first climb to find a steady pace. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Check weather, trail conditions and battery charge", "Ride the selected mountain route with your private guide", "Use planned regrouping and refreshment stops", "Manage battery use in line with the day's climbing and distance", "Return to the agreed accommodation or meeting point"] },
-  { day: "03", title: "Valley Routes and a Three-Day Holiday Finish", location: "Selected Atlas valley and trail network", distance: "Optional, 33–50 km", elevation: "Optional, 680–1280 m", riding: "Guided E-MTB ride; three-day option concludes", image: "/images/group-emtb-tour-morocco.jpg", text: "Explore a different part of the selected riding area, with a route shaped around the group's interests and the previous days' riding. For the three-day option, this is the final ride before the agreed departure arrangements. Groups staying longer can continue with the optional additional stages below. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Choose a route that complements the first two days", "Ride selected valley trails and connecting tracks", "Take time for scenic stops and a relaxed lunch break", "For the three-day option, prepare for the confirmed departure", "For longer holidays, review the next stage with your guide"] },
-  { day: "04", title: "Optional Extra Day – New Trails and Higher Viewpoints", location: "An additional Atlas route selected for the group", distance: "Optional, 27–44 km", elevation: "Optional, 520–1120 m", riding: "Optional guided E-MTB ride for four-day holidays", image: "/images/e-bike-tour-atlas-mountains.jpg", text: "Add a fourth day to extend the holiday with another route in the Atlas region. Depending on weather, trail access and group ability, your guide can select a new valley, mountain track or viewpoint ride. This stage is included in the four- and five-day options only when confirmed in your itinerary. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Review the group's energy and preferred ride length", "Select a suitable additional trail route with the guide", "Ride at a pace that works for the whole group", "Allow time for breaks and photographs", "Four-day option concludes after the agreed ride"] },
-  { day: "05", title: "Optional Final Ride – A Last Atlas Adventure", location: "Selected final trail area in the Atlas region", distance: "Optional, 30–47 km", elevation: "Optional, 600–1200 m", riding: "Optional guided E-MTB ride for five-day holidays", image: "/images/saghro-morocco-e-bike-tour.jpg", text: "For the five-day holiday, enjoy one final guided ride selected to round off the trip. The route may focus on a favourite trail style or a different landscape, depending on the group's preferences and current conditions. After the ride, follow the confirmed transfer or departure arrangements. Build toward the final scenic section, then regroup before the planned finish or transfer. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Confirm the final route and battery plan with your guide", "Enjoy the last selected E-MTB trails of the holiday", "Return bikes and chargers if rental equipment is used", "Prepare luggage for the agreed onward transfer", "Conclude your private E-MTB group holiday"] },
+  { day: "03", title: "Valley Routes and a 3-day Holiday Finish", location: "Selected Atlas valley and trail network", distance: "Optional, 33–50 km", elevation: "Optional, 680–1280 m", riding: "Guided E-MTB ride; 3-day option concludes", image: "/images/group-emtb-tour-morocco.jpg", text: "Explore a different part of the selected riding area, with a route shaped around the group's interests and the previous days' riding. For the 3-day option, this is the final ride before the agreed departure arrangements. Groups staying longer can continue with the optional additional stages below. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Choose a route that complements the first 2-day", "Ride selected valley trails and connecting tracks", "Take time for scenic stops and a relaxed lunch break", "For the 3-day option, prepare for the confirmed departure", "For longer holidays, review the next stage with your guide"] },
+  { day: "04", title: "Optional Extra Day – New Trails and Higher Viewpoints", location: "An additional Atlas route selected for the group", distance: "Optional, 27–44 km", elevation: "Optional, 520–1120 m", riding: "Optional guided E-MTB ride for 4-day holidays", image: "/images/e-bike-tour-atlas-mountains.jpg", text: "Add a fourth day to extend the holiday with another route in the Atlas region. Depending on weather, trail access and group ability, your guide can select a new valley, mountain track or viewpoint ride. This stage is included in the four- and 5-day options only when confirmed in your itinerary. Continue at a steady pace, with regrouping points between the day’s main climbs and descents. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Review the group's energy and preferred ride length", "Select a suitable additional trail route with the guide", "Ride at a pace that works for the whole group", "Allow time for breaks and photographs", "4-day option concludes after the agreed ride"] },
+  { day: "05", title: "Optional Final Ride – A Last Atlas Adventure", location: "Selected final trail area in the Atlas region", distance: "Optional, 30–47 km", elevation: "Optional, 600–1200 m", riding: "Optional guided E-MTB ride for 5-day holidays", image: "/images/saghro-morocco-e-bike-tour.jpg", text: "For the 5-day holiday, enjoy one final guided ride selected to round off the trip. The route may focus on a favourite trail style or a different landscape, depending on the group's preferences and current conditions. After the ride, follow the confirmed transfer or departure arrangements. Build toward the final scenic section, then regroup before the planned finish or transfer. Combine valley tracks and mountain climbs, planning battery use around the assistance level and terrain. Your guide sets a sustainable pace and agrees regrouping and refreshment stops with the group. The distance and climbing shown are indicative planning ranges; the final route is confirmed with your group and may vary with conditions.", details: ["Confirm the final route and battery plan with your guide", "Enjoy the last selected E-MTB trails of the holiday", "Return bikes and chargers if rental equipment is used", "Prepare luggage for the agreed onward transfer", "Conclude your private E-MTB group holiday"] },
 ];
 
 const inclusions = [
   "Private E-MTB holiday planning and route coordination",
   "Local guide for the rides as specified in your proposal",
-  "Three, four or five-day programme according to the option booked",
+  "Three, four or 5-day programme according to the option booked",
   "Selected Atlas mountain and valley riding stages",
   "E-MTB rental, battery and charger only if specifically included",
   "Helmet and protective equipment only when listed in your proposal",
@@ -110,7 +110,7 @@ const preparation = [
 ];
 
 const faqs = [
-  { q: "Can we choose a three-, four- or five-day holiday?", a: "Yes. The programme is designed to be flexible: the first three days form the core option, with a fourth and fifth riding day added for longer holidays. The exact sequence and departure arrangements will be confirmed in your proposal." },
+  { q: "Can we choose a three-, four- or 5-day holiday?", a: "Yes. The programme is designed to be flexible: the first 3-day form the core option, with a fourth and fifth riding day added for longer holidays. The exact sequence and departure arrangements will be confirmed in your proposal." },
   { q: "Is this a private group tour?", a: "Yes, this page describes a private group holiday. Your dates, group size, guide arrangements and riding plan are discussed for your group rather than joining a scheduled public departure." },
   { q: "Do all riders need E-MTB experience?", a: "Previous E-MTB experience is helpful but not always essential. Riders should have suitable mountain-bike handling skills for the selected trails. Tell us about each rider so the route and introductory briefing can be matched to the group." },
   { q: "Can we bring our own electric mountain bikes?", a: "You can discuss bringing your own bikes when enquiring. Confirm transport, battery and charger arrangements in advance. Rental may be available if the correct sizes and models are confirmed for your dates." },
@@ -161,7 +161,7 @@ export default function PrivateEMTBGroupHolidayPage() {
             <h1>Private E-MTB Group Holiday in Morocco</h1>
             <p className="at-landscape-lead">3 to 5 days of cycling through Atlas Mountains and surrounding valleys, Morocco.</p>
             <p className="at-hero-description">
-            Explore the Atlas Mountains on a private electric mountain-bike holiday lasting three to five days.
+            Explore the Atlas Mountains on a private electric mountain-bike holiday lasting 3–5 days.
             Ride selected trails and valley routes with your own guide, with the programme
             shaped around your group's trail skills, preferred pace and travel dates.
           </p>
@@ -220,13 +220,13 @@ export default function PrivateEMTBGroupHolidayPage() {
               ))}</ul>
             </section>
             <div className="at-overview-copy-card"><h2>About This Tour</h2><p className="at-copy">
-              This private E-MTB holiday gives your group three to five days to explore selected trails and mountain routes in Morocco’s Atlas region. Ride with your own guide and shape the programme around your preferred terrain and ability.
+              This private E-MTB holiday gives your group 3–5 days to explore selected trails and mountain routes in Morocco’s Atlas region. Ride with your own guide and shape the programme around your preferred terrain and ability.
             </p>
 <p className="at-copy">
               Electric assistance can make sustained climbs more manageable and open up longer trail days. The exact routes, daily distances and elevation are selected around your group’s skills, battery range and local conditions.
             </p>
 <p className="at-copy">
-              Choose a three-day escape or extend the holiday to four or five days. Trail choices, accommodation, meeting point, bike arrangements and transfers are discussed and confirmed after we understand your group’s needs.
+              Choose a 3-day escape or extend the holiday to four or 5-day. Trail choices, accommodation, meeting point, bike arrangements and transfers are discussed and confirmed after we understand your group’s needs.
             </p></div>
           </div>
           <aside className="at-overview-form" id="overview-form" aria-label="Tour enquiry form">
@@ -255,15 +255,15 @@ export default function PrivateEMTBGroupHolidayPage() {
         <div className="at-container">
           <div className="at-section-head">
             <div>
-              <span className="at-eyebrow">THREE TO FIVE DAYS OF PRIVATE E-MTB RIDING</span>
+              <span className="at-eyebrow">3–5 days OF PRIVATE E-MTB RIDING</span>
               <h2 className="at-heading">Private E-MTB Group Holiday Itinerary</h2>
             </div>
             <p>
-              Choose a three-, four- or five-day private E-MTB programme in the Atlas. Daily trails, distances, climbing and riding times are confirmed during planning.
+              Choose a three-, four- or 5-day private E-MTB programme in the Atlas. Daily trails, distances, climbing and riding times are confirmed during planning.
             </p>
           </div>
           <p className="at-itinerary-intro">
-            This itinerary shows a flexible five-day framework. The three-day option finishes after Day 3; the four-day option adds Day 4; and the five-day option includes all stages. Exact routes, distances, riding times, accommodation, meeting point and transfer arrangements depend on the programme agreed with your group.
+            This itinerary shows a flexible 5-day framework. The 3-day option finishes after Day 3; the 4-day option adds Day 4; and the 5-day option includes all stages. Exact routes, distances, riding times, accommodation, meeting point and transfer arrangements depend on the programme agreed with your group.
           </p>
           <div className="at-itinerary-table-head"><span>Day</span><span>Stage &amp; Highlights</span></div>
           <div className="at-programme">
@@ -436,7 +436,7 @@ export default function PrivateEMTBGroupHolidayPage() {
               about your private E-MTB group holiday. Contact
               our team if you need more
               details before planning
-              your three-to-five-day E-MTB holiday.
+              your three-to-5-day E-MTB holiday.
             </p>
             <a className="at-text-link" href="/contact">Ask Us a Question →</a>
           </div>
@@ -458,7 +458,7 @@ export default function PrivateEMTBGroupHolidayPage() {
               <div className="at-rider-review-source"><span className="at-rider-review-stars" aria-label="5 out of 5 stars">★★★★★</span><a href="https://www.tripadvisor.com/Attraction_Review-g293734-d7318443-Reviews-Mountain_Bike_Morocco-Marrakech_Marrakech_Safi.html" target="_blank" rel="noreferrer">TripAdvisor ↗</a></div>
               <span className="at-rider-review-quote" aria-hidden="true">“</span>
               <h3>Fun and beautiful!</h3>
-              <blockquote>A three-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
+              <blockquote>A 3-day cycling trip with guide Abdul, with beautiful views, villages and local food. The reviewer highlighted the organisation from Marrakech pickup through to the end of the trip.</blockquote>
               <p className="at-rider-review-author"><strong>Trail674128</strong><span>· Apr 2026</span></p>
             </article>
             <article className="at-rider-review-card">
@@ -488,7 +488,7 @@ export default function PrivateEMTBGroupHolidayPage() {
           <span className="at-eyebrow">YOUR PRIVATE ATLAS E-MTB HOLIDAY STARTS HERE</span>
           <h2>Ready to Plan Your Private E-MTB Holiday?</h2>
           <p>
-            Tell us your preferred dates, group size, riders’ experience and trail preferences. We can discuss suitable routes, daily distances, climbing, E-MTB rental, battery and charging arrangements, accommodation and transfers for your three-to-five-day private holiday.
+            Tell us your preferred dates, group size, riders’ experience and trail preferences. We can discuss suitable routes, daily distances, climbing, E-MTB rental, battery and charging arrangements, accommodation and transfers for your three-to-5-day private holiday.
           </p>
           <a className="at-button" href="/contact">Plan Your Private E-MTB Holiday <span>→</span></a>
         </div>
