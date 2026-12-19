@@ -3,7 +3,7 @@ import { additionalCyclingTours } from "@/data/additionalCyclingTours";
 
 export const metadata: Metadata = {
   title: "Guided 8-Day Atlas Mountains MTB Tour",
-  description: "Ride Atlas passes, remote valleys and mountain villages on an eight-day guided mountain biking tour in Morocco.",
+  description: "Ride Atlas passes, remote valleys and mountain villages on an 8-day guided mountain biking tour in Morocco.",
   alternates: { canonical: "/cycling-trips/trip/8-day-atlas-mountains-mtb-tour" },
 };
 
@@ -204,7 +204,7 @@ function TourDetailPage({ tour }: { tour: TourDetail }) {
 
       <section className="at-section at-itinerary-section" id="itinerary">
         <div className="at-container">
-          <div className="at-section-head"><div><span className="at-eyebrow">DAY BY DAY</span><h2 className="at-heading">{tour.duration} {tour.title} Itinerary</h2></div><p>Indicative stage plan with daily ride distance and climbing.</p></div>
+          <div className="at-section-head"><div><span className="at-eyebrow">ITINERARY</span><h2 className="at-heading">{tour.duration} {tour.title} Itinerary</h2></div><p>Indicative stage plan with daily ride distance and climbing.</p></div>
           <p className="at-itinerary-intro">Distances and elevation are planning estimates, not surveyed GPX measurements. The final itinerary is agreed with your group and may change with weather, trail access and route conditions.</p>
           <div className="at-itinerary-table-head"><span>Day</span><span>Stage &amp; Highlights</span></div>
           <div className="at-itinerary-list">
@@ -289,7 +289,7 @@ function TourDetailPage({ tour }: { tour: TourDetail }) {
         </div>
       </section>
 
-      <section className="at-section at-available-departures" id="available-departures"><div className="at-container at-available-departures-heading"><h2>Available Departures</h2><a href="#overview-form">Ask about other dates ↗</a></div><div className="at-container at-available-departures-inner"><span className="at-available-departures-icon" aria-hidden="true">▦</span><h3>Private Departures Available Year-Round</h3><p>Choose dates that work for your group. Share your preferred travel window and the team can confirm availability and discuss the schedule.</p><a className="at-available-departures-link" href="#overview-form">Request Custom Dates <span aria-hidden="true">→</span></a></div></section>
+      
 
       <section className="at-section at-private-bike-offer" id="private-bike-tours" aria-labelledby="private-bike-offer-heading">
         <div className="at-private-bike-offer-inner">

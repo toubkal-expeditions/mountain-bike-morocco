@@ -388,6 +388,16 @@ const mtbTours: MtbTour[] = [
     image: "/images/enduro-morrocco-cycling-tour.jpg",
     href: "/cycling-trips/trip/enduro-3-day-atlas-descent",
   },
+  {
+    number: "35",
+    label: "OUKAÏMEDEN ENDURO MTB",
+    title: "Oukaïmeden Enduro MTB Tour",
+    duration: "4 days",
+    region: "Oukaïmeden, Imlil & High Atlas",
+    description: "Ride from the high Oukaïmeden ski station through Tizi Addi, Tachedirt, Imlil, Ouirgane and the Amizmiz Valley. This private enduro journey combines technical singletrack, hike-a-bike passes and remote Atlas descents with local guide support.",
+    image: "/images/oukaimeden-ski-resort-enduro-tour.jpg",
+    href: "/cycling-trips/trip/oukaimeden-enduro-mtb-tour-4-day",
+  },
 ];
 
 const destinations = [

@@ -24,7 +24,7 @@ function renderTourHighlight(item: unknown): ReactNode {
 export const metadata: Metadata = {
   title: "Guided Tizi n'Test Mountain Pass Ride – 1 Day",
   description:
-    "Ride the legendary Tizi n'Test mountain pass in Morocco on a one-day road cycling adventure through the High Atlas, with spectacular mountain scenery…",
+    "Ride the legendary Tizi n'Test mountain pass in Morocco on a 1-day road cycling adventure through the High Atlas, with spectacular mountain scenery…",
   alternates: {
     canonical: "/cycling-trips/trip/tizi-n-test-mountain-pass-ride-1-day",
   },
@@ -660,18 +660,7 @@ export default function TiziNTestMountainPassRide1DayPage() {
         </div>
       </section>
 
-      <section className="at-section at-available-departures" id="available-departures" aria-labelledby="available-departures-heading">
-        <div className="at-container at-available-departures-heading">
-          <h2 id="available-departures-heading">Available Departures</h2>
-          <a href="#overview-form">Ask about other dates <span aria-hidden="true">↗</span></a>
-        </div>
-        <div className="at-container at-available-departures-inner">
-          <span className="at-available-departures-icon" aria-hidden="true">▦</span>
-          <h3>Private Departures Available Year-Round</h3>
-          <p>This tour can be arranged as a private departure on dates that suit your group. Share your preferred travel window and we’ll confirm availability and the best schedule for your ride.</p>
-          <a className="at-available-departures-link" href="#overview-form">Request Custom Dates <span aria-hidden="true">→</span></a>
-        </div>
-      </section>
+      
 
       <section className="at-section at-private-bike-offer" id="private-bike-tours" aria-labelledby="private-bike-offer-heading">
         <div className="at-private-bike-offer-inner">
