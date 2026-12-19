@@ -2,16 +2,24 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Atlas Mountains E-Bike Tours in Morocco",
+  title: "E-Bike Tours Atlas Mountains | Guided Morocco E-MTB Trips",
   description:
-    "Discover the Atlas Mountains by electric mountain bike.",
+    "Explore the Atlas Mountains by electric mountain bike on guided tours from Marrakech through Imlil, Toubkal, Ouirgane and Amazigh villages. Private day and multi-day rides.",
+  keywords: [
+    "e-bike tours Atlas Mountains",
+    "Atlas Mountains E-MTB tour",
+    "electric bike tour Marrakech",
+    "Imlil e-bike tour",
+    "Toubkal e-bike tour",
+  ],
+  robots: { index: true, follow: true },
   alternates: {
     canonical: "/e-bike-tour-atlas-mountains",
   },
   openGraph: {
-    title: "E-Bike Tour Atlas Mountains Morocco | Mountain Bike Morocco",
+    title: "E-Bike Tours Atlas Mountains Morocco | Mountain Bike Morocco",
     description:
-      "Explore Morocco's High Atlas on guided electric mountain bike tours. Discover mountain valleys, traditional Berber villages and scenic E-MTB adventures around Imlil and Toubkal.",
+      "Explore Morocco's High Atlas on guided electric mountain bike tours around Imlil, Toubkal and Ouirgane, with private E-MTB day rides and multi-day adventures from Marrakech.",
     url: "https://mountain-bike-morocco.com/e-bike-tour-atlas-mountains",
     siteName: "Mountain Bike Morocco",
     locale: "en_GB",
@@ -25,9 +33,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "E-Bike Tour Atlas Mountains Morocco | Mountain Bike Morocco",
+    title: "E-Bike Tours Atlas Mountains | Mountain Bike Morocco",
     description:
-      "Discover the High Atlas by electric mountain bike, riding scenic mountain trails, traditional Berber villages and spectacular valleys around Imlil and Toubkal.",
+      "Ride the Atlas Mountains by electric mountain bike, exploring mountain passes, Amazigh villages and beautiful valleys from Marrakech on a guided E-MTB tour.",
     images: ["/images/eBike-tour-atlas-mountains-morocco.jpg"],
   },
 };
@@ -163,6 +171,52 @@ const faqs = [
   },
 ];
 
+const atlasEbikeSeoSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://mountain-bike-morocco.com/e-bike-tour-atlas-mountains#webpage",
+      url: "https://mountain-bike-morocco.com/e-bike-tour-atlas-mountains",
+      name: "E-Bike Tours Atlas Mountains | Guided Morocco E-MTB Trips",
+      description:
+        "Guided electric mountain bike tours from Marrakech through Imlil, Toubkal, Ouirgane and the Atlas Mountains.",
+      isPartOf: { "@id": "https://mountain-bike-morocco.com/#website" },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://mountain-bike-morocco.com/" },
+        { "@type": "ListItem", position: 2, name: "Cycling Trips", item: "https://mountain-bike-morocco.com/cycling-trips" },
+        { "@type": "ListItem", position: 3, name: "Atlas Mountains E-Bike Tours", item: "https://mountain-bike-morocco.com/e-bike-tour-atlas-mountains" },
+      ],
+    },
+    {
+      "@type": "ItemList",
+      name: "E-bike tours in the Atlas Mountains",
+      itemListElement: tours.map((tour, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        item: {
+          "@type": "TouristTrip",
+          name: tour.title,
+          description: tour.description,
+          url: `https://mountain-bike-morocco.com${tour.href}`,
+          image: `https://mountain-bike-morocco.com${tour.image}`,
+        },
+      })),
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+      })),
+    },
+  ],
+};
+
 function AtlasEbikeTourCard({ tour }: { tour: (typeof tours)[number] }) {
   const href = tour.href;
   const enquiryHref = {
@@ -232,6 +286,10 @@ function AtlasEbikeTourCard({ tour }: { tour: (typeof tours)[number] }) {
 export default function EBikeTourAtlasMountainsPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(atlasEbikeSeoSchema) }}
+      />
       <main className="cycling-listing gravel-page atlas-ebike-page">
         <section className="cl-hero">
           <img

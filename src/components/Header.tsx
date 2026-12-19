@@ -45,7 +45,7 @@ const guideLinks = [
   },
   {
     label: "E-Bike Tours Morocco",
-    href: "/e-bike-tours-morocco",
+    href: "/cycling-trips/e-mtb",
     detail: "Explore Morocco on electric bikes",
   },
   {

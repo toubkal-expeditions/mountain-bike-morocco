@@ -2,16 +2,23 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Morocco E-MTB Tours | Guided E-Bike Trips",
+  title: "E-MTB Tours Morocco | Electric Mountain Bike Adventures",
   description:
-    "Guided E-Bike tours in Morocco.",
+    "Ride Morocco by electric mountain bike on guided E-MTB tours from Marrakech through the High Atlas, Agafay and southern valleys. Private day rides and multi-day trips.",
+  keywords: [
+    "E-MTB tours Morocco",
+    "electric mountain bike tours Morocco",
+    "e-bike tours from Marrakech",
+    "Atlas Mountains E-MTB tours",
+  ],
+  robots: { index: true, follow: true },
   alternates: {
     canonical: "/cycling-trips/e-mtb",
   },
   openGraph: {
-    title: "Electric Mountain Bike Tours in Morocco | Atlas & Desert E-MTB Adventures",
+    title: "E-MTB Tours Morocco | Atlas & Desert Electric Mountain Bike Adventures",
     description:
-      "Explore Morocco on a guided electric mountain bike adventure. Discover Atlas Mountain trails, traditional villages, private E-MTB holidays and day rides from Marrakech.",
+      "Explore Morocco on guided electric mountain bike tours through the High Atlas, Agafay and southern valleys, with private day rides and multi-day E-MTB adventures from Marrakech.",
     url: "https://mountain-bike-morocco.com/cycling-trips/e-mtb",
     siteName: "Mountain Bike Morocco",
     locale: "en_GB",
@@ -25,9 +32,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Electric Mountain Bike Tours in Morocco | Mountain Bike Morocco",
+    title: "E-MTB Tours Morocco | Mountain Bike Morocco",
     description:
-      "Guided E-MTB adventures in the High Atlas, with mountain trails, private holidays and day rides from Marrakech.",
+      "Guided E-MTB adventures through the High Atlas, Agafay and southern Morocco, including private day rides and multi-day trips from Marrakech.",
     images: ["/images/eBike-tour-atlas-mountains-morocco.jpg"],
   },
 };
@@ -355,6 +362,52 @@ const faqs = [
   },
 ];
 
+const emtbSeoSchema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://mountain-bike-morocco.com/cycling-trips/e-mtb#webpage",
+      url: "https://mountain-bike-morocco.com/cycling-trips/e-mtb",
+      name: "E-MTB Tours Morocco | Electric Mountain Bike Adventures",
+      description:
+        "Guided electric mountain bike tours from Marrakech through Morocco's High Atlas, Agafay and southern valleys.",
+      isPartOf: { "@id": "https://mountain-bike-morocco.com/#website" },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://mountain-bike-morocco.com/" },
+        { "@type": "ListItem", position: 2, name: "Cycling Trips", item: "https://mountain-bike-morocco.com/cycling-trips" },
+        { "@type": "ListItem", position: 3, name: "E-MTB Tours Morocco", item: "https://mountain-bike-morocco.com/cycling-trips/e-mtb" },
+      ],
+    },
+    {
+      "@type": "ItemList",
+      name: "E-MTB tours in Morocco",
+      itemListElement: emtbTours.map((tour, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        item: {
+          "@type": "TouristTrip",
+          name: tour.title,
+          description: tour.description,
+          url: `https://mountain-bike-morocco.com${tour.href}`,
+          image: `https://mountain-bike-morocco.com${tour.image}`,
+        },
+      })),
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: { "@type": "Answer", text: faq.answer },
+      })),
+    },
+  ],
+};
+
 function EmtbTourCard({ tour }: { tour: (typeof emtbTours)[number] }) {
   const enquiryHref = {
     pathname: "/contact",
@@ -427,6 +480,10 @@ function EmtbTourCard({ tour }: { tour: (typeof emtbTours)[number] }) {
 export default function ElectricMountainBikeToursPage() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(emtbSeoSchema) }}
+      />
       <main className="cycling-listing emtb-page">
         <section className="cl-hero">
           <img

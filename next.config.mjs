@@ -4,7 +4,7 @@ const nextConfig = {
   partialPrefetching: true,
 
   async redirects() {
-    const redirects = [
+    return [
       {
         source: "/atlas-mountains-e-bike-tour",
         destination: "/cycling-trips/trip/atlas-mountains-e-bike-tour-4-day",
@@ -147,25 +147,23 @@ const nextConfig = {
         destination: "/cycling-trips/trip/atlas-singletrack-mountain-bike-tour-6-day",
         permanent: true,
       },
+      // Consolidate overlapping E-MTB landing pages into the canonical pages.
+      {
+        source: "/e-bike-tours-morocco",
+        destination: "/cycling-trips/e-mtb",
+        permanent: true,
+      },
+      {
+        source: "/e-mtb-morocco",
+        destination: "/cycling-trips/e-mtb",
+        permanent: true,
+      },
+      {
+        source: "/e-bike-touring-atlas-of-marrakech",
+        destination: "/e-bike-tour-atlas-mountains",
+        permanent: true,
+      },
     ];
-
-    // Keep translated versions of retired tour slugs on the same canonical
-    // destination as their English counterparts.
-    const translatedTourRedirects = redirects
-      .filter(({ source, destination }) =>
-        source.startsWith("/cycling-trips/trip/") &&
-        destination.startsWith("/cycling-trips/trip/") &&
-        source !== destination
-      )
-      .flatMap(({ source, destination }) =>
-        ["es", "it"].map((locale) => ({
-          source: `/${locale}${source}`,
-          destination: `/${locale}${destination}`,
-          permanent: true,
-        }))
-      );
-
-    return [...redirects, ...translatedTourRedirects];
   },
 };
 
