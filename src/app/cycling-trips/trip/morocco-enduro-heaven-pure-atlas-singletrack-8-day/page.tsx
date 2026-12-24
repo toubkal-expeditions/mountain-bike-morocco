@@ -43,11 +43,12 @@ type ItineraryDay = {
 };
 
 const highlights = [
-  { title: "Pure Atlas singletrack", text: "Ride approximately 169 km of natural trails, rocky descents and village mule paths across the High Atlas." },
-  { title: "Ouirgane centre base", text: "Enjoy a comfortable mountain base with time to recover between the most demanding riding stages." },
-  { title: "Toubkal foothills", text: "Climb and descend beneath North Africa's highest mountain, with panoramic views around Imlil and the surrounding valleys." },
-  { title: "The mule-assisted pass", text: "Cross a remote high pass with local mule support before a long, flowing descent back towards Ouirgane." },
-  { title: "Guided local support", text: "Ride with a Moroccan team who can adapt the daily line, pace and technical sections to the group." },
+  { title: "169 km of Atlas singletrack", text: "Ride six supported stages across natural mule trails, rocky descents and remote village paths, with approximately 4,100 m of climbing." },
+  { title: "Ouirgane mountain base", text: "Stay around Ouirgane between the main stages, giving the group time to recover while remaining close to some of the Atlas's best trails." },
+  { title: "Toubkal foothill riding", text: "Ride beneath North Africa's highest mountain, beginning high near Imlil and descending through Tacheddirt, Imsker and the surrounding valleys." },
+  { title: "Mule-assisted pass crossing", text: "Take on the remote Amislane stage, using local mule support for the steepest pass before a long descent through forest and mountain villages." },
+  { title: "Stream beds and technical lines", text: "Expect rocky gulleys, stream crossings, loose sections and technical natural trails, with harder lines adjusted to the riders in the group." },
+  { title: "Kik Plateau finale", text: "Finish across open plateau meadows with wide views towards the Toubkal range before a fast final descent and return to Marrakech." },
 ];
 
 const itinerary: ItineraryDay[] = [
