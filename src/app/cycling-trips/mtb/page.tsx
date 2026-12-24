@@ -408,6 +408,16 @@ const mtbTours: MtbTour[] = [
     image: "/images/adventure-cycling-enduro-morocco.JPG",
     href: "/cycling-trips/trip/magic-carpet-trail-descent-2-day",
   },
+  {
+    number: "37",
+    label: "PURE ATLAS SINGLETRACK",
+    title: "Morocco Enduro Heaven",
+    duration: "8 days",
+    region: "High Atlas · Ouirgane · Imlil",
+    description: "Ride 169 km of natural singletrack, rocky descents and remote Atlas valleys on a centre-based enduro adventure with local guides and supported transfers.",
+    image: "/images/atlas-mountains-enduro-biking-tour.jpg",
+    href: "/cycling-trips/trip/morocco-enduro-heaven-pure-atlas-singletrack-8-day",
+  },
 ];
 
 const destinations = [
