@@ -398,6 +398,16 @@ const mtbTours: MtbTour[] = [
     image: "/images/oukaimeden-ski-resort-enduro-tour.jpg",
     href: "/cycling-trips/trip/oukaimeden-enduro-mtb-tour-4-day",
   },
+  {
+    number: "36",
+    label: "MAGIC CARPET TRAIL DESCENT",
+    title: "Magic Carpet Trail Descent",
+    duration: "2 days",
+    region: "Ourika Valley & Oukaïmeden",
+    description: "Ride Berber village trails, flowing singletrack and the famous Magic Carpet route on a compact 2-day mountain-bike adventure from Marrakech into the High Atlas.",
+    image: "/images/adventure-cycling-enduro-morocco.JPG",
+    href: "/cycling-trips/trip/magic-carpet-trail-descent-2-day",
+  },
 ];
 
 const destinations = [
@@ -769,48 +779,6 @@ export default function MountainBikeToursMoroccoPage() {
                 </p>
               </article>
             </div>
-          </div>
-        </section>
-
-        <section className="cl-planning cl-wrap">
-          <div className="cl-section-heading">
-            <div>
-              <p className="cl-eyebrow cl-eyebrow--dark">
-                PLAN YOUR MTB HOLIDAY
-              </p>
-              <h2>Three steps to start planning your Morocco ride.</h2>
-            </div>
-            <p>
-              You do not need a complete itinerary before making an enquiry.
-              Start with your dates, riding preferences and group details, then
-              discuss which route options may suit your trip.
-            </p>
-          </div>
-          <div className="cl-steps">
-            <article>
-              <span>STEP 01</span>
-              <h3>Share your experience</h3>
-              <p>
-                Tell us about your riding background, fitness, group size,
-                preferred bike and the type of terrain you enjoy.
-              </p>
-            </article>
-            <article>
-              <span>STEP 02</span>
-              <h3>Discuss the route</h3>
-              <p>
-                Compare regions, season, daily distances, technical difficulty,
-                elevation and the amount of time you have available.
-              </p>
-            </article>
-            <article>
-              <span>STEP 03</span>
-              <h3>Confirm the details</h3>
-              <p>
-                Review the itinerary, transfers, equipment, accommodation and
-                inclusions before final arrangements are made.
-              </p>
-            </article>
           </div>
         </section>
 
