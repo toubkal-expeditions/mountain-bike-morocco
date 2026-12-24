@@ -26,8 +26,8 @@
     "typescript-eslint": "^8.73.0"
   },
   "overrides": {
-    "postal-mime": "4.2.1",
+    "postal-mime": "4.2.2",
     "js-yaml": "4.3.3",
-    "flatted": "3.5.0"
+    "flatted": "3.6.1"
   }
 }
